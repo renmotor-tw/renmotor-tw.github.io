@@ -101,17 +101,48 @@ function setOptions(id, values, defaultLabel) {
   if ([...el.options].some(o=>o.value===old)) el.value=old;
 }
 function updateFilters() {
-  setOptions(
-    'storeFilter',
-    [...new Set(bikes.map(b => b.store))],
-    '全部門市'
-  );
+  const stores = [...new Set(bikes.map(b => b.store))];
+  setOptions('storeFilter', stores, '全部門市');
+  updateStoreKeywords(stores);
 }
 function normalizeSearchText(text) {
   return text.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 }
+const storeCities = ['新北', '台南', '新竹', '桃園', '花蓮', '台中', '高雄'];
+let storeKeywords = new Map();
+
+function normalizeStoreText(text) {
+  return normalizeSearchText(text).replace(/臺/g, '台');
+}
+
+function updateStoreKeywords(stores) {
+  const keywords = new Map();
+  for (const store of stores) {
+    const name = normalizeStoreText(store);
+    const city = storeCities.find(city => name.includes(city));
+    const shortName = name.replace(/店$/, '');
+    const branch = city && shortName.startsWith(city) ? shortName.slice(city.length) : '';
+    for (const keyword of [name, shortName, city, branch, branch && branch + '店']) {
+      if (!keyword || keyword === '門市待確認') continue;
+      if (!keywords.has(keyword)) keywords.set(keyword, new Set());
+      keywords.get(keyword).add(store);
+    }
+  }
+  storeKeywords = new Map([...keywords].sort(([a], [b]) => b.length - a.length));
+}
+
 function createVehicleSearch(query) {
   const search = normalizeSearchText(query);
+  const storeSearch = normalizeStoreText(query);
+  for (const [keyword, stores] of storeKeywords) {
+    if (!storeSearch.startsWith(keyword)) continue;
+    const modelSearch = createModelSearch(search.slice(keyword.length).trim());
+    return bike => stores.has(bike.store) && modelSearch(bike);
+  }
+  return createModelSearch(normalizeSearchText(query));
+}
+
+function createModelSearch(search) {
   const modelCode = search.replace(/[\s\p{Pd}\u2212]/gu, '');
   if (!/^[a-z]+\d[a-z0-9]*$/.test(modelCode)) {
     return bike => bike.searchText.includes(search);
