@@ -25,8 +25,10 @@ function trackVehicleEvent(event, bike) {
 }
 
 const PAGE_SIZE = 50;
+const VEHICLE_HASH_PREFIX = '#vehicle/';
 let bikes = [];
 let currentPage = 1;
+let inventoryReady = false;
 const $ = id => document.getElementById(id);
 const LINE_URL = $('lineAddFriend').href;
 const LINE_ID = new URL(LINE_URL).pathname.split('/').at(-1);
@@ -61,6 +63,16 @@ function vehicleProductUrl(value) {
   const url = new URL(source);
   const product = url.pathname.match(/\/products\/[^/]+\/?$/);
   return product ? new URL(product[0], url.origin).href : '';
+}
+function decodeVehicleSlug(value) {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return '';
+  }
+}
+function vehicleHash(bike) {
+  return bike.slug ? VEHICLE_HASH_PREFIX + encodeURIComponent(bike.slug) : '';
 }
 // Warranty verified against the original listings. Explicit as-is notices still take priority.
 const confirmedWarrantyProducts = new Set([
@@ -235,6 +247,7 @@ const previewBackdrop = $('vehiclePreviewBackdrop');
 const previewBody = $('vehiclePreviewBody');
 const previewClose = $('closeVehiclePreview');
 let modalOpener;
+let activeVehicle;
 let activePreview = null;
 let previewCloseTimer;
 
@@ -462,11 +475,28 @@ $('copyVehicleLineDraft').addEventListener('click', async () => {
 });
 
 function openDetail(id) {
-  const b=bikes.find(x=>x.id===id);if(!b)return;
+  const bike = bikes.find(vehicle => vehicle.id === id);
+  if (!bike || activeVehicle === bike) return;
+  const hash = vehicleHash(bike);
+  if (hash) {
+    if (window.location.hash.startsWith(VEHICLE_HASH_PREFIX)) {
+      history.replaceState(history.state, '', hash);
+    } else {
+      history.pushState({ renmotorVehicle: true }, '', hash);
+    }
+  }
+  showVehicleDetail(bike);
+}
+
+function showVehicleDetail(b, opener = document.activeElement) {
   closeVehiclePreview();
-  modalOpener = document.activeElement;
+  if (vehicleLineDialog.open) vehicleLineDialog.close();
+  if (!activeVehicle) modalOpener = opener;
+  activeVehicle = b;
   const vehicleName = b.original_name || b.model;
-  const lineMessage = [LINE_INQUIRY, vehicleName, b.productUrl].filter(Boolean).join('\n');
+  const hash = vehicleHash(b);
+  const vehicleUrl = hash ? new URL(hash, window.location.origin).href : '';
+  const lineMessage = [LINE_INQUIRY, vehicleName, vehicleUrl].filter(Boolean).join('\n');
   const lineChatUrl = createLineChatUrl(lineMessage);
   const photos = [...new Set(b.image_urls.map(imageUrl).filter(Boolean))];
   const cover = imageUrl(b.image_url);
@@ -521,13 +551,49 @@ function openDetail(id) {
   $('closeModal').focus({ preventScroll: true });
   trackVehicleEvent('vehicle_detail_view', b);
 }
-function closeModal() {
+function dismissVehicleDetail() {
+  if (!activeVehicle) return;
   closeVehiclePreview();
   if (vehicleLineDialog.open) vehicleLineDialog.close();
   modal.classList.remove('open');
   document.body.classList.remove('modal-lock');
   modalOpener?.focus({ preventScroll: true });
   modalOpener = null;
+  activeVehicle = null;
+}
+
+function closeModal() {
+  if (!activeVehicle) return;
+  dismissVehicleDetail();
+  if (!window.location.hash.startsWith(VEHICLE_HASH_PREFIX)) return;
+  if (history.state?.renmotorVehicle && history.length > 1) {
+    history.back();
+  } else {
+    history.replaceState(null, '', '#inventory');
+    $('inventory').scrollIntoView();
+  }
+}
+
+function syncVehicleDetail() {
+  if (!inventoryReady) return;
+  const hash = window.location.hash;
+  if (!hash.startsWith(VEHICLE_HASH_PREFIX)) {
+    dismissVehicleDetail();
+    return;
+  }
+  const slug = decodeVehicleSlug(hash.slice(VEHICLE_HASH_PREFIX.length));
+  const bike = slug && bikes.find(vehicle => vehicle.slug === slug);
+  if (!bike) {
+    dismissVehicleDetail();
+    history.replaceState(null, '', '#inventory');
+    $('syncStatus').textContent = '這台車目前不在車庫，可能已售出或下架。';
+    $('inventory').scrollIntoView();
+    return;
+  }
+  if (activeVehicle === bike) return;
+  const openedFromList = history.state?.renmotorVehicle;
+  if (!openedFromList && !activeVehicle) $('inventory').scrollIntoView();
+  showVehicleDetail(bike, openedFromList ? document.activeElement : filterToggle);
 }
 function showMissingImage(event) {
   if (!(event.target instanceof HTMLImageElement)) return;
@@ -548,6 +614,7 @@ document.addEventListener('keydown', event => {
   if (closeVehiclePreview(true)) event.preventDefault();
   else closeModal();
 });
+window.addEventListener('hashchange', syncVehicleDetail);
 
 function applyFilters() {
   activeFilters = readFilters();
@@ -598,6 +665,7 @@ async function loadVehicles() {
       const brand = /GOGORO|睿能/i.test(`${name} ${model}`) ? 'GOGORO' : String(b.brand || '其他').trim().toUpperCase();
       const asIs = b.as_is === true || `${name} ${model} ${b.description || ''}`.includes('現況');
       const productUrl = vehicleProductUrl(b.source_url);
+      const slug = productUrl ? decodeVehicleSlug(new URL(productUrl).pathname.replace(/\/$/, '').split('/').at(-1)) : '';
       const hasWarranty = b.warranty === true || confirmedWarrantyProducts.has(productUrl.replace(/\/$/, ''));
       let mileage = typeof b.mileage === 'string' ? b.mileage.trim() : '';
       if (!mileage && Number.isSafeInteger(b.km) && b.km >= 0) {
@@ -609,7 +677,7 @@ async function loadVehicles() {
         year: Number.isInteger(b.year) ? b.year : null,
         price: Number.isFinite(b.price) ? b.price : null,
         mileage,
-        productUrl,
+        slug,
         image_url: String(b.image_url || ''),
         image_urls: Array.isArray(b.image_urls) ? b.image_urls : [],
         categories: vehicleCategories(b, brand, model),
@@ -631,6 +699,8 @@ async function loadVehicles() {
     }
     updateFilters();render(true);
     $('syncStatus').textContent=`已載入 ${bikes.length} 筆公開商品資料。資料為定期更新，非即時庫存。`;
+    inventoryReady = true;
+    syncVehicleDetail();
   } catch(error) {
     $('syncStatus').textContent='目前無法讀取車庫資料，請確認 vehicles.json 已上傳及自動同步流程正常。';
     $('empty').hidden = false;
