@@ -288,8 +288,9 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
 .gallery-thumbs button[aria-pressed=true] { border-color: var(--lime); }
 .gallery-thumbs img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .bike-img { position: relative; }
-.vehicle-badge { display: inline-block; padding: 4px 8px; border: 1px solid currentColor; background: #111; color: var(--lime); font-size: 13px; font-weight: 750; }
+.vehicle-badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border: 1px solid currentColor; background: #111; color: var(--lime); font-size: 13px; font-weight: 750; }
 .vehicle-badge.as-is { color: var(--as-is-color); }
+.vehicle-badge svg { flex: none; width: 15px; height: 15px; }
 .bike-img .vehicle-badge { position: absolute; top: 8px; left: 8px; }
 .vehicle-services { margin-top: 18px; background: #1a1a1a; padding: 16px; }
 .vehicle-services h3 { margin: 0 0 8px; font-size: 16px; }
@@ -549,7 +550,7 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
 
 .inventory-summary {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -576,10 +577,71 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
   color: #bfc7c9;
   font-size: .875rem;
 }
-.inventory-stat--as-is { color: var(--as-is-color); }
 .inventory-stat--page { color: #bfc7c9; }
-@media (max-width: 700px) {
+[data-inventory-category="warranty"] { --category-color: var(--lime); }
+[data-inventory-category="as-is"] { --category-color: var(--as-is-color); }
+[data-inventory-category="offers"] { --category-color: #ffa3bf; }
+.inventory-stat--category {
+  color: var(--category-color);
+  border-color: color-mix(in srgb, currentColor 42%, #303638);
+  border-top: 3px solid currentColor;
+  background: linear-gradient(150deg, color-mix(in srgb, currentColor 12%, #171d1d), #1a2020 72%);
+}
+.inventory-stat--category:not(:disabled) { cursor: pointer; }
+.inventory-stat--category:not(:disabled):hover,
+.inventory-stat--category[aria-pressed="true"] {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 17%, #171d1d);
+}
+.inventory-stat--category[aria-pressed="true"] { box-shadow: inset 0 0 0 1px currentColor; }
+.inventory-stat--category:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.inventory-stat--category .inventory-stat-label { color: inherit; font-weight: 750; }
+.inventory-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 14%, transparent);
+  font-size: 1.125rem;
+  line-height: 1;
+}
+.inventory-stat-action {
+  padding: 2px 7px;
+  border: 1px solid color-mix(in srgb, var(--category-color) 38%, #303638);
+  border-radius: 4px;
+  color: #e1e6e3;
+  font-size: .75rem;
+  line-height: 1.25;
+}
+.inventory-stat--category[aria-pressed="true"] .inventory-stat-action {
+  background: var(--category-color);
+  color: #141714;
+  font-weight: 750;
+}
+.inventory-category-view:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0 12px;
+  padding: 10px 12px;
+  border-inline-start: 3px solid var(--category-color);
+  background: #161a1a;
+}
+.inventory-category-view h3 { margin: 0; color: var(--category-color); font-size: 1.125rem; }
+.inventory-category-view p { margin: 3px 0 0; color: #cbd1cf; font-size: .875rem; }
+.inventory-category-view .btn { flex-shrink: 0; }
+@media (max-width: 900px) {
+  .inventory-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .inventory-stat--category { grid-row: 1; }
+}
+@media (max-width: 520px) {
   .inventory-summary { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .inventory-stat { grid-column: span 2; }
-  .inventory-stat:nth-last-child(-n + 2) { grid-column: span 3; }
+  .inventory-stat { grid-column: span 3; min-height: 72px; padding: 8px 5px; }
+  .inventory-stat--category { grid-column: span 2; }
+  .inventory-stat--total { grid-column: 1 / -1; flex-direction: row; min-height: 44px; gap: 8px; }
 }

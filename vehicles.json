@@ -854,7 +854,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114098171.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114098173.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114098172.jpeg"
-    ]
+    ],
+    "previous_price": 22000
   },
   {
     "store": "新竹店",
@@ -1555,7 +1556,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113975183.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113975179.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113975178.jpeg"
-    ]
+    ],
+    "previous_price": 60000
   },
   {
     "store": "桃園中壢店",
@@ -2026,7 +2028,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113934051.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113934052.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113934053.jpg"
-    ]
+    ],
+    "compare_at_price": 52000
   },
   {
     "store": "新竹店",
@@ -2458,7 +2461,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113888775.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113888778.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113888780.jpeg"
-    ]
+    ],
+    "previous_price": 33000,
+    "compare_at_price": 33000
   },
   {
     "store": "桃園中壢店",
@@ -2642,7 +2647,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856655.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856657.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856658.jpg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "新北樹林店",
@@ -2669,7 +2675,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856572.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856573.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856574.jpg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "新北樹林店",
@@ -2696,7 +2703,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856453.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856454.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856455.jpg"
-    ]
+    ],
+    "compare_at_price": 28000
   },
   {
     "store": "新北樹林店",
@@ -2723,7 +2731,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856421.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856422.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856423.jpg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北樹林店",
@@ -2751,7 +2760,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856369.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856370.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856371.jpg"
-    ]
+    ],
+    "compare_at_price": 48000
   },
   {
     "store": "新北樹林店",
@@ -2778,7 +2788,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856163.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856164.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856165.jpg"
-    ]
+    ],
+    "compare_at_price": 38000
   },
   {
     "store": "新北樹林店",
@@ -2806,7 +2817,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113856124.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856126.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856127.jpg"
-    ]
+    ],
+    "compare_at_price": 37000
   },
   {
     "store": "新竹店",
@@ -3682,7 +3694,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825496.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825497.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825498.jpg"
-    ]
+    ],
+    "compare_at_price": 50000
   },
   {
     "store": "新北樹林店",
@@ -3792,7 +3805,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825363.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825364.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825365.jpg"
-    ]
+    ],
+    "compare_at_price": 27000
   },
   {
     "store": "新北樹林店",
@@ -3901,7 +3915,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825270.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825271.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825272.jpg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "新北樹林店",
@@ -3928,7 +3943,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825223.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825224.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825225.jpg"
-    ]
+    ],
+    "compare_at_price": 70000
   },
   {
     "store": "新北樹林店",
@@ -4036,7 +4052,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825134.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825135.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825136.jpg"
-    ]
+    ],
+    "compare_at_price": 50000
   },
   {
     "store": "新北樹林店",
@@ -4120,7 +4137,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113825069.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825070.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825071.jpg"
-    ]
+    ],
+    "compare_at_price": 48000
   },
   {
     "store": "新北樹林店",
@@ -4177,7 +4195,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824949.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824950.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824952.jpg"
-    ]
+    ],
+    "compare_at_price": 73000
   },
   {
     "store": "新北樹林店",
@@ -4204,7 +4223,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824903.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824904.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824905.jpg"
-    ]
+    ],
+    "compare_at_price": 55000
   },
   {
     "store": "新北樹林店",
@@ -4232,7 +4252,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824878.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824879.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824880.jpg"
-    ]
+    ],
+    "compare_at_price": 26000
   },
   {
     "store": "新北樹林店",
@@ -4259,7 +4280,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824836.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824837.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824838.jpg"
-    ]
+    ],
+    "compare_at_price": 28000
   },
   {
     "store": "新北樹林店",
@@ -4340,7 +4362,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824620.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824621.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824622.jpg"
-    ]
+    ],
+    "compare_at_price": 36000
   },
   {
     "store": "新北樹林店",
@@ -4395,7 +4418,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824563.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824564.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824565.jpg"
-    ]
+    ],
+    "compare_at_price": 39000
   },
   {
     "store": "新北樹林店",
@@ -4422,7 +4446,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824540.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824541.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824542.jpg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "新北樹林店",
@@ -4449,7 +4474,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113824526.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824527.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824528.jpg"
-    ]
+    ],
+    "compare_at_price": 49000
   },
   {
     "store": "高雄店",
@@ -4543,7 +4569,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113796986.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796980.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796985.jpeg"
-    ]
+    ],
+    "previous_price": 30000,
+    "compare_at_price": 30000
   },
   {
     "store": "桃園中壢店",
@@ -4906,7 +4934,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113783741.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113783744.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113783740.jpeg"
-    ]
+    ],
+    "previous_price": 30000,
+    "compare_at_price": 30000
   },
   {
     "store": "桃園中壢店",
@@ -5149,7 +5179,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113764551.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113764552.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113764554.jpeg"
-    ]
+    ],
+    "compare_at_price": 58000
   },
   {
     "store": "新北新莊店",
@@ -5203,7 +5234,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113764063.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113764058.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113764059.jpeg"
-    ]
+    ],
+    "compare_at_price": 38000
   },
   {
     "store": "新北新莊店",
@@ -5524,7 +5556,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113742820.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742821.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742822.jpg"
-    ]
+    ],
+    "compare_at_price": 69000
   },
   {
     "store": "新竹店",
@@ -5577,7 +5610,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113742696.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742697.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742698.jpg"
-    ]
+    ],
+    "compare_at_price": 65000
   },
   {
     "store": "新北新莊店",
@@ -5604,7 +5638,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113742652.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742653.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113742654.jpg"
-    ]
+    ],
+    "compare_at_price": 58000
   },
   {
     "store": "台南店",
@@ -5779,7 +5814,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113710031.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113710032.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113710033.jpg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北新莊店",
@@ -5806,7 +5842,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709946.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709949.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709951.jpg"
-    ]
+    ],
+    "compare_at_price": 68000
   },
   {
     "store": "新北新莊店",
@@ -5833,7 +5870,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709830.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709831.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709832.jpg"
-    ]
+    ],
+    "compare_at_price": 96000
   },
   {
     "store": "新北新莊店",
@@ -5860,7 +5898,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709708.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709709.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709710.jpg"
-    ]
+    ],
+    "compare_at_price": 85000
   },
   {
     "store": "新北新莊店",
@@ -5887,7 +5926,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709613.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709614.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709616.jpg"
-    ]
+    ],
+    "compare_at_price": 48000
   },
   {
     "store": "新北新莊店",
@@ -5914,7 +5954,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709502.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709503.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709504.jpg"
-    ]
+    ],
+    "compare_at_price": 35000
   },
   {
     "store": "新北新莊店",
@@ -5941,7 +5982,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709438.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709440.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709444.jpg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北新莊店",
@@ -5968,7 +6010,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709309.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709312.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709313.jpg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北新莊店",
@@ -5995,7 +6038,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113709212.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709213.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113709214.jpg"
-    ]
+    ],
+    "compare_at_price": 82000
   },
   {
     "store": "新北新莊店",
@@ -6472,7 +6516,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113621016.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113621015.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113621017.jpeg"
-    ]
+    ],
+    "compare_at_price": 40000
   },
   {
     "store": "台中太平店",
@@ -6498,7 +6543,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113620904.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113620900.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113620902.jpeg"
-    ]
+    ],
+    "previous_price": 38000,
+    "compare_at_price": 40000
   },
   {
     "store": "台中太平店",
@@ -6525,7 +6572,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113620657.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113620660.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113620659.jpeg"
-    ]
+    ],
+    "compare_at_price": 80000
   },
   {
     "store": "台南店",
@@ -6761,7 +6809,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113592288.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592285.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592287.jpeg"
-    ]
+    ],
+    "previous_price": 68000
   },
   {
     "store": "台中旗艦店",
@@ -6813,7 +6862,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113592146.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592144.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592143.jpeg"
-    ]
+    ],
+    "previous_price": 58000
   },
   {
     "store": "新北新莊店",
@@ -7276,7 +7326,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113518819.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113518816.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113518818.jpeg"
-    ]
+    ],
+    "compare_at_price": 50000
   },
   {
     "store": "新北中和店",
@@ -7354,7 +7405,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113516561.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113516563.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113516564.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "台中旗艦店",
@@ -7406,7 +7458,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113516348.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113516350.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113516351.jpeg"
-    ]
+    ],
+    "previous_price": 75000
   },
   {
     "store": "花蓮店",
@@ -7458,7 +7511,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113515652.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113515655.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113515659.jpeg"
-    ]
+    ],
+    "previous_price": 60000
   },
   {
     "store": "新北新莊店",
@@ -7539,7 +7593,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113506468.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113506470.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113506472.jpg"
-    ]
+    ],
+    "previous_price": 48000
   },
   {
     "store": "新北新莊店",
@@ -7567,7 +7622,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113506329.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113506330.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113506331.jpg"
-    ]
+    ],
+    "previous_price": 130000,
+    "compare_at_price": 130000
   },
   {
     "store": "台中太平店",
@@ -7676,7 +7733,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110552595.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110552599.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110552597.jpeg"
-    ]
+    ],
+    "previous_price": 65000,
+    "compare_at_price": 65000
   },
   {
     "store": "新北中和店",
@@ -8020,7 +8079,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113444309.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113444317.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113444312.jpeg"
-    ]
+    ],
+    "previous_price": 55000,
+    "compare_at_price": 55000
   },
   {
     "store": "台中太平店",
@@ -8181,7 +8242,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111851668.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111851667.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111851665.jpeg"
-    ]
+    ],
+    "previous_price": 48000,
+    "compare_at_price": 48000
   },
   {
     "store": "花蓮店",
@@ -8233,7 +8296,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111101362.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111101361.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111101363.jpeg"
-    ]
+    ],
+    "previous_price": 56000,
+    "compare_at_price": 58000
   },
   {
     "store": "花蓮店",
@@ -8337,7 +8402,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112657473.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112657472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112657471.jpeg"
-    ]
+    ],
+    "previous_price": 42000,
+    "compare_at_price": 42000
   },
   {
     "store": "桃園中壢店",
@@ -8906,7 +8973,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113331295.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331296.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331294.jpeg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北中和店",
@@ -8932,7 +9000,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113331200.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331199.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331198.jpeg"
-    ]
+    ],
+    "compare_at_price": 48000
   },
   {
     "store": "新北中和店",
@@ -9065,7 +9134,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113289928.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113289926.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113289930.jpeg"
-    ]
+    ],
+    "previous_price": 46000,
+    "compare_at_price": 46000
   },
   {
     "store": "桃園中壢店",
@@ -9145,7 +9216,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113267493.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113267494.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113267491.jpeg"
-    ]
+    ],
+    "previous_price": 92000
   },
   {
     "store": "台中旗艦店",
@@ -9171,7 +9243,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113267369.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113267371.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113267373.jpeg"
-    ]
+    ],
+    "previous_price": 78000
   },
   {
     "store": "高雄店",
@@ -9415,7 +9488,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113205739.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113205735.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113205741.jpeg"
-    ]
+    ],
+    "previous_price": 45000,
+    "compare_at_price": 45000
   },
   {
     "store": "新竹店",
@@ -9576,7 +9651,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113199688.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113199689.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113199691.jpeg"
-    ]
+    ],
+    "previous_price": 68000,
+    "compare_at_price": 68000
   },
   {
     "store": "新竹店",
@@ -9602,7 +9679,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113199521.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113199524.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113199522.jpeg"
-    ]
+    ],
+    "previous_price": 38000,
+    "compare_at_price": 38000
   },
   {
     "store": "新北新莊店",
@@ -9658,7 +9737,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113189304.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113189307.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113189308.jpeg"
-    ]
+    ],
+    "previous_price": 35000,
+    "compare_at_price": 35000
   },
   {
     "store": "台中旗艦店",
@@ -9684,7 +9765,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113187087.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113187089.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113187084.jpeg"
-    ]
+    ],
+    "previous_price": 50000
   },
   {
     "store": "新北中和店",
@@ -9710,7 +9792,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113179602.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113179600.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113179598.jpeg"
-    ]
+    ],
+    "previous_price": 72000,
+    "compare_at_price": 73000
   },
   {
     "store": "新北中和店",
@@ -9845,7 +9929,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113127376.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113127374.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113127371.jpeg"
-    ]
+    ],
+    "previous_price": 48000,
+    "compare_at_price": 48000
   },
   {
     "store": "台中旗艦店",
@@ -10073,7 +10159,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113093670.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113093666.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113093669.jpeg"
-    ]
+    ],
+    "compare_at_price": 55000
   },
   {
     "store": "新北中和店",
@@ -10419,7 +10506,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110418967.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110418966.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110418965.jpeg"
-    ]
+    ],
+    "compare_at_price": 56000
   },
   {
     "store": "高雄店",
@@ -10815,7 +10903,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112947708.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112947709.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112947710.jpg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "新北新莊店",
@@ -10842,7 +10931,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112947668.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112947669.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112947670.jpg"
-    ]
+    ],
+    "compare_at_price": 68000
   },
   {
     "store": "台南店",
@@ -11033,7 +11123,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112933161.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112933160.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112933158.jpeg"
-    ]
+    ],
+    "previous_price": 88000,
+    "compare_at_price": 88000
   },
   {
     "store": "新北中和店",
@@ -11059,7 +11151,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112907455.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112907454.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112907453.jpeg"
-    ]
+    ],
+    "previous_price": 92000,
+    "compare_at_price": 93000
   },
   {
     "store": "新北中和店",
@@ -11466,7 +11560,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112874889.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112874888.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112874886.jpeg"
-    ]
+    ],
+    "previous_price": 35000,
+    "compare_at_price": 35000
   },
   {
     "store": "高雄店",
@@ -11555,7 +11651,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112810958.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112810957.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112810959.jpeg"
-    ]
+    ],
+    "previous_price": 55000
   },
   {
     "store": "新竹店",
@@ -11634,7 +11731,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112803711.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112803714.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112803713.jpeg"
-    ]
+    ],
+    "previous_price": 72000,
+    "compare_at_price": 72000
   },
   {
     "store": "桃園中壢店",
@@ -11772,7 +11871,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112784854.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112784856.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112784857.jpeg"
-    ]
+    ],
+    "previous_price": 52000,
+    "compare_at_price": 52000
   },
   {
     "store": "台南店",
@@ -12029,7 +12130,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112747878.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112747879.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112747881.jpg"
-    ]
+    ],
+    "compare_at_price": 70000
   },
   {
     "store": "新北新莊店",
@@ -12110,7 +12212,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112730609.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112730610.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112730611.jpg"
-    ]
+    ],
+    "compare_at_price": 72000
   },
   {
     "store": "新北新莊店",
@@ -12137,7 +12240,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112730570.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112730571.jpg",
       "https://cdn.store-assets.com/s/1336053/i/112730572.jpg"
-    ]
+    ],
+    "previous_price": 68000,
+    "compare_at_price": 68000
   },
   {
     "store": "桃園中壢店",
@@ -12168,7 +12273,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112721908.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112721911.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112721909.jpeg"
-    ]
+    ],
+    "previous_price": 88000,
+    "compare_at_price": 88000
   },
   {
     "store": "台中旗艦店",
@@ -12195,7 +12302,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112685564.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112685565.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112685566.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "台中旗艦店",
@@ -12221,7 +12329,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112683253.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112683251.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112683249.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "台中旗艦店",
@@ -12482,7 +12591,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112667250.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112667251.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112667252.jpeg"
-    ]
+    ],
+    "compare_at_price": 54000
   },
   {
     "store": "新北中和店",
@@ -12534,7 +12644,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111262005.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111262004.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111262002.jpeg"
-    ]
+    ],
+    "compare_at_price": 50000
   },
   {
     "store": "花蓮店",
@@ -12891,7 +13002,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112546036.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112546035.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112546037.jpeg"
-    ]
+    ],
+    "previous_price": 66000,
+    "compare_at_price": 66000
   },
   {
     "store": "新竹店",
@@ -12943,7 +13056,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112545538.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112545539.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112545537.jpeg"
-    ]
+    ],
+    "previous_price": 26000,
+    "compare_at_price": 26000
   },
   {
     "store": "新竹店",
@@ -13709,7 +13824,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112390738.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112390737.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112390736.jpeg"
-    ]
+    ],
+    "previous_price": 53000,
+    "compare_at_price": 50000
   },
   {
     "store": "台中旗艦店",
@@ -13735,7 +13852,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112350189.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112350190.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112350191.jpeg"
-    ]
+    ],
+    "compare_at_price": 42000
   },
   {
     "store": "台中旗艦店",
@@ -13787,7 +13905,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112349046.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112349048.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112349053.jpeg"
-    ]
+    ],
+    "previous_price": 85000,
+    "compare_at_price": 85000
   },
   {
     "store": "台中太平店",
@@ -13839,7 +13959,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112348755.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112348756.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112348758.jpeg"
-    ]
+    ],
+    "previous_price": 40000,
+    "compare_at_price": 40000
   },
   {
     "store": "桃園中壢店",
@@ -13918,7 +14040,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112329067.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112329066.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112329069.jpeg"
-    ]
+    ],
+    "compare_at_price": 65000
   },
   {
     "store": "花蓮店",
@@ -14048,7 +14171,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112298879.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112298881.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112298883.jpeg"
-    ]
+    ],
+    "previous_price": 32000,
+    "compare_at_price": 32000
   },
   {
     "store": "台中太平店",
@@ -14698,7 +14823,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112135351.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112135348.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112135350.jpeg"
-    ]
+    ],
+    "compare_at_price": 88000
   },
   {
     "store": "台中旗艦店",
@@ -14724,7 +14850,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112116993.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112116994.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112117002.jpeg"
-    ]
+    ],
+    "previous_price": 50000
   },
   {
     "store": "台中旗艦店",
@@ -14750,7 +14877,9 @@
       "https://cdn.store-assets.com/s/1336053/i/112116540.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112116541.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112116542.jpeg"
-    ]
+    ],
+    "previous_price": 38000,
+    "compare_at_price": 38000
   },
   {
     "store": "台中旗艦店",
@@ -14838,7 +14967,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112039417.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112039411.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112039412.jpeg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "台南店",
@@ -14923,7 +15053,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111910677.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111910679.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111910683.jpeg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "台中旗艦店",
@@ -14949,7 +15080,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111910445.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111910446.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111910447.jpeg"
-    ]
+    ],
+    "previous_price": 25000,
+    "compare_at_price": 22000
   },
   {
     "store": "台中旗艦店",
@@ -15125,7 +15258,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111869014.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111869015.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111869016.jpeg"
-    ]
+    ],
+    "compare_at_price": 38000
   },
   {
     "store": "新竹店",
@@ -15151,7 +15285,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111868921.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111868922.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111868923.jpeg"
-    ]
+    ],
+    "compare_at_price": 38000
   },
   {
     "store": "新竹店",
@@ -15377,7 +15512,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111811690.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111811691.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111811692.jpeg"
-    ]
+    ],
+    "previous_price": 30000,
+    "compare_at_price": 30000
   },
   {
     "store": "新竹店",
@@ -15562,7 +15699,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111775574.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111775573.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111775571.jpeg"
-    ]
+    ],
+    "compare_at_price": 63000
   },
   {
     "store": "台南店",
@@ -15625,7 +15763,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111772606.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111772605.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111772607.jpeg"
-    ]
+    ],
+    "compare_at_price": 63000
   },
   {
     "store": "台中旗艦店",
@@ -15651,7 +15790,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111767190.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111767193.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111767192.jpeg"
-    ]
+    ],
+    "previous_price": 82000,
+    "compare_at_price": 78000
   },
   {
     "store": "台中太平店",
@@ -15856,7 +15997,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111606027.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111606025.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111606026.jpeg"
-    ]
+    ],
+    "previous_price": 48000
   },
   {
     "store": "台中旗艦店",
@@ -15908,7 +16050,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111605529.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111605532.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111605531.jpeg"
-    ]
+    ],
+    "compare_at_price": 65000
   },
   {
     "store": "桃園中壢店",
@@ -16065,7 +16208,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111577117.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111577118.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111577114.jpeg"
-    ]
+    ],
+    "compare_at_price": 68000
   },
   {
     "store": "高雄店",
@@ -16427,7 +16571,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113357603.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113357604.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113357600.jpeg"
-    ]
+    ],
+    "compare_at_price": 35000
   },
   {
     "store": "新北中和店",
@@ -16549,7 +16694,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111387099.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111387101.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111387100.jpeg"
-    ]
+    ],
+    "compare_at_price": 68000
   },
   {
     "store": "新北中和店",
@@ -16687,7 +16833,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111372451.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111372450.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111372454.jpeg"
-    ]
+    ],
+    "compare_at_price": 37000
   },
   {
     "store": "桃園中壢店",
@@ -16767,7 +16914,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111308775.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111308776.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111308773.jpeg"
-    ]
+    ],
+    "previous_price": 92000,
+    "compare_at_price": 90000
   },
   {
     "store": "桃園中壢店",
@@ -17036,7 +17185,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111256472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111256473.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111256471.jpeg"
-    ]
+    ],
+    "compare_at_price": 68000
   },
   {
     "store": "台中太平店",
@@ -17193,7 +17343,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111237065.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111237071.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111237072.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "高雄店",
@@ -17224,7 +17375,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111214365.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111214363.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111214358.jpeg"
-    ]
+    ],
+    "previous_price": 35000,
+    "compare_at_price": 35000
   },
   {
     "store": "台南店",
@@ -17458,7 +17611,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111139713.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111139715.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111139714.jpeg"
-    ]
+    ],
+    "previous_price": 39999,
+    "compare_at_price": 39999
   },
   {
     "store": "新竹店",
@@ -17484,7 +17639,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111121130.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111121131.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111121126.jpeg"
-    ]
+    ],
+    "compare_at_price": 55000
   },
   {
     "store": "新竹店",
@@ -17725,7 +17881,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111047217.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111047218.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111047220.jpeg"
-    ]
+    ],
+    "previous_price": 76000,
+    "compare_at_price": 78000
   },
   {
     "store": "高雄店",
@@ -17756,7 +17914,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111033995.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111033992.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111033994.jpeg"
-    ]
+    ],
+    "previous_price": 28000,
+    "compare_at_price": 28000
   },
   {
     "store": "高雄店",
@@ -17931,7 +18091,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110928717.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110928716.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110928714.jpeg"
-    ]
+    ],
+    "previous_price": 70000,
+    "compare_at_price": 70000
   },
   {
     "store": "台中旗艦店",
@@ -17957,7 +18119,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110914580.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110914587.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110914588.jpeg"
-    ]
+    ],
+    "previous_price": 70000
   },
   {
     "store": "台中旗艦店",
@@ -17983,7 +18146,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110914414.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110914415.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110914416.jpeg"
-    ]
+    ],
+    "previous_price": 27000,
+    "compare_at_price": 30000
   },
   {
     "store": "新竹店",
@@ -18009,7 +18174,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110910740.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110910741.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110910742.jpeg"
-    ]
+    ],
+    "compare_at_price": 92000
   },
   {
     "store": "新竹店",
@@ -18107,7 +18273,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110837835.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110837839.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110837838.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "新北中和店",
@@ -18194,7 +18361,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110804781.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110804782.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110804785.jpeg"
-    ]
+    ],
+    "previous_price": 33000,
+    "compare_at_price": 33000
   },
   {
     "store": "台中旗艦店",
@@ -18246,7 +18415,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110802349.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110802350.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110802354.jpeg"
-    ]
+    ],
+    "previous_price": 70000,
+    "compare_at_price": 70000
   },
   {
     "store": "台中旗艦店",
@@ -18272,7 +18443,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110802166.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110802167.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110802169.jpeg"
-    ]
+    ],
+    "previous_price": 40000,
+    "compare_at_price": 43000
   },
   {
     "store": "台中旗艦店",
@@ -18382,7 +18555,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110751333.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110751334.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110751332.jpeg"
-    ]
+    ],
+    "previous_price": 46000,
+    "compare_at_price": 46000
   },
   {
     "store": "新北中和店",
@@ -18474,7 +18649,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110690977.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110690975.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110690974.jpeg"
-    ]
+    ],
+    "compare_at_price": 30000
   },
   {
     "store": "新竹店",
@@ -18552,7 +18728,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110678436.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110678439.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110678435.jpeg"
-    ]
+    ],
+    "previous_price": 53000,
+    "compare_at_price": 55000
   },
   {
     "store": "花蓮店",
@@ -18578,7 +18756,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111101737.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111101733.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111101735.jpeg"
-    ]
+    ],
+    "previous_price": 34000,
+    "compare_at_price": 34000
   },
   {
     "store": "新竹店",
@@ -18604,7 +18784,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110575850.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110575851.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110575852.jpeg"
-    ]
+    ],
+    "previous_price": 30000,
+    "compare_at_price": 33000
   },
   {
     "store": "新竹店",
@@ -18683,7 +18865,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110555215.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110555216.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110555217.jpeg"
-    ]
+    ],
+    "previous_price": 40000,
+    "compare_at_price": 40000
   },
   {
     "store": "台中旗艦店",
@@ -18709,7 +18893,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110554850.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110554851.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110554852.jpeg"
-    ]
+    ],
+    "previous_price": 25000,
+    "compare_at_price": 25000
   },
   {
     "store": "花蓮店",
@@ -18930,7 +19116,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110499545.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110499543.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110499546.jpeg"
-    ]
+    ],
+    "previous_price": 40000,
+    "compare_at_price": 43000
   },
   {
     "store": "桃園中壢店",
@@ -19008,7 +19196,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110468959.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110468960.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110468958.jpeg"
-    ]
+    ],
+    "compare_at_price": 58000
   },
   {
     "store": "高雄店",
@@ -19040,7 +19229,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110466302.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110466299.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110466300.jpeg"
-    ]
+    ],
+    "compare_at_price": 58000
   },
   {
     "store": "高雄店",
@@ -19149,7 +19339,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110444342.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110444346.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110444345.jpeg"
-    ]
+    ],
+    "previous_price": 62000,
+    "compare_at_price": 62000
   },
   {
     "store": "南台中店",
@@ -19201,7 +19393,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110443051.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110443052.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110443056.jpeg"
-    ]
+    ],
+    "previous_price": 33000,
+    "compare_at_price": 33000
   },
   {
     "store": "高雄店",
@@ -19310,7 +19504,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110550045.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110550043.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110550042.jpeg"
-    ]
+    ],
+    "previous_price": 38000,
+    "compare_at_price": 38000
   },
   {
     "store": "高雄店",
@@ -19341,7 +19537,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110416356.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110416354.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110416353.jpeg"
-    ]
+    ],
+    "previous_price": 39999,
+    "compare_at_price": 45000
   },
   {
     "store": "桃園中壢店",
@@ -19466,7 +19664,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110367560.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110367559.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110367558.jpeg"
-    ]
+    ],
+    "compare_at_price": 48000
   },
   {
     "store": "新北中和店",
@@ -19521,7 +19720,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110308536.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110308538.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110308537.jpeg"
-    ]
+    ],
+    "previous_price": 53000,
+    "compare_at_price": 48000
   },
   {
     "store": "高雄店",
@@ -19553,7 +19754,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110306350.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110306347.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110306349.jpeg"
-    ]
+    ],
+    "previous_price": 55000,
+    "compare_at_price": 55000
   },
   {
     "store": "台中旗艦店",
@@ -19605,7 +19808,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110235757.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235759.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235758.jpeg"
-    ]
+    ],
+    "compare_at_price": 85000
   },
   {
     "store": "新竹店",
@@ -19657,7 +19861,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110233277.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110233274.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110233278.jpeg"
-    ]
+    ],
+    "compare_at_price": 63000
   },
   {
     "store": "桃園中壢店",
@@ -19797,7 +20002,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110471188.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110471187.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110471189.jpeg"
-    ]
+    ],
+    "previous_price": 35000,
+    "compare_at_price": 35000
   },
   {
     "store": "台中太平店",
@@ -19875,7 +20082,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110101621.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110101624.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110101625.jpeg"
-    ]
+    ],
+    "previous_price": 63000,
+    "compare_at_price": 58000
   },
   {
     "store": "桃園中壢店",
@@ -19901,7 +20110,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110046978.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110046979.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110046980.jpeg"
-    ]
+    ],
+    "compare_at_price": 36000
   },
   {
     "store": "新北中和店",
@@ -19979,7 +20189,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110025063.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110025064.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110025065.jpeg"
-    ]
+    ],
+    "previous_price": 46000,
+    "compare_at_price": 46000
   },
   {
     "store": "高雄店",
@@ -20273,7 +20485,9 @@
       "https://cdn.store-assets.com/s/1336053/i/109743935.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109743934.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109743937.jpeg"
-    ]
+    ],
+    "previous_price": 32000,
+    "compare_at_price": 35000
   },
   {
     "store": "台中太平店",
@@ -20299,7 +20513,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109691712.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109691710.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109691713.jpeg"
-    ]
+    ],
+    "compare_at_price": 63000
   },
   {
     "store": "台中太平店",
@@ -20325,7 +20540,9 @@
       "https://cdn.store-assets.com/s/1336053/i/109689986.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109689987.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109689989.jpeg"
-    ]
+    ],
+    "previous_price": 63000,
+    "compare_at_price": 65000
   },
   {
     "store": "新北中和店",
@@ -20377,7 +20594,9 @@
       "https://cdn.store-assets.com/s/1336053/i/111451919.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111451918.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111451916.jpeg"
-    ]
+    ],
+    "previous_price": 90000,
+    "compare_at_price": 90000
   },
   {
     "store": "新北中和店",
@@ -20461,7 +20680,9 @@
       "https://cdn.store-assets.com/s/1336053/i/109412386.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412388.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412387.jpeg"
-    ]
+    ],
+    "previous_price": 42000,
+    "compare_at_price": 45000
   },
   {
     "store": "新竹店",
@@ -20487,7 +20708,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109412343.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412344.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412340.jpeg"
-    ]
+    ],
+    "compare_at_price": 75000
   },
   {
     "store": "高雄店",
@@ -20570,7 +20792,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109372280.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109372279.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109372277.jpeg"
-    ]
+    ],
+    "compare_at_price": 55000
   },
   {
     "store": "新北中和店",
@@ -20764,7 +20987,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109084326.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109084327.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109084334.jpeg"
-    ]
+    ],
+    "compare_at_price": 59999
   },
   {
     "store": "桃園中壢店",
@@ -20794,7 +21018,9 @@
       "https://cdn.store-assets.com/s/1336053/i/109077824.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109077821.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109077828.jpeg"
-    ]
+    ],
+    "previous_price": 73000,
+    "compare_at_price": 70000
   },
   {
     "store": "花蓮店",
@@ -20846,7 +21072,9 @@
       "https://cdn.store-assets.com/s/1336053/i/108967294.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/108967295.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/108967296.jpeg"
-    ]
+    ],
+    "previous_price": 28000,
+    "compare_at_price": 26000
   },
   {
     "store": "高雄店",
@@ -20986,7 +21214,9 @@
       "https://cdn.store-assets.com/s/1336053/i/107921145.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107921147.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107921150.jpeg"
-    ]
+    ],
+    "previous_price": 46000,
+    "compare_at_price": 49000
   },
   {
     "store": "台中太平店",
@@ -21012,7 +21242,9 @@
       "https://cdn.store-assets.com/s/1336053/i/107882057.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107882058.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107882059.jpeg"
-    ]
+    ],
+    "previous_price": 30000,
+    "compare_at_price": 30000
   },
   {
     "store": "台南店",
@@ -21100,7 +21332,8 @@
       "https://cdn.store-assets.com/s/1336053/i/107634810.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107634806.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107634807.jpeg"
-    ]
+    ],
+    "previous_price": 40000
   },
   {
     "store": "台中太平店",
@@ -21126,7 +21359,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113934016.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113934015.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113934018.jpeg"
-    ]
+    ],
+    "previous_price": 25000,
+    "compare_at_price": 28000
   },
   {
     "store": "高雄店",
@@ -21157,7 +21392,8 @@
       "https://cdn.store-assets.com/s/1336053/i/107620087.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107620078.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107620080.jpeg"
-    ]
+    ],
+    "previous_price": 33000
   },
   {
     "store": "高雄店",
@@ -21214,7 +21450,8 @@
       "https://cdn.store-assets.com/s/1336053/i/107047832.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107047863.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107047862.jpeg"
-    ]
+    ],
+    "compare_at_price": 65000
   },
   {
     "store": "台南店",
@@ -21365,7 +21602,8 @@
       "https://cdn.store-assets.com/s/1336053/i/106737089.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106737090.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106737092.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "新北中和店",
@@ -21417,7 +21655,9 @@
       "https://cdn.store-assets.com/s/1336053/i/113746055.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113746058.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113746056.jpeg"
-    ]
+    ],
+    "previous_price": 43000,
+    "compare_at_price": 43000
   },
   {
     "store": "台中旗艦店",
@@ -21443,7 +21683,8 @@
       "https://cdn.store-assets.com/s/1336053/i/106458864.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106458868.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106458865.jpeg"
-    ]
+    ],
+    "compare_at_price": 80000
   },
   {
     "store": "台中旗艦店",
@@ -21469,7 +21710,9 @@
       "https://cdn.store-assets.com/s/1336053/i/106374680.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106374681.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106374682.jpeg"
-    ]
+    ],
+    "previous_price": 33000,
+    "compare_at_price": 33000
   },
   {
     "store": "新竹店",
@@ -21495,7 +21738,9 @@
       "https://cdn.store-assets.com/s/1336053/i/106355469.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106355472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106355470.jpeg"
-    ]
+    ],
+    "previous_price": 40000,
+    "compare_at_price": 40000
   },
   {
     "store": "高雄店",
@@ -21526,7 +21771,9 @@
       "https://cdn.store-assets.com/s/1336053/i/106306021.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106306029.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106306022.jpeg"
-    ]
+    ],
+    "previous_price": 27000,
+    "compare_at_price": 29999
   },
   {
     "store": "台南店",
@@ -21584,7 +21831,9 @@
       "https://cdn.store-assets.com/s/1336053/i/110841037.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110841035.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110841033.jpeg"
-    ]
+    ],
+    "previous_price": 48000,
+    "compare_at_price": 48000
   },
   {
     "store": "新北中和店",
@@ -21610,7 +21859,9 @@
       "https://cdn.store-assets.com/s/1336053/i/106097738.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106097737.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106097735.jpeg"
-    ]
+    ],
+    "previous_price": 73000,
+    "compare_at_price": 73000
   },
   {
     "store": "台南店",
@@ -21648,7 +21899,8 @@
       "https://cdn.store-assets.com/s/1336053/i/105831335.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105831336.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105831330.jpeg"
-    ]
+    ],
+    "compare_at_price": 45000
   },
   {
     "store": "台中旗艦店",
@@ -21674,7 +21926,8 @@
       "https://cdn.store-assets.com/s/1336053/i/105191505.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105191506.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105191507.jpeg"
-    ]
+    ],
+    "previous_price": 40000
   },
   {
     "store": "新竹店",
@@ -21700,7 +21953,9 @@
       "https://cdn.store-assets.com/s/1336053/i/105024652.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105024653.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/105024651.jpeg"
-    ]
+    ],
+    "previous_price": 38000,
+    "compare_at_price": 38000
   },
   {
     "store": "台南店",
@@ -21766,7 +22021,9 @@
       "https://cdn.store-assets.com/s/1336053/i/104572042.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104572043.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104572044.jpeg"
-    ]
+    ],
+    "previous_price": 35000,
+    "compare_at_price": 38000
   },
   {
     "store": "台中太平店",
@@ -21793,7 +22050,8 @@
       "https://cdn.store-assets.com/s/1336053/i/104515166.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104515170.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104515167.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "新北中和店",
@@ -21819,7 +22077,9 @@
       "https://cdn.store-assets.com/s/1336053/i/104888620.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104888622.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/104888621.jpeg"
-    ]
+    ],
+    "previous_price": 68000,
+    "compare_at_price": 68000
   },
   {
     "store": "新北中和店",
@@ -21935,7 +22195,9 @@
       "https://cdn.store-assets.com/s/1336053/i/100914992.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/100914990.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/100914991.jpeg"
-    ]
+    ],
+    "previous_price": 32000,
+    "compare_at_price": 36000
   },
   {
     "store": "台南店",
@@ -22041,6 +22303,7 @@
       "https://cdn.store-assets.com/s/1336053/i/98821018.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/98821019.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/98821021.jpeg"
-    ]
+    ],
+    "compare_at_price": 68000
   }
 ]

@@ -29,6 +29,7 @@ const VEHICLE_HASH_PREFIX = '#vehicle/';
 let bikes = [];
 let currentPage = 1;
 let inventoryReady = false;
+let offersOnly = false;
 const $ = id => document.getElementById(id);
 const LINE_URL = $('lineAddFriend').href;
 const LINE_ID = new URL(LINE_URL).pathname.split('/').at(-1);
@@ -91,6 +92,18 @@ const filterIds = ['search', 'storeFilter', 'brandFilter', 'categoryFilter', 'wa
 const filterForm = $('filterForm');
 const filterDrawer = $('filterDrawer');
 const filterToggle = $('openFilters');
+const inventoryCategoryButtons = new Map(
+  [...document.querySelectorAll('button[data-inventory-category]')]
+    .map(button => [button.dataset.inventoryCategory, button])
+);
+const inventoryCategoryView = $('inventoryCategoryView');
+const inventoryCategoryCopy = {
+  warranty: { title: '保固車款', note: '含引擎與消耗品保固，期限依購車條款。' },
+  'as-is': { title: '現況車款', note: '依現況售出，無售後保固。' },
+  offers: { title: '優惠車款' }
+};
+const warrantyIcon = inventoryCategoryButtons.get('warranty').querySelector('svg').outerHTML;
+const asIsIcon = inventoryCategoryButtons.get('as-is').querySelector('svg').outerHTML;
 const readFilters = () => Object.fromEntries(filterIds.map(id => [id, $(id).value.trim()]));
 const defaultFilters = readFilters();
 let activeFilters = { ...defaultFilters };
@@ -176,34 +189,53 @@ function createModelSearch(search) {
 }
 function filtered() {
   const matchesSearch = createVehicleSearch(activeFilters.search);
-  const {storeFilter: store, brandFilter: brand, categoryFilter: category, warrantyFilter: warranty, sortFilter: sort} = activeFilters;
+  const {storeFilter: store, brandFilter: brand, categoryFilter: category, sortFilter: sort} = activeFilters;
   const result = bikes.filter(b =>
     matchesSearch(b) &&
     (!store || b.store === store) &&
     (!brand || b.brand === brand) &&
-    (!category || b.categories.includes(category)) &&
-    (!warranty || b.warrantyStatus === warranty)
+    (!category || b.categories.includes(category))
   );
   if(sort==='low')result.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
   if(sort==='high')result.sort((a,b)=>(b.price??-1)-(a.price??-1));
   return result;
 }
+function selectedInventoryCategory() {
+  return offersOnly ? 'offers' : activeFilters.warrantyFilter;
+}
 function render(reset=false) {
   if(reset) currentPage=1;
-  const result=filtered(), totalPages=Math.max(1,Math.ceil(result.length/PAGE_SIZE));
+  const matches = filtered();
+  const warranty = activeFilters.warrantyFilter;
+  const categoryResults = {
+    warranty: matches.filter(bike => bike.warrantyStatus === 'warranty'),
+    'as-is': matches.filter(bike => bike.warrantyStatus === 'as-is'),
+    offers: matches.filter(bike => bike.isOffer && (!offersOnly || !warranty || bike.warrantyStatus === warranty))
+  };
+  const selected = selectedInventoryCategory();
+  const result = categoryResults[selected] ?? matches;
+  const totalPages = Math.max(1, Math.ceil(result.length / PAGE_SIZE));
   currentPage=Math.min(currentPage,totalPages);
   const pageBikes=result.slice((currentPage-1)*PAGE_SIZE,currentPage*PAGE_SIZE);
-  let warrantyCount = 0;
-  let asIsCount = 0;
-  for (const bike of result) {
-    if (bike.warrantyStatus === 'warranty') warrantyCount++;
-    if (bike.warrantyStatus === 'as-is') asIsCount++;
+  for (const [category, button] of inventoryCategoryButtons) {
+    const pressed = category === selected;
+    button.setAttribute('aria-pressed', String(pressed));
+    button.querySelector('.inventory-stat-count').textContent = categoryResults[category].length;
+    button.querySelector('.inventory-stat-action').textContent = pressed ? '已選取' : '查看車款';
   }
+  const categoryCopy = inventoryCategoryCopy[selected];
+  inventoryCategoryView.hidden = !categoryCopy;
+  inventoryCategoryView.dataset.inventoryCategory = selected;
+  $('inventoryCategoryTitle').textContent = categoryCopy?.title ?? '';
+  const note = $('inventoryCategoryNote');
+  note.textContent = categoryCopy?.note ?? '';
+  note.hidden = !categoryCopy?.note;
   $('resultCount').textContent = result.length;
-  $('warrantyCount').textContent = warrantyCount;
-  $('asIsCount').textContent = asIsCount;
   $('pageInfo').textContent = `第 ${result.length ? currentPage : 0} / ${result.length ? totalPages : 0} 頁`;
   $('empty').hidden = result.length > 0;
+  $('empty').textContent = categoryCopy
+    ? `目前沒有符合條件的${categoryCopy.title}。`
+    : '沒有符合條件的車款，試試調整搜尋條件。';
   $('cards').innerHTML=pageBikes.map(b=>{
     const image=imageUrl(b.image_url);
     const img=image?`<img src="${escapeHTML(image)}" alt="${escapeHTML(b.model)} 車輛照片" loading="lazy">`:'<div class="no-image">暫無照片</div>';
@@ -235,7 +267,7 @@ function vehicleBadge(bike, interactive = false) {
   if (!bike.warrantyStatus) return '';
   const asIs = bike.warrantyStatus === 'as-is';
   const className = asIs ? 'vehicle-badge as-is' : 'vehicle-badge';
-  const label = `<span aria-hidden="true">🔧</span> ${asIs ? '現況車款' : '保固車款'}`;
+  const label = `${asIs ? asIsIcon : warrantyIcon} ${asIs ? '現況車款' : '保固車款'}`;
   if (interactive) return vehiclePreviewButton(className, asIs ? 'asIsPreview' : 'warrantyPreview', label);
   return `<span class="${className}">${label}</span>`;
 }
@@ -616,14 +648,32 @@ document.addEventListener('keydown', event => {
 });
 window.addEventListener('hashchange', syncVehicleDetail);
 
-function applyFilters() {
-  activeFilters = readFilters();
+function refreshInventory() {
   const hasFilters = filterIds.some(id => activeFilters[id] !== defaultFilters[id]);
   filterToggle.classList.toggle('has-filters', hasFilters);
   filterToggle.setAttribute('aria-label', hasFilters ? '篩選車款，已套用條件' : '篩選車款');
   render(true);
   $('inventory').scrollIntoView();
 }
+function setInventoryCategory(category) {
+  offersOnly = category === 'offers';
+  activeFilters.warrantyFilter = offersOnly ? '' : category;
+  refreshInventory();
+}
+for (const [category, button] of inventoryCategoryButtons) {
+  button.addEventListener('click', () => {
+    if (category === selectedInventoryCategory()) {
+      setInventoryCategory(category === 'offers' ? activeFilters.warrantyFilter : '');
+    } else {
+      setInventoryCategory(category);
+    }
+  });
+}
+$('clearInventoryCategory').addEventListener('click', () => {
+  const button = inventoryCategoryButtons.get(selectedInventoryCategory());
+  setInventoryCategory('');
+  button?.focus({ preventScroll: true });
+});
 filterToggle.addEventListener('click', () => {
   for (const id of filterIds) $(id).value = activeFilters[id];
   filterDrawer.showModal();
@@ -645,11 +695,14 @@ filterDrawer.addEventListener('close', () => {
 filterForm.addEventListener('submit', event => {
   event.preventDefault();
   filterDrawer.close();
-  applyFilters();
+  activeFilters = readFilters();
+  refreshInventory();
 });
 $('resetBtn').addEventListener('click', () => {
   filterForm.reset();
-  applyFilters();
+  offersOnly = false;
+  activeFilters = readFilters();
+  refreshInventory();
 });
 async function loadVehicles() {
   try {
@@ -664,6 +717,9 @@ async function loadVehicles() {
       const stockNumber = String(b.stock_number || '');
       const brand = /GOGORO|睿能/i.test(`${name} ${model}`) ? 'GOGORO' : String(b.brand || '其他').trim().toUpperCase();
       const asIs = b.as_is === true || `${name} ${model} ${b.description || ''}`.includes('現況');
+      const price = Number.isFinite(b.price) ? b.price : null;
+      const reducedPrice = price > 0 && [b.compare_at_price, b.previous_price]
+        .some(reference => Number.isFinite(reference) && reference > price);
       const productUrl = vehicleProductUrl(b.source_url);
       const slug = productUrl ? decodeVehicleSlug(new URL(productUrl).pathname.replace(/\/$/, '').split('/').at(-1)) : '';
       const hasWarranty = b.warranty === true || confirmedWarrantyProducts.has(productUrl.replace(/\/$/, ''));
@@ -675,7 +731,8 @@ async function loadVehicles() {
         id: String(b.source_url || i),
         store, brand, model, original_name: name, stock_number: stockNumber,
         year: Number.isInteger(b.year) ? b.year : null,
-        price: Number.isFinite(b.price) ? b.price : null,
+        price,
+        isOffer: reducedPrice || /優惠|降價|特價/.test(name),
         mileage,
         slug,
         image_url: String(b.image_url || ''),
@@ -700,6 +757,7 @@ async function loadVehicles() {
     updateFilters();render(true);
     $('syncStatus').textContent=`已載入 ${bikes.length} 筆公開商品資料。資料為定期更新，非即時庫存。`;
     inventoryReady = true;
+    for (const button of inventoryCategoryButtons.values()) button.disabled = false;
     syncVehicleDetail();
   } catch(error) {
     $('syncStatus').textContent='目前無法讀取車庫資料，請確認 vehicles.json 已上傳及自動同步流程正常。';
