@@ -228,6 +228,12 @@ class Parser(HTMLParser):
                 self.items.append(self.current)
                 self.current = None
 
+def listed_price(amount):
+    digits = amount.partition(".")[0].replace(",", "")
+    dollars = int(digits or "0")
+    return dollars if dollars > 0 else None
+
+
 def parse(item):
     text = re.sub(r"\s+", " ", unescape(item["raw_text"])).strip()
     name = re.split(r"Regular price|Sale price", text, maxsplit=1, flags=re.I)[0].strip()
@@ -237,17 +243,11 @@ def parse(item):
     # 優先取售價；找不到再取原價。0 元不當作真實售價。
     sale = re.findall(r"Sale price\s*NT\$\s*([\d,]+(?:\.\d+)?)", text, flags=re.I)
     regular = re.findall(r"Regular price\s*NT\$\s*([\d,]+(?:\.\d+)?)", text, flags=re.I)
-    price = None
-    for candidate in (sale[-1:] + regular[:1]):
-        try:
-            p = int(float(candidate.replace(",", "")))
-            if p > 0:
-                price = p
-                break
-        except ValueError:
-            pass
+    sale_price = listed_price(sale[-1]) if sale else None
+    regular_prices = [listed_price(amount) for amount in regular]
+    price = sale_price or next(iter(regular_prices), None)
     model = re.sub(r"【[^】]+】|\b(?:19|20)\d{2}\b|#\s*[A-Za-z0-9_-]+", "", name).strip()
-    return {
+    vehicle = {
         "store": store.group(1).strip() if store else "門市待確認",
         "brand": vehicle_brand(model),
         "year": int(year.group()) if year else None,
@@ -262,6 +262,21 @@ def parse(item):
         "warranty": None,
         "as_is": False,
     }
+    original_price = max((p for p in regular_prices if p is not None), default=0)
+    if sale_price is not None and original_price > sale_price:
+        vehicle["compare_at_price"] = original_price
+    return vehicle
+
+
+def update_price_reductions(vehicles, previous):
+    for vehicle in vehicles:
+        old = previous.get(vehicle["source_url"], {})
+        known_prices = (old.get("price"), old.get("previous_price"))
+        reference = max((p for p in known_prices if type(p) is int and p > 0), default=0)
+        price = vehicle["price"]
+        # Keep the reference across unchanged or temporarily missing prices.
+        if reference and (price is None or price < reference):
+            vehicle["previous_price"] = reference
 
 
 def fetch_product_details(source_url):
@@ -386,6 +401,7 @@ def main(*, reuse_details=False):
         raise RuntimeError(f"有 {len(invalid)} 筆資料缺少車名或網址，保留舊檔")
     update_vehicle_categories(vehicles)
     previous = {v["source_url"]: v for v in json.loads(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else {}
+    update_price_reductions(vehicles, previous)
     update_catalog_details(vehicles, previous, reuse_details=reuse_details)
     stores = sorted({v["store"] for v in vehicles})
     print(f"同步完成：{len(vehicles)} 筆；門市：{len(stores)} 個", flush=True)
