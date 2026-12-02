@@ -1,11 +1,11 @@
 """RenMotor 公開商城同步：只讀取公開商品，不使用任何帳號或私有 API。"""
 import gzip
 import json
-import os
 import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from unicodedata import normalize
@@ -42,6 +42,7 @@ PAGE_SIZE = 50
 MAX_PAGES = 100
 OUTPUT = Path(__file__).with_name("vehicles.json")
 DESCRIPTION_FIELDS = ("cc", "warranty", "as_is", "image_urls", "mileage")
+SOURCE_TIME_FIELDS = ("source_published_at", "source_updated_at")
 
 BRANDS = {
     "YAMAHA": ("山葉", "YAMAHA"),
@@ -167,6 +168,7 @@ class ProductDescription(HTMLParser):
         self.depth = 0
         self.parts = []
         self.meta = {}
+        self.product = None
         self.image_urls = None
 
     def handle_starttag(self, tag, attrs):
@@ -175,7 +177,8 @@ class ProductDescription(HTMLParser):
             try:
                 product = json.loads(attrs["data-product"])
             except json.JSONDecodeError:
-                product = {}
+                product = None
+            self.product = product
             images = product.get("images") if isinstance(product, dict) else None
             if isinstance(images, list):
                 urls = []
@@ -221,6 +224,16 @@ class CollectionData(HTMLParser):
                 self.collection = json.loads(attrs["data-collection"])
 
 
+def official_timestamp(value):
+    if isinstance(value, str):
+        try:
+            if datetime.fromisoformat(value).utcoffset() is not None:
+                return value
+        except ValueError:
+            pass
+    return None
+
+
 def parse(product, previous):
     name = re.sub(r"\s+", " ", product["title"]).strip()
     price = product["price"] or None
@@ -261,12 +274,16 @@ def parse(product, previous):
     }
     if discounted:
         vehicle["compare_at_price"] = original_price
+    for key in ("published_at", "updated_at"):
+        timestamp = official_timestamp(product.get(key))
+        if timestamp is not None:
+            vehicle[f"source_{key}"] = timestamp
     return vehicle
 
 
 def update_price_reductions(vehicles, previous):
     for vehicle in vehicles:
-        old = previous.get(vehicle["source_url"], {})
+        old = previous.get(vehicle["source_product_id"], {})
         known_prices = (old.get("price"), old.get("previous_price"))
         reference = max((p for p in known_prices if type(p) is int and p > 0), default=0)
         price = vehicle["price"]
@@ -275,7 +292,7 @@ def update_price_reductions(vehicles, previous):
             vehicle["previous_price"] = reference
 
 
-def fetch_product_details(source_url):
+def fetch_product_details(source_url, product_id):
     # The product URL is sufficient. There is no need to download its photos.
     path = urlsplit(source_url).path
     product_path = path[path.index("/products/"):]
@@ -284,60 +301,81 @@ def fetch_product_details(source_url):
         "User-Agent": "Mozilla/5.0 (compatible; RenMotorPublicCatalogSync/1.0)",
         "Accept-Encoding": "gzip",
     })
-    with urlopen(req, timeout=12) as resp:
-        body = resp.read()
-        if resp.headers.get("Content-Encoding") == "gzip":
-            body = gzip.decompress(body)
-    parser = ProductDescription()
-    parser.feed(body.decode("utf-8", "replace"))
-    return parser.description(), parser.image_urls
-
-
-def update_catalog_details(vehicles, previous, *, reuse_details=False):
-    def update(vehicle):
-        images = None
+    for attempt in range(2):
         try:
-            description, images = fetch_product_details(vehicle["source_url"])
+            with urlopen(req, timeout=12) as resp:
+                body = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip":
+                    body = gzip.decompress(body)
+            break
         except HTTPError as exc:
             if exc.code not in (404, 410):
-                return exc
-            description = ""
-        except (OSError, ValueError) as exc:
+                raise
+            if attempt:
+                return None
+            time.sleep(1)
+    parser = ProductDescription()
+    parser.feed(body.decode("utf-8", "replace"))
+    product = parser.product
+    if product is None and parser.meta.get("og:type") == "product":
+        canonical = urlsplit(parser.meta.get("og:url", ""))
+        if canonical.netloc == urlsplit(BASE).netloc and product_handle(canonical.path) == product_handle(product_path):
+            return parser
+    if (
+        not isinstance(product, dict)
+        or product.get("id") != product_id
+        or type(product.get("available")) is not bool
+    ):
+        raise RuntimeError(f"商品頁資料與商品 {product_id} 不符")
+    return parser
+
+
+def update_catalog_details(vehicles, previous):
+    def update(vehicle):
+        product_id = vehicle["source_product_id"]
+        old = previous.get(product_id, {})
+        try:
+            detail = fetch_product_details(vehicle["source_url"], product_id)
+            if detail is None or (detail.product is not None and not detail.product["available"]):
+                return False
+            if detail.product is not None:
+                current = parse(detail.product, vehicle)
+                vehicle.pop("compare_at_price", None)
+                vehicle.update(current)
+        except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
             return exc
-        update_vehicle_details(vehicle, description)
-        if images is None:
-            images = previous.get(vehicle["source_url"], {}).get("image_urls", [])
-        vehicle["image_urls"] = images
-        return None
 
-    pending = []
-    for vehicle in vehicles:
-        old = previous.get(vehicle["source_url"], {})
-        if (
-            reuse_details
-            and old.get("original_name") == vehicle["original_name"]
-            and all(field in old for field in DESCRIPTION_FIELDS)
-        ):
-            vehicle.update({field: old[field] for field in DESCRIPTION_FIELDS})
-        else:
-            pending.append(vehicle)
+        update_vehicle_details(vehicle, detail.description())
+        vehicle["image_urls"] = detail.image_urls if detail.image_urls is not None else old.get("image_urls", [])
+        return True
 
-    print(f"讀取 {len(pending)} 筆商品描述", flush=True)
+    print(f"重新讀取 {len(vehicles)} 筆商品的在庫狀態和詳情", flush=True)
     failures = []
+    visible = []
+    unavailable = 0
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for vehicle, error in zip(pending, pool.map(update, pending)):
-            if error is None:
+        for vehicle, result in zip(vehicles, pool.map(update, vehicles)):
+            if result is False:
+                unavailable += 1
                 continue
-            failures.append(error)
-            update_vehicle_details(vehicle, "")
-            old = previous.get(vehicle["source_url"], {})
-            for field in DESCRIPTION_FIELDS:
-                if old.get(field) is not None:
-                    vehicle[field] = old[field]
-    if len(failures) > len(vehicles) // 2:
-        raise RuntimeError(f"多數商品頁讀取失敗，保留舊檔：{failures[0]}")
+            if result is not True:
+                failures.append(result)
+                update_vehicle_details(vehicle, "")
+                old = previous.get(vehicle["source_product_id"], {})
+                if old.get("source_url") == vehicle["source_url"]:
+                    if old.get("original_name") == vehicle["original_name"]:
+                        vehicle.update({field: old[field] for field in DESCRIPTION_FIELDS if field in old})
+                    for field in SOURCE_TIME_FIELDS:
+                        if field in old:
+                            vehicle.setdefault(field, old[field])
+            visible.append(vehicle)
+    if len(failures) + unavailable > len(vehicles) // 2:
+        raise RuntimeError("多數商品頁無法確認在庫，保留舊檔")
     if failures:
         print(f"{len(failures)} 筆商品頁讀取失敗，沿用可取得的前次詳情：{failures[0]}", flush=True)
+    if unavailable:
+        print(f"商品頁確認 {unavailable} 筆商品已下架或不可售", flush=True)
+    return visible
 
 
 def fetch_collection_page(collection, page):
@@ -416,7 +454,14 @@ def fetch_inventory():
                 existing = products.get(product_id)
                 if existing is not None:
                     if existing["available"] != product["available"]:
-                        raise RuntimeError(f"{store} 商品 {product_id} 的在庫狀態與全站清單不一致")
+                        candidate = product if product["available"] else existing
+                        detail = fetch_product_details(urljoin(BASE, candidate["url"]), product_id)
+                        if detail is not None and detail.product is None:
+                            raise RuntimeError(f"無法確認 {store} 商品 {product_id} 的在庫狀態")
+                        products[product_id] = {
+                            **candidate,
+                            "available": detail is not None and detail.product["available"],
+                        }
                 elif product["available"] and f"【{store}】" in product["title"]:
                     products[product_id] = product
                     added += 1
@@ -430,7 +475,7 @@ def fetch_inventory():
     return {key: product for key, product in products.items() if product["available"]}, product_groups
 
 
-def main(*, reuse_details=False):
+def main():
     try:
         products, product_groups = fetch_inventory()
     except (OSError, ValueError, KeyError, RuntimeError) as exc:
@@ -452,22 +497,23 @@ def main(*, reuse_details=False):
         vehicle = parse(product, old)
         vehicle["categories"] = product_groups.get(product_id, [])
         vehicles.append(vehicle)
-        previous[vehicle["source_url"]] = old
+        previous[product_id] = old
 
+    vehicles = update_catalog_details(vehicles, previous)
+    if len(vehicles) < 10:
+        raise RuntimeError("確認在庫的商品數量異常偏少，保留舊檔")
     update_price_reductions(vehicles, previous)
-    update_catalog_details(vehicles, previous, reuse_details=reuse_details)
     stores = sorted({v["store"] for v in vehicles})
     print(f"同步完成：{len(vehicles)} 筆；門市：{len(stores)} 個", flush=True)
     for store in stores:
         print(f"{store}: {sum(v['store']==store for v in vehicles)}", flush=True)
-    # 首次資料須人工驗證後再上線；這裡產生 JSON，不碰 Supabase
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(json.dumps(vehicles, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     temporary.replace(OUTPUT)
 
 if __name__ == "__main__":
     try:
-        main(reuse_details=os.environ.get("RENMOTOR_REUSE_PRODUCT_DETAILS") == "true")
+        main()
     except Exception as exc:
         print(f"同步失敗：{exc}", file=sys.stderr)
         sys.exit(1)

@@ -425,6 +425,16 @@ function openDetail(id) {
   showVehicleDetail(bike);
 }
 
+const vehicleDateFormat = new Intl.DateTimeFormat('zh-TW', {
+  timeZone: 'Asia/Taipei', dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h23'
+});
+
+function vehicleDateCell(label, timestamp) {
+  if (!Number.isFinite(timestamp)) return '';
+  const date = new Date(timestamp);
+  return `<div class="detail-cell"><small>${label}</small><strong><time datetime="${date.toISOString()}">${vehicleDateFormat.format(date)}</time></strong></div>`;
+}
+
 function showVehicleDetail(b, opener = document.activeElement) {
   closeVehiclePreview();
   lineInquiry.close();
@@ -459,6 +469,8 @@ function showVehicleDetail(b, opener = document.activeElement) {
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
     <div class="detail-cell"><small>門市</small><strong>${escapeHTML(b.store||'待確認')}</strong></div>
     <div class="detail-cell"><small>里程</small><strong>${escapeHTML(b.mileage || '未提供')}</strong></div>
+    ${vehicleDateCell('官方上架時間', b.sourcePublishedAt)}
+    ${b.sourceUpdatedAt === b.sourcePublishedAt ? '' : vehicleDateCell('官方更新時間', b.sourceUpdatedAt)}
   </div>
   <section class="vehicle-contact" aria-labelledby="vehicleContactTitle">
     <h3 id="vehicleContactTitle">看中這台車了嗎？</h3>
@@ -644,6 +656,8 @@ async function loadVehicles() {
         store, brand, model, original_name: name, stock_number: stockNumber,
         year: Number.isInteger(b.year) ? b.year : null,
         price,
+        sourcePublishedAt: typeof b.source_published_at === 'string' ? Date.parse(b.source_published_at) : NaN,
+        sourceUpdatedAt: typeof b.source_updated_at === 'string' ? Date.parse(b.source_updated_at) : NaN,
         isOffer: reducedPrice || /優惠|降價|特價/.test(name),
         mileage,
         slug,
