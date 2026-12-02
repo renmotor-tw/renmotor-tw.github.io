@@ -68,9 +68,12 @@ MODEL_CC = {
     "SUZUKI": ((r"SALUTO", 125),),
 }
 CC_VALUE = r"(?<![\d.])([1-9]\d{1,3})(?:\.\d+)?\s*(?:c\.?c\.?|cubic\s+centimeters?|cm[³3]|㏄)"
-DISCOUNT_NO_WARRANTY = re.compile(r"特價車款[\s，、,：:]*無\s*保固")
-NO_WARRANTY = re.compile(r"(?:不(?:另行|予|再)?(?:提供|含|附|享有)|未提供|沒有|無)\s*(?:任何)?\s*(?:原廠)?\s*保固")
-WITH_WARRANTY = re.compile(r"保固車款?|保固項目|(?:提供|享有|附有)\s*(?:.{0,16})保固")
+DISCOUNT_NO_WARRANTY = re.compile(r"特價車款[\s，、,：:]*無\s*保[固修]")
+NO_WARRANTY = re.compile(
+    r"(?:不\s*(?:另行|予|再)?\s*(?:提供|含|附有?|享有)?|未\s*提供|沒有(?:\s*提供)?|無)"
+    r"\s*(?:任何)?\s*(?:原廠|售後)?\s*保[固修]"
+)
+WITH_WARRANTY = re.compile(r"保修|保固車款?|保固項目|(?:提供|享有|附有)\s*(?:.{0,16})保固")
 MILEAGE = re.compile(
     r"里程(?:數)?\s*:\s*(?P<prefix>目前儀[表錶]里程\s*)?(?:約\s*)?"
     r"(?P<distance>[0-9][0-9x]*(?:\s*[,.]\s*[0-9x]+)*(?:\s*萬)?)\s*(?:公里|km\b)",
@@ -129,7 +132,7 @@ def update_vehicle_details(vehicle, description):
     as_is = (
         "現況" in text
         or bool(DISCOUNT_NO_WARRANTY.search(text))
-        or bool(re.search(r"不\s*提供\s*保固", text))
+        or bool(re.search(r"不\s*提供\s*保[固修]", text))
     )
     warranty = None
     if as_is or NO_WARRANTY.search(text):
