@@ -92,7 +92,8 @@ footer{padding:34px 0;border-top:1px solid #292929;color:#999;font-size:11px}.fo
 .ig-icon{display:block;width:17px;height:17px;border:1.6px solid currentColor;border-radius:5px;position:relative}
 .ig-icon::before{content:"";position:absolute;width:7px;height:7px;border:1.5px solid currentColor;border-radius:50%;inset:0;margin:auto}
 .ig-icon::after{content:"";position:absolute;width:2.5px;height:2.5px;background:currentColor;border-radius:50%;right:2px;top:2px}
-#inventory,#faq,#contact{scroll-margin-top:110px}
+:root { --header-scroll-offset: 110px; }
+#inventory,#faq,#contact{scroll-margin-top:var(--header-scroll-offset)}
 .faq-section{border-top:1px solid var(--line);background:#101010}
 
 .faq-wrap h2{font-size:clamp(26px,4vw,34px);margin:0 0 24px;letter-spacing:-.035em}
@@ -138,7 +139,10 @@ footer{padding:34px 0;border-top:1px solid #292929;color:#999;font-size:11px}.fo
   gap: clamp(14px, 3vw, 40px);
 }
 .brand { flex-shrink: 0; white-space: nowrap; }
-.navlinks { display: flex; gap: 26px; white-space: nowrap; color: #c8c8c8; font-size: 13px; }
+.navlinks { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 18px; white-space: nowrap; color: #c8c8c8; font-size: 13px; }
+.navlinks a { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; }
+.navlinks .nav-referral { padding-inline: 8px; border: 1px solid #64782f; color: var(--lime); font-weight: 750; }
+.navlinks .nav-referral:hover, .navlinks .nav-referral[aria-current="page"] { background: #212817; }
 .navlinks a:hover, .nav-icon:hover, .nav-filter[aria-expanded="true"], .nav-filter.has-filters { color: var(--lime); }
 .nav-actions { display: flex; align-items: center; gap: 5px; margin-inline-start: auto; flex-shrink: 0; }
 .nav-icon {
@@ -244,25 +248,33 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
 @media (max-width: 1000px) {
   .nav { gap: 14px; }
   .brand small span { display: none; }
-  .navlinks { gap: 18px; font-size: 12px; }
+  .navlinks { gap: 2px 12px; font-size: 12px; }
 }
 @media (max-width: 749px) {
   .wrap { padding-inline: 15px; }
 }
 @media (max-width: 690px) {
+  :root { --header-scroll-offset: 125px; }
   .nav { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding-block: 9px; }
-  .brand { grid-column: 1 / -1; }
-  .navlinks { gap: 10px; }
-  #inventory, #faq, #contact { scroll-margin-top: 125px; }
+  .brand { grid-area: 1 / 1; }
+  .nav-actions { grid-area: 1 / 2; }
+  .navlinks { grid-area: 2 / 1 / auto / -1; gap: 2px 10px; }
+}
+@media (max-width: 450px) {
+  :root { --header-scroll-offset: 170px; }
 }
 @media (max-width: 410px) {
-  .navlinks { grid-column: 1 / -1; }
-  .nav-actions { grid-column: 2; }
   .filter-drawer { padding-inline: 15px; }
-  #inventory, #faq, #contact { scroll-margin-top: 153px; }
+}
+@media (max-width: 360px) {
+  .nav .brand { gap: 8px; }
+  .nav .logo { width: 38px; height: 38px; }
+  .nav-actions { gap: 3px; }
+  .nav-filter { margin-inline-end: 6px; }
 }
 @media (pointer: coarse) {
   .nav-icon, .filter-close { width: 44px; height: 44px; }
+  .navlinks a { min-height: 44px; }
   .field input, .field select { min-height: 44px; font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
