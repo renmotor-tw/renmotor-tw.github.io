@@ -6,16 +6,28 @@ import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from unicodedata import normalize
 from urllib.error import HTTPError
-from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
+from urllib.parse import quote, unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 BASE = "https://shop.2motor.tw"
-COLLECTION = "/collections/allmotor"
+COLLECTION = "/collections/all"
+BRANCH_COLLECTIONS = {
+    "新北中和店": "/collections/2motor123",
+    "新北新莊店": "/collections/2motor700",
+    "新北樹林店": "/collections/2motor988",
+    "桃園中壢店": "/collections/2motor178",
+    "新竹店": "/collections/2motor321",
+    "台中旗艦店": "/collections/2motor168",
+    "南台中店": "/collections/2motor999",
+    "台中太平店": "/collections/2motor868",
+    "台南店": "/collections/2motor666",
+    "高雄店": "/collections/2motor888",
+    "花蓮店": "/collections/2motor111",
+}
 CATEGORY_COLLECTIONS = {
     "electric": "/collections/allemotor",
     "green-50": "/collections/all50motor",
@@ -26,7 +38,8 @@ CATEGORY_COLLECTIONS = {
     "white-manual": "/collections/allbike",
     "vespa": "/collections/allvespa",
 }
-MAX_PAGES = 100  # 直到遇到沒有新商品的頁面，設上限避免無限迴圈
+PAGE_SIZE = 50
+MAX_PAGES = 100
 OUTPUT = Path(__file__).with_name("vehicles.json")
 DESCRIPTION_FIELDS = ("cc", "warranty", "as_is", "image_urls", "mileage")
 
@@ -196,77 +209,57 @@ class ProductDescription(HTMLParser):
         return re.sub(r"\s+", " ", text).strip()
 
 
-class Parser(HTMLParser):
+class CollectionData(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.items = []
-        self.current = None
-        self.depth = 0
+        self.collection = None
 
     def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if tag == "a":
-            href = attrs.get("href", "")
-            if self.current is None and "/products/" in href:
-                u = urlsplit(urljoin(BASE, href))
-                if u.netloc != urlsplit(BASE).netloc:
-                    return
-                self.current = {"source_url": urlunsplit((u.scheme,u.netloc,u.path,"","")),"raw_text":"","image_url":""}
-                self.depth = 1
-            elif self.current is not None:
-                self.depth += 1
-        elif tag == "img" and self.current is not None and not self.current["image_url"]:
-            image = attrs.get("src") or attrs.get("data-src") or ""
-            if image and not image.startswith("data:"):
-                self.current["image_url"] = urljoin(BASE, image)
-
-    def handle_data(self, data):
-        if self.current is not None and data.strip():
-            self.current["raw_text"] += data.strip() + " "
-
-    def handle_endtag(self, tag):
-        if tag == "a" and self.current is not None:
-            self.depth -= 1
-            if self.depth == 0:
-                self.items.append(self.current)
-                self.current = None
-
-def listed_price(amount):
-    digits = amount.partition(".")[0].replace(",", "")
-    dollars = int(digits or "0")
-    return dollars if dollars > 0 else None
+        if tag == "div":
+            attrs = dict(attrs)
+            if attrs.get("id") == "CollectionDataStorage":
+                self.collection = json.loads(attrs["data-collection"])
 
 
-def parse(item):
-    text = re.sub(r"\s+", " ", unescape(item["raw_text"])).strip()
-    name = re.split(r"Regular price|Sale price", text, maxsplit=1, flags=re.I)[0].strip()
+def parse(product, previous):
+    name = re.sub(r"\s+", " ", product["title"]).strip()
+    price = product["price"] or None
+    original_price = product["compare_at_price"]
+    discounted = price is not None and original_price > price
+    if discounted:
+        name = f"優惠 {name}"
     store = re.search(r"【([^】]+)】", name)
     year = re.search(r"\b(?:19|20)\d{2}\b", name)
     stock = re.search(r"#\s*([A-Za-z0-9_-]+)", name)
-    # 優先取售價；找不到再取原價。0 元不當作真實售價。
-    sale = re.findall(r"Sale price\s*NT\$\s*([\d,]+(?:\.\d+)?)", text, flags=re.I)
-    regular = re.findall(r"Regular price\s*NT\$\s*([\d,]+(?:\.\d+)?)", text, flags=re.I)
-    sale_price = listed_price(sale[-1]) if sale else None
-    regular_prices = [listed_price(amount) for amount in regular]
-    price = sale_price or next(iter(regular_prices), None)
     model = re.sub(r"【[^】]+】|\b(?:19|20)\d{2}\b|#\s*[A-Za-z0-9_-]+", "", name).strip()
+    source_url = urljoin(BASE, product["url"])
+    if (
+        urlsplit(source_url).netloc != urlsplit(BASE).netloc
+        or not urlsplit(source_url).path.startswith("/products/")
+        or not store
+        or not model
+    ):
+        raise RuntimeError(f"商品 {product['id']} 缺少有效門市、車名或網址")
+    old_url = previous.get("source_url", "")
+    if old_url and product_handle(old_url) == product_handle(source_url):
+        source_url = old_url
     vehicle = {
-        "store": store.group(1).strip() if store else "門市待確認",
+        "store": store.group(1).strip(),
         "brand": vehicle_brand(model),
         "year": int(year.group()) if year else None,
         "model": model,
         "stock_number": stock.group(1) if stock else "",
         "price": price,
-        "image_url": item["image_url"],
-        "source_url": item["source_url"],
+        "image_url": (product.get("featured_image") or {}).get("src", ""),
+        "source_url": source_url,
+        "source_product_id": product["id"],
         "original_name": name,
         "cc": None,
         "km": None,
         "warranty": None,
         "as_is": False,
     }
-    original_price = max((p for p in regular_prices if p is not None), default=0)
-    if sale_price is not None and original_price > sale_price:
+    if discounted:
         vehicle["compare_at_price"] = original_price
     return vehicle
 
@@ -347,31 +340,55 @@ def update_catalog_details(vehicles, previous, *, reuse_details=False):
         print(f"{len(failures)} 筆商品頁讀取失敗，沿用可取得的前次詳情：{failures[0]}", flush=True)
 
 
-def fetch(page, collection=COLLECTION):
-    url = f"{BASE}{collection}?page={page}"
-    req = Request(url, headers={"User-Agent":"Mozilla/5.0 (compatible; RenMotorPublicCatalogSync/1.0)"})
+def fetch_collection_page(collection, page):
+    url = f"{BASE}{collection}?limit={PAGE_SIZE}&page={page}&sort=featured"
+    req = Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; RenMotorPublicCatalogSync/1.0)",
+        "Accept-Encoding": "gzip",
+    })
     with urlopen(req, timeout=30) as resp:
-        html = resp.read().decode("utf-8", "replace")
-    parser = Parser()
-    parser.feed(html)
-    return {item["source_url"]: item for item in parser.items}
+        body = resp.read()
+        if resp.headers.get("Content-Encoding") == "gzip":
+            body = gzip.decompress(body)
+    parser = CollectionData()
+    parser.feed(body.decode("utf-8", "replace"))
+    data = parser.collection
+    if (
+        not isinstance(data, dict)
+        or data.get("url") != collection
+        or type(data.get("product_count")) is not int
+        or data["product_count"] < 0
+        or not isinstance(data.get("products"), list)
+    ):
+        raise RuntimeError(f"{collection} 第 {page} 頁缺少官方商品清單或總筆數")
+    return data["product_count"], data["products"]
 
-def fetch_collection(collection, delay):
+
+def fetch_collection(collection):
+    total, products = fetch_collection_page(collection, 1)
+    pages = (total + PAGE_SIZE - 1) // PAGE_SIZE
+    if pages > MAX_PAGES:
+        raise RuntimeError(f"{collection} 超過 {MAX_PAGES} 頁，無法確認全部商品")
+
     items = {}
-    for page in range(1, MAX_PAGES + 1):
-        try:
-            found = fetch(page, collection)
-        except Exception as exc:
-            # 中途出錯不更新，避免把完整資料誤覆蓋成部分資料
-            raise RuntimeError(f"{collection} 第 {page} 頁讀取失敗，保留舊資料: {exc}") from exc
-        fresh = {url: item for url, item in found.items() if url not in items}
-        if not fresh:
-            print(f"{collection}：取得 {len(items)} 筆商品", flush=True)
-            return items
-        items.update(fresh)
-        if page < MAX_PAGES:
-            time.sleep(delay)
-    raise RuntimeError(f"{collection} 已達頁數安全上限，無法確認全部資料，保留舊檔")
+    for page in range(1, max(1, pages) + 1):
+        if page > 1:
+            time.sleep(0.75)
+            page_total, products = fetch_collection_page(collection, page)
+            if page_total != total:
+                raise RuntimeError(f"{collection} 商品總數在同步途中變動")
+        expected = min(PAGE_SIZE, total - (page - 1) * PAGE_SIZE)
+        if len(products) != expected:
+            raise RuntimeError(f"{collection} 第 {page} 頁有 {len(products)} 筆商品，官方總數應有 {expected} 筆")
+        for product in products:
+            product_id = product["id"]
+            if type(product_id) is not int or product_id in items:
+                raise RuntimeError(f"{collection} 第 {page} 頁商品 ID 無效或重複")
+            if type(product.get("available")) is not bool:
+                raise RuntimeError(f"{collection} 商品 {product_id} 缺少庫存狀態")
+            items[product_id] = product
+    print(f"{collection}：取得 {len(items)} 筆商品", flush=True)
+    return items
 
 
 def product_handle(url):
@@ -379,31 +396,64 @@ def product_handle(url):
     return unquote(urlsplit(url).path).split("/products/", 1)[-1].rstrip("/")
 
 
-def update_vehicle_categories(vehicles):
-    product_groups = {}
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        pending = {
-            category: pool.submit(fetch_collection, collection, 0.75)
+def fetch_inventory():
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        catalog = pool.submit(fetch_collection, COLLECTION)
+        branches = {
+            store: pool.submit(fetch_collection, collection)
+            for store, collection in BRANCH_COLLECTIONS.items()
+        }
+        categories = {
+            category: pool.submit(fetch_collection, collection)
             for category, collection in CATEGORY_COLLECTIONS.items()
         }
-        for category, result in pending.items():
-            handles = {product_handle(url) for url in result.result()}
-            for handle in handles:
-                product_groups.setdefault(handle, []).append(category)
-    for vehicle in vehicles:
-        vehicle["categories"] = product_groups.get(product_handle(vehicle["source_url"]), [])
+
+        products = catalog.result()
+        # Branch listings can carry vehicles that the global listing omits.
+        for store, result in branches.items():
+            added = 0
+            for product_id, product in result.result().items():
+                existing = products.get(product_id)
+                if existing is not None:
+                    if existing["available"] != product["available"]:
+                        raise RuntimeError(f"{store} 商品 {product_id} 的在庫狀態與全站清單不一致")
+                elif product["available"] and f"【{store}】" in product["title"]:
+                    products[product_id] = product
+                    added += 1
+            if added:
+                print(f"{store}：從門市清單補入 {added} 筆在庫商品", flush=True)
+
+        product_groups = {}
+        for category, result in categories.items():
+            for product_id in result.result():
+                product_groups.setdefault(product_id, []).append(category)
+    return {key: product for key, product in products.items() if product["available"]}, product_groups
 
 
 def main(*, reuse_details=False):
-    all_items = fetch_collection(COLLECTION, 1.5)
-    if len(all_items) < 10:
-        raise RuntimeError("商品數量異常偏少，保留舊檔")
-    vehicles = [parse(item) for item in all_items.values()]
-    invalid = [v for v in vehicles if not v["original_name"] or not v["source_url"]]
-    if invalid:
-        raise RuntimeError(f"有 {len(invalid)} 筆資料缺少車名或網址，保留舊檔")
-    update_vehicle_categories(vehicles)
-    previous = {v["source_url"]: v for v in json.loads(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else {}
+    try:
+        products, product_groups = fetch_inventory()
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        print(f"首次讀取清單失敗，重新比對各清單：{exc}", flush=True)
+        time.sleep(3)
+        products, product_groups = fetch_inventory()
+
+    if len(products) < 10:
+        raise RuntimeError("在庫商品數量異常偏少，保留舊檔")
+    previous_rows = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else []
+    previous_by_id = {v["source_product_id"]: v for v in previous_rows if "source_product_id" in v}
+    previous_by_handle = {
+        product_handle(v["source_url"]): v for v in previous_rows if "source_product_id" not in v
+    }
+    vehicles = []
+    previous = {}
+    for product_id, product in products.items():
+        old = previous_by_id.get(product_id) or previous_by_handle.get(product["handle"], {})
+        vehicle = parse(product, old)
+        vehicle["categories"] = product_groups.get(product_id, [])
+        vehicles.append(vehicle)
+        previous[vehicle["source_url"]] = old
+
     update_price_reductions(vehicles, previous)
     update_catalog_details(vehicles, previous, reuse_details=reuse_details)
     stores = sorted({v["store"] for v in vehicles})

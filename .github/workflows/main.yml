@@ -1,8 +1,14 @@
 
 name: RenMotor 全台車庫自動同步
+run-name: ${{ github.event_name == 'schedule' && 'GitHub 排程同步' || inputs.backup && 'Codex 備援同步' || '手動同步' }}
 
 on:
   workflow_dispatch:
+    inputs:
+      backup:
+        description: 由備援排程觸發
+        type: boolean
+        default: false
   schedule:
     - cron: '15,45 * * * *'
 
@@ -21,6 +27,8 @@ jobs:
     steps:
       - name: 下載 RenMotor 程式碼
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - name: 安裝 Python
         uses: actions/setup-python@v5
@@ -57,5 +65,5 @@ jobs:
             echo "車輛資料沒有變更"
           else
             git commit -m "更新 RenMotor 全台車輛資料"
-            git push
+            git push || { git pull --rebase && git push; }
           fi
