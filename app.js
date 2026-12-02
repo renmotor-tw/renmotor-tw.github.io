@@ -168,6 +168,13 @@ function createVehicleSearch(query) {
 }
 
 function createModelSearch(search) {
+  const modelAndStock = search.match(/^([^#]+?)\s*#\s*([a-z0-9_-]+)$/);
+  if (modelAndStock) {
+    const matchesModel = createModelSearch(modelAndStock[1]);
+    const stockNumber = modelAndStock[2];
+    return bike => bike.stock_number.toLowerCase() === stockNumber && matchesModel(bike);
+  }
+
   const modelCode = search.replace(/[\s\p{Pd}\u2212]/gu, '');
   if (!/^[a-z]+\d[a-z0-9]*$/.test(modelCode)) {
     return bike => bike.searchText.includes(search);
