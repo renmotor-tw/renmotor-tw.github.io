@@ -4,7 +4,7 @@ name: RenMotor 全台車庫自動同步
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0,30 * * * *'
+    - cron: '15,45 * * * *'
 
 permissions:
   contents: write
