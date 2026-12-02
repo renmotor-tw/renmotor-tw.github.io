@@ -39,7 +39,7 @@ const lineInquiry = (() => {
         <canvas class="vehicle-line-qr" id="vehicleLineQr" role="img" aria-label="掃描 QR Code，在手機 LINE 帶入詢問內容" hidden></canvas>
         <a class="vehicle-line-open" id="vehicleLineChat" target="_blank" rel="noopener noreferrer" hidden>在手機開啟 LINE</a>
         <div class="vehicle-line-links">
-          <a id="vehicleLineAddFriend" target="_blank" rel="noopener noreferrer">開啟官方帳號 @motor1688</a>
+          <a id="vehicleLineAddFriend" target="_blank" rel="noopener noreferrer">點擊開啟貳輪嶼帳號</a>
           <button type="button" id="copyVehicleLineDraft">複製詢問內容</button>
         </div>
         <span class="vehicle-line-status" id="vehicleLineStatus" role="status"></span>
@@ -71,7 +71,7 @@ const lineInquiry = (() => {
     titleElement.textContent = title;
     const hasQr = drawLineQr(canvas, url);
     canvas.hidden = !hasQr;
-    const copyPrompt = '可以複製詢問內容，再貼到 @motor1688 的 LINE 聊天室。';
+    const copyPrompt = '可以複製詢問內容，再貼到貳輪嶼的LINE聊天室。';
     description.textContent = hasQr ? `用手機掃碼即可帶入訊息。也${copyPrompt}` : copyPrompt;
     mobileLink.href = url;
     mobileLink.hidden = !supportsMobileLink;
