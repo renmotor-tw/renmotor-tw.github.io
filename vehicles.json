@@ -1,5 +1,83 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能GOGORO VIVA KEYLESS",
+    "stock_number": "9757",
+    "price": 21000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114220103.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2019-睿能gogoro-viva-keyless-9757-",
+    "original_name": "【台中旗艦店】2019 睿能GOGORO VIVA KEYLESS#9757",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 11,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114220103.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220102.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220104.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220105.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220106.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 MANY 110 鼓煞",
+    "stock_number": "5536",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114220043.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2016-光陽-many-110-鼓煞-5536-",
+    "original_name": "【台中旗艦店】2016 光陽 MANY 110 鼓煞#5536",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 50,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114220043.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220044.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220045.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114220047.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 LIKE 150",
+    "stock_number": "3587",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114219987.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2021-光陽-like-150-3587-",
+    "original_name": "【台中旗艦店】2021 光陽 LIKE 150 #3587",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114219987.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114219991.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114219989.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114219990.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114219988.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2024,
