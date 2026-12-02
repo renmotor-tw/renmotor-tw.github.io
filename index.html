@@ -10,7 +10,7 @@
 <meta name="description" content="阿人車庫 RenMotor_ 為貳輪嶼中古機車在職業務獨立建立的車輛展示平台。瀏覽中古機車並透過貳輪嶼官方 LINE 詢問車況、價格與賞車安排。">
 <link rel="canonical" href="https://renmotor-tw.github.io/">
 <link rel="icon" href="./favicon.png" type="image/png" sizes="96x96">
-<link rel="stylesheet" href="./styles.css?v=33c817776f01">
+<link rel="stylesheet" href="./styles.css?v=8c45dca68534">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -238,21 +238,6 @@
     <div class="vehicle-preview-body" id="vehiclePreviewBody" tabindex="0"></div>
   </section>
 </div>
-<dialog class="vehicle-line-dialog" id="vehicleLineDialog" aria-labelledby="vehicleLineTitle" aria-describedby="vehicleLineDescription">
-  <div class="vehicle-line-dialog-body">
-    <button class="vehicle-line-close" id="closeVehicleLineDialog" type="button" aria-label="關閉 LINE 詢問" autofocus>×</button>
-    <h2 id="vehicleLineTitle">用手機掃描，直接詢問這台車</h2>
-    <p id="vehicleLineDescription">掃描後會開啟貳輪嶼官方 LINE，並自動帶入這台車的資訊。</p>
-    <canvas class="vehicle-line-qr" id="vehicleLineQr" role="img" aria-label="LINE 詢問 QR Code" hidden></canvas>
-    <a class="vehicle-line-open" id="vehicleLineChat" target="_blank" rel="noopener noreferrer">在手機開啟 LINE</a>
-    <div class="vehicle-line-links">
-      <a id="vehicleLineAddFriend" target="_blank" rel="noopener noreferrer">在電腦版 LINE 加入好友</a>
-      <button type="button" id="copyVehicleLineDraft">複製詢問內容</button>
-    </div>
-    <span class="vehicle-line-status" id="vehicleLineStatus" role="status"></span>
-    <textarea class="vehicle-line-draft" id="vehicleLineDraft" aria-label="LINE 詢問內容" rows="4" readonly hidden></textarea>
-  </div>
-</dialog>
 <template id="warrantyPreview" data-heading="保固項目與期限">
   <section class="warranty-section">
     <h4>引擎系統</h4>
@@ -299,6 +284,7 @@
 </template>
 <div class="toast" id="toast"></div>
 <script src="./qrcode.js?v=510f3b947ecf"></script>
-<script src="./app.js?v=a223e37d6360"></script>
+<script src="./line-inquiry.js?v=7a60836aa0cb"></script>
+<script src="./app.js?v=ffc6374b0e45"></script>
 </body>
 </html>

@@ -399,112 +399,10 @@ function setupGallery(photos, model) {
     show(index + (event.key === 'ArrowLeft' ? -1 : 1));
   });
 }
-function drawVehicleLineQr(canvas, url) {
-  if (typeof qrcode !== 'function') return false;
-  const context = canvas.getContext('2d');
-  if (!context) return false;
-  const code = qrcode(0, 'M');
-  code.addData(url);
-  try {
-    code.make();
-  } catch (error) {
-    console.warn('RenMotor LINE QR error:', error);
-    return false;
-  }
-  const modules = code.getModuleCount();
-  const quietZone = 4;
-  const cell = 5;
-  const size = (modules + 2 * quietZone) * cell;
-  canvas.width = canvas.height = size;
-  context.fillStyle = '#fff';
-  context.fillRect(0, 0, size, size);
-  context.fillStyle = '#000';
-  for (let row = 0; row < modules; row += 1) {
-    for (let column = 0; column < modules; column += 1) {
-      if (code.isDark(row, column)) {
-        context.fillRect((column + quietZone) * cell, (row + quietZone) * cell, cell, cell);
-      }
-    }
-  }
-  return true;
-}
-
-const vehicleLineDialog = $('vehicleLineDialog');
-const vehicleLineDraft = $('vehicleLineDraft');
-const vehicleLineStatus = $('vehicleLineStatus');
-const lineDialogTitle = $('vehicleLineTitle');
-const lineDialogDescription = $('vehicleLineDescription');
-const vehicleInquiryTitle = lineDialogTitle.textContent;
-const vehicleInquiryDescription = lineDialogDescription.textContent;
-let lineDialogOpener;
-
-function showLineDialog({ url, message, opener, title = vehicleInquiryTitle, description = vehicleInquiryDescription }) {
-  if (vehicleLineDialog.open) return;
-  closeVehiclePreview();
-  const canvas = $('vehicleLineQr');
-  lineDialogOpener = opener;
-  lineDialogTitle.textContent = title;
-  lineDialogDescription.textContent = description;
-  $('vehicleLineChat').href = url;
-  vehicleLineDraft.value = message;
-  vehicleLineDraft.hidden = true;
-  vehicleLineStatus.textContent = '';
-  canvas.hidden = !drawVehicleLineQr(canvas, url);
-  vehicleLineDialog.showModal();
-  vehicleLineDialog.scrollTop = 0;
-}
-
-$('vehicleLineAddFriend').href = LINE_URL;
-
 const contactLineUrl = createLineChatUrl(LINE_CONTACT_MESSAGE);
-const supportsLineAppLink = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
-  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 for (const link of document.querySelectorAll('[data-line-contact]')) {
-  link.href = contactLineUrl;
-  if (supportsLineAppLink) continue;
-  link.setAttribute('aria-haspopup', 'dialog');
-  link.setAttribute('aria-controls', 'vehicleLineDialog');
-  link.addEventListener('click', event => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    event.preventDefault();
-    showLineDialog({
-      url: contactLineUrl,
-      message: LINE_CONTACT_MESSAGE,
-      opener: link,
-      title: '聯繫貳輪嶼官方 LINE',
-      description: '用手機掃描 QR Code，即可在聊天室帶入詢問訊息。'
-    });
-  });
+  lineInquiry.bind(link, { url: contactLineUrl, message: LINE_CONTACT_MESSAGE });
 }
-
-$('closeVehicleLineDialog').addEventListener('click', () => vehicleLineDialog.close());
-vehicleLineDialog.addEventListener('click', event => {
-  if (event.target !== vehicleLineDialog) return;
-  const { left, right, top, bottom } = vehicleLineDialog.getBoundingClientRect();
-  if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
-    vehicleLineDialog.close();
-  }
-});
-vehicleLineDialog.addEventListener('close', () => {
-  if (!vehicleLineDialog.open) lineDialogOpener?.focus({ preventScroll: true });
-});
-$('copyVehicleLineDraft').addEventListener('click', async () => {
-  const message = vehicleLineDraft.value;
-  let copied = false;
-  try {
-    await navigator.clipboard.writeText(message);
-    copied = true;
-  } catch {
-    // Allow manual copying when clipboard access is unavailable.
-  }
-  if (!vehicleLineDialog.open || vehicleLineDraft.value !== message) return;
-  vehicleLineDraft.hidden = copied;
-  vehicleLineStatus.textContent = copied ? '已複製，可貼到 LINE 聊天室。' : '請複製已選取的詢問內容。';
-  if (!copied) {
-    vehicleLineDraft.focus();
-    vehicleLineDraft.select();
-  }
-});
 
 function openDetail(id) {
   const bike = bikes.find(vehicle => vehicle.id === id);
@@ -522,7 +420,7 @@ function openDetail(id) {
 
 function showVehicleDetail(b, opener = document.activeElement) {
   closeVehiclePreview();
-  if (vehicleLineDialog.open) vehicleLineDialog.close();
+  lineInquiry.close();
   if (!activeVehicle) modalOpener = opener;
   activeVehicle = b;
   const vehicleName = b.original_name || b.model;
@@ -575,7 +473,14 @@ function showVehicleDetail(b, opener = document.activeElement) {
   setupGallery(photos, b.model);
   setupVehiclePreviewTriggers();
   $('openVehicleLineDialog').addEventListener('click', event => {
-    showLineDialog({ url: lineChatUrl, message: lineMessage, opener: event.currentTarget });
+    closeVehiclePreview();
+    lineInquiry.open({
+      url: lineChatUrl,
+      message: lineMessage,
+      profileUrl: LINE_URL,
+      opener: event.currentTarget,
+      title: '透過貳輪嶼官方 LINE 詢問這台車'
+    });
     trackVehicleEvent('line_inquiry_click', b);
   });
   document.body.classList.add('modal-lock');
@@ -586,7 +491,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
 function dismissVehicleDetail() {
   if (!activeVehicle) return;
   closeVehiclePreview();
-  if (vehicleLineDialog.open) vehicleLineDialog.close();
+  lineInquiry.close();
   modal.classList.remove('open');
   document.body.classList.remove('modal-lock');
   modalOpener?.focus({ preventScroll: true });
@@ -642,7 +547,7 @@ modal.addEventListener('click', event => {
   if (!closeVehiclePreview() && event.target === modal) closeModal();
 });
 document.addEventListener('keydown', event => {
-  if (event.key !== 'Escape' || !modal.classList.contains('open') || vehicleLineDialog.open) return;
+  if (event.key !== 'Escape' || !modal.classList.contains('open') || lineInquiry.isOpen()) return;
   if (closeVehiclePreview(true)) event.preventDefault();
   else closeModal();
 });

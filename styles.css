@@ -363,7 +363,7 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
 }
 .vehicle-line-qr[hidden] { display: none; }
 .vehicle-line-open {
-  display: none;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
@@ -375,7 +375,7 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
   font-size: .875rem;
   font-weight: 750;
 }
-.vehicle-line-qr[hidden] + .vehicle-line-open { display: inline-flex; }
+.vehicle-line-open[hidden] { display: none; }
 .vehicle-line-links { display: grid; justify-items: center; }
 .vehicle-line-links a, .vehicle-line-links button {
   display: inline-flex;
@@ -410,7 +410,6 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
   resize: vertical;
 }
 @media (max-width: 690px), (pointer: coarse) {
-  .vehicle-line-open { display: inline-flex; }
   .vehicle-line-links a, .vehicle-line-links button { min-height: 44px; }
 }
 @media (max-height: 520px) {
