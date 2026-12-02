@@ -141,8 +141,6 @@ footer{padding:34px 0;border-top:1px solid #292929;color:#999;font-size:11px}.fo
 .brand { flex-shrink: 0; white-space: nowrap; }
 .navlinks { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 18px; white-space: nowrap; color: #c8c8c8; font-size: 13px; }
 .navlinks a { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; }
-.navlinks .nav-referral { padding-inline: 8px; border: 1px solid #64782f; color: var(--lime); font-weight: 750; }
-.navlinks .nav-referral:hover, .navlinks .nav-referral[aria-current="page"] { background: #212817; }
 .navlinks a:hover, .nav-icon:hover, .nav-filter[aria-expanded="true"], .nav-filter.has-filters { color: var(--lime); }
 .nav-actions { display: flex; align-items: center; gap: 5px; margin-inline-start: auto; flex-shrink: 0; }
 .nav-icon {
