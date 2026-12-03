@@ -1,5 +1,61 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 VJR 125 4V TCS",
+    "stock_number": "8777",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114285221.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2023-光陽-vjr-125-4v-tcs-8777",
+    "source_product_id": 17865976,
+    "original_name": "【台中太平店】2023 光陽 VJR 125 4V TCS #8777",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T20:20:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 32XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114285221.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285220.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285217.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285218.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285219.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 VJR 125 4V",
+    "stock_number": "0966",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114285041.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2022-光陽-vjr-125-4v-0966",
+    "source_product_id": 17865947,
+    "original_name": "【台中太平店】2022 光陽 VJR 125 4V #0966",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T20:15:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 24,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114285041.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285042.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285039.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285038.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114285040.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "PGO",
     "year": 2016,
