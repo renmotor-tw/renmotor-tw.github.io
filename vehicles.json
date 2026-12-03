@@ -15532,6 +15532,35 @@
   },
   {
     "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2017,
+    "model": "三陽 Z1 ATTILA 125",
+    "stock_number": "5966",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112484224.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2017-三陽-z1-attila-125-5966",
+    "source_product_id": 17653372,
+    "original_name": "【新北新莊店】2017 三陽 Z1 ATTILA 125 #5966",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T09:11:36.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 15XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112484224.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112484226.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112484229.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112484227.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112484228.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112484225.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
     "brand": "YAMAHA",
     "year": 2018,
     "model": "山葉 FORCE 155",
