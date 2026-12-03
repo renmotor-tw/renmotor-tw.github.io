@@ -1,6 +1,94 @@
 [
   {
     "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 KRN 125",
+    "stock_number": "0789",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114269218.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2022-三陽-krn-125-0789",
+    "source_product_id": 17864139,
+    "original_name": "【新北新莊店】2022 三陽 KRN 125 #0789",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T16:58:53.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 26XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114269218.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269219.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269217.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269220.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269216.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269215.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "HONDA",
+    "year": 2022,
+    "model": "本田 HORNET 2.0",
+    "stock_number": "5916",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114269160.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2022-本田-hornet-2-0-5916",
+    "source_product_id": 17864133,
+    "original_name": "【新北新莊店】2022 本田 HORNET 2.0 #5916",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-03T16:57:33.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 77XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114269160.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269161.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269158.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269156.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269157.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269159.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2014,
+    "model": "光陽 GP125 碟煞",
+    "stock_number": "712",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114269051.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2014-光陽-gp125-碟煞-712",
+    "source_product_id": 17864126,
+    "original_name": "【新北新莊店】2014 光陽 GP125 碟煞 #712",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T16:55:45.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 28XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114269051.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269050.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269047.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269049.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114269048.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
     "brand": "KYMCO",
     "year": 2024,
     "model": "光陽 DOLLAR 125 碟煞",
@@ -5065,39 +5153,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113838117.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113838114.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113838115.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽SYM JET SR 125(碟煞)(ABS)",
-    "stock_number": "3737",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113826735.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2022-三陽sym-jet-sr-125-碟煞-abs-3737",
-    "source_product_id": 17809917,
-    "original_name": "【高雄店】2022 三陽SYM JET SR 125(碟煞)(ABS)#3737",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:54:52.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 26,8XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113826735.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826737.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826739.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826731.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826734.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826733.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826736.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826729.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826730.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113826732.jpeg"
     ]
   },
   {
@@ -22966,7 +23021,7 @@
     "year": 2022,
     "model": "優惠  宏佳騰 STR 300 ABS 雙碟",
     "stock_number": "6707",
-    "price": 80000,
+    "price": 75000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110235755.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2022-宏佳騰-str-300-abs-雙碟-6707",
     "source_product_id": 17367933,
@@ -22987,7 +23042,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110235757.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235759.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235758.jpeg"
-    ]
+    ],
+    "previous_price": 80000
   },
   {
     "store": "新竹店",
