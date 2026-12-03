@@ -1,5 +1,61 @@
 [
   {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2015,
+    "model": "光陽 G6 125 前碟後鼓",
+    "stock_number": "6989",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114251613.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2015-光陽-g6-125-前碟後鼓-6989",
+    "source_product_id": 17861672,
+    "original_name": "【新竹店】2015 光陽 G6 125 前碟後鼓 #6989",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T12:37:06.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 45,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114251613.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251614.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251615.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251617.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251616.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 NEW CUXI 115 前碟後鼓",
+    "stock_number": "1503",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114251436.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2015-山葉-new-cuxi-115-前碟後鼓-1503",
+    "source_product_id": 17861661,
+    "original_name": "【新竹店】2015 山葉 NEW CUXI 115 前碟後鼓 #1503",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T12:35:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114251436.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251435.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251437.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251433.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114251434.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2020,
@@ -3890,6 +3946,32 @@
       "https://cdn.store-assets.com/s/1336053/i/113888328.jpeg"
     ],
     "previous_price": 97000
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 雷霆S 150 雙碟",
+    "stock_number": "6686",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113858706.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2017-光陽-雷霆s-150-雙碟-6686-",
+    "source_product_id": 17816014,
+    "original_name": "【南台中店】2017 光陽 雷霆S 150 雙碟 #6686",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T12:27:00.000+08:00",
+    "categories": [],
+    "mileage": "約 339XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113858706.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113858708.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113858705.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113858709.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113858707.jpeg"
+    ]
   },
   {
     "store": "台中旗艦店",
