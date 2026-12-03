@@ -1,5 +1,63 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 NEW MANY 125 ABS",
+    "stock_number": "1539",
+    "price": 78000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114277750.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2026-光陽-new-many-125-abs-1539",
+    "source_product_id": 17865123,
+    "original_name": "【新北樹林店】2026 光陽 NEW MANY 125 ABS #1539",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T18:33:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 25X 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114277750.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277755.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277754.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277752.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277749.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277751.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SL 125 ABS",
+    "stock_number": "9003",
+    "price": 73000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114277017.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-三陽-jet-sl-125-abs-9003",
+    "source_product_id": 17865019,
+    "original_name": "【新北樹林店】2023 三陽 JET SL 125 ABS #9003",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T18:28:20.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 128XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114277017.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277018.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277020.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277019.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114277016.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2020,
@@ -4098,32 +4156,6 @@
   },
   {
     "store": "南台中店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 雷霆S 150 ABS",
-    "stock_number": "0395",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113893160.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2020-光陽-雷霆s-150-abs-0395",
-    "source_product_id": 17820686,
-    "original_name": "【南台中店】2020 光陽 雷霆S 150 ABS #0395",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-26T12:46:43.000+08:00",
-    "categories": [],
-    "mileage": "約 227XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113893160.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113893161.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113893158.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113893162.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113893159.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2015,
     "model": "山葉 BWSR 125 雙碟",
@@ -5279,35 +5311,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825831.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825832.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825833.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 勁戰四代 125",
-    "stock_number": "3861",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825779.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2018-山葉-勁戰四代-125-3861-1",
-    "source_product_id": 17809721,
-    "original_name": "【新北樹林店】2018 山葉 勁戰四代 125 #3861",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:33:41.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 588XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825779.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825782.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825786.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825789.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825791.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825794.jpg"
     ]
   },
   {
