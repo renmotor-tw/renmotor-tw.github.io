@@ -12047,19 +12047,20 @@
     "store": "南台中店",
     "brand": "KYMCO",
     "year": 2021,
-    "model": "光陽 新名流 125 碟煞",
+    "model": "優惠  光陽 新名流 125 碟煞",
     "stock_number": "2725",
-    "price": 35000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113160855.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2021-光陽-新名流-125-碟煞-2725-",
     "source_product_id": 17732198,
-    "original_name": "【南台中店】2021 光陽 新名流 125 碟煞 #2725",
+    "original_name": "優惠 【南台中店】2021 光陽 新名流 125 碟煞 #2725",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-13T10:59:20.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-11-13T10:59:00.000+08:00",
     "categories": [],
+    "compare_at_price": 35000,
     "mileage": "約 95XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113160855.jpeg",
@@ -12067,7 +12068,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113160857.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113160856.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113160858.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "桃園中壢店",
@@ -17319,21 +17321,22 @@
     "store": "高雄店",
     "brand": "SYM",
     "year": 2015,
-    "model": "三陽SYM JETS 125(碟煞)",
+    "model": "優惠  三陽SYM JETS 125(碟煞)",
     "stock_number": "0265",
-    "price": 45000,
+    "price": 39999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112070683.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2015-三陽sym-jets-125-碟煞-0265",
     "source_product_id": 17604379,
-    "original_name": "【高雄店】2015 三陽SYM JETS 125(碟煞)#0265",
+    "original_name": "優惠 【高雄店】2015 三陽SYM JETS 125(碟煞)#0265",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-25T20:42:53.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-10-25T20:42:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 13,9XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112070683.jpeg",
@@ -17346,7 +17349,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112070680.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112070679.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112070677.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "高雄店",
@@ -18747,21 +18751,22 @@
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2022,
-    "model": "光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)",
+    "model": "優惠  光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)",
     "stock_number": "2667",
-    "price": 65000,
+    "price": 59999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111556743.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2022-光陽kymco-krv-180-碟煞-abs-tcs-keyless-2667",
     "source_product_id": 17546603,
-    "original_name": "【高雄店】2022 光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)#2667",
+    "original_name": "優惠 【高雄店】2022 光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)#2667",
     "cc": 180,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-12-01T14:05:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 65000,
     "mileage": "約 62,1XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111556743.jpeg",
@@ -18774,7 +18779,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111556741.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111556742.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111556746.jpeg"
-    ]
+    ],
+    "previous_price": 65000
   },
   {
     "store": "台南店",
@@ -19044,19 +19050,20 @@
     "store": "南台中店",
     "brand": "KYMCO",
     "year": 2022,
-    "model": "光陽 新名流 150 ABS",
+    "model": "優惠  光陽 新名流 150 ABS",
     "stock_number": "5315",
-    "price": 36000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111451240.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2022-光陽-新名流-150-abs-5315-",
     "source_product_id": 17533062,
-    "original_name": "【南台中店】2022 光陽 新名流 150 ABS #5315",
+    "original_name": "優惠 【南台中店】2022 光陽 新名流 150 ABS #5315",
     "cc": 150,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-14T11:23:42.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-10-14T11:23:00.000+08:00",
     "categories": [],
+    "compare_at_price": 36000,
     "mileage": "約 510XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111451240.jpeg",
@@ -19064,7 +19071,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111451238.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111451241.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111451242.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "南台中店",
@@ -20509,19 +20517,20 @@
     "store": "南台中店",
     "brand": "KYMCO",
     "year": 2019,
-    "model": "光陽 新名流 125 碟煞",
+    "model": "優惠  光陽 新名流 125 碟煞",
     "stock_number": "5808",
-    "price": 35000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111112543.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2019-光陽-新名流-125-碟煞-5808",
     "source_product_id": 17479752,
-    "original_name": "【南台中店】2019 光陽 新名流 125 碟煞 #5808",
+    "original_name": "優惠 【南台中店】2019 光陽 新名流 125 碟煞 #5808",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-06T18:07:14.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-10-06T18:07:00.000+08:00",
     "categories": [],
+    "compare_at_price": 35000,
     "mileage": "約 466XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111112543.jpeg",
@@ -20529,7 +20538,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111112545.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111112547.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111112544.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "桃園中壢店",
@@ -20926,7 +20936,7 @@
     "model": "優惠  山葉 LIMI 125 (前碟後鼓/LED頭燈)",
     "stock_number": "7327",
     "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110960697.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114255892.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2024-山葉-limi-125-前碟後鼓-7327",
     "source_product_id": 17460939,
     "original_name": "優惠 【台南店】2024 山葉 LIMI 125 (前碟後鼓/LED頭燈) #7327",
@@ -20941,14 +20951,42 @@
     "compare_at_price": 62000,
     "mileage": "約 36XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110960697.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110960698.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110960700.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110960699.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110960701.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110960696.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/114255892.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255893.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255889.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114255891.jpeg"
     ],
     "previous_price": 62000
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "優惠  光陽 雷霆S 125 雙碟",
+    "stock_number": "3293",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/110957308.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2016-光陽-雷霆s-125-雙碟-3293-",
+    "source_product_id": 17460443,
+    "original_name": "優惠 【南台中店】2016 光陽 雷霆S 125 雙碟 #3293",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-03T13:52:00.000+08:00",
+    "categories": [],
+    "compare_at_price": 38000,
+    "mileage": "約 354XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/110957308.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110957306.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110957304.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110957307.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110957305.jpeg"
+    ]
   },
   {
     "store": "南台中店",
@@ -21533,21 +21571,22 @@
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2018,
-    "model": "光陽KYMCO GP125(鼓煞)",
+    "model": "優惠  光陽KYMCO GP125(鼓煞)",
     "stock_number": "1575",
-    "price": 33000,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110776506.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2018-光陽kymco-gp125-鼓煞-1575",
     "source_product_id": 17434230,
-    "original_name": "【高雄店】2018 光陽KYMCO GP125(鼓煞)#1575",
+    "original_name": "優惠 【高雄店】2018 光陽KYMCO GP125(鼓煞)#1575",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-30T13:00:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 33000,
     "mileage": "約 37,4XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110776506.jpeg",
@@ -21560,7 +21599,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110776507.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110776504.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110776505.jpeg"
-    ]
+    ],
+    "previous_price": 33000
   },
   {
     "store": "台中太平店",
@@ -22322,21 +22362,22 @@
     "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2014,
-    "model": "山葉YAMAHA CUXi 115(碟煞)",
+    "model": "優惠  山葉YAMAHA CUXi 115(碟煞)",
     "stock_number": "608",
-    "price": 35000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110461893.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2014-山葉yamaha-cuxi-115-碟煞-608",
     "source_product_id": 17398400,
-    "original_name": "【高雄店】2014 山葉YAMAHA CUXi 115(碟煞)#608",
+    "original_name": "優惠 【高雄店】2014 山葉YAMAHA CUXi 115(碟煞)#608",
     "cc": 115,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-24T10:41:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 35000,
     "mileage": "約 59,4XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110461893.jpeg",
@@ -22349,7 +22390,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110461892.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110461897.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110461894.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "南台中店",
@@ -22469,21 +22511,22 @@
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2015,
-    "model": "光陽KYMCO G6 150(碟煞)",
+    "model": "優惠  光陽KYMCO G6 150(碟煞)",
     "stock_number": "226",
-    "price": 38000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110439531.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2015-光陽kymco-g6-150-碟煞-226",
     "source_product_id": 17394824,
-    "original_name": "【高雄店】2015 光陽KYMCO G6 150(碟煞) #226",
+    "original_name": "優惠 【高雄店】2015 光陽KYMCO G6 150(碟煞) #226",
     "cc": 150,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-23T18:45:00.000+08:00",
     "categories": [
       "126-150"
     ],
+    "compare_at_price": 38000,
     "mileage": "約 21,5XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110439531.jpeg",
@@ -22496,7 +22539,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110439536.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110439528.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110439532.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "新北中和店",
@@ -23028,21 +23072,22 @@
     "store": "高雄店",
     "brand": "SYM",
     "year": 2022,
-    "model": "三陽SYM JET SL 125(碟煞)(ABS)",
+    "model": "優惠  三陽SYM JET SL 125(碟煞)(ABS)",
     "stock_number": "5779",
-    "price": 68000,
+    "price": 59999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110171693.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2022-三陽sym-jet-sl-125-碟煞-abs-5779",
     "source_product_id": 17357726,
-    "original_name": "【高雄店】2022 三陽SYM JET SL 125(碟煞)(ABS)#5779",
+    "original_name": "優惠 【高雄店】2022 三陽SYM JET SL 125(碟煞)(ABS)#5779",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-18T12:55:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 68000,
     "mileage": "約 35,7XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110171693.jpeg",
@@ -23055,7 +23100,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110171690.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110171691.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110171697.jpeg"
-    ]
+    ],
+    "previous_price": 68000
   },
   {
     "store": "新竹店",
@@ -23494,22 +23540,23 @@
     "store": "高雄店",
     "brand": "SUZUKI",
     "year": 2020,
-    "model": "鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞)",
+    "model": "優惠  鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞)",
     "stock_number": "1885",
-    "price": 52000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/109857147.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2020-鈴木suzuki-gsx150-bandit-小海盜-碟煞-1885",
     "source_product_id": 17312470,
-    "original_name": "【高雄店】2020 鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞) #1885",
+    "original_name": "優惠 【高雄店】2020 鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞) #1885",
     "cc": 150,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-11T14:38:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 28,5XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/109857147.jpeg",
@@ -23522,7 +23569,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109857152.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109857144.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109857143.jpeg"
-    ]
+    ],
+    "previous_price": 52000
   },
   {
     "store": "台南店",
