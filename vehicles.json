@@ -1,5 +1,117 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "PGO",
+    "year": 2016,
+    "model": "PGO JBUBU 115 ABS",
+    "stock_number": "0955",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114284237.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2016-pgo-jbubu-115-abs-0955-",
+    "source_product_id": 17865837,
+    "original_name": "【台中旗艦店】2016 PGO JBUBU 115 ABS #0955",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:46:38.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114284237.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284235.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284233.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284236.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284234.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 BWS 125水冷",
+    "stock_number": "6009",
+    "price": 80000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114284125.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-山葉-bws-125水冷-6009",
+    "source_product_id": 17865831,
+    "original_name": "【台中旗艦店】2025 山葉 BWS 125水冷 #6009",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:44:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 4,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114284125.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284126.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284124.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284123.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284122.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 SMAX 155",
+    "stock_number": "7682",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114283948.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2017-山葉-smax-155-7682",
+    "source_product_id": 17865811,
+    "original_name": "【台中旗艦店】2017 山葉 SMAX 155 #7682",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:40:14.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 42,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114283948.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283946.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283947.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283949.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283950.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 LIKE 150 ABS",
+    "stock_number": "1933",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114283794.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-光陽-like-150-abs-1933-",
+    "source_product_id": 17865805,
+    "original_name": "【台中旗艦店】2020 光陽 LIKE 150 ABS #1933",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:38:30.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 16,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114283794.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283791.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283792.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283793.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114283795.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2026,
@@ -6961,6 +7073,37 @@
     ]
   },
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 MMBCU 158 (ABS+TCS/電推版本)",
+    "stock_number": "1207",
+    "price": 103000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113777018.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2026-三陽-mmbcu-158-abs-tcs-電推版本-1207",
+    "source_product_id": 17802929,
+    "original_name": "【台南店】2026 三陽 MMBCU 158 (ABS+TCS/電推版本) #1207",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:47:55.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 21XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113777018.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777021.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777019.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777020.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777022.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777025.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113777016.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "SYM",
     "year": 2021,
@@ -11678,39 +11821,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "優惠  三陽 全新迪爵 125 雙鼓",
-    "stock_number": "8785",
-    "price": 42000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113205736.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2022-三陽-全新迪爵-125-雙鼓-8785-",
-    "source_product_id": 17737009,
-    "original_name": "優惠 【桃園中壢店】2022 三陽 全新迪爵 125 雙鼓 #8785",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-13T20:47:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 45000,
-    "mileage": "約 24,360 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113205736.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205742.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205737.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205738.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205740.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205739.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205735.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113205741.jpeg"
-    ],
-    "previous_price": 45000
-  },
-  {
     "store": "新竹店",
     "brand": "GOGORO",
     "year": 2017,
@@ -13364,35 +13474,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112934583.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112934581.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112934582.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "AEON",
-    "year": 2020,
-    "model": "宏佳騰 MY150",
-    "stock_number": "8665",
-    "price": 42000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112934332.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-宏佳騰-my150-8665",
-    "source_product_id": 17706969,
-    "original_name": "【新北中和店】2020 宏佳騰 MY150#8665",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-10T11:06:00.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 12XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112934332.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112934331.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112934333.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112934329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112934330.jpeg"
     ]
   },
   {
@@ -20358,38 +20439,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 LIKE 125 ABS 前碟後鼓",
-    "stock_number": "1123",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111140387.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-光陽-like-125-abs-前碟後鼓-1123-",
-    "source_product_id": 17484020,
-    "original_name": "【桃園中壢店】2020 光陽 LIKE 125 ABS 前碟後鼓 #1123",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-07T11:37:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 9,977 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111140387.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140389.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140394.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140392.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140391.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140386.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140390.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140388.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111140393.jpeg"
-    ]
-  },
-  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2017,
@@ -25169,6 +25218,40 @@
       "https://cdn.store-assets.com/s/1336053/i/106306022.jpeg"
     ],
     "previous_price": 27000
+  },
+  {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 MMBCU 158 (小改款/非電驅版本)",
+    "stock_number": "8217",
+    "price": 86000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/106271418.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2025-三陽-mmbcu-158-小改款-非電驅版本-8217",
+    "source_product_id": 16669082,
+    "original_name": "【台南店】2025 三陽 MMBCU 158 (小改款/非電驅版本) #8217",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T19:47:55.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 140XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/106271418.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271423.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271419.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271422.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271421.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271420.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271424.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271427.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271425.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271426.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/106271417.jpeg"
+    ]
   },
   {
     "store": "新北中和店",
