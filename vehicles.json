@@ -1,5 +1,43 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 AUGUR 155 (ABS/TCS/KEYLESS)",
+    "stock_number": "6169",
+    "price": 72000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114243858.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2023-山葉-augur-155-abs-tcs-keyless-6169",
+    "source_product_id": 17860852,
+    "original_name": "【台南店】2023 山葉 AUGUR 155 (ABS/TCS/KEYLESS) #6169",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T09:37:25.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 260XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114243858.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243857.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243854.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243864.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243856.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243850.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243849.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243851.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243861.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243852.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243863.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243855.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243859.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243860.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114243853.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "GOGORO",
     "year": 2019,
@@ -11883,37 +11921,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113126623.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113126622.jpeg"
     ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "優惠  山葉 R15 V4",
-    "stock_number": "0525",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113126415.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2023-山葉-r15-v4-0525-",
-    "source_product_id": 17729634,
-    "original_name": "優惠 【台中旗艦店】2023 山葉 R15 V4 #0525",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-12T18:29:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "compare_at_price": 80000,
-    "mileage": "約 8,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113126415.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113126417.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113126416.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113126419.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113126418.jpeg"
-    ],
-    "previous_price": 80000
   },
   {
     "store": "新北新莊店",
