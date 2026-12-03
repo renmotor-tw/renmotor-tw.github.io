@@ -1,5 +1,34 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 V2 125 鼓煞",
+    "stock_number": "0927",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114271440.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-光陽-v2-125-鼓煞-0927-1",
+    "source_product_id": 17864356,
+    "original_name": "【新北樹林店】2017 光陽 V2 125 鼓煞 #0927",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T17:39:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 118XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114271440.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114271442.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114271441.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114271439.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114271443.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114271438.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "SYM",
     "year": 2022,
@@ -9188,35 +9217,6 @@
     ]
   },
   {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 V2 125 鼓煞",
-    "stock_number": "0927",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113524574.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2017-光陽-v2-125-鼓煞-0927",
-    "source_product_id": 17771542,
-    "original_name": "【新北樹林店】2017 光陽 V2 125 鼓煞 #0927",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-19T15:45:26.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 118XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113524574.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113524577.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113524578.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113524579.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113524576.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113524575.jpeg"
-    ]
-  },
-  {
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2018,
@@ -10273,7 +10273,7 @@
     "year": 2026,
     "model": "優惠  三陽 FIDDLE DX 158ABS+TCS",
     "stock_number": "1000",
-    "price": 88000,
+    "price": 85000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113444277.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2026-三陽-fiddle-dx-158abs-tcs-1000",
     "source_product_id": 17762240,
@@ -17763,7 +17763,7 @@
     "year": 2021,
     "model": "優惠  三陽 活力 125 前碟後鼓",
     "stock_number": "5312",
-    "price": 35000,
+    "price": 30000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111869012.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021-三陽-活力-125-前碟後鼓-5312",
     "source_product_id": 17584438,
@@ -17784,7 +17784,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111869014.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111869015.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111869016.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "新竹店",
@@ -18206,13 +18207,13 @@
     "store": "台中太平店",
     "brand": "YAMAHA",
     "year": 2025,
-    "model": "山葉 MT-15",
+    "model": "優惠  山葉 MT-15",
     "stock_number": "1815",
-    "price": 98000,
+    "price": 93000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111780982.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2025-山葉-mt-15-1815",
     "source_product_id": 17572599,
-    "original_name": "【台中太平店】2025 山葉 MT-15 #1815",
+    "original_name": "優惠 【台中太平店】2025 山葉 MT-15 #1815",
     "cc": 155,
     "km": null,
     "warranty": false,
@@ -18222,6 +18223,7 @@
       "151-249",
       "white-manual"
     ],
+    "compare_at_price": 98000,
     "mileage": "約 4XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111780982.jpeg",
@@ -18229,7 +18231,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111780984.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111780981.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111780985.jpeg"
-    ]
+    ],
+    "previous_price": 98000
   },
   {
     "store": "新北中和店",
@@ -22030,21 +22033,22 @@
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2020,
-    "model": "山葉 JOG SWEET 115 雙鼓",
+    "model": "優惠  山葉 JOG SWEET 115 雙鼓",
     "stock_number": "2525",
-    "price": 38000,
+    "price": 35000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110575625.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2020-山葉-jog-sweet-115-雙鼓-2525",
     "source_product_id": 17410507,
-    "original_name": "【新竹店】2020 山葉 JOG SWEET 115 雙鼓 #2525",
+    "original_name": "優惠 【新竹店】2020 山葉 JOG SWEET 115 雙鼓 #2525",
     "cc": 115,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-09-26T18:16:03.000+08:00",
+    "source_published_at": "2026-09-26T18:16:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 38000,
     "mileage": "約 17,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110575625.jpeg",
@@ -22052,7 +22056,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110575627.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110575628.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110575629.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "台中旗艦店",
@@ -22217,21 +22222,22 @@
     "store": "新竹店",
     "brand": "KYMCO",
     "year": 2022,
-    "model": "光陽 MANY 110 前碟後鼓",
+    "model": "優惠  光陽 MANY 110 前碟後鼓",
     "stock_number": "0359",
-    "price": 52000,
+    "price": 50000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110530436.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2022-光陽-many-110-前碟後鼓-0359-1",
     "source_product_id": 17406537,
-    "original_name": "【新竹店】2022 光陽 MANY 110 前碟後鼓 #0359",
+    "original_name": "優惠 【新竹店】2022 光陽 MANY 110 前碟後鼓 #0359",
     "cc": 110,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-10-28T19:10:32.000+08:00",
+    "source_published_at": "2026-10-28T19:10:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 31,605 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110530436.jpeg",
@@ -22239,7 +22245,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110530438.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110530439.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110530435.jpeg"
-    ]
+    ],
+    "previous_price": 52000
   },
   {
     "store": "新竹店",
@@ -23049,21 +23056,22 @@
     "store": "新竹店",
     "brand": "KYMCO",
     "year": 2022,
-    "model": "光陽 LIKE 150 COLOMBO 雙碟",
+    "model": "優惠  光陽 LIKE 150 COLOMBO 雙碟",
     "stock_number": "1022",
-    "price": 58000,
+    "price": 55000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110235469.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2022-光陽-like-150-colombo-雙碟-1022",
     "source_product_id": 17367908,
-    "original_name": "【新竹店】2022 光陽 LIKE 150 COLOMBO 雙碟 #1022",
+    "original_name": "優惠 【新竹店】2022 光陽 LIKE 150 COLOMBO 雙碟 #1022",
     "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-09-19T20:35:09.000+08:00",
+    "source_published_at": "2026-09-19T20:35:00.000+08:00",
     "categories": [
       "126-150"
     ],
+    "compare_at_price": 58000,
     "mileage": "約 13,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110235469.jpeg",
@@ -23071,7 +23079,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110235472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235471.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110235473.jpeg"
-    ]
+    ],
+    "previous_price": 58000
   },
   {
     "store": "桃園中壢店",
@@ -24015,7 +24024,7 @@
     "year": 2024,
     "model": "優惠  光陽 DOLLAR 150 ABS 前碟後鼓",
     "stock_number": "8703",
-    "price": 72000,
+    "price": 70000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/109412342.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2024-光陽-dollar-150-abs-前碟後鼓-8703",
     "source_product_id": 17233604,
@@ -24036,7 +24045,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109412343.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412344.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109412340.jpeg"
-    ]
+    ],
+    "previous_price": 72000
   },
   {
     "store": "高雄店",
