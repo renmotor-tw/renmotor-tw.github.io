@@ -7372,7 +7372,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-02T17:40:32.000+08:00",
+    "source_published_at": "2026-12-02T17:40:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -20937,32 +20937,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110907529.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907531.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907532.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "YAMAHA",
-    "year": 2013,
-    "model": "山葉 SMAX 155",
-    "stock_number": "189",
-    "price": 25000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113959199.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2013-山葉-smax-155-189-",
-    "source_product_id": 17453794,
-    "original_name": "【南台中店】2013 山葉 SMAX 155 #189",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-27T17:32:00.000+08:00",
-    "categories": [],
-    "mileage": "約 471XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113959199.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113959196.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113959197.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113959198.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113959200.jpeg"
     ]
   },
   {
