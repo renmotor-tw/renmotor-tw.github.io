@@ -1,5 +1,40 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 BWS'R 125 (雙碟)",
+    "stock_number": "5698",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114276211.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2020-山葉-bws-r-125-雙碟-5698",
+    "source_product_id": 17864961,
+    "original_name": "【台南店】2020 山葉 BWS'R 125 (雙碟) #5698",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T18:24:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 148XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114276211.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276209.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276217.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276215.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276220.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276222.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276219.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276208.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276210.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276212.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276214.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114276213.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2017,
@@ -10243,13 +10278,13 @@
     "store": "台中太平店",
     "brand": "KYMCO",
     "year": 2024,
-    "model": "光陽 大地名流 150",
+    "model": "優惠  光陽 大地名流 150",
     "stock_number": "8906",
-    "price": 43000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113443979.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2024-光陽-大地名流-150-8906-",
     "source_product_id": 17762242,
-    "original_name": "【台中太平店】2024 光陽 大地名流 150 #8906",
+    "original_name": "優惠 【台中太平店】2024 光陽 大地名流 150 #8906",
     "cc": 150,
     "km": null,
     "warranty": true,
@@ -10258,6 +10293,7 @@
     "categories": [
       "126-150"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 21,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113443979.jpeg",
@@ -10265,7 +10301,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113443975.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113443976.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113443980.jpeg"
-    ]
+    ],
+    "previous_price": 43000
   },
   {
     "store": "台中太平店",
@@ -10301,21 +10338,22 @@
     "store": "台中太平店",
     "brand": "SYM",
     "year": 2025,
-    "model": "三陽 全新迪爵 碟煞 CBS",
+    "model": "優惠  三陽 全新迪爵 碟煞 CBS",
     "stock_number": "6639",
-    "price": 50000,
+    "price": 48000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113444113.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2025-三陽-全新迪爵-碟煞-cbs-6639-",
     "source_product_id": 17762229,
-    "original_name": "【台中太平店】2025 三陽 全新迪爵 碟煞 CBS #6639",
+    "original_name": "優惠 【台中太平店】2025 三陽 全新迪爵 碟煞 CBS #6639",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-18T11:43:45.000+08:00",
+    "source_published_at": "2026-11-18T11:43:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 6,6XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113444113.jpeg",
@@ -10323,7 +10361,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113444115.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113444111.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113444114.jpeg"
-    ]
+    ],
+    "previous_price": 50000
   },
   {
     "store": "高雄店",
@@ -12585,21 +12624,22 @@
     "store": "台中太平店",
     "brand": "SYM",
     "year": 2023,
-    "model": "三陽 JETSL ABS+TCS",
+    "model": "優惠  三陽 JETSL ABS+TCS",
     "stock_number": "9837",
-    "price": 78000,
+    "price": 72000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113090720.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2023-三陽-jetsl-abs-tcs-9837",
     "source_product_id": 17726861,
-    "original_name": "【台中太平店】2023 三陽 JETSL ABS+TCS #9837",
+    "original_name": "優惠 【台中太平店】2023 三陽 JETSL ABS+TCS #9837",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-12T13:20:48.000+08:00",
+    "source_published_at": "2026-11-12T13:20:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 78000,
     "mileage": "約 13,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113090720.jpeg",
@@ -12607,7 +12647,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113090719.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113090718.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113090722.jpeg"
-    ]
+    ],
+    "previous_price": 78000
   },
   {
     "store": "高雄店",
@@ -16043,13 +16084,13 @@
     "store": "台中太平店",
     "brand": "YAMAHA",
     "year": 2020,
-    "model": "山葉 FORCE 155",
+    "model": "優惠  山葉 FORCE 155 (前後雙碟)",
     "stock_number": "7161",
-    "price": 50000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112446568.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2020-山葉-force-155-7161-",
     "source_product_id": 17648655,
-    "original_name": "【台中太平店】2020 山葉 FORCE 155 #7161",
+    "original_name": "優惠 【台中太平店】2020 山葉 FORCE 155 (前後雙碟)#7161",
     "cc": 155,
     "km": null,
     "warranty": true,
@@ -16058,6 +16099,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 55,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112446568.jpeg",
@@ -16065,7 +16107,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112446564.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112446565.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112446567.jpeg"
-    ]
+    ],
+    "previous_price": 50000
   },
   {
     "store": "高雄店",
@@ -19850,7 +19893,7 @@
     "year": 2023,
     "model": "優惠  山葉 勁戰6.5代 TCS",
     "stock_number": "3776",
-    "price": 72000,
+    "price": 69000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111289621.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2023-山葉-勁戰6-5代-tcs-3776",
     "source_product_id": 17510030,
@@ -23271,7 +23314,7 @@
     "year": 2023,
     "model": "優惠  光陽 雷霆S 125 (前後雙碟)",
     "stock_number": "1617",
-    "price": 46000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110138973.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2023-光陽-雷霆s-125-雙碟-1617-",
     "source_product_id": 17350825,
@@ -23284,7 +23327,7 @@
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 52000,
+    "compare_at_price": 53000,
     "mileage": "約 49,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110138973.jpeg",
