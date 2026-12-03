@@ -1,5 +1,61 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL 158",
+    "stock_number": "9888",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114254321.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-jet-sl-158-9888",
+    "source_product_id": 17862228,
+    "original_name": "【新北中和店】2024 三陽 JET SL 158 #9888",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-03T13:25:23.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114254321.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114254320.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114254318.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114254322.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114254319.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "GOGORO",
+    "year": 2021,
+    "model": "GOGORO VIVA MIX BELT",
+    "stock_number": "7056",
+    "price": 32000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114253883.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-gogoro-viva-mix-belt-7056",
+    "source_product_id": 17862197,
+    "original_name": "【新北中和店】2021 GOGORO VIVA MIX BELT #7056",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-03T13:19:26.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 10XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114253883.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114253881.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114253884.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114253880.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114253882.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "KYMCO",
     "year": 2015,
@@ -20867,13 +20923,13 @@
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2024,
-    "model": "山葉 LIMI 125 (前碟後鼓/LED頭燈)",
+    "model": "優惠  山葉 LIMI 125 (前碟後鼓/LED頭燈)",
     "stock_number": "7327",
-    "price": 62000,
+    "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110960697.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2024-山葉-limi-125-前碟後鼓-7327",
     "source_product_id": 17460939,
-    "original_name": "【台南店】2024 山葉 LIMI 125 (前碟後鼓/LED頭燈) #7327",
+    "original_name": "優惠 【台南店】2024 山葉 LIMI 125 (前碟後鼓/LED頭燈) #7327",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -20882,6 +20938,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 62000,
     "mileage": "約 36XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110960697.jpeg",
@@ -20890,7 +20947,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110960699.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110960701.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110960696.jpeg"
-    ]
+    ],
+    "previous_price": 62000
   },
   {
     "store": "南台中店",
@@ -20975,13 +21033,13 @@
     "store": "台南店",
     "brand": "SYM",
     "year": 2023,
-    "model": "三陽 MAXSYM 400 (雙碟/ABS+TCS/KEYLESS)",
+    "model": "優惠  三陽 MAXSYM 400 (雙碟/ABS+TCS/KEYLESS)",
     "stock_number": "9573",
     "price": 95000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110953383.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2023-三陽-maxsym-400-雙碟-abs-tcs-keyless-9573",
     "source_product_id": 17459987,
-    "original_name": "【台南店】2023 三陽 MAXSYM 400 (雙碟/ABS+TCS/KEYLESS) #9573",
+    "original_name": "優惠 【台南店】2023 三陽 MAXSYM 400 (雙碟/ABS+TCS/KEYLESS) #9573",
     "cc": 400,
     "km": null,
     "warranty": false,
@@ -20990,6 +21048,7 @@
     "categories": [
       "heavy"
     ],
+    "compare_at_price": 98000,
     "mileage": "約 331XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110953383.jpeg",
@@ -21287,13 +21346,13 @@
     "store": "台南店",
     "brand": "GOGORO",
     "year": 2021,
-    "model": "GOGORO VIVA MIX 皮帶",
+    "model": "優惠  GOGORO VIVA MIX (皮帶)",
     "stock_number": "2779",
-    "price": 29999,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110825523.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2021-gogoro-viva-mix-皮帶-2779",
     "source_product_id": 17442381,
-    "original_name": "【台南店】2021 GOGORO VIVA MIX 皮帶 #2779",
+    "original_name": "優惠 【台南店】2021 GOGORO VIVA MIX (皮帶) #2779",
     "cc": null,
     "km": null,
     "warranty": false,
@@ -21302,6 +21361,7 @@
     "categories": [
       "electric"
     ],
+    "compare_at_price": 30000,
     "mileage": "約 297XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110825523.jpeg",
@@ -21318,7 +21378,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110825516.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110825515.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110825514.jpeg"
-    ]
+    ],
+    "previous_price": 29999
   },
   {
     "store": "台中旗艦店",
@@ -21594,13 +21655,13 @@
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2014,
-    "model": "光陽 VJR 110 前碟後鼓",
+    "model": "優惠  光陽 VJR 110 前碟後鼓",
     "stock_number": "803",
-    "price": 32000,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110723407.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2014-光陽-vjr-110-前碟後鼓-803",
     "source_product_id": 17427498,
-    "original_name": "【台南店】2014 光陽 VJR 110 前碟後鼓 #803",
+    "original_name": "優惠 【台南店】2014 光陽 VJR 110 前碟後鼓 #803",
     "cc": 110,
     "km": null,
     "warranty": true,
@@ -21609,6 +21670,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 32000,
     "mileage": "約 16,0XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110723407.jpeg",
@@ -21630,7 +21692,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110723410.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110723396.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110723377.jpeg"
-    ]
+    ],
+    "previous_price": 32000
   },
   {
     "store": "新竹店",
@@ -21982,13 +22045,13 @@
     "store": "台南店",
     "brand": "SYM",
     "year": 2023,
-    "model": "三陽 JET SR 125 (ABS/雙碟)",
+    "model": "優惠  三陽 JET SR 125 (ABS/雙碟)",
     "stock_number": "0028",
-    "price": 68000,
+    "price": 66000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110546328.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2023-三陽-jet-sr-125-abs-雙碟-0028",
     "source_product_id": 17407957,
-    "original_name": "【台南店】2023 三陽 JET SR 125 (ABS/雙碟) #0028",
+    "original_name": "優惠 【台南店】2023 三陽 JET SR 125 (ABS/雙碟) #0028",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -21997,6 +22060,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 68000,
     "mileage": "約 315XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110546328.jpeg",
@@ -22017,7 +22081,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110546313.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110546315.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110546316.jpeg"
-    ]
+    ],
+    "previous_price": 68000
   },
   {
     "store": "新竹店",
@@ -23363,13 +23428,13 @@
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2017,
-    "model": "光陽 CUE 100 (鼓煞)",
+    "model": "優惠  光陽 CUE 100 (鼓煞)",
     "stock_number": "1251",
-    "price": 29999,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/109894429.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2017-光陽-cue-100-鼓煞-1251",
     "source_product_id": 17319277,
-    "original_name": "【台南店】2017 光陽 CUE 100 (鼓煞) #1251",
+    "original_name": "優惠 【台南店】2017 光陽 CUE 100 (鼓煞) #1251",
     "cc": 100,
     "km": null,
     "warranty": true,
@@ -23378,6 +23443,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 29999,
     "mileage": "約 183XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/109894429.jpeg",
@@ -23393,7 +23459,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109894421.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109894428.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109894422.jpeg"
-    ]
+    ],
+    "previous_price": 29999
   },
   {
     "store": "台中旗艦店",
