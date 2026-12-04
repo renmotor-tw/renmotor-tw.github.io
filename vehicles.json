@@ -4323,40 +4323,6 @@
     ]
   },
   {
-    "store": "高雄店",
-    "brand": "YAMAHA",
-    "year": 2024,
-    "model": "山葉YAMAHA FZX 150(碟煞)(ABS+TCS)",
-    "stock_number": "7972",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113892954.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2024-山葉yamaha-fzx-150-碟煞-abs-tcs-7972",
-    "source_product_id": 17820656,
-    "original_name": "【高雄店】2024 山葉YAMAHA FZX 150(碟煞)(ABS+TCS)#7972",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-26T12:41:38.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 8,8XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113892954.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892950.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892952.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892951.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892953.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892948.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892946.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892944.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892947.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113892949.jpeg"
-    ]
-  },
-  {
     "store": "桃園中壢店",
     "brand": "GOGORO",
     "year": 2020,
@@ -25152,36 +25118,6 @@
       "https://cdn.store-assets.com/s/1336053/i/106374682.jpeg"
     ],
     "previous_price": 33000
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2016,
-    "model": "優惠  光陽 雷霆S 125 雙碟",
-    "stock_number": "7772",
-    "price": 32000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/106355471.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2016-光陽-雷霆-s-125-雙碟-7772",
-    "source_product_id": 16683093,
-    "original_name": "優惠 【新竹店】2016 光陽 雷霆S 125 雙碟 #7772",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-08-28T14:33:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 40000,
-    "mileage": "約 28,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/106355471.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106355468.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106355469.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106355472.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106355470.jpeg"
-    ],
-    "previous_price": 40000
   },
   {
     "store": "高雄店",
