@@ -1,5 +1,104 @@
 [
   {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽KYMCO K1 125(碟煞)",
+    "stock_number": "2663",
+    "price": 49999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114311653.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-光陽kymco-k1-125-碟煞-2663",
+    "source_product_id": 17869335,
+    "original_name": "【高雄店】2023 光陽KYMCO K1 125(碟煞)#2663",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T13:24:54.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 28,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114311653.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311660.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311657.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311655.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311654.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311659.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311656.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311658.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311661.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311652.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "SYM三陽 JET SL 125(碟煞)(ABS+TCS)",
+    "stock_number": "8801",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114311082.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-sym三陽-jet-sl-125-碟煞-abs-tcs-8801",
+    "source_product_id": 17869289,
+    "original_name": "【高雄店】2023 SYM三陽 JET SL 125(碟煞)(ABS+TCS)#8801",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-04T13:11:29.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 43,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114311082.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311088.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311090.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311089.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311083.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311086.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311087.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311085.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311081.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114311084.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "GOGORO",
+    "year": 2020,
+    "model": "睿能GOGORO S3 (碟煞)(ABS)(鏈條)",
+    "stock_number": "7000",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114310701.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2020-睿能gogoro-s3-碟煞-abs-鏈條-7000",
+    "source_product_id": 17869255,
+    "original_name": "【高雄店】 2020 睿能GOGORO S3 (碟煞)(ABS)(鏈條)#7000",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-04T13:00:46.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 10,2XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114310701.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310700.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310698.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310693.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310702.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310696.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310695.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310697.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310699.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114310694.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2016,
@@ -17017,34 +17116,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112210851.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112210850.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112210848.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "KYMCO",
-    "year": 2014,
-    "model": "光陽 GP125 鼓煞",
-    "stock_number": "0192",
-    "price": 27000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112210753.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2014-光陽-gp125-鼓煞-0192",
-    "source_product_id": 17619777,
-    "original_name": "【新北中和店】2014 光陽 GP125 鼓煞#0192",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-28T11:11:51.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 33XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112210753.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112210752.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112210754.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112210755.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112210756.jpeg"
     ]
   },
   {
