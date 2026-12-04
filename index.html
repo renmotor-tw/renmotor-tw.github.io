@@ -11,6 +11,7 @@
 <link rel="canonical" href="https://renmotor-tw.github.io/">
 <link rel="icon" href="./favicon.png" type="image/png" sizes="96x96">
 <link rel="stylesheet" href="./styles.css?v=91eb67786415">
+<link rel="stylesheet" href="./purchase-campaign.css?v=b588d1e351ec">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,6 +60,24 @@
   <div class="hero-stamp">RENMOTOR_ / FIND YOUR RIDE</div>
 </div>
 </div></section>
+<div class="wrap purchase-campaign" id="purchaseCampaign" hidden>
+  <button class="purchase-banner" type="button" aria-haspopup="dialog" aria-controls="purchaseCampaignDialog">
+    <span class="purchase-ticket-icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5a2 2 0 0 0-2 2v3a2 2 0 0 1 0 4v3a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2Z"/><path d="M14 5v14" stroke-dasharray="1 3"/>
+      </svg>
+    </span>
+    <span class="purchase-banner-copy">
+      <strong data-campaign-title></strong>
+      <span>活動至 <time data-campaign-date></time></span>
+    </span>
+    <span class="purchase-amount purchase-banner-amount"><span>NT$</span><strong data-campaign-discount></strong></span>
+    <span class="purchase-banner-action">
+      <span class="purchase-banner-action-label">查看活動</span>
+      <span class="purchase-banner-arrow" aria-hidden="true">↗</span>
+    </span>
+  </button>
+</div>
 <section class="section" id="inventory" aria-labelledby="inventory-title"><div class="wrap">
   <h2 class="visually-hidden" id="inventory-title">車庫現有車款</h2>
   <div class="inventory-summary" role="group" aria-label="車輛統計與分頁" aria-live="polite">
@@ -158,6 +177,47 @@
 <a class="line-float" data-line-contact href="https://line.me/R/ti/p/%40motor1688" target="_blank" rel="noopener noreferrer" aria-label="貳輪嶼官方 LINE 洽詢 @motor1688">
   <span class="line-bubble" aria-hidden="true"></span> 貳輪嶼 LINE 洽詢
 </a>
+<dialog class="purchase-dialog" id="purchaseCampaignDialog" aria-labelledby="purchaseCampaignTitle" aria-describedby="purchaseCampaignSubtitle purchaseCampaignRules">
+  <div class="purchase-dialog-inner">
+    <div class="purchase-dialog-heading">
+      <span class="purchase-ticket-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 5a2 2 0 0 0-2 2v3a2 2 0 0 1 0 4v3a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2Z"/><path d="M14 5v14" stroke-dasharray="1 3"/>
+        </svg>
+      </span>
+      <h2 id="purchaseCampaignTitle" data-campaign-title></h2>
+      <button class="purchase-dialog-close" id="closePurchaseCampaign" type="button" aria-label="關閉活動" autofocus>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <p class="purchase-dialog-subtitle" id="purchaseCampaignSubtitle">一句通關密語，購車現折 <strong id="purchaseSubtitleDiscount"></strong></p>
+    <div class="purchase-discount-ticket">
+      <div class="purchase-amount"><span>NT$</span><strong data-campaign-discount></strong></div>
+      <div class="purchase-ticket-date">活動期限 <time data-campaign-date></time></div>
+    </div>
+    <div class="purchase-code">
+      <div>
+        <label id="purchaseCopyFieldLabel" for="purchasePassphrase">LINE 通關密語</label>
+        <input id="purchasePassphrase" type="text" readonly spellcheck="false">
+        <textarea id="purchaseLineDraft" rows="2" readonly spellcheck="false" hidden></textarea>
+      </div>
+      <button class="purchase-copy" id="copyPurchasePassphrase" type="button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+        <span>複製密語</span>
+      </button>
+    </div>
+    <p class="purchase-copy-status visually-hidden" id="purchaseCopyStatus" role="status"></p>
+    <div class="purchase-rules">
+      <h3>活動辦法</h3>
+      <p id="purchaseCampaignRules">加入指定官方 LINE，輸入指定通關密語，購車時出示 LINE 對話紀錄即可核對優惠。</p>
+    </div>
+    <div class="purchase-dialog-actions">
+      <a class="purchase-join" id="joinPurchaseCampaign" target="_blank" rel="noopener noreferrer"><span>立即參與活動</span> <span aria-hidden="true">↗</span></a>
+      <a class="purchase-browse" href="#inventory">先逛逛車輛</a>
+    </div>
+    <p class="purchase-dialog-note">本活動由貳輪嶼提供，依活動規範辦理。</p>
+  </div>
+</dialog>
 <dialog class="filter-drawer" id="filterDrawer" aria-labelledby="filterTitle">
   <div class="filter-heading">
     <h2 id="filterTitle">篩選車款</h2>
@@ -285,7 +345,8 @@
 </template>
 <div class="toast" id="toast"></div>
 <script src="./qrcode.js?v=510f3b947ecf"></script>
-<script src="./line-inquiry.js?v=c8957d8b734a"></script>
+<script src="./line-inquiry.js?v=ce624268be6f"></script>
 <script src="./app.js?v=dfb0bd008691"></script>
+<script src="./purchase-campaign.js?v=bc185ed3b4d5"></script>
 </body>
 </html>

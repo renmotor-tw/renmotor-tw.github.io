@@ -60,7 +60,7 @@ const lineInquiry = (() => {
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   let opener;
 
-  function open({ url, message, profileUrl, opener: trigger, title = '聯繫貳輪嶼官方 LINE' }) {
+  function open({ url, message, profileUrl, opener: trigger, title = '聯繫貳輪嶼官方 LINE', qr }) {
     if (dialog.open) return;
     if (typeof dialog.showModal !== 'function') {
       window.open(supportsMobileLink ? url : profileUrl, '_blank', 'noopener,noreferrer');
@@ -69,10 +69,12 @@ const lineInquiry = (() => {
 
     opener = trigger;
     titleElement.textContent = title;
-    const hasQr = drawLineQr(canvas, url);
+    const hasQr = drawLineQr(canvas, qr?.url ?? url);
     canvas.hidden = !hasQr;
+    canvas.setAttribute('aria-label', qr?.prompt ?? '掃描 QR Code，在手機 LINE 帶入詢問內容');
+    const scanPrompt = qr?.prompt ?? '用手機掃碼即可帶入訊息。';
     const copyPrompt = '可以複製詢問內容，再貼到貳輪嶼的LINE聊天室。';
-    description.textContent = hasQr ? `用手機掃碼即可帶入訊息。也${copyPrompt}` : copyPrompt;
+    description.textContent = hasQr ? `${scanPrompt}也${copyPrompt}` : copyPrompt;
     mobileLink.href = url;
     mobileLink.hidden = !supportsMobileLink;
     profileLink.href = profileUrl;
@@ -83,9 +85,9 @@ const lineInquiry = (() => {
     dialog.scrollTop = 0;
   }
 
-  function bind(link, { url, message }) {
+  function bind(link, options) {
     if (supportsMobileLink) {
-      link.href = url;
+      link.href = options.url;
       return;
     }
     if (typeof dialog.showModal !== 'function') return;
@@ -96,7 +98,7 @@ const lineInquiry = (() => {
     link.addEventListener('click', event => {
       if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       event.preventDefault();
-      open({ url, message, profileUrl, opener: link });
+      open({ ...options, profileUrl, opener: link });
     });
   }
 
