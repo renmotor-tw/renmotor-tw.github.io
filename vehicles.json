@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "SYM三陽 MAXSYM TL(碟煞)(ABS)",
+    "stock_number": "7572",
+    "price": 79999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114312081.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2021-sym三陽-maxsym-tl-碟煞-abs-7572",
+    "source_product_id": 17869366,
+    "original_name": "【高雄店】2021 SYM三陽 MAXSYM TL(碟煞)(ABS)#7572",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-04T13:36:19.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 20,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114312081.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312074.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312083.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312079.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312080.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312082.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "KYMCO",
     "year": 2023,
     "model": "光陽KYMCO K1 125(碟煞)",
