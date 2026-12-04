@@ -1,5 +1,43 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 JOG FS 115 (前碟後鼓)",
+    "stock_number": "9997",
+    "price": 32000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114306065.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-山葉-jog-fs-115-前碟後鼓-9997",
+    "source_product_id": 17868791,
+    "original_name": "【台南店】2016 山葉 JOG FS 115 (前碟後鼓) #9997",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T10:58:05.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114306065.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306072.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306067.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306069.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306063.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306058.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306066.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306061.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306062.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306060.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306068.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306059.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114306064.jpeg"
+    ]
+  },
+  {
     "store": "台中太平店",
     "brand": "KYMCO",
     "year": 2023,
