@@ -1,5 +1,118 @@
 [
   {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 FORCE 2 0 155 TCS+ABS 雙碟",
+    "stock_number": "0286",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114319032.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2022-山葉-force-2-0-155-tcs-abs-雙碟-0286",
+    "source_product_id": 17870182,
+    "original_name": "【新竹店】2022 山葉 FORCE 2 0 155 TCS+ABS 雙碟 #0286",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T15:33:20.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 16,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114319032.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114319030.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114319031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114319034.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114319033.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JETS 125 ABS 雙碟",
+    "stock_number": "0660",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114318862.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-三陽-jets-125-abs-雙碟-0660",
+    "source_product_id": 17870164,
+    "original_name": "【新竹店】2020 三陽 JETS 125 ABS 雙碟 #0660",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T15:31:25.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 40,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114318862.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318863.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318864.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318866.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2014,
+    "model": "光陽 MANY 110 前碟後鼓",
+    "stock_number": "561",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114318746.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2014-光陽-many-110-前碟後鼓-561",
+    "source_product_id": 17870149,
+    "original_name": "【新竹店】2014 光陽 MANY 110 前碟後鼓 #561",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T15:28:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 19,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114318746.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318745.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318743.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318744.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318747.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 R15M V4 155 TCS+ABS 國際檔 雙碟",
+    "stock_number": "8977",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114318547.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2021-山葉-r15m-v4-155-tcs-abs-國際檔-雙碟-8977",
+    "source_product_id": 17870131,
+    "original_name": "【新竹店】2021 山葉 R15M V4 155 TCS+ABS 國際檔 雙碟 #8977",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T15:26:10.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 7,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114318547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318548.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114318545.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "HONDA",
     "year": 2022,
