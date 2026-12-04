@@ -1,5 +1,150 @@
 [
   {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "YAMAHA山葉 JOG SWEET 115(鼓煞)",
+    "stock_number": "0118",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114325723.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2018-yamaha山葉-jog-sweet-115-鼓煞-0118",
+    "source_product_id": 17870869,
+    "original_name": "【高雄店】2018 YAMAHA山葉 JOG SWEET 115(鼓煞)#0118",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T17:19:11.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 13,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114325723.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325727.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325724.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325725.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325728.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325726.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325720.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325721.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325722.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325719.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 CHERRY 100",
+    "stock_number": "3897",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114325160.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2016-光陽-cherry-100-3897-1",
+    "source_product_id": 17870808,
+    "original_name": "【新北樹林店】2016 光陽 CHERRY 100 #3897",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T17:08:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 112XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114325160.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325162.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325163.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325164.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325161.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114325159.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2017,
+    "model": "SYM三陽 Z1 ATTILA 125(碟煞)",
+    "stock_number": "0798",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114324787.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2017-sym三陽-z1-attila-125-碟煞-0798",
+    "source_product_id": 17870784,
+    "original_name": "【高雄店】2017 SYM三陽 Z1 ATTILA 125(碟煞)#0798",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T17:04:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 23,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114324787.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324789.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324790.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324784.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324788.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324786.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324782.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324785.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324783.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324781.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 雷霆S150 RACINGS 雙碟",
+    "stock_number": "1996",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114324454.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-光陽-雷霆s150-racings-雙碟-1996",
+    "source_product_id": 17870750,
+    "original_name": "【新北樹林店】2017 光陽 雷霆S150 RACINGS 雙碟 #1996",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T16:58:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 394XX 公里",
+    "image_urls": []
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL 158",
+    "stock_number": "7799",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114324330.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-jet-sl-158-7799",
+    "source_product_id": 17870739,
+    "original_name": "【新北中和店】2024 三陽 JET SL 158 #7799",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T16:57:21.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 7XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114324330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324332.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114324333.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2019,
@@ -5354,35 +5499,6 @@
   },
   {
     "store": "新北新莊店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 MMBCU 小改款",
-    "stock_number": "7708",
-    "price": 95000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113848650.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北新莊店-2025-三陽-mmbcu-小改款-7708",
-    "source_product_id": 17815087,
-    "original_name": "【新北新莊店】2025 三陽 MMBCU 小改款 #7708",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T17:20:51.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113848650.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848652.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848654.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848653.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848651.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848649.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
     "brand": "KYMCO",
     "year": 2022,
     "model": "光陽 NICE XL 115",
@@ -6180,35 +6296,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825161.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825162.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825163.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 雷霆S150 RACINGS 雙碟",
-    "stock_number": "1996",
-    "price": 43000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825142.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2017-光陽-雷霆s150-racings-雙碟-1996-1",
-    "source_product_id": 17809633,
-    "original_name": "【新北樹林店】2017 光陽 雷霆S150 RACINGS 雙碟 #1996",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:25:23.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 394XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825142.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825144.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825145.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825146.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825147.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825148.jpg"
     ]
   },
   {
