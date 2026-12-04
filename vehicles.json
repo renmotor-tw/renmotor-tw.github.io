@@ -1037,38 +1037,6 @@
   },
   {
     "store": "台南店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 4MICA 150 (前碟後鼓)",
-    "stock_number": "9218",
-    "price": 68000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114215860.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2024-三陽-4mica-150-前碟後鼓-9218",
-    "source_product_id": 17858958,
-    "original_name": "【台南店】2024 三陽 4MICA 150 (前碟後鼓) #9218",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T19:44:12.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 201XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114215860.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215862.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215863.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215857.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215858.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215861.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215859.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215856.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114215855.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
     "brand": "GOGORO",
     "year": 2022,
     "model": "GOGORO VIVA XL (鏈條)",
@@ -4711,36 +4679,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113856369.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856370.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113856371.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "優惠  光陽 新名流 125 碟煞",
-    "stock_number": "0569",
-    "price": 32000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113856160.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2023-光陽-新名流-125-碟煞-0569",
-    "source_product_id": 17815815,
-    "original_name": "優惠 【新北樹林店】2023 光陽 新名流 125 碟煞 #0569",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T20:02:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 38000,
-    "mileage": "約 400XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113856160.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856161.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856162.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856163.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856164.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856165.jpg"
     ]
   },
   {
@@ -15438,6 +15376,34 @@
       "https://cdn.store-assets.com/s/1336053/i/112547519.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112547520.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112547522.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 KRV 180 (ABS+TCS)",
+    "stock_number": "7957",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112547346.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-光陽-krv-180-abs-tcs-7957",
+    "source_product_id": 17660251,
+    "original_name": "【南台中店】2021 光陽 KRV 180 (ABS+TCS) #7957",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T12:05:43.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 302XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112547346.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547345.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547344.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547347.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547348.jpeg"
     ]
   },
   {
