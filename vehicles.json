@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "HONDA",
+    "year": 2022,
+    "model": "HONDA本田 CB300F(碟煞)(ABS+HSTC)",
+    "stock_number": "0516",
+    "price": 69999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114312701.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-honda本田-cb300f-碟煞-abs-hstc-0516",
+    "source_product_id": 17869679,
+    "original_name": "【高雄店】2022 HONDA本田 CB300F(碟煞)(ABS+HSTC)#0516",
+    "cc": 300,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-04T14:26:05.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 64,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114312701.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312702.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312703.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312704.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312705.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312699.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312700.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312697.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312698.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114312696.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2021,
     "model": "SYM三陽 MAXSYM TL(碟煞)(ABS)",
@@ -9291,19 +9324,20 @@
     "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2025,
-    "model": "山葉 勁戰七代 125 ABS+TCS",
+    "model": "優惠  山葉 勁戰七代 125 ABS+TCS",
     "stock_number": "3723",
-    "price": 89999,
+    "price": 82000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113531289.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2025-山葉-勁戰七代-125-abs-tcs-3723-",
     "source_product_id": 17772129,
-    "original_name": "【南台中店】2025 山葉 勁戰七代 125 ABS+TCS #3723",
+    "original_name": "優惠 【南台中店】2025 山葉 勁戰七代 125 ABS+TCS #3723",
     "cc": 125,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-11-19T17:04:12.000+08:00",
+    "source_published_at": "2026-11-19T17:04:00.000+08:00",
     "categories": [],
+    "compare_at_price": 89999,
     "mileage": "約 72XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113531289.jpeg",
@@ -9311,7 +9345,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113531287.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531288.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531290.jpeg"
-    ]
+    ],
+    "previous_price": 89999
   },
   {
     "store": "南台中店",
@@ -19341,7 +19376,7 @@
     "year": 2026,
     "model": "優惠  三陽 NEW JET 2.0 SL 125 (ABS+TCS)",
     "stock_number": "6260",
-    "price": 95000,
+    "price": 89999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111428430.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2026-三陽-new-jet-sl-125-tcs-6260-",
     "source_product_id": 17530070,
@@ -19360,7 +19395,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111428427.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111428429.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111428428.jpeg"
-    ]
+    ],
+    "previous_price": 95000
   },
   {
     "store": "新北中和店",
@@ -20780,7 +20816,7 @@
     "year": 2026,
     "model": "優惠  山葉 勁戰七代 125 UBS+TCS",
     "stock_number": "9001",
-    "price": 85000,
+    "price": 82000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111105225.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2026-山葉-勁戰七代-125-ubs-tcs-9001",
     "source_product_id": 17478775,
@@ -20799,7 +20835,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111105223.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111105224.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111105227.jpeg"
-    ]
+    ],
+    "previous_price": 85000
   },
   {
     "store": "花蓮店",
@@ -24590,39 +24627,6 @@
     ]
   },
   {
-    "store": "高雄店",
-    "brand": "HONDA",
-    "year": 2020,
-    "model": "本田HONDA CB300R(碟煞)(ABS)",
-    "stock_number": "1695",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/108104913.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2020-本田honda-cb300r-碟煞-abs-1695",
-    "source_product_id": 16989164,
-    "original_name": "【高雄店】2020 本田HONDA CB300R(碟煞)(ABS) #1695",
-    "cc": 300,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-08-14T14:59:00.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 16,8XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/108104913.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104906.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104910.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104912.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104909.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104905.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104904.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104908.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104907.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108104911.jpeg"
-    ]
-  },
-  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2022,
@@ -24679,36 +24683,6 @@
       "https://cdn.store-assets.com/s/1336053/i/107921150.jpeg"
     ],
     "previous_price": 46000
-  },
-  {
-    "store": "台中太平店",
-    "brand": "GOGORO",
-    "year": 2018,
-    "model": "優惠  睿能 GOGORO 2 DELUXE (破盤特價款)",
-    "stock_number": "7923",
-    "price": 15000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/107882060.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2018-睿能-gogoro-2-deluxe-7923",
-    "source_product_id": 16953989,
-    "original_name": "優惠 【台中太平店】2018 睿能 GOGORO 2 DELUXE #7923(破盤特價款)",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-08-10T16:54:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "compare_at_price": 30000,
-    "mileage": "約 28,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/107882060.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/107882061.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/107882057.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/107882058.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/107882059.jpeg"
-    ],
-    "previous_price": 30000
   },
   {
     "store": "台南店",
