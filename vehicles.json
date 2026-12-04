@@ -638,6 +638,34 @@
   {
     "store": "台中旗艦店",
     "brand": "PGO",
+    "year": 2023,
+    "model": "PGO NEW JBUBU 125 CBS",
+    "stock_number": "6939",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114284326.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-pgo-new-jbubu-125-cbs-6939",
+    "source_product_id": 17865843,
+    "original_name": "【台中旗艦店】2023 PGO NEW JBUBU 125 CBS #6939",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T21:14:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114284326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284333.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284334.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284335.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114284336.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "PGO",
     "year": 2016,
     "model": "PGO JBUBU 115 ABS",
     "stock_number": "0955",
@@ -20447,6 +20475,34 @@
     "previous_price": 45000
   },
   {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 GP 鼓煞",
+    "stock_number": "7383",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/111182883.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-光陽-gp-鼓煞-7383",
+    "source_product_id": 17489290,
+    "original_name": "【台中旗艦店】2018 光陽 GP 鼓煞 #7383",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-04T21:11:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 35,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/111182883.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111182885.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111182886.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111182888.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111182889.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "AEON",
     "year": 2025,
@@ -22563,35 +22619,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110499546.jpeg"
     ],
     "previous_price": 40000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "優惠  三陽 KRN 125",
-    "stock_number": "1778",
-    "price": 53000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110499285.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2024-三陽-krn-125-1778",
-    "source_product_id": 17403527,
-    "original_name": "優惠 【台中旗艦店】2024 三陽 KRN 125 #1778",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-01T20:07:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 62000,
-    "mileage": "約 24,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110499285.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110499288.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110499287.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110499286.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110499289.jpeg"
-    ]
   },
   {
     "store": "桃園中壢店",
