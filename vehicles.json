@@ -4841,6 +4841,34 @@
   },
   {
     "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 JET SL 125 ABS",
+    "stock_number": "7665",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113903674.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2022-三陽-jet-sl-125-abs-7665",
+    "source_product_id": 17821771,
+    "original_name": "【新北中和店】2022 三陽 JET SL 125 ABS#7665",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T14:50:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 15XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113903674.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113903675.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113903678.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113903736.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113903676.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2015,
     "model": "光陽 GP125 鼓煞",
