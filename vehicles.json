@@ -1,5 +1,36 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 DRG 158 六期 ABS 雙碟",
+    "stock_number": "7290",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-drg-158-六期-abs-雙碟-7290",
+    "source_product_id": 17875106,
+    "original_name": "【桃園中壢店】2020 三陽 DRG 158 六期 ABS 雙碟 #7290",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T18:27:48.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 42,274 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362905.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362902.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362904.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362901.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362906.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362900.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362903.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2019,
@@ -9677,39 +9708,6 @@
   },
   {
     "store": "高雄店",
-    "brand": "GOGORO",
-    "year": 2020,
-    "model": "睿能GOGORO 2 DELIGHT(碟煞)(鏈條)",
-    "stock_number": "0605",
-    "price": 23000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113568412.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2020-睿能gogoro-2-delight-碟煞-0605",
-    "source_product_id": 17776175,
-    "original_name": "【高雄店】2020 睿能GOGORO 2 DELIGHT(碟煞)(鏈條)#0605",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-20T12:14:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 15,5XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113568412.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568410.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568408.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568406.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568411.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568407.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568405.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568404.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568403.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113568409.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
     "brand": "KYMCO",
     "year": 2015,
     "model": "光陽KYMCO 超級金牌150(碟煞)",
@@ -11944,39 +11942,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113267373.jpeg"
     ],
     "previous_price": 78000
-  },
-  {
-    "store": "高雄店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "SYM三陽 CLBCU蜂鳥(碟煞)",
-    "stock_number": "2870",
-    "price": 62000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113259325.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2023-sym三陽-clbcu蜂鳥-碟煞-2870",
-    "source_product_id": 17742563,
-    "original_name": "【高雄店】2023 SYM三陽 CLBCU蜂鳥(碟煞)#2870",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-15T12:35:48.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 15,1XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113259325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259328.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259327.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113259321.jpeg"
-    ]
   },
   {
     "store": "新竹店",
