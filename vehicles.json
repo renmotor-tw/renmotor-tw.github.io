@@ -2,6 +2,37 @@
   {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 LIMI 125 UBS 前碟後鼓",
+    "stock_number": "2520",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114354879.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-山葉-limi-125-ubs-前碟後鼓-2520-",
+    "source_product_id": 17874012,
+    "original_name": "【桃園中壢店】2025 山葉 LIMI 125 UBS 前碟後鼓 #2520",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T13:48:47.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 6,046 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114354879.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354882.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354885.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354881.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354883.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354884.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354880.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114354886.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 MT-15 155 正叉 ABS 雙碟 國際檔 貿易車",
     "stock_number": "6639",
@@ -4159,34 +4190,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113974628.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113974629.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113974630.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2025,
-    "model": "山葉 LIMI 125 UBS 前碟後鼓",
-    "stock_number": "2520",
-    "price": 66000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113974596.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2025-山葉-limi-125-ubs-前碟後鼓-2520-",
-    "source_product_id": 17830158,
-    "original_name": "【桃園中壢店】2025 山葉 LIMI 125 UBS 前碟後鼓 #2520",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T10:21:20.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 6,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113974596.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113974598.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113974595.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113974597.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113974599.jpeg"
     ]
   },
   {
