@@ -5,7 +5,7 @@
     "year": 2020,
     "model": "三陽 DRG 158 六期 ABS 雙碟",
     "stock_number": "7290",
-    "price": 65000,
+    "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-drg-158-六期-abs-雙碟-7290",
     "source_product_id": 17875106,
@@ -14,7 +14,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-05T18:27:48.000+08:00",
+    "source_published_at": "2026-12-05T18:27:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -28,7 +28,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114362906.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114362900.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114362903.jpeg"
-    ]
+    ],
+    "previous_price": 65000
   },
   {
     "store": "台南店",
@@ -8619,42 +8620,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113708068.jpeg"
     ],
     "previous_price": 40000
-  },
-  {
-    "store": "台南店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "三陽 FIDDLE LT 115 (前碟後鼓)",
-    "stock_number": "3360",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113703170.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2020-三陽-fiddle-lt-115-前碟後鼓-3360",
-    "source_product_id": 17791845,
-    "original_name": "【台南店】2020 三陽 FIDDLE LT 115 (前碟後鼓) #3360",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T17:40:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 106XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113703170.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703168.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703174.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703172.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703164.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703173.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703161.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703162.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703166.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703175.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703167.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703176.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113703169.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
