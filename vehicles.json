@@ -1,5 +1,89 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 JET SR 125 CBS 雙碟",
+    "stock_number": "7569",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114358628.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-三陽-jet-sr-125-cbs-雙碟-7569",
+    "source_product_id": 17874422,
+    "original_name": "【桃園中壢店】2021 三陽 JET SR 125 CBS 雙碟 #7569",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T15:44:04.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 31,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114358628.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358630.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358632.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358631.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358629.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "三陽 FNX 125 ABS 雙碟",
+    "stock_number": "6258",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114358585.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-三陽-fnx-125-abs-雙碟-6258",
+    "source_product_id": 17874412,
+    "original_name": "【桃園中壢店】2019 三陽 FNX 125 ABS 雙碟 #6258",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T15:42:41.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 14,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114358585.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358589.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358588.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 FORCE 2.0 155 ABS+TCS 雙碟",
+    "stock_number": "8572",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114358547.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-山葉-force-2-0-155-abs-tcs-雙碟-8572",
+    "source_product_id": 17874406,
+    "original_name": "【桃園中壢店】2022 山葉 FORCE 2.0 155 ABS+TCS 雙碟 #8572",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T15:41:25.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 35,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114358547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358551.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358550.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114358548.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2020,
@@ -357,39 +441,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114352330.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114352326.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114352332.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "YAMAHA山葉 JOG SWEET 115(鼓煞)",
-    "stock_number": "0118",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114325723.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2018-yamaha山葉-jog-sweet-115-鼓煞-0118",
-    "source_product_id": 17870869,
-    "original_name": "【高雄店】2018 YAMAHA山葉 JOG SWEET 115(鼓煞)#0118",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T17:19:11.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 13,9XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114325723.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325727.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325724.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325725.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325728.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325726.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325720.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325721.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325722.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114325719.jpeg"
     ]
   },
   {
@@ -3034,34 +3085,6 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2012,
-    "model": "山葉 勁戰三代 125 前碟後鼓",
-    "stock_number": "297",
-    "price": 33000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114143861.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2012-山葉-勁戰三代-125-前碟後鼓-297",
-    "source_product_id": 17850052,
-    "original_name": "【桃園中壢店】2012 山葉 勁戰三代 125 前碟後鼓 #297",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-01T10:20:09.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 15,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114143861.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143859.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143858.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143862.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143860.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2024,
     "model": "三陽 JET SL+ 158 ABS+TCS 雙碟",
@@ -3869,35 +3892,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114013695.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013696.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013694.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "光陽 GP125 鼓煞",
-    "stock_number": "5165",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114013657.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2022-光陽-gp125-鼓煞-5165",
-    "source_product_id": 17834653,
-    "original_name": "【新北樹林店】2022 光陽 GP125 鼓煞 #5165",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T20:43:31.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 88XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114013657.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013655.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013656.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013658.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013659.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013654.jpeg"
     ]
   },
   {
@@ -9707,32 +9701,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113531044.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531043.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531046.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "其他",
-    "year": 2021,
-    "model": "FIDDLE DX 150 ABS",
-    "stock_number": "3798",
-    "price": 49999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113530578.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-fiddle-dx-150-abs-3798",
-    "source_product_id": 17772061,
-    "original_name": "【南台中店】2021 FIDDLE DX 150 ABS #3798",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-19T16:55:04.000+08:00",
-    "categories": [],
-    "mileage": "約 221XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113530578.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113530575.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113530574.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113530576.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113530577.jpeg"
     ]
   },
   {
@@ -16283,36 +16251,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112446709.jpeg"
     ],
     "previous_price": 40000
-  },
-  {
-    "store": "台中太平店",
-    "brand": "YAMAHA",
-    "year": 2021,
-    "model": "優惠  山葉 BWS 125 水冷",
-    "stock_number": "8751",
-    "price": 63000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112446664.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2021-山葉-bws-125-水冷-8751-",
-    "source_product_id": 17648662,
-    "original_name": "優惠 【台中太平店】2021 山葉 BWS 125 水冷 #8751",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-02T12:30:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 66000,
-    "mileage": "約 28,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112446664.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446667.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446665.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446666.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446663.jpeg"
-    ],
-    "previous_price": 66000
   },
   {
     "store": "台中太平店",
