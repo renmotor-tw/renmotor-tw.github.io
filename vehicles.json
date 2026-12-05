@@ -1,5 +1,123 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "KAWASAKI",
+    "year": 2022,
+    "model": "川崎 忍者 400 ABS (公司車)",
+    "stock_number": "0107",
+    "price": 120000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114366050.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2022-川崎-忍者-400-abs-公司車-0107",
+    "source_product_id": 17875430,
+    "original_name": "【新北樹林店】2022 川崎 忍者 400 ABS (公司車) #0107",
+    "cc": 400,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T20:19:48.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 7,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114366050.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366049.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366047.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366051.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366055.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366044.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366043.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 AUGUR 155 ABS+TCS",
+    "stock_number": "6855",
+    "price": 72000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114365804.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-山葉-augur-155-abs-tcs-6855",
+    "source_product_id": 17875403,
+    "original_name": "【新北樹林店】2023 山葉 AUGUR 155 ABS+TCS #6855",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T20:15:03.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 16,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114365804.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365806.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365805.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365807.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365808.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365809.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "GOGORO",
+    "year": 2018,
+    "model": "睿能 GOGORO S2 鍊條",
+    "stock_number": "0502",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114365759.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2018-睿能-gogoro-s2-鍊條-0502",
+    "source_product_id": 17875392,
+    "original_name": "【新北樹林店】2018 睿能 GOGORO S2 鍊條 #0502",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T20:10:47.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 305XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114365759.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365760.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365758.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365757.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365761.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365756.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "GOGORO",
+    "year": 2020,
+    "model": "睿能 GOGORO S3",
+    "stock_number": "8320",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114365686.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-睿能-gogoro-s3-8320",
+    "source_product_id": 17875389,
+    "original_name": "【新北樹林店】2020 睿能 GOGORO S3 #8320",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T20:08:21.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 184XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114365686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365681.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365685.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365682.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365684.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114365683.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2020,
@@ -8993,36 +9111,6 @@
   },
   {
     "store": "台中太平店",
-    "brand": "SYM",
-    "year": 2019,
-    "model": "優惠  三陽 新迪爵 125 (鼓煞)  (破盤特價款)",
-    "stock_number": "3212",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113620903.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2019-三陽-新迪爵-125-鼓煞-3212",
-    "source_product_id": 17782794,
-    "original_name": "優惠 【台中太平店】2019 三陽 新迪爵 125 (鼓煞) #3212 (破盤特價款)",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-21T17:45:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 40000,
-    "mileage": "約 58,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113620903.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113620901.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113620904.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113620900.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113620902.jpeg"
-    ],
-    "previous_price": 38000
-  },
-  {
-    "store": "台中太平店",
     "brand": "YAMAHA",
     "year": 2022,
     "model": "優惠  山葉 R15M v4 (ABS+TCS+快排)",
@@ -13357,51 +13445,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112979515.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112979514.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112979513.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "三陽 DRG 158 鑰匙版 (碟煞/ABS)",
-    "stock_number": "2563",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112965640.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2020-三陽-drg-158-鑰匙版-碟煞-abs-2563",
-    "source_product_id": 17709971,
-    "original_name": "【台南店】2020 三陽 DRG 158 鑰匙版 (碟煞/ABS) #2563",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-10T16:37:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 37,9XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112965640.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965638.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965644.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965643.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965635.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965632.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965621.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965625.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965637.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965631.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965623.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965628.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965641.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965615.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965629.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965626.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965624.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965618.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965639.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965636.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965642.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112965633.jpeg"
     ]
   },
   {
