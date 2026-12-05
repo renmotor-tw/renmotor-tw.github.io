@@ -1,5 +1,39 @@
 [
   {
+    "store": "台南店",
+    "brand": "其他",
+    "year": 2022,
+    "model": "春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器)",
+    "stock_number": "6193",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-春風cfmoto-clx-250-碟煞-abs-滑動式離合器-6193",
+    "source_product_id": 17873714,
+    "original_name": "【台南店】2022 春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器) #6193",
+    "cc": 250,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T11:56:04.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 134XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352332.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2018,
@@ -11490,35 +11524,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2022,
-    "model": "YAMAHA MT-15 倒叉",
-    "stock_number": "2378",
-    "price": 73000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113331708.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2022-yamaha-mt-15-倒叉-2378",
-    "source_product_id": 17750911,
-    "original_name": "【新北中和店】2022 YAMAHA MT-15 倒叉#2378",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-16T18:03:00.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 10XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113331708.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113331706.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113331705.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113331707.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113331703.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
     "brand": "GOGORO",
     "year": 2018,
     "model": "GOGORO S2 CAFÉ RACER",
@@ -20478,39 +20483,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111141659.jpeg"
     ],
     "previous_price": 76000
-  },
-  {
-    "store": "高雄店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽SYM 活力VIVO 125(鼓煞)(CBS)",
-    "stock_number": "0662",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111141169.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2022-三陽sym-vivo-125-鼓煞-cbs-0662",
-    "source_product_id": 17484115,
-    "original_name": "【高雄店】2022 三陽SYM 活力VIVO 125(鼓煞)(CBS)#0662",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-12T16:26:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 15,0XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111141169.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141167.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141164.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141168.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141166.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141163.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141160.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141162.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141165.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111141161.jpeg"
-    ]
   },
   {
     "store": "高雄店",
