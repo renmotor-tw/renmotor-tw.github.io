@@ -10710,7 +10710,7 @@
     "model": "優惠  三陽 全新迪爵 碟煞 CBS",
     "stock_number": "6639",
     "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113444113.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114352972.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2025-三陽-全新迪爵-碟煞-cbs-6639-",
     "source_product_id": 17762229,
     "original_name": "優惠 【台中太平店】2025 三陽 全新迪爵 碟煞 CBS #6639",
@@ -10725,11 +10725,11 @@
     "compare_at_price": 52000,
     "mileage": "約 6,6XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113444113.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113444112.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113444115.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113444111.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113444114.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/114352972.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352976.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352973.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352975.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352974.jpeg"
     ],
     "previous_price": 50000
   },
@@ -14113,34 +14113,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112890115.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112890113.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112890118.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "YAMAHA",
-    "year": 2014,
-    "model": "山葉 RAY 125",
-    "stock_number": "989",
-    "price": 29000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112888292.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-南台中店-2014-山葉-ray-125-989",
-    "source_product_id": 17702445,
-    "original_name": "【南台中店】2014 山葉 RAY 125 #989",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-09T16:34:39.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 330XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112888292.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112888293.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112888295.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112888294.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112888296.jpeg"
     ]
   },
   {
@@ -18840,35 +18812,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111605986.jpeg"
     ],
     "previous_price": 52000
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2025,
-    "model": "優惠  山葉 LIMI 125 UBS 前碟後鼓",
-    "stock_number": "1835",
-    "price": 63000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111605530.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2025-山葉-limi-125-ubs-前碟後鼓-1835",
-    "source_product_id": 17551509,
-    "original_name": "優惠 【桃園中壢店】2025 山葉 LIMI 125 UBS 前碟後鼓 #1835",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-17T09:37:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 65000,
-    "mileage": "約 11,906 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111605530.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111605528.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111605529.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111605532.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111605531.jpeg"
-    ]
   },
   {
     "store": "桃園中壢店",
