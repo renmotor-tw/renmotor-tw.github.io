@@ -1,5 +1,174 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 MT15 正叉",
+    "stock_number": "5175",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114367865.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-山葉-mt15-正叉-5175-",
+    "source_product_id": 17875585,
+    "original_name": "【台中旗艦店】2020 山葉 MT15 正叉 #5175",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T20:51:49.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 13,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114367865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367866.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367869.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367870.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367868.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2022,
+    "model": "睿能GOGORO VIVA XL",
+    "stock_number": "3351",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114367586.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-睿能gogoro-viva-xl-3351-",
+    "source_product_id": 17875561,
+    "original_name": "【台中旗艦店】2022 睿能GOGORO VIVA XL#3351",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-05T20:47:59.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 15,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114367586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367590.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367588.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114367589.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 SMAX 155",
+    "stock_number": "0188",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114366683.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2019-山葉-smax-155-0188",
+    "source_product_id": 17875494,
+    "original_name": "【南台中店】2019 山葉 SMAX 155 #0188",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T20:33:09.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 550XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114366683.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366684.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366685.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366687.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 勁戰六代 125 ABS",
+    "stock_number": "2859",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114366578.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-山葉-勁戰六代-125-abs-2859-",
+    "source_product_id": 17875478,
+    "original_name": "【南台中店】2021 山葉 勁戰六代 125 ABS #2859",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T20:31:13.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 143XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114366578.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366579.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366580.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366581.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366582.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 雷霆S 150 ABS",
+    "stock_number": "5585",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114366510.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2020-光陽-雷霆s-150-abs-5585-",
+    "source_product_id": 17875474,
+    "original_name": "【南台中店】2020 光陽 雷霆S 150 ABS #5585",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T20:29:26.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 253XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114366510.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366512.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366511.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366513.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366514.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 FORCE 155",
+    "stock_number": "3258",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114366472.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-山葉-force-155-3258-",
+    "source_product_id": 17875467,
+    "original_name": "【南台中店】2021 山葉 FORCE 155 #3258",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T20:27:57.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 315XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114366472.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366471.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366469.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366473.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114366474.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KAWASAKI",
     "year": 2022,
@@ -798,34 +967,6 @@
     ],
     "mileage": "約 394XX 公里",
     "image_urls": []
-  },
-  {
-    "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 JET SL 158",
-    "stock_number": "7799",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114324330.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-jet-sl-158-7799",
-    "source_product_id": 17870739,
-    "original_name": "【新北中和店】2024 三陽 JET SL 158 #7799",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T16:57:21.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 7XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114324330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114324332.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114324331.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114324329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114324333.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
@@ -6665,35 +6806,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825223.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825224.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825225.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 FORCE 155 雙碟",
-    "stock_number": "5107",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825179.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2019-山葉-force-155-雙碟-5107-1",
-    "source_product_id": 17809667,
-    "original_name": "【新北樹林店】2019 山葉 FORCE 155 雙碟 #5107",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:26:16.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 271XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825179.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825180.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825182.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825184.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825185.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825186.jpg"
     ]
   },
   {
@@ -19092,7 +19204,7 @@
     "year": 2018,
     "model": "山葉 FORCE 155",
     "stock_number": "3708",
-    "price": 45000,
+    "price": 39999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111450532.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2018-山葉-force-155-3708",
     "source_product_id": 17532987,
@@ -19110,7 +19222,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111450528.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111450530.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111450531.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "南台中店",
