@@ -1,5 +1,43 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 SMAX 2.0 155 (雙碟/ABS)",
+    "stock_number": "7515",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114362141.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2019-山葉-smax-2-0-155-雙碟-abs-7515",
+    "source_product_id": 17874939,
+    "original_name": "【台南店】2019 山葉 SMAX 2.0 155 (雙碟/ABS) #7515",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T17:28:39.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 216XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114362141.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362137.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362136.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362147.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362148.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362142.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362138.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362149.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362139.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362143.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362144.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362145.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362146.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114362140.jpeg"
+    ]
+  },
+  {
     "store": "花蓮店",
     "brand": "YAMAHA",
     "year": 2016,
@@ -1051,7 +1089,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-04T10:58:05.000+08:00",
+    "source_published_at": "2026-12-04T10:58:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -2973,36 +3011,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114152681.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114152678.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114152682.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 野狼 125",
-    "stock_number": "8263",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114152432.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北新莊店-2023-三陽-野狼-125-8263-1",
-    "source_product_id": 17851496,
-    "original_name": "【新北新莊店】2023 三陽 野狼 125 #8263",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-01T13:56:34.000+08:00",
-    "categories": [
-      "up-to-125",
-      "white-manual"
-    ],
-    "mileage": "約 10XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114152432.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114152436.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114152434.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114152433.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114152435.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114152431.jpeg"
     ]
   },
   {
@@ -22699,35 +22707,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110235473.jpeg"
     ],
     "previous_price": 58000
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "優惠  三陽 DRG 158 ABS 六期 雙碟",
-    "stock_number": "7290",
-    "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110233276.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-三陽-drg-158-abs-六期-雙碟-7290",
-    "source_product_id": 17367596,
-    "original_name": "優惠 【桃園中壢店】2020 三陽 DRG 158 ABS 六期 雙碟 #7290",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-19T19:04:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 63000,
-    "mileage": "約 42,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110233276.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233275.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233277.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233274.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233278.jpeg"
-    ]
   },
   {
     "store": "桃園中壢店",
