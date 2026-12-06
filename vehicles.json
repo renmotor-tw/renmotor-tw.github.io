@@ -4031,41 +4031,6 @@
   {
     "store": "高雄店",
     "brand": "SYM",
-    "year": 2023,
-    "model": "優惠  三陽SYM JET SL 125(碟煞)(ABS)",
-    "stock_number": "3893",
-    "price": 68000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114051534.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2023-三陽sym-jet-sl-125-碟煞-abs-3893",
-    "source_product_id": 17839442,
-    "original_name": "優惠 【高雄店】2023 三陽SYM JET SL 125(碟煞)(ABS)#3893",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T12:53:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 69999,
-    "mileage": "約 18,2XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114051534.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051536.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051537.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051539.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051538.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051533.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051530.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051531.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051532.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114051535.jpeg"
-    ],
-    "previous_price": 69999
-  },
-  {
-    "store": "高雄店",
-    "brand": "SYM",
     "year": 2021,
     "model": "三陽SYM Z1 ATTILA 125(碟煞)(CBS)",
     "stock_number": "6362",
@@ -10060,35 +10025,6 @@
     ]
   },
   {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2019,
-    "model": "三陽 FNX 125 ABS",
-    "stock_number": "3805",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113516554.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2019-三陽-fnx-125-abs-3805",
-    "source_product_id": 17770259,
-    "original_name": "【台中旗艦店】2019 三陽 FNX 125 ABS #3805",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-19T14:20:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113516554.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113516559.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113516561.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113516563.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113516564.jpeg"
-    ],
-    "previous_price": 42000
-  },
-  {
     "store": "花蓮店",
     "brand": "YAMAHA",
     "year": 2017,
@@ -15756,34 +15692,6 @@
     ]
   },
   {
-    "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽 JET SL 125 ABS",
-    "stock_number": "8532",
-    "price": 70000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112530398.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2022-三陽-jet-sl-125-abs-8532",
-    "source_product_id": 17656867,
-    "original_name": "【新北中和店】2022 三陽 JET SL 125 ABS#8532",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-03T12:40:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112530398.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112530397.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112530400.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112530399.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112530396.jpeg"
-    ]
-  },
-  {
     "store": "台南店",
     "brand": "KAWASAKI",
     "year": 2017,
@@ -17323,34 +17231,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112116542.jpeg"
     ],
     "previous_price": 38000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 勁豪 125 碟煞",
-    "stock_number": "7929",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112116462.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2020-山葉-勁豪-125-碟煞-7929",
-    "source_product_id": 17608353,
-    "original_name": "【台中旗艦店】2020 山葉 勁豪 125 碟煞 #7929",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-26T18:53:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 41,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112116462.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112116470.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112116475.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112116480.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112116483.jpeg"
-    ]
   },
   {
     "store": "高雄店",
@@ -21637,36 +21517,6 @@
     "previous_price": 40000
   },
   {
-    "store": "台中旗艦店",
-    "brand": "GOGORO",
-    "year": 2018,
-    "model": "優惠  睿能 GOGORO 2 PLUS",
-    "stock_number": "5233",
-    "price": 20000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110554838.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2018-睿能-gogoro-2-plus-5233",
-    "source_product_id": 17408663,
-    "original_name": "優惠 【台中旗艦店】2018 睿能 GOGORO 2 PLUS #5233",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-09-26T14:18:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "compare_at_price": 23000,
-    "mileage": "約 26,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110554838.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110554849.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110554850.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110554851.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110554852.jpeg"
-    ],
-    "previous_price": 25000
-  },
-  {
     "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2020,
@@ -24208,35 +24058,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113746056.jpeg"
     ],
     "previous_price": 43000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "VESPA",
-    "year": 2017,
-    "model": "優惠  偉士牌 GTS 300 IE ABS",
-    "stock_number": "0203",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/106458863.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2017-偉士牌-gts-300-ie-abs-0203-",
-    "source_product_id": 16701774,
-    "original_name": "優惠 【台中旗艦店】2017 偉士牌 GTS 300 IE ABS #0203",
-    "cc": 300,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-07-09T21:25:00.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "compare_at_price": 80000,
-    "mileage": "約 17,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/106458863.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106458867.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106458864.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106458868.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/106458865.jpeg"
-    ]
   },
   {
     "store": "台中旗艦店",
