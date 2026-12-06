@@ -12805,36 +12805,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "優惠  山葉 R15 V3 倒叉",
-    "stock_number": "5806",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113093665.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-山葉-r15-v3-倒叉-5806",
-    "source_product_id": 17727247,
-    "original_name": "優惠 【新北中和店】2020 山葉 R15 V3 倒叉#5806",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-12T14:02:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "compare_at_price": 55000,
-    "mileage": "約 17XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113093665.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113093668.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113093670.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113093666.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113093669.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
     "brand": "AEON",
     "year": 2019,
     "model": "宏佳騰 MY150",
@@ -13355,34 +13325,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112980046.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112980049.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112980048.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 GP 125 ABS",
-    "stock_number": "7826",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112979836.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-南台中店-2020-光陽-gp-125-abs-7826-",
-    "source_product_id": 17711368,
-    "original_name": "【南台中店】2020 光陽 GP 125 ABS #7826",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-10T19:52:32.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 368XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112979836.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112979832.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112979831.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112979834.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112979833.jpeg"
     ]
   },
   {
@@ -23102,6 +23044,40 @@
       "https://cdn.store-assets.com/s/1336053/i/109797569.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109797567.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109797563.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "優惠  光陽KYMCO NICE 100(鼓煞)",
+    "stock_number": "7303",
+    "price": 22000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/109795714.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2020-光陽kymco-nice-125-鼓煞-7303",
+    "source_product_id": 17302757,
+    "original_name": "優惠 【高雄店】2020 光陽KYMCO NICE 100(鼓煞) #7303",
+    "cc": 100,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-06T13:31:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 36000,
+    "mileage": "約 20,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/109795714.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795719.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795720.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795715.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795721.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795716.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795718.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795712.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795713.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/109795717.jpeg"
     ]
   },
   {
