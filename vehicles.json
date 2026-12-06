@@ -1301,39 +1301,6 @@
   },
   {
     "store": "高雄店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "SYM三陽 JET SL 125(碟煞)(ABS+TCS)",
-    "stock_number": "8801",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114311082.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-sym三陽-jet-sl-125-碟煞-abs-tcs-8801",
-    "source_product_id": 17869289,
-    "original_name": "【高雄店】2023 SYM三陽 JET SL 125(碟煞)(ABS+TCS)#8801",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": false,
-    "source_published_at": "2026-12-04T13:11:29.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 43,XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114311082.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311088.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311090.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311089.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311083.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311086.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311087.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311085.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311081.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114311084.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
     "brand": "GOGORO",
     "year": 2020,
     "model": "睿能GOGORO S3 (碟煞)(ABS)(鏈條)",
@@ -23084,42 +23051,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111235297.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111235298.jpeg"
     ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "SUZUKI",
-    "year": 2020,
-    "model": "優惠  鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞)",
-    "stock_number": "1885",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109857147.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2020-鈴木suzuki-gsx150-bandit-小海盜-碟煞-1885",
-    "source_product_id": 17312470,
-    "original_name": "優惠 【高雄店】2020 鈴木SUZUKI GSX150 BANDIT 小海盜(碟煞) #1885",
-    "cc": 150,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-09-11T14:38:00.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "compare_at_price": 52000,
-    "mileage": "約 28,5XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109857147.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857148.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857150.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857151.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857149.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857145.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857146.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857152.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857144.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109857143.jpeg"
-    ],
-    "previous_price": 52000
   },
   {
     "store": "台南店",
