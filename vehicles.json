@@ -1,6 +1,69 @@
 [
   {
     "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 R15Mv4(ABS+TCS/進檔快排/倒叉/貿易商車)",
+    "stock_number": "8966",
+    "price": 98000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114480588.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2025-山葉-r15mv4-abs-tcs-進檔快排-倒叉-貿易商車-8966",
+    "source_product_id": 17890523,
+    "original_name": "【台南店】2025 山葉 R15Mv4(ABS+TCS/進檔快排/倒叉/貿易商車) #8966",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-07T19:01:35.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 1,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114480588.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480589.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480591.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480590.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉YAMAHA MT-15(碟煞)(ABS+TCS)",
+    "stock_number": "7765",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114480390.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2024-山葉yamaha-mt-15-碟煞-abs-tcs-7765",
+    "source_product_id": 17890485,
+    "original_name": "【高雄店】2024 山葉YAMAHA MT-15(碟煞)(ABS+TCS)#7765",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-07T18:49:47.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 8,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114480390.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480391.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480393.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480394.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480392.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480389.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114480388.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "SYM",
     "year": 2021,
     "model": "三陽 JET SL 125 (ABS/雙碟)",
@@ -10446,34 +10509,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113506331.jpg"
     ],
     "previous_price": 130000
-  },
-  {
-    "store": "台中太平店",
-    "brand": "GOGORO",
-    "year": 2017,
-    "model": "睿能 GOGORO 1 PLUS",
-    "stock_number": "6889",
-    "price": 25000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113504950.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2017-睿能-gogoro-1-plus-mlb-6889",
-    "source_product_id": 17769208,
-    "original_name": "【台中太平店】2017 睿能 GOGORO 1 PLUS #6889",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-19T12:40:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 11,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113504950.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113504953.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113504951.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113504954.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113504952.jpeg"
-    ]
   },
   {
     "store": "台中太平店",
