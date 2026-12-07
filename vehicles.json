@@ -1,5 +1,39 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 SMAX 2.0 155 ABS",
+    "stock_number": "6790",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114483713.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-山葉-smax-2-0-155-abs-6790-",
+    "source_product_id": 17890909,
+    "original_name": "【桃園中壢店】2019 山葉 SMAX 2.0 155 ABS #6790",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-07T20:53:04.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 47,832 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114483713.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483717.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483718.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483723.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483715.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483720.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483714.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483721.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483716.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483719.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114483722.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2025,
@@ -3817,6 +3851,35 @@
       "https://cdn.store-assets.com/s/1336053/i/114152681.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114152678.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114152682.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 GP125 鼓煞",
+    "stock_number": "2123",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114152576.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2020-光陽-gp125-鼓煞-2123",
+    "source_product_id": 17851510,
+    "original_name": "【新北新莊店】2020 光陽 GP125 鼓煞 #2123",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-07T21:05:41.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 32XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114152576.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114152574.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114152578.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114152577.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114152575.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114152579.jpeg"
     ]
   },
   {
