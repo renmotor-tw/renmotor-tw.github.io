@@ -1225,34 +1225,6 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2019,
-    "model": "三陽 FNX 125 ABS 雙碟",
-    "stock_number": "6258",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114358585.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-三陽-fnx-125-abs-雙碟-6258",
-    "source_product_id": 17874412,
-    "original_name": "【桃園中壢店】2019 三陽 FNX 125 ABS 雙碟 #6258",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-05T15:42:41.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 14,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114358585.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114358587.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114358586.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114358589.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114358588.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2022,
     "model": "山葉 FORCE 2.0 155 ABS+TCS 雙碟",
@@ -3979,34 +3951,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114148781.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114148788.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114148790.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 JET SL+ 158 ABS+TCS 雙碟",
-    "stock_number": "1730",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114143272.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2024-三陽-jet-sl-158-abs-tcs-雙碟-1730",
-    "source_product_id": 17850025,
-    "original_name": "【桃園中壢店】2024 三陽 JET SL+ 158 ABS+TCS 雙碟 #1730",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-01T10:03:18.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 9,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114143272.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143273.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143274.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143275.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114143276.jpeg"
     ]
   },
   {
@@ -18256,41 +18200,6 @@
     ]
   },
   {
-    "store": "高雄店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "優惠  光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)",
-    "stock_number": "2667",
-    "price": 59999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111556743.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2022-光陽kymco-krv-180-碟煞-abs-tcs-keyless-2667",
-    "source_product_id": 17546603,
-    "original_name": "優惠 【高雄店】2022 光陽KYMCO KRV 180(碟煞)(ABS/TCS/KEYLESS)#2667",
-    "cc": 180,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-01T14:05:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 65000,
-    "mileage": "約 62,1XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111556743.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556740.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556747.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556745.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556748.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556749.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556744.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556741.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556742.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111556746.jpeg"
-    ],
-    "previous_price": 65000
-  },
-  {
     "store": "台南店",
     "brand": "PGO",
     "year": 2023,
@@ -21949,34 +21858,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110235473.jpeg"
     ],
     "previous_price": 58000
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 SMAX 2.0 155 ABS",
-    "stock_number": "6790",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110233203.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2019-山葉-smax-2-0-155-abs-6790-",
-    "source_product_id": 17367568,
-    "original_name": "【桃園中壢店】2019 山葉 SMAX 2.0 155 ABS #6790",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-19T19:01:25.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 47,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110233203.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233205.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233207.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233206.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110233204.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
