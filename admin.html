@@ -14,14 +14,12 @@
 <header><div><h1>RENMOTOR_</h1><p>陌生開發管理後台 <span class="tag">PRIVATE ADMIN</span></p></div><button id="logout" hidden>登出</button></header>
 <p id="notice" role="status" aria-live="polite"></p>
 <section id="login" class="login">
-<h2>管理員登入</h2><p class="muted">需先完成 Supabase 資料庫與管理員授權。只有通過資料庫授權的帳號才能使用。</p>
+<h2>管理員登入</h2><p class="muted">請使用你的私人管理員 Email 和密碼登入。只有通過資料庫授權的帳號才能使用。</p>
 <form id="loginForm" class="fields">
-<label class="wide">Supabase Project URL<input id="url" type="url" placeholder="https://xxxxx.supabase.co" required autocomplete="off"></label>
-<label class="wide">Publishable key（公開金鑰）<input id="key" required placeholder="sb_publishable_..." autocomplete="off"></label>
 <label class="wide">管理員 Email<input id="email" type="email" required autocomplete="username"></label>
 <label class="wide">密碼<input id="password" type="password" required autocomplete="current-password"></label>
 <button class="primary wide" type="submit">登入</button>
-</form><p class="muted">請勿輸入 secret 或 service_role 金鑰。密碼不會儲存於網站程式碼，本頁重新整理後須重新登入。</p>
+</form><p class="muted">密碼不會儲存於網站程式碼，本頁重新整理後須重新登入。</p>
 <p><a href="https://supabase.com/dashboard" target="_blank" rel="noopener noreferrer">開啟 Supabase</a> · <a href="./crm-setup.sql" target="_blank" rel="noopener noreferrer">資料庫設定 SQL</a></p>
 </section>
 <div id="dashboard" hidden>
@@ -74,7 +72,7 @@ function clearPrivate(){records=[];editing=null;resetForm();$('rows').replaceChi
 $('month').value=taipeiDate().slice(0,7);
 resetForm();
 $('loginForm').addEventListener('submit',async e=>{e.preventDefault();if(busy)return;setBusy(true);try{
-const url=new URL($('url').value.trim());const key=$('key').value.trim();
+const url=new URL('https://yjvknovselnvljpeqpyl.supabase.co');const key='sb_publishable_l3B3fmkiXeEPRYTiQo1MeQ_XBtgrUfK';
 if(url.protocol!=='https:'||!url.hostname.endsWith('.supabase.co')||url.pathname!=='/'||url.username||url.password||url.search||url.hash)throw Error('請輸入正確的 Supabase Project URL。');
 if(!validPublicKey(key))throw Error('只接受 Publishable key 或 legacy anon key。不要使用 secret/service_role 金鑰。');
 if(!window.supabase)throw Error('登入元件尚未載入，請重新整理。');
