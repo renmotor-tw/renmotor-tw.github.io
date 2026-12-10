@@ -1,5 +1,64 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 FORCE 155 雙碟",
+    "stock_number": "9039",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114702484.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2019-山葉-force-155-雙碟-9039-1",
+    "source_product_id": 17925308,
+    "original_name": "【新北樹林店】2019 山葉 FORCE 155 雙碟 #9039",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T21:06:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 348XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114702484.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114702480.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114702479.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114702485.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114702481.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114702482.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 SMAX 155 LED ABS",
+    "stock_number": "5695",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114701864.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2018-山葉-smax-155-led-abs-5695",
+    "source_product_id": 17925266,
+    "original_name": "優惠 【新北樹林店】2018 山葉 SMAX 155 LED ABS #5695",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T21:02:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 50000,
+    "mileage": "約 516XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114701864.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114701865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114701862.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114701866.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114701863.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114701861.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "KYMCO",
     "year": 2025,
@@ -7622,35 +7681,6 @@
     ]
   },
   {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 FORCE 155 雙碟",
-    "stock_number": "9039",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114013167.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2019-山葉-force-155-雙碟-9039",
-    "source_product_id": 17834603,
-    "original_name": "【新北樹林店】2019 山葉 FORCE 155 雙碟 #9039",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T20:16:41.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 348XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114013167.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013168.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013170.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013166.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013169.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013165.jpeg"
-    ]
-  },
-  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2015,
@@ -9624,36 +9654,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825161.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825162.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825163.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 SMAX 155 LED ABS",
-    "stock_number": "5695",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825131.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2018-山葉-smax-155-led-abs-5695-2",
-    "source_product_id": 17809632,
-    "original_name": "優惠 【新北樹林店】2018 山葉 SMAX 155 LED ABS #5695",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:25:03.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 50000,
-    "mileage": "約 516XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825131.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825132.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825133.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825134.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825135.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825136.jpg"
     ]
   },
   {
