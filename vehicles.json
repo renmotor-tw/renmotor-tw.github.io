@@ -1,5 +1,33 @@
 [
   {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "5573",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114691983.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-山葉-勁戰五代-125-雙碟-5573",
+    "source_product_id": 17923978,
+    "original_name": "【新竹店】2020 山葉 勁戰五代 125 雙碟 #5573",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T18:54:18.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114691983.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691984.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691987.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691986.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691985.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "GOGORO",
     "year": 2023,
@@ -2367,7 +2395,7 @@
     "stock_number": "8286",
     "price": 36000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114526082.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2016-pgo-jbubu-115-雙碟-8266",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-pgo-jbubu-115-雙碟-8286",
     "source_product_id": 17895427,
     "original_name": "【台南店】2016 PGO JBUBU 115 雙碟#8286",
     "cc": 115,
