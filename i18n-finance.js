@@ -323,10 +323,6 @@ Object.assign(window.RenMotorTranslations, {
     "Estimated total outlay (includes down payment and delivery fee; excludes other fees)",
     "Tổng chi phí ước tính (gồm tiền trả trước và phí giao xe; chưa gồm lệ phí khác)"
   ],
-  "估計總支出（含頭期款、交車費及已輸入規費）": [
-    "Estimated total outlay (includes down payment, delivery fee and entered fees)",
-    "Tổng chi phí ước tính (gồm tiền trả trước, phí giao xe và lệ phí đã nhập)"
-  ],
   "實際依分期公司核准與帳單為準。": [
     "Actual terms depend on lender approval and billing.",
     "Thực tế theo phê duyệt và hóa đơn của công ty tài chính."
@@ -402,5 +398,9 @@ Object.assign(window.RenMotorTranslations, {
   "或": [
     "or",
     "hoặc"
+  ],
+  "估計總支出（含頭期款、交車費及其他規費）": [
+    "Estimated total outlay (includes down payment, delivery fee and other fees)",
+    "Tổng chi phí ước tính (gồm tiền trả trước, phí giao xe và các khoản lệ phí khác)"
   ]
 });
