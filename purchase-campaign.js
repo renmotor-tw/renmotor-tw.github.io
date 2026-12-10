@@ -48,7 +48,7 @@
   const noticeText = document.createElement('p');
   noticeText.style.cssText = 'margin:10px 0 0;padding:0 4px;color:#b9beb4;font-size:.875rem;line-height:1.7;';
   const purchaseOnly = document.createElement('span');
-  purchaseOnly.style.display = 'block';
+  purchaseOnly.style.cssText = 'display:block;color:#a3ff12;font-weight:750;';
   const exclusive = document.createElement('strong');
   exclusive.style.cssText = 'display:block;color:#a3ff12;font-weight:750;';
   exclusive.textContent = '・兩項優惠不能同時使用，一台車選其中一項！！';
