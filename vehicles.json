@@ -1,6 +1,35 @@
 [
   {
     "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET SR 125 ABS",
+    "stock_number": "3102",
+    "price": 59000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114703861.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-三陽-jet-sr-125-abs-3102",
+    "source_product_id": 17925450,
+    "original_name": "【新北樹林店】2020 三陽 JET SR 125 ABS #3102",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T21:20:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": null,
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114703861.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114703866.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114703862.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114703865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114703863.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114703864.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
     "brand": "YAMAHA",
     "year": 2019,
     "model": "山葉 FORCE 155 雙碟",
