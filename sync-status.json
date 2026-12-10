@@ -1,18 +1,13 @@
 {
-  "last_success": "2026-12-10T16:27:30.236994+00:00",
-  "state": "warning",
+  "last_success": "2026-12-10T16:43:00.224262+00:00",
+  "state": "success",
   "total": 831,
   "source_count": 831,
   "added": 0,
   "removed": 0,
   "excluded_old": 0,
-  "warning_count": 1,
-  "warnings": [
-    {
-      "id": 17556612,
-      "reason": "商品詳情無法完整確認，沿用清單與可確認舊資料"
-    }
-  ],
-  "run_id": "48592478814",
+  "warning_count": 0,
+  "warnings": [],
+  "run_id": "48595609268",
   "trigger": "workflow_dispatch"
 }
