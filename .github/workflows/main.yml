@@ -1,6 +1,6 @@
 
 name: RenMotor 全台車庫自動同步
-run-name: ${{ github.event_name == 'schedule' && 'GitHub 排程同步' || inputs.backup && 'Codex 備援同步' || '手動同步' }}
+run-name: ${{ github.event_name == 'schedule' && 'GitHub 排程同步' || inputs.backup && 'Cloudflare 備援同步' || '手動同步' }}
 
 on:
   workflow_dispatch:
@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '15,45 * * * *'
+    - cron: '5,20,35,50 * * * *'
 
 permissions:
   contents: write
