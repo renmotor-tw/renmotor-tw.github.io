@@ -1443,39 +1443,6 @@
   },
   {
     "store": "高雄店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽SYM MAXSYM 400(碟煞)(ABS+TCS)",
-    "stock_number": "9055",
-    "price": 138000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114573935.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-三陽sym-maxsym-400-碟煞-abs-tcs-9055",
-    "source_product_id": 17901777,
-    "original_name": "【高雄店】2025 三陽SYM MAXSYM 400(碟煞)(ABS+TCS)#9055",
-    "cc": 400,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T12:24:16.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 2,5XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114573935.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573937.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573929.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573933.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573932.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573930.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573936.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573934.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573931.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114573938.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
     "brand": "KYMCO",
     "year": 2018,
     "model": "光陽KYMCO 雷霆S150(碟煞)",
@@ -3794,13 +3761,13 @@
     "store": "花蓮店",
     "brand": "SYM",
     "year": 2026,
-    "model": "三陽 JET SL SuperC 158 改款 CTCS版",
+    "model": "優惠  三陽 JET SL SuperC 158 改款 CTCS版",
     "stock_number": "3626",
     "price": 99999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113182402.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2026-三陽-jet-sl-superc-158-改款-ctcs版-3626",
     "source_product_id": 17734493,
-    "original_name": "【花蓮店】2026 三陽 JET SL SuperC 158 改款 CTCS版#3626",
+    "original_name": "優惠 【花蓮店】2026 三陽 JET SL SuperC 158 改款 CTCS版#3626",
     "cc": 158,
     "km": null,
     "warranty": true,
@@ -3809,6 +3776,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 102000,
     "mileage": "約 20xx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113182402.jpeg",
