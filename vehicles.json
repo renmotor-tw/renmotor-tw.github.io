@@ -1,5 +1,149 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 RAY 125",
+    "stock_number": "2786",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692464.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2016-山葉-ray-125-2786",
+    "source_product_id": 17924057,
+    "original_name": "【新北樹林店】2016 山葉 RAY 125 #2786",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T19:09:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 133XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692464.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692463.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692461.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692466.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692465.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692462.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 DRG 158 七期 TCS+ABS 雙碟 KEYLESS",
+    "stock_number": "9573",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692014.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2023-三陽-drg-158-七期-tcs-abs-雙碟-keyless-9573",
+    "source_product_id": 17924032,
+    "original_name": "【新竹店】2023 三陽 DRG 158 七期 TCS+ABS 雙碟 KEYLESS #9573",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T19:07:32.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 44,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692016.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692017.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692018.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2017,
+    "model": "三陽 Z1 125",
+    "stock_number": "8795",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692285.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-三陽-z1-125-8795-",
+    "source_product_id": 17924021,
+    "original_name": "【新北樹林店】2017 三陽 Z1 125 #8795",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T19:06:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 62XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692285.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692284.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692286.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692283.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692282.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692287.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "PGO",
+    "year": 2011,
+    "model": "PGO TIGRA 彪虎 125",
+    "stock_number": "651",
+    "price": 18000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692192.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2011-pgo-tigra-彪虎-125-651",
+    "source_product_id": 17924003,
+    "original_name": "【新北樹林店】2011 PGO TIGRA 彪虎 125 #651",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-10T19:01:13.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 495XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692192.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692193.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692191.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692194.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692195.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692196.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "其他",
+    "year": 2024,
+    "model": "哈雷 Harley-Davidson X440",
+    "stock_number": "3505",
+    "price": 148000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2024-哈雷-harley-davidson-x440-3505",
+    "source_product_id": 17923990,
+    "original_name": "【新北樹林店】2024 哈雷 Harley-Davidson X440 #3505",
+    "cc": 440,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-10T18:56:51.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 54XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692074.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692075.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2020,
