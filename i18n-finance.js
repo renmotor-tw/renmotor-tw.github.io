@@ -39,6 +39,10 @@ Object.assign(window.RenMotorTranslations, {
     "01  Applicant category and vehicle price",
     "01  Chọn đối tượng đăng ký và nhập giá xe"
   ],
+  "※貸款車價需為整數，尾數部分會自動進位": [
+    "※ Vehicle prices ending in 999 are rounded up to the next NT$1,000 for financing estimates.",
+    "※ Giá xe có đuôi 999 sẽ được làm tròn lên nghìn NT$ tiếp theo khi tính trả góp."
+  ],
   "客戶身分": [
     "Applicant category",
     "Đối tượng đăng ký vay"
