@@ -179,9 +179,9 @@ Object.assign(window.RenMotorTranslations, {
     "Delivery fee: NT$1,000 for six installments at 0% interest; NT$3,000 for standard low-interest financing and the 888 step-up plan.",
     "Phí giao xe: 1.000 NT$ đối với gói 6 kỳ lãi suất 0%; 3.000 NT$ đối với gói lãi suất thấp thông thường và gói trả góp 888 theo từng giai đoạn."
   ],
-  "外籍學生須可確認在職，並提供台灣保人；適用方案請向門市確認。": [
-    "International students must have verifiable current employment and a Taiwanese guarantor. Confirm eligible plans with the dealer.",
-    "Du học sinh nước ngoài phải có việc làm hiện tại có thể xác minh và có người Đài Loan bảo lãnh. Vui lòng hỏi cửa hàng về gói trả góp áp dụng."
+  "外籍學生適用台籍分期費率表，須可確認在職並提供台灣保人；實際依分期公司審核為準。": [
+    "International students use the Taiwanese-citizen payment table, must have verifiable employment and a Taiwanese guarantor, and are subject to lender approval.",
+    "Du học sinh nước ngoài áp dụng bảng trả góp dành cho công dân Đài Loan, cần xác minh việc làm và có người Đài Loan bảo lãnh; điều kiện thực tế tùy kết quả xét duyệt."
   ],
   "移工方案尚待確認。": [
     "Financing options for foreign workers have not yet been confirmed.",
@@ -239,9 +239,9 @@ Object.assign(window.RenMotorTranslations, {
     "No amount remains to be financed.",
     "Không còn số tiền cần vay trả góp."
   ],
-  "裕富外籍學生可送件，但適用費率未確認；本版不套用台籍表。長鴻依提供的通用表列示，身分別限額仍需確認。": [
-    "Yu Rich accepts international student applications, but applicable financing rates are unconfirmed; the Taiwanese-citizen table is not used. Chang Hong estimates use the general table, and applicant-specific loan limits must be confirmed.",
-    "Yu Rich tiếp nhận hồ sơ du học sinh nhưng chưa xác nhận mức lãi suất áp dụng; công cụ này không dùng bảng dành cho công dân Đài Loan để tính. Chang Hong sử dụng bảng chung; hạn mức vay theo từng đối tượng vẫn cần được xác nhận."
+  "裕富外籍學生適用台籍分期費率表，須確認在職並提供台灣保人；實際依核貸結果為準。長鴻依提供的通用表列示，身分別限額仍需確認。": [
+    "Yu Rich uses the Taiwanese-citizen payment table for international students, who must have verifiable employment and a Taiwanese guarantor. Actual terms are subject to approval. Chang Hong uses its general table; applicant-specific limits still need confirmation.",
+    "Du học sinh nước ngoài áp dụng bảng trả góp dành cho công dân Đài Loan của Yu Rich, cần xác minh việc làm và có người Đài Loan bảo lãnh. Điều kiện thực tế tùy kết quả xét duyệt. Chang Hong áp dụng bảng chung; cần xác nhận hạn mức theo từng đối tượng."
   ],
   "裕富移工方案未確認；長鴻依通用表列示，身分別限額仍需確認。": [
     "Yu Rich's foreign-worker plans are unconfirmed. Chang Hong estimates use the general table; applicant-specific loan limits must be confirmed.",
