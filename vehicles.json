@@ -9156,6 +9156,35 @@
   {
     "store": "新北樹林店",
     "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰六代 125 ABS",
+    "stock_number": "5968",
+    "price": 67000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825724.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-山葉-勁戰六代-125-abs-5968-1",
+    "source_product_id": 17809716,
+    "original_name": "【新北樹林店】2020 山葉 勁戰六代 125 ABS #5968",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T19:19:56.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 228XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113825724.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/113825725.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/113825726.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/113825727.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/113825728.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/113825729.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
     "year": 2023,
     "model": "山葉 勁戰6.5代 TCS",
     "stock_number": "1962",
