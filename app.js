@@ -33,11 +33,31 @@ let offersOnly = false;
 const $ = id => document.getElementById(id);
 const LINE_URL = $('lineAddFriend').href;
 const LINE_ID = new URL(LINE_URL).pathname.split('/').at(-1);
-const LINE_INQUIRY = '您好，我從阿人車庫-阿人業務介紹看到您們，想詢問這台車：';
+const LINE_INQUIRY = '您好，我是從阿人車庫看到這台車，想詢問車輛資訊。';
 const LINE_CONTACT_MESSAGE = [
   '您好，我是從外部網站-阿人車庫搜尋看見您們的線上車庫！',
   '在麻煩您們介紹及建議我車輛的部分😊'
 ].join('\n');
+
+function createVehicleInquiryMessage(b, vehicleUrl) {
+  const store = String(b.store || '門市待確認').trim() || '門市待確認';
+  const prefix = `【${store}】`;
+  const originalName = String(b.original_name || b.model || '車款待確認').trim();
+  let name = originalName.startsWith(prefix) ? originalName.slice(prefix.length).trim() : originalName;
+  const stockNumber = String(b.stock_number || '').trim().replace(/^[#＃]\s*/, '');
+  const hasStockNumber = [...name.matchAll(/[#＃]\s*([A-Za-z0-9_-]+)/g)]
+    .some(match => match[1] === stockNumber);
+  if (stockNumber && !hasStockNumber) name += ` #${stockNumber}`;
+
+  return [
+    LINE_INQUIRY,
+    ...(vehicleUrl ? [vehicleUrl] : []),
+    '',
+    `車款：${name}`,
+    `門市：${store}`,
+    '來源：阿人車庫-業務阿人介紹'
+  ].join('\n');
+}
 
 function createLineChatUrl(message) {
   const encodedMessage = encodeURIComponent(message).replace(/[!'()*]/g, char =>
@@ -443,7 +463,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
   const vehicleName = b.original_name || b.model;
   const hash = vehicleHash(b);
   const vehicleUrl = hash ? new URL(hash, window.location.origin).href : '';
-  const lineMessage = [LINE_INQUIRY, vehicleName, vehicleUrl].filter(Boolean).join('\n');
+  const lineMessage = createVehicleInquiryMessage(b, vehicleUrl);
   const lineChatUrl = createLineChatUrl(lineMessage);
   const photos = [...new Set(b.image_urls.map(imageUrl).filter(Boolean))];
   const cover = imageUrl(b.image_url);
