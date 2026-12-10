@@ -1,5 +1,33 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 ABS 雙碟",
+    "stock_number": "9877",
+    "price": 56000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114669207.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-勁戰五代-125-abs-雙碟-9877",
+    "source_product_id": 17921279,
+    "original_name": "【桃園中壢店】2020 山葉 勁戰五代 125 ABS 雙碟 #9877",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T13:36:20.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 36,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114669207.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114669211.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114669208.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114669210.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114669209.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2021,
@@ -8685,35 +8713,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113848411.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113848408.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113848410.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 BWS 125 水冷",
-    "stock_number": "2208",
-    "price": 72000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113848281.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北新莊店-2023-山葉-bws-125-水冷-2208",
-    "source_product_id": 17815031,
-    "original_name": "【新北新莊店】2023 山葉 BWS 125 水冷 #2208",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T17:15:32.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113848281.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848282.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848280.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848270.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848278.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113848279.jpeg"
     ]
   },
   {
