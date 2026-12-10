@@ -15,8 +15,9 @@ def gh(*args):
 
 
 def latest_slot(now):
-    slot = now.replace(minute=15 if now.minute < 45 else 45, second=0, microsecond=0)
-    return slot - timedelta(minutes=30) if now < slot else slot
+    offset = timedelta(minutes=5)
+    shifted = now - offset
+    return shifted.replace(minute=(shifted.minute // 15) * 15, second=0, microsecond=0) + offset
 
 
 def main():
@@ -26,6 +27,9 @@ def main():
 
     now = datetime.now(timezone.utc)
     slot = latest_slot(now)
+    if now - slot < timedelta(minutes=5):
+        print("WAIT_GRACE_PERIOD")
+        return
     runs = json.loads(gh(
         "run", "list", "--repo", REPOSITORY, "--workflow", WORKFLOW,
         "--branch", "main", "--limit", "20",
@@ -39,6 +43,10 @@ def main():
             print(f"SLOT_COVERED {run['databaseId']}")
             return
 
+    current = [r for r in runs if datetime.fromisoformat(r["createdAt"]) >= slot]
+    if len(current) >= 2:
+        print("RETRY_LIMIT_REACHED")
+        return
     if args.check:
         print(f"SYNC_DUE {slot.isoformat()}")
         return

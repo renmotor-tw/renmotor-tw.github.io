@@ -41,6 +41,9 @@ CATEGORY_COLLECTIONS = {
 PAGE_SIZE = 50
 MAX_PAGES = 100
 OUTPUT = Path(__file__).with_name("vehicles.json")
+STATUS = OUTPUT.with_name("sync-status.json")
+MAX_ERROR_RATIO = 0.05
+MAX_DROP_RATIO = 0.20
 DESCRIPTION_FIELDS = ("cc", "warranty", "as_is", "image_urls", "mileage")
 SOURCE_TIME_FIELDS = ("source_published_at", "source_updated_at")
 
@@ -234,18 +237,75 @@ def official_timestamp(value):
     return None
 
 
-def parse(product, previous):
-    name = re.sub(r"\s+", " ", product["title"]).strip()
-    price = product["price"] or None
-    original_price = product["compare_at_price"]
+STORE_ALIASES = {
+    "中和店": "新北中和店", "新莊店": "新北新莊店",
+    "樹林店": "新北樹林店", "中壢店": "桃園中壢店",
+    "桃園店": "桃園中壢店", "太平店": "台中太平店",
+    "旗艦店": "台中旗艦店", "台南門市": "台南店",
+}
+def canonical_store(value):
+    key = re.sub(r"\s+", "", normalize("NFKC", value)).replace("臺", "台")
+    key = key.removesuffix("門市") + "店" if key.endswith("門市") else key
+    return key if key in BRANCH_COLLECTIONS else STORE_ALIASES.get(key)
+
+def valid_source_url(value):
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlsplit(urljoin(BASE, value))
+    return (parsed.scheme == "https" and parsed.netloc == urlsplit(BASE).netloc
+            and parsed.path.startswith("/products/") and bool(parsed.path.removeprefix("/products/").strip("/")))
+
+def parse(product, previous, branch_stores=()):
+    raw_name = product.get("title")
+    if not isinstance(raw_name, str) or not raw_name.strip():
+        raise RuntimeError("缺少車名")
+    name = re.sub(r"\s+", " ", normalize("NFKC", raw_name)).strip()
+    # Only interpret recognised store labels; don't strip model parentheses.
+    labels = list(re.finditer(r"【([^】]+)】|\[([^\]]+)\]|\(([^)]+)\)", name))
+    recognised = [(m, canonical_store(next(g for g in m.groups() if g is not None))) for m in labels]
+    recognised = [(m, store) for m, store in recognised if store]
+    candidates = set(branch_stores)
+    explicit = {store for _, store in recognised}
+    if len(explicit) > 1:
+        raise RuntimeError("商品標題有多個門市")
+    store = next(iter(explicit), None)
+    working = name
+    if recognised:
+        for m, _ in reversed(recognised):
+            working = working[:m.start()] + working[m.end():]
+    else:
+        # Recognise a plain leading store only, never a substring of a vehicle name.
+        for alias in sorted(set(BRANCH_COLLECTIONS) | set(STORE_ALIASES), key=len, reverse=True):
+            match = re.match(r"^(?:優惠\s*)?" + re.escape(alias) + r"(?=\s|[:：\-]|$)", working.replace("臺","台"))
+            if match:
+                store = canonical_store(alias)
+                working = working[match.end():].lstrip(" :：-")
+                break
+    if store and candidates and store not in candidates:
+        raise RuntimeError("商品標題與門市清單不一致")
+    if not store and len(candidates) == 1:
+        store = next(iter(candidates))
+    year = re.search(r"\b(?:19|20)\d{2}\b", working)
+    stock = re.search(r"#\s*([A-Za-z0-9_-]+)", working)
+    model = re.sub(r"\b(?:19|20)\d{2}\b|#\s*[A-Za-z0-9_-]+", "", working).strip(" :：-")
+    model = re.sub(r"^優惠\s*", "", model).strip()
+    # Without a recognised title label, require actual vehicle evidence as well.
+    if not recognised and not (year or stock or vehicle_brand(model) != "其他" or previous.get("source_product_id") == product.get("id") and previous):
+        raise RuntimeError("未能確認為機車商品")
+    price = product.get("price") or None
+    original_price = product.get("compare_at_price") or 0
+    if (price is not None and (type(price) not in (int, float) or not price > 0)) or type(original_price) not in (int, float):
+        raise RuntimeError("商品價格格式異常")
     discounted = price is not None and original_price > price
-    if discounted:
-        name = f"優惠 {name}"
-    store = re.search(r"【([^】]+)】", name)
-    year = re.search(r"\b(?:19|20)\d{2}\b", name)
-    stock = re.search(r"#\s*([A-Za-z0-9_-]+)", name)
-    model = re.sub(r"【[^】]+】|\b(?:19|20)\d{2}\b|#\s*[A-Za-z0-9_-]+", "", name).strip()
+    if not valid_source_url(product.get("url")):
+        raise RuntimeError("缺少有效商品網址")
     source_url = urljoin(BASE, product["url"])
+    # Preserve the familiar public title shape, including the stock number and year.
+    if store and not re.match(r"^(?:優惠\s*)?【" + re.escape(store) + r"】", name):
+        name = f"【{store}】{working.strip()}"
+    if discounted and not name.startswith("優惠 "):
+        name = f"優惠 {name}"
+
     if (
         urlsplit(source_url).netloc != urlsplit(BASE).netloc
         or not urlsplit(source_url).path.startswith("/products/")
@@ -257,7 +317,7 @@ def parse(product, previous):
     if old_url and product_handle(old_url) == product_handle(source_url):
         source_url = old_url
     vehicle = {
-        "store": store.group(1).strip(),
+        "store": store,
         "brand": vehicle_brand(model),
         "year": int(year.group()) if year else None,
         "model": model,
@@ -330,7 +390,7 @@ def fetch_product_details(source_url, product_id):
     return parser
 
 
-def update_catalog_details(vehicles, previous):
+def update_catalog_details(vehicles, previous, branch_members, warnings):
     def update(vehicle):
         product_id = vehicle["source_product_id"]
         old = previous.get(product_id, {})
@@ -339,15 +399,18 @@ def update_catalog_details(vehicles, previous):
             if detail is None or (detail.product is not None and not detail.product["available"]):
                 return False
             if detail.product is not None:
-                current = parse(detail.product, vehicle)
+                current = parse(detail.product, vehicle, branch_members.get(product_id, ()))
                 vehicle.pop("compare_at_price", None)
                 vehicle.update(current)
         except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
             return exc
 
-        update_vehicle_details(vehicle, detail.description())
-        vehicle["image_urls"] = detail.image_urls if detail.image_urls is not None else old.get("image_urls", [])
-        return True
+        try:
+            update_vehicle_details(vehicle, detail.description())
+            vehicle["image_urls"] = detail.image_urls if detail.image_urls is not None else old.get("image_urls", [])
+            return True
+        except (ValueError, TypeError, KeyError, RuntimeError) as exc:
+            return exc
 
     print(f"重新讀取 {len(vehicles)} 筆商品的在庫狀態和詳情", flush=True)
     failures = []
@@ -360,6 +423,7 @@ def update_catalog_details(vehicles, previous):
                 continue
             if result is not True:
                 failures.append(result)
+                warnings.append({"id": vehicle["source_product_id"], "reason": "商品詳情無法完整確認，沿用清單與可確認舊資料"})
                 update_vehicle_details(vehicle, "")
                 old = previous.get(vehicle["source_product_id"], {})
                 if old.get("source_url") == vehicle["source_url"]:
@@ -447,10 +511,12 @@ def fetch_inventory():
         }
 
         products = catalog.result()
+        branch_members = {}
         # Branch listings can carry vehicles that the global listing omits.
         for store, result in branches.items():
             added = 0
             for product_id, product in result.result().items():
+                branch_members.setdefault(product_id, set()).add(store)
                 existing = products.get(product_id)
                 if existing is not None:
                     if existing["available"] != product["available"]:
@@ -462,7 +528,7 @@ def fetch_inventory():
                             **candidate,
                             "available": detail is not None and detail.product["available"],
                         }
-                elif product["available"] and f"【{store}】" in product["title"]:
+                elif product["available"] and isinstance(product.get("title"), str):
                     products[product_id] = product
                     added += 1
             if added:
@@ -472,44 +538,117 @@ def fetch_inventory():
         for category, result in categories.items():
             for product_id in result.result():
                 product_groups.setdefault(product_id, []).append(category)
-    return {key: product for key, product in products.items() if product["available"]}, product_groups
+    return {key: product for key, product in products.items() if product["available"]}, product_groups, branch_members
 
 
-def main():
+def write_json(path, data):
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def fetch_inventory_retry():
     try:
-        products, product_groups = fetch_inventory()
+        return fetch_inventory()
     except (OSError, ValueError, KeyError, RuntimeError) as exc:
         print(f"首次讀取清單失敗，重新比對各清單：{exc}", flush=True)
         time.sleep(3)
-        products, product_groups = fetch_inventory()
+        return fetch_inventory()
 
-    if len(products) < 10:
-        raise RuntimeError("在庫商品數量異常偏少，保留舊檔")
-    previous_rows = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else []
+
+def check_safety(vehicles, previous_rows, total, warnings):
+    if len(vehicles) < 10:
+        raise RuntimeError("確認在庫的商品數量異常偏少，保留舊檔")
+    if len({w["id"] for w in warnings}) > total * MAX_ERROR_RATIO:
+        raise RuntimeError("異常商品超過 5%，保留舊檔")
+    before = {v["source_product_id"] for v in previous_rows if "source_product_id" in v}
+    after = {v["source_product_id"] for v in vehicles}
+    if before and (len(before - after) > len(before) * MAX_DROP_RATIO
+                   or len(vehicles) < len(previous_rows) * (1 - MAX_DROP_RATIO)):
+        raise RuntimeError("庫存或原有車輛減少超過 20%，保留舊檔等待重新確認")
+
+
+def build_catalog(products, product_groups, branch_members, previous_rows):
     previous_by_id = {v["source_product_id"]: v for v in previous_rows if "source_product_id" in v}
     previous_by_handle = {
         product_handle(v["source_url"]): v for v in previous_rows if "source_product_id" not in v
     }
-    vehicles = []
+    vehicles, retained, warnings = [], [], []
     previous = {}
     for product_id, product in products.items():
-        old = previous_by_id.get(product_id) or previous_by_handle.get(product["handle"], {})
-        vehicle = parse(product, old)
+        old = previous_by_id.get(product_id) or previous_by_handle.get(product.get("handle"), {})
+        try:
+            vehicle = parse(product, old, branch_members.get(product_id, ()))
+        except (ValueError, KeyError, TypeError, RuntimeError, AttributeError) as exc:
+            reason = str(exc)[:180]
+            print(f"商品 {product_id} 隔離：{reason}", flush=True)
+            warnings.append({"id": product_id, "reason": reason, "retained": False})
+            # Only retain a matching old product with confirmed listing availability,
+            # same URL and non-conflicting store; never invent a price or identity.
+            candidates = branch_members.get(product_id, set())
+            if (old.get("source_product_id") == product_id and product.get("available") is True
+                and valid_source_url(product.get("url")) and valid_source_url(old.get("source_url"))
+                and product_handle(product["url"]) == product_handle(old["source_url"])
+                and old.get("store") in BRANCH_COLLECTIONS and candidates == {old.get("store")}
+                and old.get("model") and product.get("price") == old.get("price")):
+                try:
+                    detail = fetch_product_details(old["source_url"], product_id)
+                    if detail is not None and detail.product is not None and detail.product["available"] is True:
+                        retained.append(dict(old))
+                        previous[product_id] = old
+                        warnings[-1]["retained"] = True
+                except (OSError, ValueError, KeyError, TypeError, RuntimeError):
+                    pass
+            continue
         vehicle["categories"] = product_groups.get(product_id, [])
         vehicles.append(vehicle)
         previous[product_id] = old
-
-    vehicles = update_catalog_details(vehicles, previous)
-    if len(vehicles) < 10:
-        raise RuntimeError("確認在庫的商品數量異常偏少，保留舊檔")
+    if len({w["id"] for w in warnings}) > len(products) * MAX_ERROR_RATIO:
+        raise RuntimeError("異常商品超過 5%，保留舊檔")
+    vehicles = update_catalog_details(vehicles, previous, branch_members, warnings) + retained
+    check_safety(vehicles, previous_rows, len(products), warnings)
     update_price_reductions(vehicles, previous)
+    return vehicles, warnings
+
+
+def main():
+    previous_rows = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else []
+    if not isinstance(previous_rows, list):
+        raise RuntimeError("既有庫存格式異常，保留舊檔")
+    for attempt in range(2):
+        products, product_groups, branch_members = fetch_inventory_retry()
+        if len(products) < 10:
+            raise RuntimeError("在庫商品數量異常偏少，保留舊檔")
+        try:
+            vehicles, warnings = build_catalog(products, product_groups, branch_members, previous_rows)
+            break
+        except RuntimeError as exc:
+            if attempt == 0 and "減少超過 20%" in str(exc):
+                print("大量庫存減少，重新抓取一次確認；持續異常仍保留舊檔", flush=True)
+                continue
+            raise
+    old_ids = {v["source_product_id"] for v in previous_rows if "source_product_id" in v}
+    new_ids = {v["source_product_id"] for v in vehicles}
+    warning_ids = {w["id"] for w in warnings}
     stores = sorted({v["store"] for v in vehicles})
-    print(f"同步完成：{len(vehicles)} 筆；門市：{len(stores)} 個", flush=True)
+    print(f"同步完成：{len(vehicles)} 筆；門市：{len(stores)} 個；異常：{len(warning_ids)} 筆", flush=True)
     for store in stores:
         print(f"{store}: {sum(v['store']==store for v in vehicles)}", flush=True)
-    temporary = OUTPUT.with_suffix(".tmp")
-    temporary.write_text(json.dumps(vehicles, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    temporary.replace(OUTPUT)
+    # Public operational metadata only; no CRM or credential data.
+    from datetime import timezone
+    import os
+    status = {
+        "last_success": datetime.now(timezone.utc).isoformat(),
+        "state": "warning" if warnings else "success",
+        "total": len(vehicles), "source_count": len(products),
+        "added": len(new_ids - old_ids), "removed": len(old_ids - new_ids - warning_ids),
+        "excluded_old": len((old_ids - new_ids) & warning_ids),
+        "warning_count": len(warning_ids), "warnings": warnings[:100],
+        "run_id": os.environ.get("GITHUB_RUN_ID", ""),
+        "trigger": os.environ.get("GITHUB_EVENT_NAME", ""),
+    }
+    write_json(OUTPUT, vehicles)
+    write_json(STATUS, status)
 
 if __name__ == "__main__":
     try:

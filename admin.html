@@ -22,7 +22,7 @@
 </form><p class="muted">密碼不會儲存於網站程式碼，本頁重新整理後須重新登入。</p>
 <p><a href="https://supabase.com/dashboard" target="_blank" rel="noopener noreferrer">開啟 Supabase</a> · <a href="./crm-setup.sql" target="_blank" rel="noopener noreferrer">資料庫設定 SQL</a></p>
 </section>
-<div id="dashboard" hidden><section id="upgradeNotice" hidden><h2>資料庫尚未升級</h2><p>現有案件仍可檢視。請先在 RenMotor-CRM 的 SQL Editor 執行 <a href="./crm-upgrade-v2.sql" target="_blank" rel="noopener noreferrer">升級 SQL</a>，再重新整理資料。升級前暫停新增、修改及刪除。</p></section>
+<div id="dashboard" hidden><section id="syncMonitor"><div class="toolbar"><h2>車庫同步監控</h2><button id="syncRefresh" type="button">更新同步狀態</button><a href="https://github.com/renmotor-tw/renmotor-tw.github.io/actions/workflows/main.yml" target="_blank" rel="noopener noreferrer">GitHub 執行紀錄</a></div><p id="syncHealth" role="status" class="muted">尚未讀取同步紀錄。</p><div class="stats"><div class="stat">公開庫存<strong id="syncTotal">—</strong></div><div class="stat">本次新增<strong id="syncAdded">—</strong></div><div class="stat">本次下架／不可售<strong id="syncRemoved">—</strong></div><div class="stat">異常商品<strong id="syncWarnings">—</strong></div></div><p id="syncLast" class="muted"></p><p id="syncNext" class="muted"></p><details><summary>異常商品明細（上次成功同步）</summary><div id="syncIssues"></div></details><small>每 15 分鐘為同步目標；若資料逾 35 分鐘未更新，請查看 GitHub。此區只讀取公開庫存同步紀錄，不含客戶資料。</small></section><section id="upgradeNotice" hidden><h2>資料庫尚未升級</h2><p>現有案件仍可檢視。請先在 RenMotor-CRM 的 SQL Editor 執行 <a href="./crm-upgrade-v2.sql" target="_blank" rel="noopener noreferrer">升級 SQL</a>，再重新整理資料。升級前暫停新增、修改及刪除。</p></section>
 <section>
 <div class="toolbar"><h2>業績總覽</h2><label>統計月份<input id="month" type="month"></label><button id="refresh">重新整理資料</button></div>
 <div class="stats">
@@ -84,7 +84,7 @@ if(!window.supabase)throw Error('登入元件尚未載入，請重新整理。')
 db=window.supabase.createClient(url.origin,key,{auth:{persistSession:false,autoRefreshToken:true,detectSessionInUrl:false}});
 const {error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error)throw error;
 const check=await db.rpc('renmotor_is_crm_admin');if(check.error||check.data!==true)throw Error('此帳號沒有 CRM 管理權限，請先完成 SQL 設定。');
-await load();$('password').value='';$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;notify(schemaReady?'已登入私人後台。':'已登入，請先完成資料庫升級。');
+await load();$('password').value='';$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;void loadSyncMonitor();notify(schemaReady?'已登入私人後台。':'已登入，請先完成資料庫升級。');
 }catch(err){if(db)await db.auth.signOut({scope:'local'}).catch(()=>{});db=null;clearPrivate();notify(err.message||'登入失敗',true)}finally{setBusy(false)}});
 $('logout').addEventListener('click',async()=>{if(busy)return;setBusy(true);try{if(db)await db.auth.signOut({scope:'local'})}finally{db=null;clearPrivate();setBusy(false);notify('已登出。')}});
 async function load(){if(!db)throw Error('請先登入');const probe=await db.from(table).select(extraFields.join(',')).limit(1);if(probe.error&&!['42703','PGRST204'].includes(probe.error.code))throw probe.error;schemaReady=!probe.error;$('upgradeNotice').hidden=schemaReady;const all=[];const fields=schemaReady?[...baseFields,...extraFields]:baseFields;for(let from=0;;from+=500){const {data,error}=await db.from(table).select(fields.join(',')).order('inquiry_date',{ascending:false}).order('id',{ascending:true}).range(from,from+499);if(error)throw error;all.push(...data);if(data.length<500)break}records=all;render()}
@@ -116,6 +116,28 @@ $('stockMatches').addEventListener('change',()=>{const v=$('stockMatches').value
 $('cancel').addEventListener('click',resetForm);
 for(const id of ['month','statusFilter','scope'])$(id).addEventListener('change',render);$('search').addEventListener('input',render);
 $('refresh').addEventListener('click',async()=>{if(busy)return;setBusy(true);try{await load();notify('資料已重新整理。')}catch(err){notify(err.message,true)}finally{setBusy(false)}});
+async function loadSyncMonitor(){
+  $('syncHealth').textContent='讀取同步紀錄中…';
+  try{
+    const res=await fetch('./sync-status.json?ts='+Date.now(),{cache:'no-store'});
+    if(!res.ok)throw Error('尚無成功同步紀錄');
+    const d=await res.json();const last=Date.parse(d.last_success);
+    if(!Number.isFinite(last)||!Number.isInteger(d.total))throw Error('同步紀錄格式錯誤');
+    const elapsed=Math.max(0,Math.floor((Date.now()-last)/60000));
+    const stale=elapsed>35;
+    $('syncHealth').textContent=stale?'同步可能延遲：距上次成功 '+elapsed+' 分鐘':d.state==='warning'?'上次同步成功（有異常商品）':'上次同步成功';
+    $('syncHealth').className=stale?'error':d.state==='warning'?'muted':'ok';
+    for(const [id,key] of [['syncTotal','total'],['syncAdded','added'],['syncRemoved','removed'],['syncWarnings','warning_count']])$(id).textContent=Number.isInteger(d[key])?String(d[key]):'—';
+    const fmt=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'short',timeStyle:'short'});
+    $('syncLast').textContent='最後成功同步：'+fmt.format(last)+(d.excluded_old?'；另有 '+d.excluded_old+' 筆舊車因異常暫不顯示':'');
+    const now=Date.now(), interval=900000, offset=300000;
+    $('syncNext').textContent='下次主排程目標：'+fmt.format(Math.floor((now-offset)/interval)*interval+offset+interval)+'（實際時間可能延遲）';
+    $('syncIssues').replaceChildren();
+    for(const issue of Array.isArray(d.warnings)?d.warnings:[]){const p=document.createElement('p');p.textContent='商品 '+String(issue.id)+'：'+String(issue.reason)+(issue.retained?'（保留舊資料）':'');$('syncIssues').append(p)}
+    if(!d.warning_count)$('syncIssues').textContent='無異常商品。';
+  }catch(err){$('syncHealth').textContent='尚無可讀取的同步紀錄，請查看 GitHub 執行紀錄。';$('syncHealth').className='error';for(const id of ['syncTotal','syncAdded','syncRemoved','syncWarnings'])$(id).textContent='—';$('syncLast').textContent='';$('syncNext').textContent='';$('syncIssues').replaceChildren();}
+}
+$('syncRefresh').addEventListener('click',loadSyncMonitor);
 function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 $('export').addEventListener('click',()=>{const fields=['inquiry_date','customer_code','line_identifier','customer_area','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','paid_date','paid_amount','note'];const labels=['詢問日期','客戶代號','LINE 客戶識別','所在地','車款','編號','門市','來源','狀態','成交日期','認列狀態','認列日期','實際發放日期','實際發放金額','備註'];const csv=[labels,...selectedRows().map(r=>fields.map(f=>f==='status'?displayStatus(r.status):r[f]))].map(row=>row.map(csvCell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='renmotor-crm-'+($('month').value||'all')+'.csv';a.click();URL.revokeObjectURL(url)});
 </script></body></html>
