@@ -56,6 +56,92 @@
   campaignNotice.append(noticeText);
   giftBanner.after(campaignNotice);
 
+  // 首頁共用活動總覽：桌機左右並排，手機上下排列。
+  const overview = document.createElement('dialog');
+  overview.id = 'purchaseCampaignOverview';
+  overview.className = 'purchase-dialog purchase-overview';
+  overview.setAttribute('aria-labelledby', 'purchaseOverviewTitle');
+  overview.innerHTML = `
+    <div class="purchase-dialog-inner">
+      <div class="purchase-dialog-heading">
+        <h2 id="purchaseOverviewTitle">限時購車活動</h2>
+        <button type="button" class="purchase-dialog-close" aria-label="關閉活動" autofocus>×</button>
+      </div>
+      <p class="purchase-dialog-subtitle">兩大限時好康，選擇最適合你的購車優惠！</p>
+      <div class="purchase-overview-grid"></div>
+      <div class="purchase-overview-notice">
+        <span></span>
+        <strong>・兩項優惠不能同時使用，一台車選其中一項！！</strong>
+      </div>
+      <div class="purchase-dialog-actions purchase-overview-actions">
+        <a class="purchase-browse" href="#inventory">先逛逛車輛</a>
+      </div>
+      <p class="purchase-dialog-note">本活動由貳輪嶼提供，依活動規範辦理。</p>
+    </div>`;
+  giftDialog.after(overview);
+  const overviewGrid = overview.querySelector('.purchase-overview-grid');
+  const overviewCards = campaigns.map((campaign, i) => {
+    const card = document.createElement('article');
+    card.className = 'purchase-overview-card';
+    const isGift = Boolean(campaign.gift);
+    const message = `阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`;
+    const url = createLineChatUrl(message);
+    const qrUrl = new URL('./', location.href);
+    qrUrl.searchParams.set('purchase-line', campaign.endsOn);
+    qrUrl.searchParams.set('openExternalBrowser', '1');
+    card.innerHTML = `
+      <h3>${isGift ? '限時購車贈好禮' : '限時購車優惠'}</h3>
+      <div class="purchase-overview-benefit">
+        <strong class="${isGift ? 'purchase-overview-gift' : ''}">${isGift ? campaign.gift : 'NT$ ' + campaign.discount.toLocaleString('zh-TW')}</strong>
+        <span>${isGift ? campaign.model + '｜每台車贈一支' : '購車現折'}</span>
+        <time datetime="${campaign.endsOn}">活動至 ${campaign.endsOn.replaceAll('-', '/')}</time>
+      </div>
+      <div class="purchase-code">
+        <div><label for="purchaseOverviewCode-${i}">LINE 通關密語</label><input id="purchaseOverviewCode-${i}" readonly spellcheck="false" value="${campaign.passphrase}"></div>
+        <button type="button" class="purchase-copy">複製密語</button>
+      </div>
+      <p class="purchase-overview-rules">${isGift ? '加入指定官方 LINE，輸入通關密語，購車時出示 LINE 對話紀錄；亦可出示紙箱影片截圖或說出折扣碼 BOX1110，符合其一即可。' : '加入指定官方 LINE，輸入指定通關密語，購車時出示 LINE 對話紀錄即可核對優惠。'}</p>
+      <div class="purchase-dialog-actions purchase-overview-actions"><a class="purchase-join" target="_blank" rel="noopener noreferrer" href="${LINE_URL}">立即參與活動 ↗</a></div>`;
+    const copy = card.querySelector('button');
+    const input = card.querySelector('input');
+    copy.addEventListener('click', async () => {
+      if (Date.now() >= Date.parse(campaign.endsOn + 'T00:00:00+08:00') + 86400000) return;
+      let copied = false;
+      try { await navigator.clipboard.writeText(input.value); copied = true; }
+      catch {
+        if (!overview.open) return;
+        input.focus(); input.select();
+        try { copied = document.execCommand('copy'); } catch {}
+      }
+      if (overview.open) copy.textContent = copied ? '已複製' : '請手動複製';
+    });
+    const join = card.querySelector('.purchase-join');
+    join.addEventListener('click', event => {
+      if (Date.now() < Date.parse(campaign.endsOn + 'T00:00:00+08:00') + 86400000) return;
+      event.preventDefault(); event.stopImmediatePropagation();
+    });
+    lineInquiry.bind(join, {
+      url, message, title: `${campaign.title} · 貳輪嶼 LINE`,
+      qr: { url: qrUrl.href, prompt: '用手機掃碼開啟活動頁，再點「開啟貳輪嶼 LINE」。' }
+    });
+    overviewGrid.append(card);
+    return card;
+  });
+  overview.querySelector('.purchase-dialog-close').addEventListener('click', () => overview.close());
+  overview.querySelector('.purchase-browse').addEventListener('click', () => overview.close());
+  overview.addEventListener('click', event => {
+    if (event.target !== overview) return;
+    const { left, top, right, bottom } = overview.getBoundingClientRect();
+    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) overview.close();
+  });
+  function openOverview() {
+    if (overview.open || document.querySelector('dialog[open], #modal.open')) return;
+    overview.querySelectorAll('.purchase-copy').forEach(button => { button.textContent = '複製密語'; });
+    overview.showModal();
+    overview.scrollTop = 0;
+  }
+  let manuallyOpened = false;
+
   function updateCampaignNotice() {
     const activeCount = Number(!originalBanner.hidden) + Number(!giftBanner.hidden);
     campaignNotice.hidden = activeCount === 0;
@@ -64,6 +150,18 @@
       : '※本優惠活動只適用購車，不適用販售車輛(收購車輛)';
     exclusive.hidden = activeCount !== 2;
     exclusive.style.display = activeCount === 2 ? 'block' : 'none';
+    overviewCards[0].hidden = originalBanner.hidden;
+    overviewCards[1].hidden = giftBanner.hidden;
+    overview.classList.toggle('purchase-overview--single', activeCount === 1);
+    overview.querySelector('.purchase-overview-notice span').textContent = purchaseOnly.textContent;
+    overview.querySelector('.purchase-overview-notice strong').hidden = activeCount !== 2;
+    overview.querySelector('.purchase-dialog-subtitle').textContent = activeCount === 2
+      ? '兩大限時好康，選擇最適合你的購車優惠！'
+      : '把握限時購車好康！';
+    if (!activeCount && overview.open) {
+      lineInquiry.close();
+      overview.close();
+    }
   }
 
   // 一次只自動顯示一個有效活動；掃碼則直接進入對應活動。
@@ -78,6 +176,7 @@
   const dayMs = 24 * 60 * 60 * 1000;
   const expiresAt = Date.parse(`${campaign.endsOn}T00:00:00+08:00`) + dayMs;
   const storageKey = `renmotor:purchase-campaign:${campaign.endsOn}:last-auto-open`;
+  const overviewStorageKey = 'renmotor:purchase-campaign:2027-01-dual:last-auto-open';
   const passphrase = byId('purchasePassphrase');
   const fromQr = qrCampaign === campaign.endsOn;
   const copyField = fromQr ? byId('purchaseLineDraft') : passphrase;
@@ -190,23 +289,27 @@
 
   function openAutomatically() {
     // 讓單車分享連結及訪客已開啟的對話框優先顯示。
-    if (openedFromBanner || location.hash.startsWith('#vehicle/') ||
+    if (manuallyOpened || openedFromBanner || location.hash.startsWith('#vehicle/') ||
         document.querySelector('dialog[open], #modal.open') || checkExpiry()) return;
 
+    const bothActive = !originalBanner.hidden && !giftBanner.hidden;
+    const key = bothActive ? overviewStorageKey : storageKey;
     const now = Date.now();
     try {
-      const lastShown = Number(localStorage.getItem(storageKey));
+      const lastShown = Number(localStorage.getItem(key));
       if (Number.isFinite(lastShown) && lastShown > 0 && now - lastShown < dayMs) return;
-      localStorage.setItem(storageKey, String(now));
+      localStorage.setItem(key, String(now));
     } catch {
       // 無法記錄時間時，活動仍可從橫幅開啟。
       return;
     }
-    openDialog();
+    if (bothActive) openOverview();
+    else openDialog();
   }
 
   banner.querySelector('button').addEventListener('click', () => {
     openedFromBanner = true;
+    manuallyOpened = true;
     openDialog();
   });
   byId('closePurchaseCampaign').addEventListener('click', () => dialog.close());
@@ -254,7 +357,7 @@
   window.setTimeout(() => {
     // 多個分頁同時開啟時，依序檢查並記錄顯示時間。
     if (navigator.locks) {
-      navigator.locks.request(storageKey, openAutomatically).catch(openAutomatically);
+      navigator.locks.request(!originalBanner.hidden && !giftBanner.hidden ? overviewStorageKey : storageKey, openAutomatically).catch(openAutomatically);
     } else {
       openAutomatically();
     }
