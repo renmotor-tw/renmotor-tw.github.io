@@ -359,9 +359,9 @@ Object.assign(window.RenMotorTranslations, {
     "6 installments at 0% interest",
     "Trả góp 6 kỳ, lãi suất 0%"
   ],
-  "B專案低利": [
-    "Low-interest Plan B",
-    "Gói B – lãi suất thấp"
+  "輕鬆月付低利率": [
+    "Easy monthly payments – low interest",
+    "Trả góp hằng tháng nhẹ nhàng – lãi suất thấp"
   ],
   "新騎安888・18期": [
     "888 step-up plan · 18 installments",
