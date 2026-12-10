@@ -297,3 +297,26 @@ html:has(.purchase-dialog[open]) { overflow: hidden; }
     white-space: nowrap;
   }
 }
+
+/* Shared promotion overview: desktop two columns, mobile stacked. */
+.purchase-dialog.purchase-overview { width: min(880px, calc(100% - 28px)); }
+.purchase-dialog.purchase-overview--single { width: min(520px, calc(100% - 28px)); }
+.purchase-overview-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.purchase-overview--single .purchase-overview-grid { grid-template-columns:minmax(0,1fr); }
+.purchase-overview-card { display:flex; flex-direction:column; min-width:0; padding:16px; border:1px solid var(--purchase-border); border-radius:14px; background:#151a12; }
+.purchase-overview-card[hidden], .purchase-overview-notice [hidden] { display:none !important; }
+.purchase-overview-card h3 { margin:0 0 10px; font-size:1.125rem; font-weight:850; }
+.purchase-overview-benefit { display:grid; align-content:center; min-height:112px; gap:6px; padding:14px; border:1px solid #4e6735; border-radius:12px; background:linear-gradient(110deg,#243618,#182311); }
+.purchase-overview-benefit strong { color:var(--purchase-accent); font-size:clamp(1.85rem,4vw,2.6rem); font-weight:900; line-height:1.12; }
+.purchase-overview-benefit .purchase-overview-gift { font-size:clamp(1.25rem,3vw,1.85rem); overflow-wrap:anywhere; }
+.purchase-overview-benefit span,.purchase-overview-benefit time { font-size:.8125rem; color:var(--purchase-muted); }
+.purchase-overview-rules { margin:12px 0; color:var(--purchase-muted); font-size:.875rem; line-height:1.65; flex:1; }
+.purchase-overview-actions { grid-template-columns:minmax(0,1fr); }
+.purchase-overview-notice { display:grid; gap:4px; margin:16px 0; color:var(--purchase-accent); font-size:.875rem; font-weight:750; line-height:1.6; }
+.purchase-overview .purchase-dialog-close { font-size:1.5rem; }
+@media (max-width: 650px) {
+  .purchase-overview-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .purchase-overview-card { padding:12px; }
+  .purchase-overview-benefit { min-height:0; padding:12px; }
+  .purchase-overview .purchase-dialog-inner { padding:15px; }
+}
