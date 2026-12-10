@@ -18,7 +18,7 @@ function tr(input) {
   if((m=s.match(/^(\d+)\s*期$/)))v=pair(m[1]+' installments',m[1]+' kỳ');
   else if((m=s.match(/^第\s*(\d+)\s*[～–-]\s*(\d+)\s*期(?:每期\s*(NT\$\s*[\d,]+))?$/)))v=pair('Installments '+m[1]+'–'+m[2]+(m[3]?' · '+m[3]+' each':''),'Kỳ '+m[1]+'–'+m[2]+(m[3]?' · '+m[3]+'/kỳ':''));
   else if((m=s.match(/^第\s*(\d+)\s*期$/)))v=pair('Installment '+m[1],'Kỳ '+m[1]);
-  else if((m=s.match(/^前\s*(\d+)\s*期每月$/)))v=pair('Each of the first '+m[1]+' installments',m[1]+' kỳ đầu, mỗi tháng');
+  else if((m=s.match(/^前\s*(\d+)\s*期每月$/)))v=pair('Each of the first '+m[1]+' installments','Mỗi tháng trong '+m[1]+' kỳ đầu');
   else if((m=s.match(/^(\d+)\s*個表列方案（非核貸結果）$/)))v=pair(m[1]+' listed plans (not loan approval)',m[1]+' gói trả góp theo bảng (không phải kết quả xét duyệt khoản vay)');
   else if((m=s.match(/^(\d{4})\s*年$/)))v=m[1];
   else if((m=s.match(/^第\s*([—\d]+)\s*\/\s*([—\d]+)\s*頁$/)))v=pair('Page '+m[1]+' / '+m[2],'Trang '+m[1]+' / '+m[2]);
@@ -26,8 +26,8 @@ function tr(input) {
   else if((m=s.match(/^目前沒有符合條件的(.+)。$/)))v=pair('No matching '+tr(m[1])+'.','Không có '+tr(m[1])+' phù hợp.');
   else if((m=s.match(/^資料整理\s*(.+)$/)))v=pair('Data compiled '+m[1],'Tổng hợp '+m[1]);
   else if((m=s.match(/^交車費\s+(.+)$/)))v=pair('Delivery fee '+m[1],'Phí giao xe '+m[1]);
-  else if((m=s.match(/^資料版本：(.+)$/)))v=pair('Table version: '+m[1],'Phiên bản bảng: '+m[1]);
-  else if((m=s.match(/^編號\s*(.+)$/)))v=pair('Stock #'+tr(m[1]),'Mã xe '+tr(m[1]));
+  else if((m=s.match(/^資料版本：(.+)$/)))v=pair('Payment table version: '+m[1],'Phiên bản bảng trả góp: '+m[1]);
+  else if((m=s.match(/^編號\s*(.+)$/)))v=m[1]==='未提供'?pair('Stock number: not provided','Mã xe: chưa cung cấp'):pair('Stock #'+tr(m[1]),'Mã xe '+tr(m[1]));
   else if((m=s.match(/^約\s*(.+)\s*公里$/)))v=pair('Approx. '+m[1]+' km','Khoảng '+m[1]+' km');
   else if((m=s.match(/^([\d,.]+)\s*公里$/)))v=m[1]+' km';
   else if((m=s.match(/^查看第\s*(\d+)\s*張照片$/)))v=pair('View photo '+m[1],'Xem ảnh '+m[1]);
@@ -35,7 +35,7 @@ function tr(input) {
   else if((m=s.match(/^(.+)\s+車輛照片$/)))v=pair(m[1]+' — vehicle photos',m[1]+' — ảnh xe');
   else if((m=s.match(/^查看\s+(.+)$/)))v=pair('View '+m[1],'Xem '+m[1]);
   else if((m=s.match(brands)))v=m[1];
-  else if((m=s.match(/^(.+?)(門市|店)$/))&&cities[m[1]])v=pair(cities[m[1]][0]+' store','Cửa hàng '+cities[m[1]][1]);
+  else if((m=s.match(/^(.+?)(門市|店)$/))&&cities[m[1]])v=pair(cities[m[1]][0]+(m[1].includes('旗艦')?'':' store'),cities[m[1]][1].startsWith('Cửa hàng')?cities[m[1]][1]:'Cửa hàng '+cities[m[1]][1]);
   else if(cities[s])v=cities[s][langIndex()];
   else if((m=s.match(/^([🧮📜📌💰🏍️🎁✅]+)\s*(.+)$/u))) {const t=tr(m[2]); if(t!==m[2])v=m[1]+' '+t;}
   if(v===undefined && s.includes(' · ')) {const pieces=s.split(' · '), translated=pieces.map(tr);if(translated.some((p,i)=>p!==pieces[i]))v=translated.join(' · ');}
