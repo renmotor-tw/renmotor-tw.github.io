@@ -1,1 +1,406 @@
-Object.assign(window.RenMotorTranslations, {"阿人車庫｜分期付款試算":["RenMotor — Installment calculator","RenMotor — Tính thử trả góp"],"東元 · 裕富 · 長鴻　購車分期參考":["TECO · Yu Fu · Chang Hong — Installment reference","Đông Nguyên · Dụ Phú · Trường Hồng — Tham khảo trả góp"],"※阿人車庫製作":["Made by RenMotor","Thực hiện bởi RenMotor"],"購車試算參考 · 待門市覆核":["Estimate only · subject to store verification","Chỉ tham khảo · chờ cửa hàng xác nhận"],"← 返回阿人車庫車輛列表":["← Back to RenMotor inventory","← Quay lại danh sách xe RenMotor"],"功能":["Features","Chức năng"],"快速試算／比較":["Quick estimate / compare","Tính nhanh / so sánh"],"完整分期表":["Full installment tables","Bảng trả góp đầy đủ"],"申辦與費用須知":["Application and fees","Đăng ký và các khoản phí"],"01　輸入身分與車價":["01  Applicant and vehicle price","01  Đối tượng và giá xe"],"客戶身分":["Applicant type","Đối tượng đăng ký"],"台籍":["Taiwanese citizen","Công dân Đài Loan"],"外籍學生":["International student","Du học sinh"],"移工／外籍勞工":["Migrant worker","Lao động nước ngoài"],"車輛售價（元）":["Vehicle price (NT$)","Giá xe (NT$)"],"請輸入車輛售價":["Enter vehicle price","Nhập giá xe"],"頭期款（元）":["Down payment (NT$)","Tiền trả trước (NT$)"],"其他規費（元）":["Other fees (NT$)","Các phí khác (NT$)"],"車價":["Vehicle price","Giá xe"],"頭期款":["Down payment","Tiền trả trước"],"分期本金":["Loan principal","Số tiền vay"],"02　符合表列的方案":["02  Matching installment plans","02  Các gói trả góp phù hợp"],"分期公司":["Finance company","Công ty tài chính"],"全部公司":["All companies","Tất cả công ty"],"東元":["TECO (東元)","Đông Nguyên (東元)"],"裕富":["Yu Fu (裕富)","Dụ Phú (裕富)"],"長鴻":["Chang Hong (長鴻)","Trường Hồng (長鴻)"],"分期期數":["Installment term","Kỳ hạn trả góp"],"全部期數":["All terms","Tất cả kỳ hạn"],"排列方式":["Sort by","Sắp xếp"],"公司／期數":["Company / term","Công ty / kỳ hạn"],"總支出由低至高":["Total cost: low to high","Tổng chi phí thấp đến cao"],"最高單期由低至高":["Highest payment: low to high","Khoản trả cao nhất: thấp đến cao"],"複製全部結果":["Copy all results","Sao chép tất cả kết quả"],"固定月付總額以表列月付 × 期數估算；裕富零利率以本金為分期總額，尾期差額依帳單。長鴻第一期另加 $3,000。東元、裕富交車費暫以本金之外另計，支付時點待確認。全部方案仍需審核。":["Fixed-payment totals are estimated as listed payment × term. Yu Fu zero-interest total equals principal; the final adjustment follows the bill. Chang Hong adds $3,000 to the first installment. TECO and Yu Fu delivery fees are separate from principal; confirm when payable. All plans require approval.","Tổng trả cố định ước tính bằng khoản trả trong bảng × số kỳ. Gói không lãi Dụ Phú có tổng trả bằng tiền vay; chênh lệch kỳ cuối theo hóa đơn. Trường Hồng cộng $3.000 vào kỳ đầu. Phí giao xe Đông Nguyên và Dụ Phú tính ngoài tiền vay; cần xác nhận thời điểm trả. Mọi gói đều cần xét duyệt."],"選擇分期表":["Choose a payment table","Chọn bảng trả góp"],"標示分期本金":["Highlight loan principal","Đánh dấu số tiền vay"],"例如 60000":["e.g. 60000","Ví dụ 60000"],"東元金融科技":["TECO Financial Technology (東元)","Đông Nguyên (東元)"],"台籍、外籍學生及移工方案依各自分期表試算。":["Taiwanese citizens, international students and migrant workers use separate payment tables.","Công dân Đài Loan, du học sinh và lao động nước ngoài dùng bảng trả góp riêng."],"外籍學生與移工免保人，需紙本申辦並辦理設定。":["International students and migrant workers do not need a guarantor; paper applications and security registration are required.","Du học sinh và lao động nước ngoài không cần người bảo lãnh; phải nộp hồ sơ giấy và đăng ký bảo đảm."],"交車費 $3,000；實際支付方式請向門市確認。":["Delivery fee: $3,000. Confirm payment arrangements with the store.","Phí giao xe $3.000. Xác nhận cách thanh toán với cửa hàng."],"裕富數位資融":["Yu Fu Digital Finance (裕富)","Dụ Phú (裕富)"],"六期零利率交車費 $1,000；一般低利與新騎安888交車費 $3,000。":["Six-month zero-interest delivery fee: $1,000. Standard low-interest and 888 step-up plans: $3,000.","Gói 6 kỳ không lãi có phí giao xe $1.000; gói lãi thấp và trả góp 888 có phí $3.000."],"外籍學生須可確認在職，並提供台灣保人；適用方案請向門市確認。":["International students need verifiable employment and a Taiwanese guarantor. Confirm eligible plans with the store.","Du học sinh cần xác minh đang làm việc và có người Đài Loan bảo lãnh. Hỏi cửa hàng về gói áp dụng."],"移工方案尚待確認。":["Migrant worker plans are not yet confirmed.","Gói cho lao động nước ngoài chưa được xác nhận."],"申辦所需文件包含申請書、身分證或居留證及行照，需辦理設定。":["Required documents: application form, ID or ARC, and vehicle registration. Security registration is required.","Hồ sơ: đơn đăng ký, giấy tờ tùy thân hoặc thẻ cư trú và đăng ký xe. Cần đăng ký bảo đảm."],"外籍學生保人條件、勞工居留及薪資證明條件請洽門市。":["Ask the store about student guarantor requirements, worker residency and payroll proof.","Hỏi cửa hàng về điều kiện bảo lãnh cho du học sinh, cư trú và chứng minh lương cho lao động."],"僅承作車價；規費另計。":["Finances vehicle price only; other fees are separate.","Chỉ cho vay giá xe; các phí khác tính riêng."],"設定／交車費 $3,000 由分期公司於第一期帳單收取，不需另行支付。":["The finance company collects the $3,000 registration/delivery fee in the first bill; no separate payment is required.","Công ty tài chính thu phí đăng ký/giao xe $3.000 trong hóa đơn kỳ đầu; không cần trả riêng."],"試算注意事項":["Important estimate notes","Lưu ý khi tính thử"],"試算僅供參考，不代表核貸承諾。實際適用方案、費用、月付款與繳款期限，依分期公司審核、契約及帳單為準。非表列金額不自動推算，請向門市確認。":["Estimates are for reference only and do not guarantee approval. Actual plans, fees, payments and due dates follow lender approval, contracts and bills. Unlisted amounts are not automatically estimated; ask the store.","Kết quả chỉ để tham khảo, không cam kết duyệt vay. Gói, phí, khoản trả và hạn thanh toán thực tế theo xét duyệt, hợp đồng và hóa đơn. Số tiền ngoài bảng không tự tính; hãy hỏi cửa hàng."],"此試算頁不會上傳所輸入的金額。":["This calculator does not upload the amounts you enter.","Trang tính này không tải lên số tiền bạn nhập."],"阿人車庫製作｜非分期公司官方核貸系統・試算僅供參考":["Made by RenMotor · Not an official lender approval system · Reference only","Thực hiện bởi RenMotor · Không phải hệ thống duyệt vay chính thức · Chỉ tham khảo"],"可選期數依客戶身分與公司切換。":["Available terms depend on applicant type and company.","Kỳ hạn tùy đối tượng và công ty."],"顯示各適用公司提供的所有期數；選定期數後僅列出有該期數的方案。":["Shows all terms offered by eligible companies. Selecting a term shows only matching plans.","Hiển thị mọi kỳ hạn của các công ty phù hợp. Chọn kỳ hạn để chỉ xem gói tương ứng."],"此身分／公司尚無可試算期數。":["No confirmed terms for this applicant type/company.","Chưa có kỳ hạn xác nhận cho đối tượng/công ty này."],"請輸入有效的非負整數金額，頭期款不得大於車價。":["Enter valid nonnegative whole amounts. Down payment cannot exceed vehicle price.","Nhập số nguyên không âm hợp lệ. Tiền trả trước không được vượt giá xe."],"無分期本金。":["No loan principal.","Không có số tiền vay."],"裕富外籍學生可送件，但適用費率未確認；本版不套用台籍表。長鴻依提供的通用表列示，身分別限額仍需確認。":["Yu Fu accepts international student applications, but applicable rates are unconfirmed; Taiwanese rates are not used here. Chang Hong uses the general table; applicant-specific limits need confirmation.","Dụ Phú nhận hồ sơ du học sinh nhưng chưa xác nhận mức phí áp dụng; không dùng bảng công dân Đài Loan. Trường Hồng dùng bảng chung; cần xác nhận hạn mức theo đối tượng."],"裕富移工方案未確認；長鴻依通用表列示，身分別限額仍需確認。":["Yu Fu migrant worker plans are unconfirmed. Chang Hong uses the general table; applicant-specific limits need confirmation.","Gói Dụ Phú cho lao động nước ngoài chưa xác nhận. Trường Hồng dùng bảng chung; cần xác nhận hạn mức theo đối tượng."],"第 1 期（含交車費）":["First installment (includes delivery fee)","Kỳ đầu (gồm phí giao xe)"],"表列月付（尾期依帳單）":["Listed monthly payment (final installment per bill)","Khoản trả theo bảng (kỳ cuối theo hóa đơn)"],"每期":["Each installment","Mỗi kỳ"],"目前沒有符合條件的表列方案，請調整金額、身分或期數。":["No matching listed plans. Adjust the amount, applicant type or term.","Không có gói phù hợp trong bảng. Hãy điều chỉnh số tiền, đối tượng hoặc kỳ hạn."],"一般月付（首期另加費用）":["Regular monthly payment (extra fee in first installment)","Khoản trả tháng thông thường (kỳ đầu cộng phí)"],"表列月付":["Listed monthly payment","Khoản trả tháng theo bảng"],"分期總繳（未含交車費）":["Total installments (excluding delivery fee)","Tổng tiền trả góp (chưa gồm phí giao xe)"],"交車費（已列入首期）":["Delivery fee (included in first installment)","Phí giao xe (đã tính vào kỳ đầu)"],"交車費（另計）":["Delivery fee (additional)","Phí giao xe (tính riêng)"],"其他規費":["Other fees","Các phí khác"],"估計總支出":["Estimated total cost","Tổng chi phí ước tính"],"估計總支出（未含其他規費）":["Estimated total cost (excluding other fees)","Tổng chi phí ước tính (chưa gồm phí khác)"],"第一期已含交車費，總支出只計一次。身分別核貸額度需確認。":["The first installment includes delivery fee, counted only once in the total. Applicant-specific loan limits require confirmation.","Kỳ đầu đã gồm phí giao xe, tổng chi phí chỉ tính một lần. Cần xác nhận hạn mức vay theo đối tượng."],"零利率本金為總分期額；表列月付有整數尾差。":["For zero-interest plans, total installments equal principal; listed payments may differ slightly due to rounding.","Gói không lãi có tổng trả bằng tiền vay; khoản trả theo bảng có thể chênh nhẹ do làm tròn."],"交車費支付方式待確認；實際依核准及帳單。":["Confirm delivery fee payment arrangements; actual amounts follow approval and billing.","Cần xác nhận cách trả phí giao xe; thực tế theo phê duyệt và hóa đơn."],"複製此方案":["Copy this plan","Sao chép gói này"],"分期":["Installments","Trả góp"],"首期帳單收取，不另收":["Collected in first bill, no separate payment","Thu trong hóa đơn kỳ đầu, không thu riêng"],"另計，支付方式依門市確認":["Additional; confirm payment with store","Tính riêng; xác nhận cách trả với cửa hàng"],"估計總支出（含頭期款、交車費，未含其他規費）":["Estimated total (includes down payment and delivery fee; excludes other fees)","Tổng ước tính (gồm trả trước và phí giao xe; chưa gồm phí khác)"],"估計總支出（含頭期款、交車費及已輸入規費）":["Estimated total (includes down payment, delivery fee and entered fees)","Tổng ước tính (gồm trả trước, phí giao xe và phí đã nhập)"],"實際依分期公司核准與帳單為準。":["Actual terms depend on lender approval and billing.","Thực tế theo phê duyệt và hóa đơn của công ty tài chính."],"報價已複製。":["Quote copied.","Đã sao chép báo giá."],"請手動複製報價":["Please copy the quote manually","Vui lòng sao chép báo giá thủ công"],"請手動複製。":["Please copy manually.","Vui lòng sao chép thủ công."],"台籍低利":["Taiwanese low-interest plan","Gói lãi thấp cho công dân Đài Loan"],"外籍學生特約":["International student plan","Gói dành cho du học sinh"],"移工專用":["Migrant worker plan","Gói dành cho lao động nước ngoài"],"6期零利率":["6 interest-free installments","6 kỳ không lãi"],"B專案低利":["Plan B — low interest","Gói B — lãi thấp"],"新騎安888・18期":["888 step-up · 18 installments","Trả góp 888 · 18 kỳ"],"新騎安888・24期":["888 step-up · 24 installments","Trả góp 888 · 24 kỳ"],"新騎安888・36期":["888 step-up · 36 installments","Trả góp 888 · 36 kỳ"],"彈性專案":["Flexible plan","Gói linh hoạt"],"六期低利不列快速試算":["6-installment low-interest plan excluded from quick estimates","Gói lãi thấp 6 kỳ không có trong tính nhanh"],"資料版本":["Table version","Phiên bản bảng"],"資料整理":["Data compiled","Ngày tổng hợp"],"非表列金額；可查":["Amount not listed; try","Số tiền ngoài bảng; thử"],"不自動進位。":["No automatic rounding.","Không tự làm tròn."],"或":["or","hoặc"]});
+Object.assign(window.RenMotorTranslations, {
+  "阿人車庫｜分期付款試算": [
+    "RenMotor — Motorcycle installment calculator",
+    "RenMotor — Công cụ tính tiền mua xe trả góp"
+  ],
+  "東元 · 裕富 · 長鴻　購車分期參考": [
+    "East Wheel · Yu Rich · Chang Hong — Installment estimates",
+    "East Wheel · Yu Rich · Chang Hong — Tham khảo mua xe trả góp"
+  ],
+  "※阿人車庫製作": [
+    "Made by RenMotor",
+    "Thực hiện bởi RenMotor"
+  ],
+  "購車試算參考 · 待門市覆核": [
+    "Estimated payments · subject to dealer confirmation",
+    "Số tiền ước tính · cần cửa hàng xác nhận"
+  ],
+  "← 返回阿人車庫車輛列表": [
+    "← Back to RenMotor inventory",
+    "← Quay lại danh sách xe RenMotor"
+  ],
+  "功能": [
+    "Features",
+    "Chức năng"
+  ],
+  "快速試算／比較": [
+    "Calculate and compare installments",
+    "Tính và so sánh các gói trả góp"
+  ],
+  "完整分期表": [
+    "Full installment payment tables",
+    "Bảng số tiền trả góp chi tiết"
+  ],
+  "申辦與費用須知": [
+    "Application requirements and fees",
+    "Điều kiện đăng ký và các khoản phí"
+  ],
+  "01　輸入身分與車價": [
+    "01  Applicant category and vehicle price",
+    "01  Chọn đối tượng đăng ký và nhập giá xe"
+  ],
+  "客戶身分": [
+    "Applicant category",
+    "Đối tượng đăng ký vay"
+  ],
+  "台籍": [
+    "Taiwanese citizen",
+    "Công dân Đài Loan"
+  ],
+  "外籍學生": [
+    "International student",
+    "Du học sinh nước ngoài"
+  ],
+  "移工／外籍勞工": [
+    "Foreign worker",
+    "Lao động nước ngoài"
+  ],
+  "車輛售價（元）": [
+    "Vehicle price (NT$)",
+    "Giá xe (NT$)"
+  ],
+  "請輸入車輛售價": [
+    "Enter vehicle price",
+    "Nhập giá xe"
+  ],
+  "頭期款（元）": [
+    "Down payment (NT$)",
+    "Số tiền trả trước (NT$)"
+  ],
+  "其他規費（元）": [
+    "Other statutory fees (NT$)",
+    "Các khoản lệ phí khác (NT$)"
+  ],
+  "車價": [
+    "Vehicle price",
+    "Giá xe"
+  ],
+  "頭期款": [
+    "Down payment",
+    "Số tiền trả trước"
+  ],
+  "分期本金": [
+    "Loan principal",
+    "Số tiền vay gốc"
+  ],
+  "02　符合表列的方案": [
+    "02  Matching plans from the payment tables",
+    "02  Các gói trả góp phù hợp theo bảng"
+  ],
+  "分期公司": [
+    "Finance company",
+    "Công ty tài chính"
+  ],
+  "全部公司": [
+    "All companies",
+    "Tất cả công ty"
+  ],
+  "東元": [
+    "East Wheel (東元)",
+    "East Wheel (東元)"
+  ],
+  "裕富": [
+    "Yu Rich (裕富)",
+    "Yu Rich (裕富)"
+  ],
+  "長鴻": [
+    "Chang Hong (長鴻)",
+    "Chang Hong (長鴻)"
+  ],
+  "分期期數": [
+    "Number of monthly installments",
+    "Số kỳ trả góp (tháng)"
+  ],
+  "全部期數": [
+    "All installment terms",
+    "Tất cả kỳ hạn"
+  ],
+  "排列方式": [
+    "Sort by",
+    "Sắp xếp"
+  ],
+  "公司／期數": [
+    "Finance company / number of installments",
+    "Công ty tài chính / số kỳ trả góp"
+  ],
+  "總支出由低至高": [
+    "Total cost: lowest first",
+    "Tổng chi phí từ thấp đến cao"
+  ],
+  "最高單期由低至高": [
+    "Maximum single payment: lowest first",
+    "Số tiền phải trả cao nhất trong một kỳ: từ thấp đến cao"
+  ],
+  "複製全部結果": [
+    "Copy all quotes",
+    "Sao chép tất cả báo giá"
+  ],
+  "固定月付總額以表列月付 × 期數估算；裕富零利率以本金為分期總額，尾期差額依帳單。長鴻第一期另加 $3,000。東元、裕富交車費暫以本金之外另計，支付時點待確認。全部方案仍需審核。": [
+    "For fixed payments, estimated repayment equals the listed monthly payment multiplied by the number of installments. Yu Rich's 0% interest plan has total installment payments equal to the principal; any final-payment adjustment follows the bill. Chang Hong adds NT$3,000 to the first installment. East Wheel and Yu Rich delivery fees are excluded from the loan principal; confirm when payment is due. All plans require approval.",
+    "Đối với gói trả góp cố định, tổng tiền trả góp ước tính bằng số tiền trả hằng tháng trong bảng nhân với số kỳ. Gói lãi suất 0% của Yu Rich có tổng tiền trả góp bằng tiền vay gốc; khoản chênh lệch kỳ cuối tính theo hóa đơn. Chang Hong cộng 3.000 NT$ vào kỳ đầu. Phí giao xe của East Wheel và Yu Rich tính riêng ngoài tiền vay gốc; cần xác nhận thời điểm thanh toán. Tất cả các gói đều phải qua xét duyệt hồ sơ."
+  ],
+  "選擇分期表": [
+    "Select a payment table",
+    "Chọn bảng số tiền trả góp"
+  ],
+  "標示分期本金": [
+    "Highlight the loan principal",
+    "Đánh dấu số tiền vay gốc"
+  ],
+  "例如 60000": [
+    "e.g. 60000",
+    "Ví dụ 60000"
+  ],
+  "東元金融科技": [
+    "East Wheel (東元金融科技)",
+    "East Wheel (東元金融科技)"
+  ],
+  "台籍、外籍學生及移工方案依各自分期表試算。": [
+    "Separate payment tables apply to Taiwanese citizens, international students and foreign workers.",
+    "Công dân Đài Loan, du học sinh nước ngoài và lao động nước ngoài được tính trả góp theo bảng riêng của từng đối tượng."
+  ],
+  "外籍學生與移工免保人，需紙本申辦並辦理設定。": [
+    "International students and foreign workers do not need a guarantor. A paper application and vehicle security-interest registration are required.",
+    "Du học sinh nước ngoài và lao động nước ngoài không cần người bảo lãnh, nhưng phải nộp hồ sơ giấy và đăng ký giao dịch bảo đảm đối với xe."
+  ],
+  "交車費 $3,000；實際支付方式請向門市確認。": [
+    "Vehicle delivery fee: NT$3,000. Confirm how to pay with the dealer.",
+    "Phí giao xe: 3.000 NT$. Vui lòng xác nhận cách thanh toán với cửa hàng."
+  ],
+  "裕富數位資融": [
+    "Yu Rich Financial Services (裕富數位資融)",
+    "Yu Rich Financial Services (裕富數位資融)"
+  ],
+  "六期零利率交車費 $1,000；一般低利與新騎安888交車費 $3,000。": [
+    "Delivery fee: NT$1,000 for six installments at 0% interest; NT$3,000 for standard low-interest financing and the 888 step-up plan.",
+    "Phí giao xe: 1.000 NT$ đối với gói 6 kỳ lãi suất 0%; 3.000 NT$ đối với gói lãi suất thấp thông thường và gói trả góp 888 theo từng giai đoạn."
+  ],
+  "外籍學生須可確認在職，並提供台灣保人；適用方案請向門市確認。": [
+    "International students must have verifiable current employment and a Taiwanese guarantor. Confirm eligible plans with the dealer.",
+    "Du học sinh nước ngoài phải có việc làm hiện tại có thể xác minh và có người Đài Loan bảo lãnh. Vui lòng hỏi cửa hàng về gói trả góp áp dụng."
+  ],
+  "移工方案尚待確認。": [
+    "Financing options for foreign workers have not yet been confirmed.",
+    "Chưa xác nhận gói trả góp dành cho lao động nước ngoài."
+  ],
+  "申辦所需文件包含申請書、身分證或居留證及行照，需辦理設定。": [
+    "Required documents: application form, national ID or Alien Resident Certificate (ARC), and vehicle registration certificate. Vehicle security-interest registration is required.",
+    "Hồ sơ cần có: đơn đăng ký vay, thẻ căn cước hoặc thẻ cư trú (ARC) và giấy đăng ký xe. Phải đăng ký giao dịch bảo đảm đối với xe."
+  ],
+  "外籍學生保人條件、勞工居留及薪資證明條件請洽門市。": [
+    "Ask the dealer about guarantor requirements for international students and residency and salary documentation for foreign workers.",
+    "Vui lòng hỏi cửa hàng về điều kiện người bảo lãnh đối với du học sinh, cũng như điều kiện cư trú và giấy tờ chứng minh thu nhập đối với lao động nước ngoài."
+  ],
+  "僅承作車價；規費另計。": [
+    "Financing covers the vehicle price only; statutory fees are additional.",
+    "Chỉ hỗ trợ vay để thanh toán giá xe; các khoản lệ phí tính riêng."
+  ],
+  "設定／交車費 $3,000 由分期公司於第一期帳單收取，不需另行支付。": [
+    "The finance company collects the NT$3,000 security-registration/delivery fee with the first installment; no separate payment is required.",
+    "Công ty tài chính thu khoản phí đăng ký bảo đảm/giao xe 3.000 NT$ cùng kỳ trả góp đầu tiên; khách hàng không phải nộp riêng."
+  ],
+  "試算注意事項": [
+    "Important notes on estimates",
+    "Lưu ý khi tính tiền trả góp"
+  ],
+  "試算僅供參考，不代表核貸承諾。實際適用方案、費用、月付款與繳款期限，依分期公司審核、契約及帳單為準。非表列金額不自動推算，請向門市確認。": [
+    "Estimates are for reference only and do not constitute loan approval. Actual plans, fees, monthly payments and due dates are subject to lender approval, contract terms and bills. Amounts not listed are not calculated automatically; ask the dealer.",
+    "Kết quả tính toán chỉ mang tính tham khảo, không phải cam kết duyệt khoản vay. Gói trả góp, các khoản phí, số tiền trả hằng tháng và hạn thanh toán thực tế căn cứ vào kết quả xét duyệt, hợp đồng và hóa đơn của công ty tài chính. Số tiền vay không có trong bảng sẽ không được tự động tính; vui lòng hỏi cửa hàng."
+  ],
+  "此試算頁不會上傳所輸入的金額。": [
+    "This calculator does not upload the amounts you enter.",
+    "Trang tính này không tải lên số tiền bạn nhập."
+  ],
+  "阿人車庫製作｜非分期公司官方核貸系統・試算僅供參考": [
+    "Made by RenMotor · Not an official lender approval system · Reference only",
+    "Thực hiện bởi RenMotor · Không phải hệ thống duyệt vay chính thức · Chỉ tham khảo"
+  ],
+  "可選期數依客戶身分與公司切換。": [
+    "Available repayment terms depend on the applicant category and finance company.",
+    "Số kỳ trả góp có thể chọn tùy đối tượng đăng ký và công ty tài chính."
+  ],
+  "顯示各適用公司提供的所有期數；選定期數後僅列出有該期數的方案。": [
+    "All terms offered by applicable finance companies are shown. Selecting a term displays only plans with that term.",
+    "Hiển thị tất cả kỳ hạn của các công ty tài chính áp dụng. Khi chọn số kỳ, chỉ hiển thị các gói có số kỳ tương ứng."
+  ],
+  "此身分／公司尚無可試算期數。": [
+    "No confirmed payment terms are available for this applicant category and finance company.",
+    "Chưa có kỳ hạn trả góp được xác nhận cho đối tượng và công ty tài chính này."
+  ],
+  "請輸入有效的非負整數金額，頭期款不得大於車價。": [
+    "Enter valid whole-dollar amounts of zero or more. The down payment must not exceed the vehicle price.",
+    "Vui lòng nhập số tiền hợp lệ bằng số nguyên từ 0 trở lên. Số tiền trả trước không được vượt quá giá xe."
+  ],
+  "無分期本金。": [
+    "No amount remains to be financed.",
+    "Không còn số tiền cần vay trả góp."
+  ],
+  "裕富外籍學生可送件，但適用費率未確認；本版不套用台籍表。長鴻依提供的通用表列示，身分別限額仍需確認。": [
+    "Yu Rich accepts international student applications, but applicable financing rates are unconfirmed; the Taiwanese-citizen table is not used. Chang Hong estimates use the general table, and applicant-specific loan limits must be confirmed.",
+    "Yu Rich tiếp nhận hồ sơ du học sinh nhưng chưa xác nhận mức lãi suất áp dụng; công cụ này không dùng bảng dành cho công dân Đài Loan để tính. Chang Hong sử dụng bảng chung; hạn mức vay theo từng đối tượng vẫn cần được xác nhận."
+  ],
+  "裕富移工方案未確認；長鴻依通用表列示，身分別限額仍需確認。": [
+    "Yu Rich's foreign-worker plans are unconfirmed. Chang Hong estimates use the general table; applicant-specific loan limits must be confirmed.",
+    "Chưa xác nhận gói dành cho lao động nước ngoài của Yu Rich. Chang Hong sử dụng bảng chung; hạn mức vay theo từng đối tượng vẫn cần xác nhận."
+  ],
+  "第 1 期（含交車費）": [
+    "First installment (includes delivery fee)",
+    "Kỳ đầu (gồm phí giao xe)"
+  ],
+  "表列月付（尾期依帳單）": [
+    "Monthly payment per table (final payment per bill)",
+    "Số tiền trả hằng tháng theo bảng (kỳ cuối theo hóa đơn)"
+  ],
+  "每期": [
+    "Each installment",
+    "Số tiền trả mỗi kỳ"
+  ],
+  "目前沒有符合條件的表列方案，請調整金額、身分或期數。": [
+    "No matching plans in the payment tables. Adjust the amount, applicant category or term.",
+    "Không có gói trả góp phù hợp trong bảng. Vui lòng điều chỉnh số tiền vay, đối tượng đăng ký hoặc số kỳ."
+  ],
+  "一般月付（首期另加費用）": [
+    "Regular monthly payment (first installment includes additional fee)",
+    "Số tiền trả hằng tháng thông thường (kỳ đầu cộng thêm phí)"
+  ],
+  "表列月付": [
+    "Listed monthly payment",
+    "Số tiền trả hằng tháng theo bảng"
+  ],
+  "分期總繳（未含交車費）": [
+    "Total installment repayments (excluding delivery fee)",
+    "Tổng số tiền trả góp (chưa gồm phí giao xe)"
+  ],
+  "交車費（已列入首期）": [
+    "Delivery fee (included in first installment)",
+    "Phí giao xe (đã tính vào kỳ đầu)"
+  ],
+  "交車費（另計）": [
+    "Delivery fee (additional)",
+    "Phí giao xe (tính riêng)"
+  ],
+  "其他規費": [
+    "Other statutory fees",
+    "Các khoản lệ phí khác"
+  ],
+  "估計總支出": [
+    "Estimated total outlay",
+    "Tổng số tiền phải chi ước tính"
+  ],
+  "估計總支出（未含其他規費）": [
+    "Estimated total outlay (excluding other fees)",
+    "Tổng số tiền phải chi ước tính (chưa gồm lệ phí khác)"
+  ],
+  "第一期已含交車費，總支出只計一次。身分別核貸額度需確認。": [
+    "The first installment includes the delivery fee; the total counts it only once. Confirm the applicable loan limit for the applicant category.",
+    "Kỳ đầu đã bao gồm phí giao xe; khoản phí này chỉ được tính một lần trong tổng chi phí. Cần xác nhận hạn mức vay được duyệt theo từng đối tượng."
+  ],
+  "零利率本金為總分期額；表列月付有整數尾差。": [
+    "With 0% interest, total installment repayments equal the principal. Listed payments may differ slightly due to rounding.",
+    "Với lãi suất 0%, tổng tiền trả góp bằng tiền vay gốc. Số tiền mỗi kỳ trong bảng có thể có chênh lệch nhỏ do làm tròn."
+  ],
+  "交車費支付方式待確認；實際依核准及帳單。": [
+    "Confirm how the delivery fee is paid; actual payment follows approval and billing.",
+    "Cần xác nhận cách thanh toán phí giao xe; số tiền thực tế theo kết quả duyệt vay và hóa đơn."
+  ],
+  "複製此方案": [
+    "Copy this quote",
+    "Sao chép báo giá này"
+  ],
+  "分期": [
+    "Number of installments",
+    "Số kỳ trả góp"
+  ],
+  "首期帳單收取，不另收": [
+    "Collected with the first installment; not charged separately",
+    "Thu cùng kỳ trả góp đầu tiên, không thu riêng"
+  ],
+  "另計，支付方式依門市確認": [
+    "Charged separately; confirm payment with the dealer",
+    "Tính riêng; xác nhận cách thanh toán với cửa hàng"
+  ],
+  "估計總支出（含頭期款、交車費，未含其他規費）": [
+    "Estimated total outlay (includes down payment and delivery fee; excludes other fees)",
+    "Tổng chi phí ước tính (gồm tiền trả trước và phí giao xe; chưa gồm lệ phí khác)"
+  ],
+  "估計總支出（含頭期款、交車費及已輸入規費）": [
+    "Estimated total outlay (includes down payment, delivery fee and entered fees)",
+    "Tổng chi phí ước tính (gồm tiền trả trước, phí giao xe và lệ phí đã nhập)"
+  ],
+  "實際依分期公司核准與帳單為準。": [
+    "Actual terms depend on lender approval and billing.",
+    "Thực tế theo phê duyệt và hóa đơn của công ty tài chính."
+  ],
+  "報價已複製。": [
+    "Quote copied.",
+    "Đã sao chép báo giá."
+  ],
+  "請手動複製報價": [
+    "Please copy the quote manually",
+    "Vui lòng sao chép báo giá thủ công"
+  ],
+  "請手動複製。": [
+    "Please copy manually.",
+    "Vui lòng sao chép thủ công."
+  ],
+  "台籍低利": [
+    "Low-interest plan for Taiwanese citizens",
+    "Gói lãi suất thấp dành cho công dân Đài Loan"
+  ],
+  "外籍學生特約": [
+    "Special financing for international students",
+    "Gói trả góp dành riêng cho du học sinh nước ngoài"
+  ],
+  "移工專用": [
+    "Financing for foreign workers",
+    "Gói trả góp dành riêng cho lao động nước ngoài"
+  ],
+  "6期零利率": [
+    "6 installments at 0% interest",
+    "Trả góp 6 kỳ, lãi suất 0%"
+  ],
+  "B專案低利": [
+    "Low-interest Plan B",
+    "Gói B – lãi suất thấp"
+  ],
+  "新騎安888・18期": [
+    "888 step-up plan · 18 installments",
+    "Gói trả góp 888 theo từng giai đoạn · 18 kỳ"
+  ],
+  "新騎安888・24期": [
+    "888 step-up plan · 24 installments",
+    "Gói trả góp 888 theo từng giai đoạn · 24 kỳ"
+  ],
+  "新騎安888・36期": [
+    "888 step-up plan · 36 installments",
+    "Gói trả góp 888 theo từng giai đoạn · 36 kỳ"
+  ],
+  "彈性專案": [
+    "Flexible financing plan",
+    "Gói trả góp linh hoạt"
+  ],
+  "六期低利不列快速試算": [
+    "Six-installment low-interest plan not included in quick calculation",
+    "Gói lãi suất thấp 6 kỳ không được đưa vào phần tính nhanh"
+  ],
+  "資料版本": [
+    "Payment table version",
+    "Phiên bản bảng trả góp"
+  ],
+  "資料整理": [
+    "Data compiled",
+    "Ngày tổng hợp dữ liệu"
+  ],
+  "非表列金額；可查": [
+    "Amount not listed; try",
+    "Số tiền vay không có trong bảng; có thể tra cứu"
+  ],
+  "不自動進位。": [
+    "No automatic rounding.",
+    "Không tự động làm tròn số tiền vay."
+  ],
+  "或": [
+    "or",
+    "hoặc"
+  ]
+});
