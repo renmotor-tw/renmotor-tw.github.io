@@ -22,7 +22,7 @@
 </form><p class="muted">密碼不會儲存於網站程式碼，本頁重新整理後須重新登入。</p>
 <p><a href="https://supabase.com/dashboard" target="_blank" rel="noopener noreferrer">開啟 Supabase</a> · <a href="./crm-setup.sql" target="_blank" rel="noopener noreferrer">資料庫設定 SQL</a></p>
 </section>
-<div id="dashboard" hidden>
+<div id="dashboard" hidden><section id="upgradeNotice" hidden><h2>資料庫尚未升級</h2><p>現有案件仍可檢視。請先在 RenMotor-CRM 的 SQL Editor 執行 <a href="./crm-upgrade-v2.sql" target="_blank" rel="noopener noreferrer">升級 SQL</a>，再重新整理資料。升級前暫停新增、修改及刪除。</p></section>
 <section>
 <div class="toolbar"><h2>業績總覽</h2><label>統計月份<input id="month" type="month"></label><button id="refresh">重新整理資料</button></div>
 <div class="stats">
@@ -30,30 +30,33 @@
 <div class="stat">本月簽約中案件¹<strong id="signed">0</strong></div>
 <div class="stat">本月完成成交<strong id="sold">0</strong></div>
 <div class="stat">本月公司已認列<strong id="approved">0</strong></div>
-<div class="stat">本月預估獎金<strong id="bonus">NT$ 0</strong></div>
+<div class="stat">本月預估獎金<strong id="bonus">NT$ 0</strong></div><div class="stat">本月已發放案件<strong id="paidCount">0</strong></div><div class="stat">本月實發金額（已填）<strong id="paidTotal">NT$ 0</strong></div>
 </div><p class="muted">¹ 本月詢問案件中，目前狀態為已簽約（不含已成交）。獎金依公司認列月份與本後台已認列案件計算，1–4 台每台 1,000 元、5 台以上每台 1,500 元；其他線外業績或制度異動請另行核對。</p>
-<p><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">查看 Google Analytics 車輛瀏覽及 LINE 點擊</a> <small>（流量與實際成交分開，尚未串接到本頁）</small></p>
+<p id="paidNote" class="muted"></p><h2>本月成交門市排行</h2><div id="ranking"></div><p><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">查看 Google Analytics 車輛瀏覽及 LINE 點擊</a> <small>（流量與實際成交分開，尚未串接到本頁）</small></p>
 </section>
 <section>
 <h2 id="formTitle">新增詢問／成交案件</h2>
-<p class="muted">一筆資料代表一個待追蹤的購車案件。請先在官方 LINE 核對來源，只使用客戶代號，不輸入姓名全名、電話、身分證或聊天原文。</p>
+<p class="muted">一筆資料代表一個待追蹤的購車案件。請先在官方 LINE 核對來源，若公司同意，可填寫必要的 LINE 暱稱或內部識別碼；不輸入姓名全名、電話、身分證或聊天原文。</p>
 <form id="leadForm" class="fields">
 <label>詢問日期<input name="inquiry_date" type="date" required></label>
-<label>客戶代號<input name="customer_code" required maxlength="80" placeholder="例：REN-1210-01"></label>
-<label>車款<input name="vehicle" required maxlength="200" placeholder="例：JET SL+ 158"></label>
-<label>車輛編號 #<input name="stock_number" maxlength="50" placeholder="例：9116"></label>
+<label>客戶代號（儲存時自動產生）<input name="customer_code" readonly placeholder="REN-0001"></label>
+<label>LINE 客戶識別（選填）<input name="line_identifier" maxlength="100" placeholder="暱稱／內部代號"></label>
+<label>客戶所在地（選填）<input name="customer_area" maxlength="100" placeholder="例：新北市中和區"></label>
+<label>車輛編號 #<input name="stock_number" maxlength="50" placeholder="例：9757"></label>
+<div class="actions"><button id="lookup" type="button">查詢庫存並帶入車款</button></div><label id="matchesLabel" class="wide" hidden>請選擇符合的車輛<select id="stockMatches"></select></label><p id="stockNotice" class="wide muted" role="status"></p>
+<label>車款<input name="vehicle" required maxlength="200" placeholder="例：GOGORO VIVA 綠牌"></label>
 <label>接待門市<select name="store" required><option value="">請選擇</option><option>台南店</option><option>高雄店</option><option>台中旗艦店</option><option>南台中店</option><option>台中太平店</option><option>新竹店</option><option>桃園中壢店</option><option>新北新莊店</option><option>新北中和店</option><option>新北樹林店</option><option>花蓮店</option><option>其他／待確認</option></select></label>
 <label>來源<input name="source" maxlength="100" value="阿人車庫-業務阿人介紹" required></label>
 <label>成交進度<select name="status"><option>詢問中</option><option>已預約</option><option>已到店</option><option>已簽約</option><option>已成交</option><option>未成交</option></select></label>
 <label>實際成交日期<input name="sale_date" type="date"></label>
 <label>公司獎金認列<select name="recognition"><option>待核對</option><option>已認列</option><option>未認列</option></select></label>
-<label>公司認列日期<input name="recognized_date" type="date"></label>
+<label>公司認列日期<input name="recognized_date" type="date"></label><label>實際獎金發放日期（選填）<input name="paid_date" type="date"></label><label>實際發放金額 NT$（選填）<input name="paid_amount" type="number" min="0" max="10000000" step="1"></label>
 <label class="wide">備註（不含個資）<textarea name="note" rows="2" maxlength="500"></textarea></label>
 <div class="actions wide"><button class="primary" type="submit">儲存案件</button><button id="cancel" type="button">清空／取消編輯</button></div>
 </form>
 </section>
-<section><h2>案件管理</h2><div class="toolbar"><input id="search" type="search" placeholder="搜尋代號、車款、編號、門市"><select id="statusFilter"><option value="">所有進度</option><option>詢問中</option><option>已預約</option><option>已到店</option><option>已簽約</option><option>已成交</option><option>未成交</option></select><label><span>顯示範圍</span><select id="scope"><option value="all">全部日期</option><option value="month">選定月份相關案件</option></select></label><button id="export">匯出 CSV</button></div>
-<p id="rowCount" class="muted"></p><div class="table"><table><thead><tr><th>詢問日期</th><th>客戶代號</th><th>車款／編號</th><th>門市</th><th>進度</th><th>認列狀態</th><th>成交／認列日期</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table></div>
+<section><h2>案件管理</h2><div class="toolbar"><input id="search" type="search" placeholder="搜尋代號、LINE 識別、所在地、車款、門市"><select id="statusFilter"><option value="">所有進度</option><option>詢問中</option><option>已預約</option><option>已到店</option><option>已簽約</option><option>已成交</option><option>未成交</option></select><label><span>顯示範圍</span><select id="scope"><option value="all">全部日期</option><option value="month">選定月份相關案件</option></select></label><button id="export">匯出 CSV</button></div>
+<p id="rowCount" class="muted"></p><div class="table"><table><thead><tr><th>詢問日期</th><th>客戶代號／LINE 識別</th><th>所在地</th><th>車款／編號</th><th>門市</th><th>進度</th><th>認列狀態</th><th>成交／認列日期</th><th>實際發放</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table></div>
 </section></div>
 </main>
 <script>
@@ -62,13 +65,15 @@ const $ = id => document.getElementById(id);
 const table = 'renmotor_crm_leads';
 const defaults = '阿人車庫-業務阿人介紹';
 const taipeiDate = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-let db=null, records=[], editing=null, busy=false;
+let db=null, records=[], editing=null, busy=false, schemaReady=false, stockChoices=[];
+const baseFields=['id','inquiry_date','customer_code','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','note'];
+const extraFields=['line_identifier','customer_area','paid_date','paid_amount'];
 const leadForm=$('leadForm');
 function notify(msg,fail=false){$('notice').textContent=msg;$('notice').className=fail?'error':'ok'}
-function setBusy(flag){busy=flag;document.querySelectorAll('button').forEach(b=>b.disabled=flag)}
+function setBusy(flag){busy=flag;document.querySelectorAll('button').forEach(b=>b.disabled=flag||(!schemaReady&&(b.closest('#leadForm')||b.dataset.mutation==='true')))}
 function validPublicKey(key){if(key.startsWith('sb_publishable_'))return true;try{const token=key.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(atob(token)).role==='anon'}catch{return false}}
-function resetForm(){editing=null;leadForm.reset();leadForm.elements.inquiry_date.value=taipeiDate();leadForm.elements.source.value=defaults;$('formTitle').textContent='新增詢問／成交案件'}
-function clearPrivate(){records=[];editing=null;resetForm();$('rows').replaceChildren();$('dashboard').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';['leads','signed','sold','approved','bonus'].forEach(id=>$(id).textContent='0')}
+function resetForm(){editing=null;leadForm.reset();leadForm.elements.inquiry_date.value=taipeiDate();leadForm.elements.source.value=defaults;$('formTitle').textContent='新增詢問／成交案件';$('stockNotice').textContent='';$('matchesLabel').hidden=true;stockChoices=[]}
+function clearPrivate(){records=[];editing=null;schemaReady=false;resetForm();$('ranking').replaceChildren();$('paidNote').textContent='';$('rows').replaceChildren();$('dashboard').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';['leads','signed','sold','approved','bonus','paidCount','paidTotal'].forEach(id=>$(id).textContent='0')}
 $('month').value=taipeiDate().slice(0,7);
 resetForm();
 $('loginForm').addEventListener('submit',async e=>{e.preventDefault();if(busy)return;setBusy(true);try{
@@ -79,27 +84,33 @@ if(!window.supabase)throw Error('登入元件尚未載入，請重新整理。')
 db=window.supabase.createClient(url.origin,key,{auth:{persistSession:false,autoRefreshToken:true,detectSessionInUrl:false}});
 const {error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error)throw error;
 const check=await db.rpc('renmotor_is_crm_admin');if(check.error||check.data!==true)throw Error('此帳號沒有 CRM 管理權限，請先完成 SQL 設定。');
-await load();$('password').value='';$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;notify('已登入私人後台。');
+await load();$('password').value='';$('login').hidden=true;$('dashboard').hidden=false;$('logout').hidden=false;notify(schemaReady?'已登入私人後台。':'已登入，請先完成資料庫升級。');
 }catch(err){if(db)await db.auth.signOut({scope:'local'}).catch(()=>{});db=null;clearPrivate();notify(err.message||'登入失敗',true)}finally{setBusy(false)}});
 $('logout').addEventListener('click',async()=>{if(busy)return;setBusy(true);try{if(db)await db.auth.signOut({scope:'local'})}finally{db=null;clearPrivate();setBusy(false);notify('已登出。')}});
-async function load(){if(!db)throw Error('請先登入');const all=[];for(let from=0;;from+=500){const {data,error}=await db.from(table).select('id,inquiry_date,customer_code,vehicle,stock_number,store,source,status,sale_date,recognition,recognized_date,note').order('inquiry_date',{ascending:false}).order('id',{ascending:true}).range(from,from+499);if(error)throw error;all.push(...data);if(data.length<500)break}records=all;render()}
+async function load(){if(!db)throw Error('請先登入');const probe=await db.from(table).select(extraFields.join(',')).limit(1);if(probe.error&&!['42703','PGRST204'].includes(probe.error.code))throw probe.error;schemaReady=!probe.error;$('upgradeNotice').hidden=schemaReady;const all=[];const fields=schemaReady?[...baseFields,...extraFields]:baseFields;for(let from=0;;from+=500){const {data,error}=await db.from(table).select(fields.join(',')).order('inquiry_date',{ascending:false}).order('id',{ascending:true}).range(from,from+499);if(error)throw error;all.push(...data);if(data.length<500)break}records=all;render()}
 function matchesMonth(date,m){return Boolean(date&&m&&date.slice(0,7)===m)}
-function selectedRows(){const m=$('month').value,s=$('search').value.trim().toLowerCase(),status=$('statusFilter').value;return records.filter(r=>($('scope').value==='all'||[r.inquiry_date,r.sale_date,r.recognized_date].some(d=>matchesMonth(d,m)))&&(!status||r.status===status)&&(!s||[r.customer_code,r.vehicle,r.stock_number,r.store].join(' ').toLowerCase().includes(s)))}
+function selectedRows(){const m=$('month').value,s=$('search').value.trim().toLowerCase(),status=$('statusFilter').value;return records.filter(r=>($('scope').value==='all'||[r.inquiry_date,r.sale_date,r.recognized_date,r.paid_date].some(d=>matchesMonth(d,m)))&&(!status||r.status===status)&&(!s||[r.customer_code,r.line_identifier,r.customer_area,r.vehicle,r.stock_number,r.store].join(' ').toLowerCase().includes(s)))}
 function render(){const m=$('month').value;const leads=records.filter(r=>matchesMonth(r.inquiry_date,m));const approved=records.filter(r=>r.status==='已成交'&&r.recognition==='已認列'&&matchesMonth(r.recognized_date,m)).length;$('leads').textContent=leads.length;$('signed').textContent=leads.filter(r=>r.status==='已簽約').length;$('sold').textContent=records.filter(r=>r.status==='已成交'&&matchesMonth(r.sale_date,m)).length;$('approved').textContent=approved;$('bonus').textContent='NT$ '+(approved*(approved>=5?1500:1000)).toLocaleString('zh-TW');
+const paid=records.filter(r=>matchesMonth(r.paid_date,m));$('paidCount').textContent=paid.length;$('paidTotal').textContent='NT$ '+paid.reduce((sum,r)=>sum+(r.paid_amount??0),0).toLocaleString('zh-TW');$('paidNote').textContent=paid.some(r=>r.paid_amount==null)?'部分已發放案件未填金額，合計尚不完整。':'實發依發放日期統計，與認列月份不同。';const rank=new Map();for(const r of records){if(r.status==='已成交'&&matchesMonth(r.sale_date,m))rank.set(r.store,(rank.get(r.store)||0)+1)}$('ranking').replaceChildren();for(const [store,count] of [...rank].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-TW'))){const p=document.createElement('p');p.textContent=store+'　'+count+' 台';$('ranking').append(p)}if(!rank.size)$('ranking').textContent='本月尚無成交案件。';
 const rows=selectedRows();$('rowCount').textContent='顯示 '+rows.length+' 筆／共 '+records.length+' 筆';const tbody=$('rows');tbody.replaceChildren();
-for(const r of rows){const tr=document.createElement('tr');for(const val of [r.inquiry_date,r.customer_code,r.vehicle+(r.stock_number?' #'+r.stock_number:''),r.store,r.status,r.recognition,(r.sale_date||'—')+' / '+(r.recognized_date||'—')]){const td=document.createElement('td');td.textContent=val;tr.append(td)}const td=document.createElement('td'),btn=document.createElement('button');btn.type='button';btn.textContent='編輯';btn.addEventListener('click',()=>edit(r));td.append(btn);tr.append(td);tbody.append(tr)}}
-function edit(r){editing=r.id;for(const name of ['inquiry_date','customer_code','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','note'])leadForm.elements[name].value=r[name]||'';$('formTitle').textContent='編輯案件：'+r.customer_code;leadForm.scrollIntoView({behavior:'smooth',block:'start'})}
-leadForm.addEventListener('submit',async e=>{e.preventDefault();if(busy||!db)return;const obj=Object.fromEntries(new FormData(leadForm));for(const k in obj)obj[k]=obj[k].trim();obj.sale_date=obj.sale_date||null;obj.recognized_date=obj.recognized_date||null;
-if(!obj.customer_code||!obj.vehicle||!obj.source){notify('請填妥客戶代號、車款與來源。',true);return}
+for(const r of rows){const tr=document.createElement('tr');for(const val of [r.inquiry_date,r.customer_code+(r.line_identifier?' / '+r.line_identifier:''),r.customer_area||'—',r.vehicle+(r.stock_number?' #'+r.stock_number:''),r.store,r.status,r.recognition,(r.sale_date||'—')+' / '+(r.recognized_date||'—'),r.paid_date?r.paid_date+' / '+(r.paid_amount==null?'金額未填':'NT$ '+r.paid_amount.toLocaleString('zh-TW')):'未發放']){const td=document.createElement('td');td.textContent=val;tr.append(td)}const td=document.createElement('td'),btn=document.createElement('button');btn.type='button';btn.textContent='編輯';btn.dataset.mutation='true';btn.disabled=busy||!schemaReady;btn.addEventListener('click',()=>edit(r));const del=document.createElement('button');del.type='button';del.textContent='刪除';del.dataset.mutation='true';del.disabled=busy||!schemaReady;del.addEventListener('click',()=>removeCase(r));td.append(btn,del);tr.append(td);tbody.append(tr)}}
+function edit(r){if(!schemaReady||busy)return;resetForm();editing=r.id;for(const name of [...baseFields.filter(f=>f!=='id'),...extraFields])leadForm.elements[name].value=r[name]??'';$('formTitle').textContent='編輯案件：'+r.customer_code;leadForm.scrollIntoView({behavior:'smooth',block:'start'})}
+leadForm.addEventListener('submit',async e=>{e.preventDefault();if(busy||!db||!schemaReady)return;const obj=Object.fromEntries(new FormData(leadForm));for(const k in obj)obj[k]=obj[k].trim();obj.sale_date=obj.sale_date||null;obj.recognized_date=obj.recognized_date||null;obj.paid_date=obj.paid_date||null;obj.paid_amount=obj.paid_amount===''?null:Number(obj.paid_amount);delete obj.customer_code;obj.stock_number=obj.stock_number.replace(/^[#＃]\s*/,'');
+if(!obj.vehicle||!obj.source){notify('請填妥車款與來源。',true);return}
 if(obj.status==='已成交'&&!obj.sale_date){notify('已成交案件必須填寫實際成交日期。',true);return}
 if(obj.recognition==='已認列'&&(obj.status!=='已成交'||!obj.recognized_date||!obj.sale_date)){notify('公司已認列必須為已成交，並填寫成交與認列日期。',true);return}
-if(obj.recognition!=='已認列')obj.recognized_date=null;
+if((obj.paid_date||obj.paid_amount!==null)&&(obj.recognition!=='已認列'||obj.status!=='已成交'||!obj.paid_date)){notify('發放紀錄需先完成成交與公司認列，並填寫發放日期。',true);return}if(obj.paid_amount!==null&&(!Number.isSafeInteger(obj.paid_amount)||obj.paid_amount<0||obj.paid_amount>10000000)){notify('請填寫有效的實發金額。',true);return}if(obj.recognition!=='已認列')obj.recognized_date=null;
 if(obj.status!=='已成交')obj.sale_date=null;
-if(records.some(r=>r.id!==editing&&r.customer_code===obj.customer_code&&r.vehicle===obj.vehicle&&r.stock_number===obj.stock_number)){notify('已有相同客戶與車款案件，請從清單編輯，避免重複計算。',true);return}
-setBusy(true);try{const query=editing?db.from(table).update(obj).eq('id',editing):db.from(table).insert(obj);const {data,error}=await query.select('id').single();if(error||!data)throw error||Error('儲存未完成');resetForm();try{await load();notify('已儲存案件。')}catch(err){notify('案件已儲存，但重新讀取失敗，請點重新整理。',true)}}catch(err){notify(err.message||'儲存失敗',true)}finally{setBusy(false)}});
+if(!editing&&obj.line_identifier&&records.some(r=>r.line_identifier===obj.line_identifier&&r.vehicle===obj.vehicle&&r.stock_number===obj.stock_number&&r.status!=='未成交')&&!confirm('已有相同 LINE 識別與車款案件。確認另建一筆？'))return;
+setBusy(true);try{const query=editing?db.from(table).update(obj).eq('id',editing):db.from(table).insert(obj);const {data,error}=await query.select('id,customer_code').single();if(error||!data)throw error||Error('儲存未完成');resetForm();try{await load();notify('已儲存案件：'+data.customer_code)}catch(err){notify('案件已儲存，但重新讀取失敗，請點重新整理。',true)}}catch(err){notify(err.message||'儲存失敗',true)}finally{setBusy(false)}});
+async function removeCase(r){if(busy||!db||!schemaReady)return;if(!confirm('確定永久刪除 '+r.customer_code+'？此操作無法復原。'))return;setBusy(true);try{const {data,error}=await db.from(table).delete().eq('id',r.id).select('id').single();if(error||!data)throw error||Error('刪除未完成');if(editing===r.id)resetForm();try{await load();notify('已刪除 '+r.customer_code)}catch{notify('已刪除，請重新整理資料。',true)}}catch(err){notify(err.message||'刪除失敗',true)}finally{setBusy(false)}}
+function stockKey(v){return String(v??'').trim().replace(/^[#＃]\s*/,'').toUpperCase()}
+function applyStock(b){if(!b)return;const store=String(b.store||'');let name=String(b.original_name||b.model||'');const prefix='【'+store+'】';if(name.startsWith(prefix))name=name.slice(prefix.length).trim();const match=name.match(/\s*[#＃]\s*([A-Za-z0-9_-]+)\s*$/);if(match&&stockKey(match[1])===stockKey(b.stock_number))name=name.slice(0,match.index).trim();leadForm.elements.vehicle.value=name.slice(0,200);leadForm.elements.stock_number.value=String(b.stock_number||'');leadForm.elements.store.value=[...leadForm.elements.store.options].some(o=>o.value===store)?store:'其他／待確認';$('stockNotice').textContent='已帶入庫存中的車款與門市；請核對實際成交門市。';$('matchesLabel').hidden=true}
+$('lookup').addEventListener('click',async()=>{if(busy||!schemaReady)return;const requested=stockKey(leadForm.elements.stock_number.value);if(!requested){$('stockNotice').textContent='請先輸入車輛編號。';return}setBusy(true);$('stockNotice').textContent='正在查詢車庫…';$('matchesLabel').hidden=true;try{const res=await fetch('./vehicles.json',{cache:'no-store'});if(!res.ok)throw Error('庫存讀取失敗');const inventory=await res.json();if(!Array.isArray(inventory))throw Error('庫存格式錯誤');if(stockKey(leadForm.elements.stock_number.value)!==requested){$('stockNotice').textContent='編號已更改，請重新查詢。';return}stockChoices=inventory.filter(b=>stockKey(b.stock_number)===requested);if(stockChoices.length===1)applyStock(stockChoices[0]);else if(stockChoices.length>1){const select=$('stockMatches');select.replaceChildren(new Option('請選擇車輛',''));stockChoices.forEach((b,i)=>select.append(new Option(String(b.original_name||b.model)+' / '+String(b.store||''),String(i))));$('matchesLabel').hidden=false;$('stockNotice').textContent='找到多筆相符車輛，請確認是哪一台。'}else $('stockNotice').textContent='目前庫存找不到此編號，可能已售出或下架；請手動填寫車款與門市。'}catch(err){$('stockNotice').textContent='查詢失敗，請手動填寫車款與門市。'}finally{setBusy(false)}});
+$('stockMatches').addEventListener('change',()=>{const v=$('stockMatches').value;if(v!=='')applyStock(stockChoices[Number(v)])});leadForm.elements.stock_number.addEventListener('input',()=>{$('matchesLabel').hidden=true;stockChoices=[];$('stockNotice').textContent=''});
 $('cancel').addEventListener('click',resetForm);
 for(const id of ['month','statusFilter','scope'])$(id).addEventListener('change',render);$('search').addEventListener('input',render);
 $('refresh').addEventListener('click',async()=>{if(busy)return;setBusy(true);try{await load();notify('資料已重新整理。')}catch(err){notify(err.message,true)}finally{setBusy(false)}});
 function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
-$('export').addEventListener('click',()=>{const fields=['inquiry_date','customer_code','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','note'];const labels=['詢問日期','客戶代號','車款','編號','門市','來源','狀態','成交日期','認列狀態','認列日期','備註'];const csv=[labels,...selectedRows().map(r=>fields.map(f=>r[f]))].map(row=>row.map(csvCell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='renmotor-crm-'+($('month').value||'all')+'.csv';a.click();URL.revokeObjectURL(url)});
+$('export').addEventListener('click',()=>{const fields=['inquiry_date','customer_code','line_identifier','customer_area','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','paid_date','paid_amount','note'];const labels=['詢問日期','客戶代號','LINE 客戶識別','所在地','車款','編號','門市','來源','狀態','成交日期','認列狀態','認列日期','實際發放日期','實際發放金額','備註'];const csv=[labels,...selectedRows().map(r=>fields.map(f=>r[f]))].map(row=>row.map(csvCell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='renmotor-crm-'+($('month').value||'all')+'.csv';a.click();URL.revokeObjectURL(url)});
 </script></body></html>
