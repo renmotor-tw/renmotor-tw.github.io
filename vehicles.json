@@ -2,6 +2,35 @@
   {
     "store": "新北樹林店",
     "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SR 125 碟煞 CBS",
+    "stock_number": "3957",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114704665.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-三陽-jet-sr-125-碟煞-cbs-3957",
+    "source_product_id": 17925493,
+    "original_name": "【新北樹林店】2023 三陽 JET SR 125 碟煞 CBS #3957",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-10T21:25:57.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 252XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114704665.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114704666.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114704663.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114704667.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114704669.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114704664.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
     "year": 2020,
     "model": "三陽 JET SR 125 ABS",
     "stock_number": "3102",
