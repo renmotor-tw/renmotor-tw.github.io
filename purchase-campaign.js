@@ -40,6 +40,32 @@
   originalBanner.after(giftBanner);
   originalDialog.after(giftDialog);
 
+  // 共用活動注意事項：有活動才顯示，僅剩一項時不再顯示二選一提醒。
+  const campaignNotice = document.createElement('div');
+  campaignNotice.className = 'wrap purchase-campaign';
+  campaignNotice.id = 'purchaseCampaignNotice';
+  campaignNotice.hidden = true;
+  const noticeText = document.createElement('p');
+  noticeText.style.cssText = 'margin:10px 0 0;padding:0 4px;color:#b9beb4;font-size:.875rem;line-height:1.7;';
+  const purchaseOnly = document.createElement('span');
+  purchaseOnly.style.display = 'block';
+  const exclusive = document.createElement('strong');
+  exclusive.style.cssText = 'display:block;color:#a3ff12;font-weight:750;';
+  exclusive.textContent = '・兩項優惠不能同時使用，一台車選其中一項！！';
+  noticeText.append(purchaseOnly, exclusive);
+  campaignNotice.append(noticeText);
+  giftBanner.after(campaignNotice);
+
+  function updateCampaignNotice() {
+    const activeCount = Number(!originalBanner.hidden) + Number(!giftBanner.hidden);
+    campaignNotice.hidden = activeCount === 0;
+    purchaseOnly.textContent = activeCount === 2
+      ? '※兩項優惠活動只適用購車，不適用販售車輛(收購車輛)'
+      : '※本優惠活動只適用購車，不適用販售車輛(收購車輛)';
+    exclusive.hidden = activeCount !== 2;
+    exclusive.style.display = activeCount === 2 ? 'block' : 'none';
+  }
+
   // 一次只自動顯示一個有效活動；掃碼則直接進入對應活動。
   const qrCampaign = new URLSearchParams(location.search).get('purchase-line');
   const autoCampaign = campaigns.find(c => Date.now() < Date.parse(c.endsOn + 'T00:00:00+08:00') + 86400000);
@@ -68,6 +94,7 @@
     const remaining = expiresAt - Date.now();
     if (!(remaining > 0)) {
       banner.hidden = true;
+      updateCampaignNotice();
       if (dialog.open) {
         lineInquiry.close();
         dialog.close();
@@ -150,6 +177,7 @@
     });
   }
   banner.hidden = false;
+  updateCampaignNotice();
 
   function openDialog() {
     if (checkExpiry() || dialog.open || document.querySelector('.purchase-dialog[open]')) return;
