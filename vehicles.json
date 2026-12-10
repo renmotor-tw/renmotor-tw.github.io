@@ -1,5 +1,34 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "GOGORO",
+    "year": 2023,
+    "model": "睿能 GOGORO VIVA KEYLESS",
+    "stock_number": "8783",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114691106.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-睿能-gogoro-viva-keyless-8783",
+    "source_product_id": 17923823,
+    "original_name": "【新北樹林店】2023 睿能 GOGORO VIVA KEYLESS #8783",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-10T18:29:20.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 77XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114691106.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691108.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691109.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691105.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691107.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114691110.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "GOGORO",
     "year": 2022,
@@ -2625,34 +2654,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114523442.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114523443.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114523445.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "GOGORO",
-    "year": 2019,
-    "model": "GOGORO 3",
-    "stock_number": "6751",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114523225.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-gogoro-3-6751",
-    "source_product_id": 17895062,
-    "original_name": "【新北中和店】2019 GOGORO 3 #6751",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-08T14:10:33.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 4XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114523225.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114523224.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114523227.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114523226.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114523223.jpeg"
     ]
   },
   {
