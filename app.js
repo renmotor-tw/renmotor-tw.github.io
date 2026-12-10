@@ -484,7 +484,6 @@ function showVehicleDetail(b, opener = document.activeElement) {
     ${vehiclePreviewButton('contract-trigger', 'contractPreview', '<span aria-hidden="true">📜</span> 定型化契約預覽')}
   </div>
   <div class="price">${money(b.price)}</div>
-  <a class="line-btn" href="./finance.html${Number.isSafeInteger(b.price) && b.price > 0 ? '?price=' + b.price : ''}" target="_blank" rel="noopener noreferrer">🧮 分期付款試算</a>
   <div class="detail-grid">
     <div class="detail-cell"><small>年份</small><strong>${b.year??'未提供'}</strong></div>
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
