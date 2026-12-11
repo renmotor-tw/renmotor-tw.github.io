@@ -1,6 +1,34 @@
 [
   {
     "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 勁戰七代 125 ABS+TCS",
+    "stock_number": "0773",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114828113.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2025-山葉-勁戰七代-125-abs-tcs-0773",
+    "source_product_id": 17941827,
+    "original_name": "【新北中和店】2025 山葉 勁戰七代 125 ABS+TCS #0773",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T18:43:20.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 10XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114828113.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114828114.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114828116.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114828112.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114828115.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2026,
     "model": "光陽 X-Town ST 250 TCS",
