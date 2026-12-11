@@ -1,5 +1,89 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 X-Town ST 250 TCS",
+    "stock_number": "1127",
+    "price": 120000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114827443.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2026-光陽-x-town-st-250-tcs-1127",
+    "source_product_id": 17941748,
+    "original_name": "【新北中和店】2026 光陽 X-Town ST 250 TCS #1127",
+    "cc": 250,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T18:36:16.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 3XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114827443.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114827444.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114827445.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114827442.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114827441.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 CUE 100",
+    "stock_number": "1762",
+    "price": 26000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-光陽-cue-100-1762",
+    "source_product_id": 17941479,
+    "original_name": "【新北中和店】2017 光陽 CUE 100#1762",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T18:30:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 24XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826512.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826510.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826513.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826514.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 全新迪爵 125 碟煞 電驅版 CBS",
+    "stock_number": "5332",
+    "price": 59000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114826031.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2026-三陽-全新迪爵-125-碟煞-電驅版-cbs-5332",
+    "source_product_id": 17941462,
+    "original_name": "【新北中和店】2026 三陽 全新迪爵 125 碟煞 電驅版 CBS #5332",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T18:28:01.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114826031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826030.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826027.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826028.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114826029.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2022,
