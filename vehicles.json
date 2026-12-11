@@ -1,5 +1,40 @@
 [
   {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 大地名流125 (前碟後鼓)",
+    "stock_number": "3371",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114812382.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2023-光陽-大地名流125-前碟後鼓-3371",
+    "source_product_id": 17939258,
+    "original_name": "【台南店】2023 光陽 大地名流125 (前碟後鼓) #3371",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T15:57:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 224XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114812382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812378.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812383.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812380.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812377.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812381.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812388.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812379.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114812387.jpeg"
+    ]
+  },
+  {
     "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2023,
