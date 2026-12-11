@@ -1,13 +1,13 @@
 {
-  "last_success": "2026-12-11T08:27:39.915320+00:00",
+  "last_success": "2026-12-11T08:42:55.344734+00:00",
   "state": "success",
   "total": 831,
   "source_count": 831,
-  "added": 1,
+  "added": 0,
   "removed": 0,
   "excluded_old": 0,
   "warning_count": 0,
   "warnings": [],
-  "run_id": "48744649077",
+  "run_id": "48746893343",
   "trigger": "workflow_dispatch"
 }
