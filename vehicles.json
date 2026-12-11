@@ -3601,34 +3601,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 DRG 158 TCS 七期",
-    "stock_number": "5230",
-    "price": 70000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114535629.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-三陽-drg-158-tcs-七期-5230",
-    "source_product_id": 17897302,
-    "original_name": "【台中旗艦店】2023 三陽 DRG 158 TCS 七期 #5230",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-08T17:28:38.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 22,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114535629.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114535630.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114535634.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114535635.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114535636.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 BWSR 125",
