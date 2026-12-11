@@ -1,5 +1,37 @@
 [
   {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 FIDDLE DX 158 TCS+ABS 雙碟",
+    "stock_number": "7590",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114800717.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2025-三陽-fiddle-dx-158-tcs-abs-雙碟-7590-1",
+    "source_product_id": 17937827,
+    "original_name": "【新竹店】2025 三陽 FIDDLE DX 158 TCS+ABS 雙碟 #7590",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T14:45:21.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 10,250 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114800717.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800719.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800722.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800721.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800720.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800712.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800716.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800714.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114800715.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2020,
@@ -709,34 +741,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114687576.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687571.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687574.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 VJR 125 4V TCS",
-    "stock_number": "8777",
-    "price": 40000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114683613.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-光陽-vjr-125-4v-tcs-8777-",
-    "source_product_id": 17922881,
-    "original_name": "【台中旗艦店】2023 光陽 VJR 125 4V TCS #8777",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T16:45:13.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 32XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114683613.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114683616.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114683618.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114683617.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114683619.jpeg"
     ]
   },
   {
@@ -14048,34 +14052,6 @@
   },
   {
     "store": "新竹店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 FIDDLE DX 158 TCS+ABS 雙碟",
-    "stock_number": "7590",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113246796.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2025-三陽-fiddle-dx-158-tcs-abs-雙碟-7590",
-    "source_product_id": 17741595,
-    "original_name": "【新竹店】2025 三陽 FIDDLE DX 158 TCS+ABS 雙碟 #7590",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-14T21:35:02.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 10,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113246796.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246797.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246798.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246799.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246800.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
     "brand": "KYMCO",
     "year": 2017,
     "model": "光陽 雷霆S 150 雙碟",
@@ -17417,36 +17393,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112483706.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112483708.jpeg"
     ]
-  },
-  {
-    "store": "台中太平店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽 WOO 115",
-    "stock_number": "6793",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112446706.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2022-三陽-woo-115-nph-6793-40000-里程25xxx",
-    "source_product_id": 17648671,
-    "original_name": "優惠 【台中太平店】2022 三陽 WOO 115 #6793",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-02T12:32:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 40000,
-    "mileage": "約 25,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112446706.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446707.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446708.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446710.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446709.jpeg"
-    ],
-    "previous_price": 40000
   },
   {
     "store": "台中太平店",
