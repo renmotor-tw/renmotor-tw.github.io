@@ -1,5 +1,106 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 NEW MANY 125",
+    "stock_number": "2927",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-光陽-new-many-125-2927",
+    "source_product_id": 17938931,
+    "original_name": "【花蓮店】2023 光陽 NEW MANY 125#2927",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T15:51:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 36xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811646.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811647.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811643.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 勁豪125 (鼓煞)",
+    "stock_number": "2520",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811089.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2018-山葉-勁豪125-鼓煞-2520",
+    "source_product_id": 17938874,
+    "original_name": "【台南店】2018 山葉 勁豪125 (鼓煞) #2520",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T15:48:39.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 202XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114811089.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811082.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811081.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811087.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811079.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811068.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811083.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811067.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811088.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811072.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811080.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811086.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811085.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811069.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811074.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 FORCE 2.0",
+    "stock_number": "2277",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2025-山葉-force-2-0-2277",
+    "source_product_id": 17938864,
+    "original_name": "【花蓮店】2025 山葉 FORCE 2.0 #2277",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T15:48:02.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 13xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809475.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809479.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809480.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809476.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "SYM",
     "year": 2025,
