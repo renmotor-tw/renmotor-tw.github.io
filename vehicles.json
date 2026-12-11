@@ -1,5 +1,418 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 CLBCU KEYLESS",
+    "stock_number": "9523",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835710.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-三陽-clbcu-keyless-9523-1",
+    "source_product_id": 17942550,
+    "original_name": "優惠 【新北樹林店】2023 三陽 CLBCU KEYLESS #9523",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:44:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 63000,
+    "mileage": "約 138XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835710.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835711.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835712.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835713.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835714.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835715.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 RTS R 165 ABS + TSC 電推",
+    "stock_number": "1665",
+    "price": 89000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835696.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-光陽-rts-r-165-abs-tsc-電推-1665-",
+    "source_product_id": 17942548,
+    "original_name": "優惠 【新北樹林店】2025 光陽 RTS R 165 ABS + TSC 電推 #1665",
+    "cc": 165,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:43:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 90000,
+    "mileage": "約 79XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835696.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835697.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835698.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835699.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835700.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835701.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 LIKE 125 ABS",
+    "stock_number": "3785",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835673.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-光陽-like-125-abs-3785--1",
+    "source_product_id": 17942546,
+    "original_name": "優惠 【新北樹林店】2020 光陽 LIKE 125 ABS #3785",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:43:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 50000,
+    "mileage": "約 225XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835673.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835674.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835676.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835677.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835678.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835679.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 GP125 碟煞",
+    "stock_number": "0120",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835630.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-光陽-gp125-碟煞-0120",
+    "source_product_id": 17942542,
+    "original_name": "優惠 【新北樹林店】2025 光陽 GP125 碟煞 #0120",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:42:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 47000,
+    "mileage": "約 65XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835630.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835631.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835632.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835633.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835634.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835635.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 NEW CUXI 115 碟煞",
+    "stock_number": "5622",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835604.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2018-山葉-new-cuxi-115-碟煞-5622-",
+    "source_product_id": 17942539,
+    "original_name": "優惠 【新北樹林店】2018 山葉 NEW CUXI 115 碟煞 #5622",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:41:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 45000,
+    "mileage": "約 426XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835604.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835605.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835606.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835607.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835608.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835609.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 RTS R 165 ABS + TSC 電推",
+    "stock_number": "5809",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835593.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-光陽-rts-r-165-abs-tsc-電推-5809",
+    "source_product_id": 17942536,
+    "original_name": "優惠 【新北樹林店】2025 光陽 RTS R 165 ABS + TSC 電推 #5809",
+    "cc": 165,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:41:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 94000,
+    "mileage": "約 2,4XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835593.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835594.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835595.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835596.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835597.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835598.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 雷霆S150 RACINGS 雙碟",
+    "stock_number": "1996",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835582.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-光陽-雷霆s150-racings-雙碟-1996-2",
+    "source_product_id": 17942533,
+    "original_name": "優惠 【新北樹林店】2017 光陽 雷霆S150 RACINGS 雙碟 #1996",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "compare_at_price": 43000,
+    "source_published_at": "2026-12-11T20:40:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 394XX 公里",
+    "image_urls": []
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 BWSR 125",
+    "stock_number": "6516",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835573.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-山葉-bwsr-125-6516-",
+    "source_product_id": 17942530,
+    "original_name": "優惠 【新北樹林店】2020 山葉 BWSR 125 #6516",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:39:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 48000,
+    "mileage": "約 354XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835573.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835574.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835575.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835576.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835577.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835578.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 CLBCU KEYLESS",
+    "stock_number": "9387",
+    "price": 67000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835540.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-三陽-clbcu-keyless-9387-2",
+    "source_product_id": 17942525,
+    "original_name": "優惠 【新北樹林店】2025 三陽 CLBCU KEYLESS #9387",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:39:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 73000,
+    "mileage": "約 32XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835540.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835541.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835542.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835543.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835544.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835545.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2014,
+    "model": "光陽 MANY 110 碟煞",
+    "stock_number": "121",
+    "price": 29000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835509.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2014-光陽-many-110-碟煞-121-1",
+    "source_product_id": 17942524,
+    "original_name": "優惠 【新北樹林店】2014 光陽 MANY 110 碟煞 #121",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:38:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 33000,
+    "mileage": "約 464XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835509.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835510.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835511.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835512.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835513.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835514.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 GP 125 ABS",
+    "stock_number": "8300",
+    "price": 37000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835488.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-光陽-gp-125-abs-8300-2",
+    "source_product_id": 17942523,
+    "original_name": "優惠 【新北樹林店】2020 光陽 GP 125 ABS #8300",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:37:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 42000,
+    "mileage": "約 364XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835488.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835489.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835490.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835491.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835492.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835494.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 NICE 100",
+    "stock_number": "3335",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835477.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-光陽-nice-100-3335",
+    "source_product_id": 17942521,
+    "original_name": "優惠 【新北樹林店】2020 光陽 NICE 100 #3335",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:37:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 36000,
+    "mileage": "約 135XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835477.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835478.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835479.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835480.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835481.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835482.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 雷霆S150 RACINGS ABS",
+    "stock_number": "9365",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835466.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2022-光陽-雷霆s150-racings-abs-9365-1",
+    "source_product_id": 17942518,
+    "original_name": "優惠 【新北樹林店】2022 光陽 雷霆S150 RACINGS ABS #9365",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:36:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "compare_at_price": 55000,
+    "mileage": "約 427XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835466.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835467.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835468.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835469.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835470.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835471.jpg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 JOG 125 鼓煞",
+    "stock_number": "7832",
+    "price": 39000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835359.jpg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-山葉-jog-125-鼓煞-7832",
+    "source_product_id": 17942502,
+    "original_name": "優惠 【新北樹林店】2023 山葉 JOG 125 鼓煞 #7832",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:32:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 45000,
+    "mileage": "約 46XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835359.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835360.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835361.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835362.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835363.jpg",
+      "https://cdn.store-assets.com/s/1336053/i/114835364.jpg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "SYM",
     "year": 2022,
@@ -845,95 +1258,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114700799.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114700798.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114700795.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2014,
-    "model": "光陽 MANY 110 碟煞",
-    "stock_number": "121",
-    "price": 33000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114700420.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2014-光陽-many-110-碟煞-121",
-    "source_product_id": 17925107,
-    "original_name": "【新北樹林店】2014 光陽 MANY 110 碟煞 #121",
-    "cc": 110,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T20:45:53.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 464XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114700420.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700424.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700422.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700423.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700425.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700421.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 CLBCU KEYLESS",
-    "stock_number": "9387",
-    "price": 70000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114700016.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-三陽-clbcu-keyless-9387-1",
-    "source_product_id": 17925032,
-    "original_name": "優惠 【新北樹林店】2025 三陽 CLBCU KEYLESS #9387",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T20:37:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 73000,
-    "mileage": "約 32XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114700016.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700014.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700017.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700019.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700018.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114700015.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 LIKE 125 ABS",
-    "stock_number": "3785",
-    "price": 47000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114699815.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-光陽-like-125-abs-3785-",
-    "source_product_id": 17925002,
-    "original_name": "優惠 【新北樹林店】2020 光陽 LIKE 125 ABS #3785",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T20:33:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 50000,
-    "mileage": "約 225XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114699815.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114699813.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114699814.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114699817.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114699812.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114699816.jpeg"
     ]
   },
   {
@@ -5404,28 +5728,6 @@
     ]
   },
   {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 雷霆S150 RACINGS 雙碟",
-    "stock_number": "1996",
-    "price": 43000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114324454.jpg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-光陽-雷霆s150-racings-雙碟-1996",
-    "source_product_id": 17870750,
-    "original_name": "【新北樹林店】2017 光陽 雷霆S150 RACINGS 雙碟 #1996",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T16:58:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 394XX 公里",
-    "image_urls": []
-  },
-  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2019,
@@ -7218,34 +7520,6 @@
     ]
   },
   {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 GP 125 鼓煞",
-    "stock_number": "7528",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114168192.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2017-光陽-gp-125-鼓煞-7528",
-    "source_product_id": 17853713,
-    "original_name": "【台中旗艦店】2017 光陽 GP 125 鼓煞 #7528",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T11:11:43.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 33,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114168192.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168199.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168193.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168200.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168201.jpeg"
-    ]
-  },
-  {
     "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2026,
@@ -8212,35 +8486,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114013695.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013696.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013694.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 CLBCU KEYLESS",
-    "stock_number": "9523",
-    "price": 63000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114013240.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2023-三陽-clbcu-keyless-9523",
-    "source_product_id": 17834614,
-    "original_name": "【新北樹林店】2023 三陽 CLBCU KEYLESS #9523",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T20:20:02.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 138XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114013240.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013239.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013242.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013244.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013243.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114013241.jpeg"
     ]
   },
   {
@@ -9410,36 +9655,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 GP 125 ABS",
-    "stock_number": "8300",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113856418.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2020-光陽-gp-125-abs-8300-1",
-    "source_product_id": 17815839,
-    "original_name": "優惠 【新北樹林店】2020 光陽 GP 125 ABS #8300",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T20:07:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 42000,
-    "mileage": "約 364XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113856418.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856419.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856420.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856421.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856422.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113856423.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "SUZUKI",
     "year": 2018,
     "model": "台鈴 GSX-150 BANDIT 小海盜 (印尼版)",
@@ -9987,35 +10202,6 @@
   {
     "store": "新北樹林店",
     "brand": "KYMCO",
-    "year": 2025,
-    "model": "光陽 RTS R 165 ABS + TSC 電推",
-    "stock_number": "1665",
-    "price": 90000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825657.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2025-光陽-rts-r-165-abs-tsc-電推-1665--1",
-    "source_product_id": 17809710,
-    "original_name": "【新北樹林店】2025 光陽 RTS R 165 ABS + TSC 電推 #1665",
-    "cc": 165,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:32:03.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 79XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825657.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825658.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825659.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825660.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825661.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825662.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
     "year": 2015,
     "model": "光陽 金牌 125",
     "stock_number": "2359",
@@ -10040,35 +10226,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825535.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825536.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825537.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2025,
-    "model": "光陽 GP125 碟煞",
-    "stock_number": "0120",
-    "price": 47000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825415.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2025-光陽-gp125-碟煞-0120-1",
-    "source_product_id": 17809693,
-    "original_name": "【新北樹林店】2025 光陽 GP125 碟煞 #0120",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:30:25.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 65XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825415.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825416.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825417.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825418.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825419.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825420.jpg"
     ]
   },
   {
@@ -10135,36 +10292,6 @@
   {
     "store": "新北樹林店",
     "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 NEW CUXI 115 碟煞",
-    "stock_number": "5622",
-    "price": 42000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825267.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2018-山葉-new-cuxi-115-碟煞-5622--2",
-    "source_product_id": 17809677,
-    "original_name": "優惠 【新北樹林店】2018 山葉 NEW CUXI 115 碟煞 #5622",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:27:31.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 45000,
-    "mileage": "約 426XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825267.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825268.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825269.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825270.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825271.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825272.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 勁戰六代 125 ABS",
     "stock_number": "7926",
@@ -10190,35 +10317,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825223.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825224.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825225.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2025,
-    "model": "光陽 RTS R 165 ABS + TSC 電推",
-    "stock_number": "5809",
-    "price": 94000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825158.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2025-光陽-rts-r-165-abs-tsc-電推-5809-1",
-    "source_product_id": 17809636,
-    "original_name": "【新北樹林店】2025 光陽 RTS R 165 ABS + TSC 電推 #5809",
-    "cc": 165,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:25:41.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 2,4XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825158.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825159.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825160.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825161.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825162.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825163.jpg"
     ]
   },
   {
@@ -10280,36 +10378,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825087.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825088.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825089.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 BWSR 125",
-    "stock_number": "6516",
-    "price": 46000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825065.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2020-山葉-bwsr-125-6516--2",
-    "source_product_id": 17809620,
-    "original_name": "優惠 【新北樹林店】2020 山葉 BWSR 125 #6516",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:23:01.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 48000,
-    "mileage": "約 354XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825065.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825066.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825068.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825069.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825070.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825071.jpg"
     ]
   },
   {
@@ -10436,65 +10504,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 NICE 100",
-    "stock_number": "3335",
-    "price": 33000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113824617.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/copy-新北樹林店-2020-光陽-nice-100-3335",
-    "source_product_id": 17809584,
-    "original_name": "優惠 【新北樹林店】2020 光陽 NICE 100 #3335",
-    "cc": 100,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T14:31:12.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 36000,
-    "mileage": "約 135XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113824617.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824618.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824619.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824620.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824621.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824622.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "光陽 雷霆S150 RACINGS ABS",
-    "stock_number": "9365",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113824605.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2022-光陽-雷霆s150-racings-abs-9365",
-    "source_product_id": 17809582,
-    "original_name": "【新北樹林店】2022 光陽 雷霆S150 RACINGS ABS #9365",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:17:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 427XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113824605.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824607.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824608.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824609.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824610.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824611.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "AEON",
     "year": 2018,
     "model": "宏佳騰 MY150",
@@ -10522,36 +10531,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113824563.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824564.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824565.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 JOG 125 鼓煞",
-    "stock_number": "7832",
-    "price": 40000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113824537.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2023-山葉-jog-125-鼓煞-7832-2",
-    "source_product_id": 17809576,
-    "original_name": "優惠 【新北樹林店】2023 山葉 JOG 125 鼓煞 #7832",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:15:49.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 45000,
-    "mileage": "約 46XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113824537.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824538.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824539.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824540.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824541.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824542.jpg"
     ]
   },
   {
