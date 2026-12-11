@@ -1,5 +1,71 @@
 [
   {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉YAMAHA YZF-R3(碟煞)(ABS)",
+    "stock_number": "6236",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114823695.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-山葉yamaha-yzf-r3-碟煞-abs-6236-",
+    "source_product_id": 17940791,
+    "original_name": "【高雄店】2022 山葉YAMAHA YZF-R3(碟煞)(ABS)#6236",
+    "cc": 321,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T17:53:59.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 8,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114823695.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823691.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823692.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823694.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823690.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823693.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823687.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823689.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114823688.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽SYM JET SL 158(碟煞)(ABS+TCS)",
+    "stock_number": "3187",
+    "price": 89999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114822944.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-三陽sym-jet-sl-158-碟煞-abs-tcs-3187",
+    "source_product_id": 17940690,
+    "original_name": "【高雄店】2025 三陽SYM JET SL 158(碟煞)(ABS+TCS)#3187",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T17:42:50.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 26,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114822944.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822940.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822942.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822941.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822939.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822943.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822935.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822937.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822938.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114822936.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2012,
