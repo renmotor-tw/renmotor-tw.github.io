@@ -6,7 +6,8 @@ alter table public.renmotor_crm_leads
   add column if not exists line_identifier text not null default '' check (char_length(line_identifier) <= 100),
   add column if not exists customer_area text not null default '' check (char_length(customer_area) <= 100),
   add column if not exists paid_date date,
-  add column if not exists paid_amount integer check (paid_amount between 0 and 10000000);
+  add column if not exists paid_amount integer check (paid_amount between 0 and 10000000),
+  add column if not exists line_chat_url text not null default '' check (char_length(line_chat_url) <= 2048 and (line_chat_url = '' or line_chat_url ~ '^https://(chat[.]line[.]biz|manager[.]line[.]biz)(/|$)'));
 alter table public.renmotor_crm_leads drop constraint if exists renmotor_crm_payment_valid;
 alter table public.renmotor_crm_leads add constraint renmotor_crm_payment_valid check (
   (paid_date is null and paid_amount is null)
