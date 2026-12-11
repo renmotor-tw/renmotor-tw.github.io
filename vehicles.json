@@ -1,6 +1,43 @@
 [
   {
     "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2012,
+    "model": "山葉 BWSX 125 前碟後鼓",
+    "stock_number": "085",
+    "price": 32000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114816749.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2012-山葉-bwsx-125-前碟後鼓-085",
+    "source_product_id": 17939801,
+    "original_name": "【台南店】2012 山葉 BWSX 125 前碟後鼓#085",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T16:20:27.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 57,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114816749.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816740.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816747.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816746.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816743.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816748.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816745.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816739.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816744.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816741.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816736.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816737.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816742.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114816738.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "KYMCO",
     "year": 2023,
     "model": "光陽 大地名流125 (前碟後鼓)",
