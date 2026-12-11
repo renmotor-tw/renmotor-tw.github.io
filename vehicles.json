@@ -1,5 +1,71 @@
 [
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SL 125 (ABS+TCS/碟煞)",
+    "stock_number": "3233",
+    "price": 72000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114783139.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2023-三陽-jet-sl-125-abs-tcs-碟煞-3233",
+    "source_product_id": 17936099,
+    "original_name": "【台南店】2023 三陽 JET SL 125 (ABS+TCS/碟煞) #3233",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T10:32:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 13,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114783139.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783144.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783142.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783148.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783145.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783141.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783146.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783143.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783140.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783147.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783137.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783149.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114783138.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "GOGORO",
+    "year": 2022,
+    "model": "睿能 GOGORO SUPERSPORT ABS+TCS 雙碟",
+    "stock_number": "2690",
+    "price": 47000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114782860.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-睿能-gogoro-supersport-abs-tcs-雙碟-2690-",
+    "source_product_id": 17936082,
+    "original_name": "【桃園中壢店】2022 睿能 GOGORO SUPERSPORT ABS+TCS 雙碟 #2690",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-11T10:27:02.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 11,019 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114782860.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114782855.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114782856.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114782857.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114782858.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114782859.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2023,
@@ -18253,6 +18319,41 @@
       "https://cdn.store-assets.com/s/1336053/i/112164156.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112164158.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112164154.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 勁多利 150 鼓煞 (循環五檔)",
+    "stock_number": "8302",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112167326.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2024-光陽-勁多利-150-鼓煞-循環五檔-8302",
+    "source_product_id": 17616289,
+    "original_name": "【台南店】2024 光陽 勁多利 150 鼓煞 (循環五檔)#8302",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T10:37:00.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 152XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112167326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167332.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167333.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112167329.jpeg"
     ]
   },
   {
