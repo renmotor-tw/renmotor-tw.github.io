@@ -1,5 +1,31 @@
 [
   {
+    "store": "南台中店",
+    "brand": "PGO",
+    "year": 2014,
+    "model": "PGO JBUBU 115 雙碟",
+    "stock_number": "9709",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835735.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2014-pgo-jbubu-115-雙碟-9709-",
+    "source_product_id": 17942556,
+    "original_name": "【南台中店】2014 PGO JBUBU 115 雙碟 #9709",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T20:48:14.000+08:00",
+    "categories": [],
+    "mileage": "約 354XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114835735.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114835734.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114835733.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114835736.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114835737.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2023,
