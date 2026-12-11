@@ -1,5 +1,70 @@
 [
   {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽KYMCO KRV 180(碟煞)(ABS+TCS)",
+    "stock_number": "0099",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114832895.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2021-光陽kymco-krv-180-碟煞-abs-tcs-0099-",
+    "source_product_id": 17942170,
+    "original_name": "【高雄店】2021 光陽KYMCO KRV 180(碟煞)(ABS+TCS)#0099",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T19:23:55.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 10,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114832895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832896.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832893.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832898.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832889.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832892.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832890.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SUZUKI",
+    "year": 2018,
+    "model": "台鈴 GSX-S 150 ABS 雙碟 國際檔",
+    "stock_number": "1839",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114832330.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-台鈴-gsx-s-150-abs-雙碟-國際檔-1839",
+    "source_product_id": 17942125,
+    "original_name": "【桃園中壢店】2018 台鈴 GSX-S 150 ABS 雙碟 國際檔 #1839",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T19:11:26.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 16,174 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114832330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832333.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114832332.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2025,
@@ -24274,36 +24339,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113084410.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113084407.jpeg"
     ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2014,
-    "model": "山葉 勁戰三代 125",
-    "stock_number": "199",
-    "price": 20000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/108967292.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2014-山葉-勁戰三代-125-199",
-    "source_product_id": 17143475,
-    "original_name": "優惠 【台中旗艦店】2014 山葉 勁戰三代 125 #199",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-08-26T17:15:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 26000,
-    "mileage": "約 64.XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/108967292.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108967293.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108967294.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108967295.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/108967296.jpeg"
-    ],
-    "previous_price": 28000
   },
   {
     "store": "高雄店",
