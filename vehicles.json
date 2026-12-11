@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽KYMCO NEW MANY 125(碟煞)(ABS)",
+    "stock_number": "8777",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114789437.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2020-光陽kymco-new-many-125-碟煞-abs-8777",
+    "source_product_id": 17936637,
+    "original_name": "【高雄店】2020 光陽KYMCO NEW MANY 125(碟煞)(ABS)#8777",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T13:01:17.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 55,4XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114789437.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789433.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789438.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789436.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789440.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789439.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789434.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789432.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789431.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114789435.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2022,
     "model": "三陽SYM 活力VIVO 125(鼓煞)(CBS)",
