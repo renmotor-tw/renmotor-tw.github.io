@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽SYM 活力VIVO 125(鼓煞)(CBS)",
+    "stock_number": "0007",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114787183.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-三陽sym-活力vivo-125-鼓煞-cbs-0007",
+    "source_product_id": 17936467,
+    "original_name": "【高雄店】2022 三陽SYM 活力VIVO 125(鼓煞)(CBS)#0007",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-11T12:10:01.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 15,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114787183.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787179.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787181.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787180.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787184.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787178.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787185.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787186.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787187.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114787182.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2023,
@@ -2244,19 +2277,20 @@
     "year": 2020,
     "model": "三陽 JET S 125 ABS 雙碟",
     "stock_number": "1693",
-    "price": 56000,
+    "price": 52000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114569885.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-jet-s-125-abs-雙碟-1693-",
     "source_product_id": 17901031,
-    "original_name": "【桃園中壢店】2020 三陽 JET S 125 ABS 雙碟 #1693",
+    "original_name": "優惠 【桃園中壢店】2020 三陽 JET S 125 ABS 雙碟 #1693",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-09T10:39:30.000+08:00",
+    "source_published_at": "2026-12-09T10:39:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 56000,
     "mileage": "約 45,073 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114569885.jpeg",
@@ -2270,7 +2304,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114569894.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114569891.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114569895.jpeg"
-    ]
+    ],
+    "previous_price": 56000
   },
   {
     "store": "桃園中壢店",
@@ -3923,7 +3958,7 @@
     "year": 2023,
     "model": "哈特佛 雲豹 MINI PLUS 150 ABS 國際檔 雙碟",
     "stock_number": "7356",
-    "price": 53000,
+    "price": 50000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114447089.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-哈特佛-雲豹-mini-plus-150-abs-國際檔-雙碟-7356",
     "source_product_id": 17886285,
@@ -3932,7 +3967,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-07T10:28:54.000+08:00",
+    "source_published_at": "2026-12-07T10:28:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
@@ -3948,7 +3983,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114447094.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114447095.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114447093.jpeg"
-    ]
+    ],
+    "previous_price": 53000
   },
   {
     "store": "桃園中壢店",
@@ -6648,21 +6684,23 @@
     "year": 2018,
     "model": "睿能 GOGORO S2 SBS 雙碟",
     "stock_number": "0868",
-    "price": 28000,
+    "price": 23000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114171900.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2018-睿能-gogoro-s2-sbs-雙碟-0868",
     "source_product_id": 17854071,
-    "original_name": "【桃園中壢店】2018 睿能 GOGORO S2 SBS 雙碟 #0868",
+    "original_name": "優惠 【桃園中壢店】2018 睿能 GOGORO S2 SBS 雙碟 #0868",
     "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-01T20:30:01.000+08:00",
+    "compare_at_price": 28000,
+    "source_published_at": "2026-12-01T20:30:00.000+08:00",
     "categories": [
       "electric"
     ],
     "mileage": "約 21,915 公里",
-    "image_urls": []
+    "image_urls": [],
+    "previous_price": 28000
   },
   {
     "store": "台中旗艦店",
@@ -8650,7 +8688,7 @@
     "year": 2020,
     "model": "睿能 GOGORO 2 DELIGHT",
     "stock_number": "0935",
-    "price": 30000,
+    "price": 27000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113888774.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-睿能-gogoro-2-delight-0935-",
     "source_product_id": 17820216,
@@ -10492,19 +10530,20 @@
     "year": 2021,
     "model": "光陽 MANY 110 前碟後鼓",
     "stock_number": "0193",
-    "price": 47000,
+    "price": 43000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113783389.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2021-光陽-many-110-前碟後鼓-0193",
     "source_product_id": 17803701,
-    "original_name": "【桃園中壢店】2021 光陽 MANY 110 前碟後鼓 #0193",
+    "original_name": "優惠 【桃園中壢店】2021 光陽 MANY 110 前碟後鼓 #0193",
     "cc": 110,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-24T18:11:04.000+08:00",
+    "source_published_at": "2026-11-24T18:11:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 47000,
     "mileage": "約 31,483 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113783389.jpeg",
@@ -10517,7 +10556,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113783395.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113783390.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113783393.jpeg"
-    ]
+    ],
+    "previous_price": 47000
   },
   {
     "store": "台南店",
@@ -14712,13 +14752,13 @@
     "store": "台中太平店",
     "brand": "SYM",
     "year": 2023,
-    "model": "三陽 JETSL ABS+TCS",
+    "model": "三陽 JET 125 SL ABS+TCS",
     "stock_number": "9837",
     "price": 72000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113090720.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2023-三陽-jetsl-abs-tcs-9837",
     "source_product_id": 17726861,
-    "original_name": "優惠 【台中太平店】2023 三陽 JETSL ABS+TCS #9837",
+    "original_name": "優惠 【台中太平店】2023 三陽 JET 125 SL ABS+TCS #9837",
     "cc": 125,
     "km": null,
     "warranty": true,
