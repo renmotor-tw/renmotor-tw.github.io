@@ -7419,34 +7419,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2026,
-    "model": "三陽 JET SL SUPER C 158 改款",
-    "stock_number": "5636",
-    "price": 96000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114168474.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2026-三陽-jet-sl-super-c-158-改款-5636",
-    "source_product_id": 17853746,
-    "original_name": "【台中旗艦店】2026 三陽 JET SL SUPER C 158 改款 #5636",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-01T19:07:26.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 64X 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114168474.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168479.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168475.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168476.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114168477.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2025,
     "model": "山葉 勁戰七代 125 UBS+TCS",
@@ -14753,6 +14725,34 @@
       "https://cdn.store-assets.com/s/1336053/i/113127371.jpeg"
     ],
     "previous_price": 48000
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 GP 125 鼓煞",
+    "stock_number": "1827",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113127244.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-光陽-gp-125-鼓煞-1827",
+    "source_product_id": 17729700,
+    "original_name": "【台中旗艦店】2020 光陽 GP 125 鼓煞 #1827",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T13:51:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 35,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113127244.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127245.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127246.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127247.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127248.jpeg"
+    ]
   },
   {
     "store": "台南店",
