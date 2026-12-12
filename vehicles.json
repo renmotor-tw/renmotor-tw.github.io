@@ -1,6 +1,32 @@
 [
   {
     "store": "南台中店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL 125 ABS+TCS",
+    "stock_number": "8231",
+    "price": 78000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114850590.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-三陽-jet-sl-125-abs-tcs-8231-",
+    "source_product_id": 17944181,
+    "original_name": "【南台中店】2024 三陽 JET SL 125 ABS+TCS #8231",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T13:35:42.000+08:00",
+    "categories": [],
+    "mileage": "約 103XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114850590.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114850593.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114850589.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114850591.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114850592.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
     "brand": "KYMCO",
     "year": 2019,
     "model": "光陽 雷霆S 150 ABS",
