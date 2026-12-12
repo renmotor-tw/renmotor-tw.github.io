@@ -676,39 +676,6 @@
   },
   {
     "store": "高雄店",
-    "brand": "YAMAHA",
-    "year": 2022,
-    "model": "山葉YAMAHA YZF-R3(碟煞)(ABS)",
-    "stock_number": "6236",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114823695.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-山葉yamaha-yzf-r3-碟煞-abs-6236-",
-    "source_product_id": 17940791,
-    "original_name": "【高雄店】2022 山葉YAMAHA YZF-R3(碟煞)(ABS)#6236",
-    "cc": 321,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-11T17:53:59.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 8,7XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114823695.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823691.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823692.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823694.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823690.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823693.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823687.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823686.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823689.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114823688.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
     "brand": "SYM",
     "year": 2025,
     "model": "三陽SYM JET SL 158(碟煞)(ABS+TCS)",
@@ -7961,41 +7928,6 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 KRV MOTO 180 ABS+TCS+KEYLESS 雙碟",
-    "stock_number": "2978",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114109464.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2023-光陽-krv-moto-180-abs-tcs-keyless-雙碟-2978-",
-    "source_product_id": 17847255,
-    "original_name": "優惠 【桃園中壢店】 2023 光陽 KRV MOTO 180 ABS+TCS+KEYLESS 雙碟 #2978",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-30T17:38:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 78000,
-    "mileage": "約 27,260 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114109464.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109466.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109465.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109470.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109467.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109469.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109462.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109461.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109468.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114109463.jpeg"
-    ],
-    "previous_price": 78000
-  },
-  {
-    "store": "桃園中壢店",
     "brand": "AEON",
     "year": 2020,
     "model": "宏佳騰 MY150 國際檔 雙碟",
@@ -9166,35 +9098,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113908648.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113908650.jpeg"
     ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 MMBCU 小改款 (非電推)",
-    "stock_number": "5269",
-    "price": 90000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113908224.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2025-三陽-mmbcu-小改款-非電推-5269",
-    "source_product_id": 17822252,
-    "original_name": "【新北中和店】2025 三陽 MMBCU 小改款 (非電推) #5269",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-26T16:13:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 18XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113908224.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113908226.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113908227.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113908229.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113908228.jpeg"
-    ],
-    "previous_price": 94000
   },
   {
     "store": "台南店",
@@ -22762,41 +22665,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110466299.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110466300.jpeg"
     ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "YAMAHA",
-    "year": 2014,
-    "model": "山葉YAMAHA CUXi 115(碟煞)",
-    "stock_number": "608",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110461893.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2014-山葉yamaha-cuxi-115-碟煞-608",
-    "source_product_id": 17398400,
-    "original_name": "優惠 【高雄店】2014 山葉YAMAHA CUXi 115(碟煞)#608",
-    "cc": 115,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-09-24T10:41:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 35000,
-    "mileage": "約 59,4XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110461893.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461898.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461899.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461895.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461896.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461901.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461900.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461892.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461897.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110461894.jpeg"
-    ],
-    "previous_price": 35000
   },
   {
     "store": "南台中店",
