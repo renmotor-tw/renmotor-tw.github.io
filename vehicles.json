@@ -6245,34 +6245,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "PGO",
-    "year": 2016,
-    "model": "PGO JBUBU 115 ABS",
-    "stock_number": "0955",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114284237.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2016-pgo-jbubu-115-abs-0955-",
-    "source_product_id": 17865837,
-    "original_name": "【台中旗艦店】2016 PGO JBUBU 115 ABS #0955",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-03T19:46:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 8,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114284237.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114284235.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114284233.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114284236.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114284234.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2017,
     "model": "山葉 SMAX 155",
@@ -10867,37 +10839,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113764058.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113764059.jpeg"
     ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2026,
-    "model": "山葉 R15M V4 155 ABS+TCS 雙碟 國際檔 公司車",
-    "stock_number": "9112",
-    "price": 105000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113754857.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2026-山葉-r15m-v4-155-abs-tcs-雙碟-國際檔-公司車-9112",
-    "source_product_id": 17799261,
-    "original_name": "優惠 【桃園中壢店】2026 山葉 R15M V4 155 ABS+TCS 雙碟 國際檔 公司車 #9112",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T14:40:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "compare_at_price": 108000,
-    "mileage": "約 5,159 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113754857.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113754859.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113754861.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113754858.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113754860.jpeg"
-    ],
-    "previous_price": 108000
   },
   {
     "store": "新北中和店",
