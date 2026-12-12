@@ -6022,34 +6022,6 @@
   {
     "store": "台中太平店",
     "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 VJR 125 4V TCS",
-    "stock_number": "8777",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114285220.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中太平店-2023-光陽-vjr-125-4v-tcs-8777",
-    "source_product_id": 17865976,
-    "original_name": "【台中太平店】2023 光陽 VJR 125 4V TCS #8777",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-03T20:20:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 32XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114285220.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114285221.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114285217.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114285218.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114285219.jpeg"
-    ]
-  },
-  {
-    "store": "台中太平店",
-    "brand": "KYMCO",
     "year": 2022,
     "model": "光陽 VJR 125 4V",
     "stock_number": "0966",
@@ -9372,34 +9344,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113857062.jpeg"
     ],
     "previous_price": 42000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "GOGORO",
-    "year": 2019,
-    "model": "睿能 GOGORO 2 PLUS",
-    "stock_number": "2182",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113856953.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2019-睿能-gogoro-2-plus-2182",
-    "source_product_id": 17815880,
-    "original_name": "【台中旗艦店】2019 睿能 GOGORO 2 PLUS #2182",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-25T20:16:40.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 18,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113856953.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113856950.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113856954.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113856952.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113856951.jpeg"
-    ]
   },
   {
     "store": "新北樹林店",
@@ -17127,43 +17071,6 @@
     ]
   },
   {
-    "store": "台中太平店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "光陽 KRV 180 (TCS+ABS)",
-    "stock_number": "3170",
-    "price": 66000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112490847.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2022-光陽-krv-180-tcs-3170",
-    "source_product_id": 17654186,
-    "original_name": "優惠 【台中太平店】2022 光陽 KRV 180 (TCS+ABS) #3170",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-02T19:51:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 72000,
-    "mileage": "約 18,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112490847.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112490844.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112490846.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112490843.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112490845.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654767.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654765.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654763.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654766.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654768.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654762.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112654764.jpeg"
-    ],
-    "previous_price": 70000
-  },
-  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2016,
@@ -23494,36 +23401,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109754064.jpeg"
     ],
     "previous_price": 70000
-  },
-  {
-    "store": "台中太平店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 NICE 100 (前後鼓煞)",
-    "stock_number": "8993",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109744032.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2021-光陽-nice-100-8993",
-    "source_product_id": 17293634,
-    "original_name": "優惠 【台中太平店】2021 光陽 NICE 100 (前後鼓煞) #8993",
-    "cc": 100,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-21T11:34:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 35000,
-    "mileage": "約 16,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109744032.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109744036.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109744033.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109744035.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109744034.jpeg"
-    ],
-    "previous_price": 33000
   },
   {
     "store": "台中太平店",
