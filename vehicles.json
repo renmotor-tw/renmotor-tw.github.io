@@ -1,5 +1,42 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 RS NEO 125 (前碟後鼓)",
+    "stock_number": "6118",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114870552.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2021-山葉-rs-neo-125-前碟後鼓-6118",
+    "source_product_id": 17947412,
+    "original_name": "【台南店】2021 山葉 RS NEO 125 (前碟後鼓) #6118",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T20:57:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 245XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114870552.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870542.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870550.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870551.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870541.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870539.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870544.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870540.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870543.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870548.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114870545.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "HONDA",
     "year": 2016,
@@ -567,36 +604,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114835543.jpg",
       "https://cdn.store-assets.com/s/1336053/i/114835544.jpg",
       "https://cdn.store-assets.com/s/1336053/i/114835545.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2014,
-    "model": "光陽 MANY 110 碟煞",
-    "stock_number": "121",
-    "price": 29000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114835509.jpg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2014-光陽-many-110-碟煞-121-1",
-    "source_product_id": 17942524,
-    "original_name": "優惠 【新北樹林店】2014 光陽 MANY 110 碟煞 #121",
-    "cc": 110,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-11T20:38:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 33000,
-    "mileage": "約 464XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114835509.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114835510.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114835511.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114835512.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114835513.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114835514.jpg"
     ]
   },
   {
