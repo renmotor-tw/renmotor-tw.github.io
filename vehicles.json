@@ -1,5 +1,34 @@
 [
   {
+    "store": "新竹店",
+    "brand": "HONDA",
+    "year": 2016,
+    "model": "本田 MSX 125 SF 倒叉 國際四檔",
+    "stock_number": "6198",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114863611.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2016-本田-msx-125-sf-倒叉-國際四檔-6198",
+    "source_product_id": 17946186,
+    "original_name": "【新竹店】2016 本田 MSX 125 SF 倒叉 國際四檔 #6198",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-12T19:37:36.000+08:00",
+    "categories": [
+      "up-to-125",
+      "white-manual"
+    ],
+    "mileage": "約 9,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114863611.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114863608.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114863610.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114863609.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114863612.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "HONDA",
     "year": 2024,
@@ -61,17 +90,17 @@
     "brand": "GOGORO",
     "year": 2023,
     "model": "睿能 GOGORO SUPER SPORT TCS+ABS 雙碟",
-    "stock_number": "3622",
+    "stock_number": "2511",
     "price": 48000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114861382.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新竹店-2023-睿能-gogoro-super-sport-tcs-abs-雙碟-3622",
     "source_product_id": 17946044,
-    "original_name": "【新竹店】2023 睿能 GOGORO SUPER SPORT TCS+ABS 雙碟 #3622",
+    "original_name": "【新竹店】2023 睿能 GOGORO SUPER SPORT TCS+ABS 雙碟 #2511",
     "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-12T18:40:51.000+08:00",
+    "source_published_at": "2026-12-12T18:40:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -8697,36 +8726,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113974629.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113974630.jpeg"
     ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 JET SL 125 ABS + TCS",
-    "stock_number": "9151",
-    "price": 69999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114204769.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-三陽-jet-sl-125-abs-tcs-9151",
-    "source_product_id": 17857823,
-    "original_name": "優惠 【花蓮店】2023 三陽 JET SL 125 ABS + TCS #9151",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T16:19:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 72000,
-    "mileage": "約 14xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114204769.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114204766.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114204770.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114204771.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114204768.jpeg"
-    ],
-    "previous_price": 72000
   },
   {
     "store": "新北新莊店",
