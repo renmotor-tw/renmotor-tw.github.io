@@ -1,6 +1,32 @@
 [
   {
     "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 雷霆S 150 ABS",
+    "stock_number": "5138",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114847534.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2019-光陽-雷霆s-150-abs-5138-",
+    "source_product_id": 17943835,
+    "original_name": "【南台中店】2019 光陽 雷霆S 150 ABS #5138",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T11:04:03.000+08:00",
+    "categories": [],
+    "mileage": "約 277XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114847534.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114847536.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114847533.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114847535.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114847537.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
     "brand": "PGO",
     "year": 2014,
     "model": "PGO JBUBU 115 雙碟",
@@ -9454,17 +9480,18 @@
     "year": 2017,
     "model": "光陽 雷霆S 150 雙碟",
     "stock_number": "6686",
-    "price": 42000,
+    "price": 38000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113858706.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2017-光陽-雷霆s-150-雙碟-6686-",
     "source_product_id": 17816014,
-    "original_name": "【南台中店】2017 光陽 雷霆S 150 雙碟 #6686",
+    "original_name": "優惠 【南台中店】2017 光陽 雷霆S 150 雙碟 #6686",
     "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
     "source_published_at": "2026-12-03T12:27:00.000+08:00",
     "categories": [],
+    "compare_at_price": 42000,
     "mileage": "約 339XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113858706.jpeg",
@@ -9472,7 +9499,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113858705.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113858709.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113858707.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "台中旗艦店",
