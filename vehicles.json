@@ -1,5 +1,92 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "2808",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114859887.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-三陽-drg-158-tcs-七期-2808",
+    "source_product_id": 17945942,
+    "original_name": "【新北樹林店】2023 三陽 DRG 158 TCS 七期 #2808",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T18:04:55.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 23,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114859887.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859882.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859883.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859886.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859885.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859884.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 BWS 125 水冷",
+    "stock_number": "1203",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114859763.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2021-山葉-bws-125-水冷-1203",
+    "source_product_id": 17945926,
+    "original_name": "【新北樹林店】2021 山葉 BWS 125 水冷 #1203",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T18:00:30.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 36,2XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114859763.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859764.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859765.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859766.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859767.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859768.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "AEON",
+    "year": 2014,
+    "model": "宏佳騰 MY150 (國際五檔/雙碟)",
+    "stock_number": "560",
+    "price": 29000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114859731.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2014-宏佳騰-my150-國際五檔-雙碟-560",
+    "source_product_id": 17945902,
+    "original_name": "【新北樹林店】2014 宏佳騰 MY150 (國際五檔/雙碟) #560",
+    "cc": 150,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-12T17:56:28.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 24,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114859731.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859730.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859726.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859727.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859729.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114859728.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "SYM",
     "year": 2024,
