@@ -11963,19 +11963,20 @@
     "year": 2024,
     "model": "山葉 AUGUR 155",
     "stock_number": "1231",
-    "price": 76000,
+    "price": 72000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113627556.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2024-山葉-augur-155-1231",
     "source_product_id": 17783494,
-    "original_name": "【新北中和店】2024 山葉 AUGUR 155#1231",
+    "original_name": "優惠 【新北中和店】2024 山葉 AUGUR 155#1231",
     "cc": 155,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-21T20:41:21.000+08:00",
+    "source_published_at": "2026-11-21T20:41:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 75000,
     "mileage": "約 13XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113627556.jpeg",
@@ -11983,7 +11984,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113627558.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113627560.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113627557.jpeg"
-    ]
+    ],
+    "previous_price": 76000
   },
   {
     "store": "台南店",
