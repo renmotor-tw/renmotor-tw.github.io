@@ -1,5 +1,62 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "HONDA",
+    "year": 2024,
+    "model": "本田 CBR150R ABS 雙碟 倒叉 國際檔",
+    "stock_number": "8080",
+    "price": 115000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114862172.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-本田-cbr150r-abs-雙碟-倒叉-國際檔-8080",
+    "source_product_id": 17946085,
+    "original_name": "【桃園中壢店】2024 本田 CBR150R ABS 雙碟 倒叉 國際檔 #8080",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T19:04:26.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 1,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114862172.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862174.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862176.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862173.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862175.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL 125 ABS+TCS 雙碟",
+    "stock_number": "9016",
+    "price": 83000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114862127.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-jet-sl-125-abs-tcs-雙碟-9016",
+    "source_product_id": 17946071,
+    "original_name": "【桃園中壢店】2024 三陽 JET SL 125 ABS+TCS 雙碟 #9016",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-12T19:01:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 20,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114862127.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862125.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862128.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862126.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114862124.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "GOGORO",
     "year": 2023,
@@ -10158,36 +10215,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113824987.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824989.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113824992.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2021,
-    "model": "山葉 LIMI 125",
-    "stock_number": "8792",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113824895.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2021-山葉-limi-125-8792-1",
-    "source_product_id": 17809609,
-    "original_name": "優惠 【新北樹林店】2021 山葉 LIMI 125 #8792",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:21:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 55000,
-    "mileage": "約 26,6XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113824895.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824900.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824902.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824903.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824904.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113824905.jpg"
     ]
   },
   {
