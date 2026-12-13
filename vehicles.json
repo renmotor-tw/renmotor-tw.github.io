@@ -1,5 +1,89 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 CLBCU 125 鑰匙版",
+    "stock_number": "7301",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893225.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-三陽-clbcu-125-鑰匙版-7301",
+    "source_product_id": 17951510,
+    "original_name": "【台中旗艦店】2025 三陽 CLBCU 125 鑰匙版 #7301",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T14:09:02.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893225.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893226.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893228.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893227.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893229.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SUZUKI",
+    "year": 2026,
+    "model": "台鈴 SALUTO 125",
+    "stock_number": "3738",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893171.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2026-台鈴-saluto-125-3738",
+    "source_product_id": 17951499,
+    "original_name": "【台中旗艦店】2026 台鈴 SALUTO 125 #3738",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T14:06:53.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893171.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893173.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893172.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893174.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893175.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 MMBCU 158",
+    "stock_number": "3737",
+    "price": 80000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893069.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-三陽-mmbcu-158-3737",
+    "source_product_id": 17951485,
+    "original_name": "【台中旗艦店】2023 三陽 MMBCU 158 #3737",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T14:04:54.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 24,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893069.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893072.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2021,
