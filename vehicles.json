@@ -1,6 +1,62 @@
 [
   {
     "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 FORCE 155",
+    "stock_number": "1399",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893849.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2017-山葉-force-155-1399",
+    "source_product_id": 17951589,
+    "original_name": "【台中旗艦店】2017 山葉 FORCE 155 #1399",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T14:32:49.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 66,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893849.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893850.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893851.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893852.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893853.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 FORCE 155",
+    "stock_number": "8000",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893856.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-山葉-force-155-8000",
+    "source_product_id": 17951582,
+    "original_name": "【台中旗艦店】2018 山葉 FORCE 155 #8000",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T14:31:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 38,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893856.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893858.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893859.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893857.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893860.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
     "brand": "SYM",
     "year": 2025,
     "model": "三陽 CLBCU 125 鑰匙版",
