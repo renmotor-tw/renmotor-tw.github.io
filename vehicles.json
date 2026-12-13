@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽SYM 螞蟻4MICA 150(碟煞)",
+    "stock_number": "0225",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114890239.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-三陽sym-螞蟻4mica-150-碟煞-0225",
+    "source_product_id": 17950986,
+    "original_name": "【高雄店】2022 三陽SYM 螞蟻4MICA 150(碟煞)#0225",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-13T11:40:21.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 34,6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114890239.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890237.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890240.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890241.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890238.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890235.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890232.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890233.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890234.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114890236.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2021,
@@ -6693,34 +6726,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 JET SL 158",
-    "stock_number": "9888",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114254321.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-jet-sl-158-9888",
-    "source_product_id": 17862228,
-    "original_name": "【新北中和店】2024 三陽 JET SL 158 #9888",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-03T13:25:23.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 4XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114254321.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114254320.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114254318.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114254322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114254319.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
     "brand": "GOGORO",
     "year": 2021,
     "model": "GOGORO VIVA MIX",
@@ -8359,19 +8364,20 @@
     "year": 2024,
     "model": "三陽SYM 4MICA 150(碟煞)(ABS)",
     "stock_number": "9909",
-    "price": 75000,
+    "price": 72000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114050685.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2024-三陽sym-4mica-150-碟煞-abs-9909",
     "source_product_id": 17839330,
-    "original_name": "【高雄店】2024 三陽SYM 4MICA 150(碟煞)(ABS)#9909",
+    "original_name": "優惠 【高雄店】2024 三陽SYM 4MICA 150(碟煞)(ABS)#9909",
     "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-29T16:02:12.000+08:00",
+    "source_published_at": "2026-11-29T16:02:00.000+08:00",
     "categories": [
       "126-150"
     ],
+    "compare_at_price": 75000,
     "mileage": "約 14,0XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114050685.jpeg",
@@ -8384,7 +8390,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114050683.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114050689.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114050684.jpeg"
-    ]
+    ],
+    "previous_price": 75000
   },
   {
     "store": "新北樹林店",
@@ -12249,34 +12256,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113529811.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113529813.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113529815.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 勁戰四代 125",
-    "stock_number": "5758",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113519183.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2018-山葉-勁戰四代-125-5758",
-    "source_product_id": 17770472,
-    "original_name": "【新北中和店】2018 山葉 勁戰四代 125#5758",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-19T14:56:48.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 55XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113519183.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113519182.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113519180.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113519184.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113519181.jpeg"
     ]
   },
   {
