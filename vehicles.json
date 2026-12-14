@@ -20483,7 +20483,7 @@
     "year": 2017,
     "model": "光陽KYMCO LIKE 125(碟煞)",
     "stock_number": "3607",
-    "price": 39999,
+    "price": 33000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111140085.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2017-光陽kymco-like-125-碟煞-3607",
     "source_product_id": 17483998,
@@ -20492,7 +20492,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-10-07T11:35:24.000+08:00",
+    "source_published_at": "2026-10-07T11:35:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -20508,7 +20508,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111140082.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111140080.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111140086.jpeg"
-    ]
+    ],
+    "previous_price": 39999
   },
   {
     "store": "高雄店",
