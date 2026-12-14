@@ -1,5 +1,31 @@
 [
   {
+    "store": "南台中店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 MMBCU 158 ABS+TCS",
+    "stock_number": "6262",
+    "price": 86000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114937918.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-三陽-mmbcu-158-abs-tcs-6262-",
+    "source_product_id": 17957095,
+    "original_name": "【南台中店】2024 三陽 MMBCU 158 ABS+TCS #6262",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T15:36:46.000+08:00",
+    "categories": [],
+    "mileage": "約 25XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114937918.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114937917.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114937915.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114937916.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114937919.jpeg"
+    ]
+  },
+  {
     "store": "台中太平店",
     "brand": "GOGORO",
     "year": 2018,
