@@ -1,6 +1,91 @@
 [
   {
     "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 新豪邁 125 碟煞 VCS",
+    "stock_number": "5331",
+    "price": 44000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114944824.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-光陽-新豪邁-125-碟煞-vcs-5331",
+    "source_product_id": 17958989,
+    "original_name": "【新北中和店】2024 光陽 新豪邁 125 碟煞 VCS#5331",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T16:50:33.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114944824.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944821.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944823.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944822.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944825.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "5555",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114944537.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-勁戰五代-125-雙碟-5555",
+    "source_product_id": 17958797,
+    "original_name": "【新北中和店】2020 山葉 勁戰五代 125 雙碟 #5555",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T16:46:08.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 37XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114944537.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944534.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944538.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944536.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944535.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 MT-15 叉",
+    "stock_number": "8537",
+    "price": 58000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114944376.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-mt-15-叉-8537",
+    "source_product_id": 17958569,
+    "original_name": "【新北中和店】2020 山葉 MT-15 叉 #8537",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-14T16:42:50.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 5XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114944376.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944375.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944374.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944372.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944373.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 勁戰五代 125 雙碟",
