@@ -1,5 +1,89 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "6915",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114944159.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-勁戰五代-125-雙碟-6915",
+    "source_product_id": 17958262,
+    "original_name": "【新北中和店】2020 山葉 勁戰五代 125 雙碟 #6915",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T16:38:42.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 38XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114944159.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944157.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944158.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944155.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114944156.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "GOGORO",
+    "year": 2024,
+    "model": "GOGORO JEGO 單電池版",
+    "stock_number": "3018",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114943939.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-gogoro-jego-單電池版-3018",
+    "source_product_id": 17957970,
+    "original_name": "【新北中和店】2024 GOGORO JEGO 單電池版 #3018",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-14T16:35:33.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 6XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114943939.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943938.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943941.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943940.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943937.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "GOGORO",
+    "year": 2017,
+    "model": "GOGORO 2 PLUS",
+    "stock_number": "3173",
+    "price": 23000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114943677.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-gogoro-2-plus-3173",
+    "source_product_id": 17957557,
+    "original_name": "【新北中和店】2017 GOGORO 2 PLUS #3173",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-14T16:30:02.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 11XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114943677.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943680.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943681.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943678.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114943679.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "SYM",
     "year": 2024,
@@ -1503,7 +1587,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-11T15:48:39.000+08:00",
+    "source_published_at": "2026-12-11T15:48:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
