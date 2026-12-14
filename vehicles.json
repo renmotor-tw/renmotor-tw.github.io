@@ -9754,32 +9754,6 @@
     ]
   },
   {
-    "store": "南台中店",
-    "brand": "KYMCO",
-    "year": 2025,
-    "model": "光陽 X-TOWN ST 250 TCS",
-    "stock_number": "6989",
-    "price": 108000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113849739.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2025-光陽-x-town-st-250-tcs-6989-",
-    "source_product_id": 17815210,
-    "original_name": "【南台中店】2025 光陽 X-TOWN ST 250 TCS #6989",
-    "cc": 250,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T17:47:00.000+08:00",
-    "categories": [],
-    "mileage": "約 8XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113849739.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113849740.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113849741.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113849743.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113849742.jpeg"
-    ]
-  },
-  {
     "store": "新北新莊店",
     "brand": "KYMCO",
     "year": 2022,
@@ -23199,36 +23173,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109754064.jpeg"
     ],
     "previous_price": 70000
-  },
-  {
-    "store": "台中太平店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 DRG 158 七期(ABS+TCS) (破盤特價款)",
-    "stock_number": "2756",
-    "price": 49000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109689988.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2021-三陽-drg-158-tcs-七期-2756",
-    "source_product_id": 17284529,
-    "original_name": "優惠 【台中太平店】2021 三陽 DRG 158 七期(ABS+TCS) #2756(破盤特價款)",
-    "cc": 158,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-09-08T13:19:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 65000,
-    "mileage": "約 40,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109689988.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109689990.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109689986.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109689987.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109689989.jpeg"
-    ],
-    "previous_price": 63000
   },
   {
     "store": "新北中和店",
