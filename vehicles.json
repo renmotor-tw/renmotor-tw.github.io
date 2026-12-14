@@ -644,35 +644,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2021,
-    "model": "山葉 BWS 125 水冷",
-    "stock_number": "1203",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114859763.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2021-山葉-bws-125-水冷-1203",
-    "source_product_id": 17945926,
-    "original_name": "【新北樹林店】2021 山葉 BWS 125 水冷 #1203",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-12T18:00:30.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 36,2XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114859763.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114859764.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114859765.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114859766.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114859767.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114859768.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "AEON",
     "year": 2014,
     "model": "宏佳騰 MY150 (國際五檔/雙碟)",
@@ -18481,36 +18452,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111879768.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111879764.jpeg"
     ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 活力 125 前碟後鼓",
-    "stock_number": "5312",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111869012.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021-三陽-活力-125-前碟後鼓-5312",
-    "source_product_id": 17584438,
-    "original_name": "優惠 【新竹店】2021 三陽 活力 125 前碟後鼓 #5312",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-22T00:31:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 38000,
-    "mileage": "約 49,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111869012.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111869013.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111869014.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111869015.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111869016.jpeg"
-    ],
-    "previous_price": 35000
   },
   {
     "store": "新竹店",
