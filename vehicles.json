@@ -677,6 +677,62 @@
   },
   {
     "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 FIDDLE 125 ABS",
+    "stock_number": "8663",
+    "price": 47000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114894072.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-三陽-fiddle-125-abs-8663",
+    "source_product_id": 17951621,
+    "original_name": "【台中旗艦店】2021 三陽 FIDDLE 125 ABS #8663",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T20:30:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 31,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114894072.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894074.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894075.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉 勁戰6.5代 TCS",
+    "stock_number": "2666",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114894023.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2024-山葉-勁戰6-5代-tcs-2666",
+    "source_product_id": 17951617,
+    "original_name": "【台中旗艦店】2024 山葉 勁戰6.5代 TCS #2666",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T20:30:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 1,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114894023.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894030.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894033.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114894032.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2017,
     "model": "山葉 FORCE 155",
@@ -729,6 +785,34 @@
       "https://cdn.store-assets.com/s/1336053/i/114893859.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114893857.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114893860.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 FORCE 2.0 155",
+    "stock_number": "8895",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893426.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-山葉-force-2-0-155-8895",
+    "source_product_id": 17951534,
+    "original_name": "【台中旗艦店】2022 山葉 FORCE 2.0 155 #8895",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T20:30:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 31,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114893426.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893430.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893427.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893428.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114893429.jpeg"
     ]
   },
   {
@@ -2467,6 +2551,34 @@
       "https://cdn.store-assets.com/s/1336053/i/114687576.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687571.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687574.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "三陽 FNX 125 ABS",
+    "stock_number": "0655",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114683153.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-三陽-fnx-125-abs-0655-",
+    "source_product_id": 17922831,
+    "original_name": "【台中旗艦店】2019 三陽 FNX 125 ABS #0655",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T20:29:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114683153.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114683154.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114683155.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114683152.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114683156.jpeg"
     ]
   },
   {
