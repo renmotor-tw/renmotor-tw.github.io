@@ -1,5 +1,44 @@
 [
   {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 VJR 4V 125 TCS+ABS",
+    "stock_number": "0660",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114954632.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-光陽-vjr-4v-125-tcs-abs-0660",
+    "source_product_id": 17962090,
+    "original_name": "【台南店】 2022 光陽 VJR 4V 125 TCS+ABS #0660",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T21:00:06.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 256XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114954632.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954622.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954633.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954628.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954623.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954636.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954624.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954631.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954634.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954626.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954621.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954630.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954625.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954627.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954635.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114954629.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "GOGORO",
     "year": 2022,
