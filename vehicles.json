@@ -1,5 +1,117 @@
 [
   {
+    "store": "新竹店",
+    "brand": "GOGORO",
+    "year": 2022,
+    "model": "睿能 GOGORO VIVA MIX BELT SBS 雙碟",
+    "stock_number": "5881",
+    "price": 32000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114951654.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2022-睿能-gogoro-viva-mix-belt-sbs-雙碟-5881",
+    "source_product_id": 17961613,
+    "original_name": "【新竹店】2022 睿能 GOGORO VIVA MIX BELT SBS 雙碟 #5881",
+    "cc": null,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T19:01:07.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 16,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114951654.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951657.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951656.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951655.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951658.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 活力 VIVO 125 前碟後鼓",
+    "stock_number": "0959",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114951607.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-三陽-活力-vivo-125-前碟後鼓-0959",
+    "source_product_id": 17961609,
+    "original_name": "【新竹店】2020 三陽 活力 VIVO 125 前碟後鼓 #0959",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T18:59:49.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 19,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114951607.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951608.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951609.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951610.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951611.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 VINOORA 125 UBS 前碟後鼓",
+    "stock_number": "3397",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114951498.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2025-山葉-vinoora-125-ubs-前碟後鼓-3397",
+    "source_product_id": 17961604,
+    "original_name": "【新竹店】2025 山葉 VINOORA 125 UBS 前碟後鼓 #3397",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T18:58:33.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 12,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114951498.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951499.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951500.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951501.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951502.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 NEW MANY 125 ABS 雙碟",
+    "stock_number": "0335",
+    "price": 76000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114951383.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2026-光陽-new-many-125-abs-雙碟-0335",
+    "source_product_id": 17961597,
+    "original_name": "【新竹店】2026 光陽 NEW MANY 125 ABS 雙碟 #0335",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T18:57:05.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3,8XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114951383.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951380.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951381.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114951384.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2024,
