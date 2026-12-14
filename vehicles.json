@@ -1,5 +1,61 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 FORCE 155",
+    "stock_number": "8637",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114934068.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2019-山葉-force-155-8637-",
+    "source_product_id": 17956781,
+    "original_name": "【台中太平店】2019 山葉 FORCE 155 #8637",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T15:09:45.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 33.XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114934068.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114934067.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114934065.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114934070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114934066.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 RTS 165 ABS+TCS",
+    "stock_number": "3327",
+    "price": 85000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114933965.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2025-光陽-rts-165-abs-tcs-3327-",
+    "source_product_id": 17956777,
+    "original_name": "【台中太平店】2025 光陽 RTS 165 ABS+TCS #3327",
+    "cc": 165,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-14T15:08:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 10.XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114933965.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114933967.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114933966.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114933964.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114933963.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "KYMCO",
     "year": 2024,
@@ -19842,35 +19898,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111348358.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111348356.jpeg"
     ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 新名流 125 鼓煞",
-    "stock_number": "5806",
-    "price": 34000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2020-光陽-新名流-125-鼓煞-5806",
-    "source_product_id": 17855949,
-    "original_name": "【花蓮店】2020 光陽 新名流 125 鼓煞 #5806",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T12:23:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 29xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188544.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188546.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188543.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188541.jpeg"
-    ],
-    "previous_price": 36000
   },
   {
     "store": "桃園中壢店",
