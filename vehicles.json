@@ -20427,11 +20427,11 @@
     "year": 2017,
     "model": "光陽KYMCO LIKE 125(碟煞)",
     "stock_number": "3607",
-    "price": 33000,
+    "price": 32000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111140085.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2017-光陽kymco-like-125-碟煞-3607",
     "source_product_id": 17483998,
-    "original_name": "【高雄店】2017 光陽KYMCO LIKE 125(碟煞)#3607",
+    "original_name": "優惠 【高雄店】2017 光陽KYMCO LIKE 125(碟煞)#3607",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -20440,6 +20440,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 39999,
     "mileage": "約 67,1XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111140085.jpeg",
@@ -23527,7 +23528,7 @@
     "year": 2024,
     "model": "宏佳騰AEON MY150 RETRO(碟煞)(ABS)",
     "stock_number": "0362",
-    "price": 58000,
+    "price": 56000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/109084331.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2024-宏佳騰aeon-my150-retro-碟煞-abs-0362",
     "source_product_id": 17169560,
@@ -23554,7 +23555,8 @@
       "https://cdn.store-assets.com/s/1336053/i/109084326.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109084327.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109084334.jpeg"
-    ]
+    ],
+    "previous_price": 58000
   },
   {
     "store": "花蓮店",
@@ -23590,11 +23592,11 @@
     "year": 2020,
     "model": "SYM三陽 FIDDLE 125(碟煞)(ABS)",
     "stock_number": "9658",
-    "price": 50000,
+    "price": 46000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/108581897.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2020-sym三陽-fiddle-125-碟煞-abs-9658",
     "source_product_id": 17080670,
-    "original_name": "【高雄店】2020 SYM三陽 FIDDLE 125(碟煞)(ABS)#9658",
+    "original_name": "優惠 【高雄店】2020 SYM三陽 FIDDLE 125(碟煞)(ABS)#9658",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -23603,6 +23605,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 50000,
     "mileage": "約 20,4XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/108581897.jpeg",
@@ -23615,7 +23618,8 @@
       "https://cdn.store-assets.com/s/1336053/i/108581890.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/108581891.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/108581893.jpeg"
-    ]
+    ],
+    "previous_price": 50000
   },
   {
     "store": "新北中和店",
@@ -23851,19 +23855,20 @@
     "year": 2017,
     "model": "光陽KYMCO ROMEO 125(碟煞)(ABS)",
     "stock_number": "9511",
-    "price": 38000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/106787982.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2017-光陽kymco-romeo-125-碟煞-abs-9511",
     "source_product_id": 16785640,
-    "original_name": "【高雄店】2017 光陽KYMCO ROMEO 125(碟煞)(ABS)#9511",
+    "original_name": "優惠 【高雄店】2017 光陽KYMCO ROMEO 125(碟煞)(ABS)#9511",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-07-19T16:16:57.000+08:00",
+    "source_published_at": "2026-07-19T16:16:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 38000,
     "mileage": "約 15,1XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/106787982.jpeg",
@@ -23876,7 +23881,8 @@
       "https://cdn.store-assets.com/s/1336053/i/106787974.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106787975.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106787976.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "新北中和店",
@@ -24212,11 +24218,11 @@
     "year": 2025,
     "model": "KYMCO光陽 Genie(鼓煞)",
     "stock_number": "3818",
-    "price": 49999,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113008071.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2025-kymco光陽-genie-鼓煞-3818",
     "source_product_id": 16002632,
-    "original_name": "【高雄店】2025 KYMCO光陽 Genie(鼓煞)#3818",
+    "original_name": "優惠 【高雄店】2025 KYMCO光陽 Genie(鼓煞)#3818",
     "cc": null,
     "km": null,
     "warranty": true,
@@ -24225,6 +24231,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 49999,
     "mileage": "約 11,3XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113008071.jpeg",
@@ -24237,7 +24244,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113008063.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113008062.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113008064.jpeg"
-    ]
+    ],
+    "previous_price": 49999
   },
   {
     "store": "新竹店",
