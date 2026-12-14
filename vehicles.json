@@ -1319,36 +1319,6 @@
     ]
   },
   {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2026,
-    "model": "三陽 JET SL SuperC 158 改款 CTCS版",
-    "stock_number": "3626",
-    "price": 99999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113182402.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2026-三陽-jet-sl-superc-158-改款-ctcs版-3626",
-    "source_product_id": 17734493,
-    "original_name": "優惠 【花蓮店】2026 三陽 JET SL SuperC 158 改款 CTCS版#3626",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-13T15:13:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 102000,
-    "mileage": "約 20xx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113182402.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182403.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182404.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182405.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182407.jpeg"
-    ],
-    "previous_price": 102000
-  },
-  {
     "store": "新竹店",
     "brand": "SYM",
     "year": 2025,
@@ -6525,7 +6495,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-03T18:24:03.000+08:00",
+    "source_published_at": "2026-12-03T18:24:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -7652,32 +7622,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114165683.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114165686.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114165684.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "光陽 VJR 4V 125 TCS",
-    "stock_number": "7786",
-    "price": 49999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114165414.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2022-光陽-vjr-4v-125-tcs-7786-",
-    "source_product_id": 17853373,
-    "original_name": "【南台中店】2022 光陽 VJR 4V 125 TCS #7786",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-01T17:50:18.000+08:00",
-    "categories": [],
-    "mileage": "約 147XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114165414.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114165416.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114165412.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114165413.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114165415.jpeg"
     ]
   },
   {
