@@ -636,16 +636,13 @@ def main():
         print(f"{store}: {sum(v['store']==store for v in vehicles)}", flush=True)
     # Public operational metadata only; no CRM or credential data.
     from datetime import timezone
-    import os
     status = {
         "last_success": datetime.now(timezone.utc).isoformat(),
         "state": "warning" if warnings else "success",
-        "total": len(vehicles), "source_count": len(products),
+        "total": len(vehicles),
         "added": len(new_ids - old_ids), "removed": len(old_ids - new_ids - warning_ids),
         "excluded_old": len((old_ids - new_ids) & warning_ids),
         "warning_count": len(warning_ids), "warnings": warnings[:100],
-        "run_id": os.environ.get("GITHUB_RUN_ID", ""),
-        "trigger": os.environ.get("GITHUB_EVENT_NAME", ""),
     }
     write_json(OUTPUT, vehicles)
     write_json(STATUS, status)
