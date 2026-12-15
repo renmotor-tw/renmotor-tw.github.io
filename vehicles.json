@@ -1,5 +1,66 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 SMAX 155 雙碟",
+    "stock_number": "552",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114970466.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2015-山葉-smax-155-雙碟-552",
+    "source_product_id": 17964018,
+    "original_name": "【桃園中壢店】2015 山葉 SMAX 155 雙碟 #552",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T11:09:31.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 41,980 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114970466.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970469.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970468.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970471.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970473.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970470.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970472.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970467.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 NEW MANY 125 雙碟",
+    "stock_number": "8688",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114970433.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-光陽-new-many-125-雙碟-8688",
+    "source_product_id": 17964012,
+    "original_name": "【桃園中壢店】2023 光陽 NEW MANY 125 雙碟 #8688",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T11:08:08.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 14,637 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114970433.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970438.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970435.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970436.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970432.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970439.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114970434.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2022,
@@ -8980,34 +9041,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2015,
-    "model": "山葉 SMAX 155 雙碟",
-    "stock_number": "552",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114004329.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2015-山葉-smax-155-雙碟-552",
-    "source_product_id": 17833489,
-    "original_name": "【桃園中壢店】2015 山葉 SMAX 155 雙碟 #552",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T16:58:44.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 41,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114004329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114004330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114004327.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114004326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114004331.jpeg"
-    ]
-  },
-  {
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2021,
@@ -9063,34 +9096,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113996655.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113996652.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113996651.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 NEW MANY 125 雙碟",
-    "stock_number": "8688",
-    "price": 60000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113979511.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2023-光陽-new-many-125-雙碟-8688",
-    "source_product_id": 17830606,
-    "original_name": "【桃園中壢店】2023 光陽 NEW MANY 125 雙碟 #8688",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-28T11:39:57.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113979511.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113979509.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113979507.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113979508.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113979510.jpeg"
     ]
   },
   {
@@ -23225,40 +23230,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109797569.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109797567.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109797563.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽KYMCO NICE 100(鼓煞)",
-    "stock_number": "7303",
-    "price": 22000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109795714.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2020-光陽kymco-nice-125-鼓煞-7303",
-    "source_product_id": 17302757,
-    "original_name": "優惠 【高雄店】2020 光陽KYMCO NICE 100(鼓煞) #7303",
-    "cc": 100,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-06T13:31:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 36000,
-    "mileage": "約 20,7XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109795714.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795719.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795720.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795715.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795721.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795716.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795718.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795712.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795713.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109795717.jpeg"
     ]
   },
   {
