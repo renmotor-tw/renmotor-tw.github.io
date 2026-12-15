@@ -1,6 +1,38 @@
 [
   {
     "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2013,
+    "model": "光陽KYMCO MANY 110(碟煞)",
+    "stock_number": "1570",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114992383.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2013-光陽kymco-many-110-碟煞-1570",
+    "source_product_id": 17966981,
+    "original_name": "【高雄店】2013 光陽KYMCO MANY 110(碟煞)#1570",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T19:32:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 38,8XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114992383.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992380.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992379.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992381.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2025,
     "model": "山葉YAMAHA 勁戰六代 UBS 125(碟煞)",
@@ -10696,35 +10728,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825749.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825751.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825753.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 勁戰6.5代 TCS",
-    "stock_number": "1962",
-    "price": 76000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825683.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2023-山葉-勁戰6-5代-tcs-1962-1",
-    "source_product_id": 17809715,
-    "original_name": "【新北樹林店】2023 山葉 勁戰6.5代 TCS #1962",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:32:41.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 120XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825683.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825684.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825685.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825686.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825687.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825688.jpg"
     ]
   },
   {
