@@ -8,7 +8,7 @@ const langIndex=()=>lang==='vi'?1:0;
 const pair=(en,vi)=>lang==='vi'?vi:en;
 const lookup=s=>map.get(s.trim().replace(/\s+/g,' '))?.[langIndex()];
 const cities={'新北':['New Taipei','Tân Bắc'],'台南':['Tainan','Đài Nam'],'臺南':['Tainan','Đài Nam'],'新竹':['Hsinchu','Tân Trúc'],'桃園':['Taoyuan','Đào Viên'],'花蓮':['Hualien','Hoa Liên'],'台中':['Taichung','Đài Trung'],'臺中':['Taichung','Đài Trung'],'高雄':['Kaohsiung','Cao Hùng'],'新莊':['Xinzhuang','Tân Trang'],'中和':['Zhonghe','Trung Hòa'],'樹林':['Shulin','Thụ Lâm'],'南台中':['South Taichung','Nam Đài Trung'],'太平':['Taiping','Thái Bình'],'旗艦':['Flagship','Cửa hàng chính'],'台中旗艦':['Taichung flagship','Cửa hàng chính Đài Trung']};
-const brands=/^(YAMAHA|SYM|KYMCO|HONDA|SUZUKI|KAWASAKI|GOGORO|AEON|HARTFORD|PGO|VESPA|BMW|Lambretta|CFMOTO)(?:\s+[\u3400-\u9fff／]+)$/;
+const brands=/^(YAMAHA|SYM|KYMCO|HONDA|SUZUKI|KAWASAKI|GOGORO|AEON|HARTFORD|PGO|VESPA|BMW|Lambretta|CFMOTO|Aprilia)(?:\s+[\u3400-\u9fff／]+)$/;
 function tr(input) {
   const raw=String(input??'');
   if(lang==='zh-Hant'||!(/[\u3400-\u9fff]/.test(raw)))return raw;
