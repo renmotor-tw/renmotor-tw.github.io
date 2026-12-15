@@ -1,5 +1,33 @@
 [
   {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 勁戰三代 125 前碟後鼓",
+    "stock_number": "7081",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114990615.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2015-山葉-勁戰三代-125-前碟後鼓-7081",
+    "source_product_id": 17966748,
+    "original_name": "【新竹店】2015 山葉 勁戰三代 125 前碟後鼓 #7081",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T18:22:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 58,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114990615.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990616.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990618.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990617.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990614.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2023,
@@ -14,7 +42,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-15T16:55:42.000+08:00",
+    "source_published_at": "2026-12-15T16:55:00.000+08:00",
     "categories": [
       "151-249"
     ],
