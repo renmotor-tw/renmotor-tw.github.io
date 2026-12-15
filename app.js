@@ -648,6 +648,19 @@ $('resetBtn').addEventListener('click', () => {
   activeFilters = readFilters();
   refreshInventory();
 });
+function inventoryBrand(value, name, model) {
+  const raw = String(value || '').normalize('NFKC').trim().toUpperCase();
+  const listing = (name + ' ' + model).normalize('NFKC');
+  if (/GOGORO|睿能/i.test(listing)) return 'GOGORO';
+  const brandAliases = [
+    ['LAMBRETTA', /^(?:LAMBRETTA(?:\s*蘭美達)?|蘭美達)$/u, /蘭美達|(?:^|[^A-Z0-9])LAMBRETTA(?=$|[^A-Z])/i],
+    ['CFMOTO', /^(?:CF[\s-]*MOTO(?:\s*春風)?|春風)$/u, /春風|(?:^|[^A-Z0-9])CF[\s-]*MOTO(?=$|[^A-Z])/i],
+  ];
+  for (const [key, alias, listingAlias] of brandAliases) {
+    if (alias.test(raw) || (!raw || raw === '其他') && listingAlias.test(listing)) return key;
+  }
+  return raw || '其他';
+}
 async function loadVehicles() {
   try {
     const response=await fetch('./vehicles.json?ts='+Date.now(),{cache:'no-store'});
@@ -659,7 +672,7 @@ async function loadVehicles() {
       const name = String(b.original_name || model);
       const store = String(b.store || '門市待確認');
       const stockNumber = String(b.stock_number || '');
-      const brand = /GOGORO|睿能/i.test(`${name} ${model}`) ? 'GOGORO' : String(b.brand || '其他').trim().toUpperCase();
+      const brand = inventoryBrand(b.brand, name, model);
       const asIs = b.as_is === true || `${name} ${model} ${b.description || ''}`.includes('現況');
       const price = Number.isFinite(b.price) ? b.price : null;
       const reducedPrice = price > 0 && [b.compare_at_price, b.previous_price]
