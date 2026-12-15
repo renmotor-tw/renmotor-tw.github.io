@@ -653,6 +653,7 @@ function inventoryBrand(value, name, model) {
   const listing = (name + ' ' + model).normalize('NFKC');
   if (/GOGORO|睿能/i.test(listing)) return 'GOGORO';
   const brandAliases = [
+    ['APRILIA', /^(?:APRILIA(?:\s*(?:艾普利亞|阿普利亞))?|艾普利亞|阿普利亞)$/u, /艾普利亞|阿普利亞|(?:^|[^A-Z0-9])APRILIA(?=$|[^A-Z0-9])/i],
     ['LAMBRETTA', /^(?:LAMBRETTA(?:\s*蘭美達)?|蘭美達)$/u, /蘭美達|(?:^|[^A-Z0-9])LAMBRETTA(?=$|[^A-Z])/i],
     ['CFMOTO', /^(?:CF[\s-]*MOTO(?:\s*春風)?|春風)$/u, /春風|(?:^|[^A-Z0-9])CF[\s-]*MOTO(?=$|[^A-Z])/i],
   ];
