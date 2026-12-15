@@ -1,5 +1,122 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 JET SL+ 158 ABS+TCS 雙碟",
+    "stock_number": "7725",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114990948.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-三陽-jet-sl-158-abs-tcs-雙碟-7725",
+    "source_product_id": 17966802,
+    "original_name": "【桃園中壢店】2025 三陽 JET SL+ 158 ABS+TCS 雙碟 #7725",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T18:32:42.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114990948.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990949.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990951.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990950.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990952.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "PGO",
+    "year": 2020,
+    "model": "PGO NEW JBUBU 125 ABS 雙碟",
+    "stock_number": "3727",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114990927.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-pgo-new-jbubu-125-abs-雙碟-3727",
+    "source_product_id": 17966798,
+    "original_name": "【桃園中壢店】2020 PGO NEW JBUBU 125 ABS 雙碟 #3727",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T18:31:35.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 30,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114990927.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990930.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990928.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990929.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990931.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "PGO",
+    "year": 2021,
+    "model": "PGO ALPHAMAX 125 NAKED CBS 雙碟",
+    "stock_number": "8162",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114990868.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-pgo-alphamax-125-naked-cbs-雙碟-8162",
+    "source_product_id": 17966791,
+    "original_name": "【桃園中壢店】2021 PGO ALPHAMAX 125 NAKED CBS 雙碟 #8162",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T18:30:15.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 24,384 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114990868.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990864.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990870.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990863.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990867.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990862.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990869.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990866.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "GOGORO",
+    "year": 2020,
+    "model": "睿能 GOGORO VIVA KEYLESS SBS 雙碟",
+    "stock_number": "3788",
+    "price": 25000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114990854.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-睿能-gogoro-viva-keyless-sbs-雙碟-3788",
+    "source_product_id": 17966786,
+    "original_name": "【新竹店】2020 睿能 GOGORO VIVA KEYLESS SBS 雙碟 #3788",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-15T18:29:28.000+08:00",
+    "categories": [
+      "electric",
+      "green-50"
+    ],
+    "mileage": "約 9,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114990854.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990855.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990852.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990853.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114990851.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2015,
@@ -22280,34 +22397,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "PGO",
-    "year": 2021,
-    "model": "PGO ALPHAMAX 125 NAKED CBS 雙碟",
-    "stock_number": "8162",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110491629.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2021-pgo-alphamax-125-naked-cbs-雙碟-8156",
-    "source_product_id": 17402262,
-    "original_name": "【桃園中壢店】2021 PGO ALPHAMAX 125 NAKED CBS 雙碟 #8162",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-24T17:48:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 24,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110491629.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110491630.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110491632.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110491633.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110491631.jpeg"
-    ]
-  },
-  {
     "store": "高雄店",
     "brand": "AEON",
     "year": 2021,
@@ -24302,48 +24391,6 @@
       "https://cdn.store-assets.com/s/1336053/i/100914991.jpeg"
     ],
     "previous_price": 32000
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2016,
-    "model": "山葉 NEW CUXI 115 (前碟後鼓)",
-    "stock_number": "2551",
-    "price": 32000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/100540606.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2016-山葉-new-cuxi-115-前碟後鼓-2551",
-    "source_product_id": 15812643,
-    "original_name": "【台南店】2016 山葉 NEW CUXI 115 (前碟後鼓) #2551",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-04T10:17:34.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 355XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/100540606.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540611.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540614.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540613.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540612.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540597.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540610.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540605.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540608.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540607.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540604.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540599.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540596.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540603.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540598.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540600.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540601.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540602.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100540609.jpeg"
-    ]
   },
   {
     "store": "台南店",
