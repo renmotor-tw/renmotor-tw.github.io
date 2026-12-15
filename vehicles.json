@@ -47,7 +47,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-15T16:10:01.000+08:00",
+    "source_published_at": "2026-12-15T16:10:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -19118,37 +19118,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111788111.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111788108.jpeg"
     ]
-  },
-  {
-    "store": "台中太平店",
-    "brand": "YAMAHA",
-    "year": 2025,
-    "model": "山葉 MT-15 倒叉(ABS+TCS)",
-    "stock_number": "1815",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111780982.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2025-山葉-mt-15-1815",
-    "source_product_id": 17572599,
-    "original_name": "優惠 【台中太平店】2025 山葉 MT-15 倒叉(ABS+TCS) #1815",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-20T15:55:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "compare_at_price": 98000,
-    "mileage": "約 4XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111780982.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111780983.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111780984.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111780981.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111780985.jpeg"
-    ],
-    "previous_price": 98000
   },
   {
     "store": "新北中和店",
