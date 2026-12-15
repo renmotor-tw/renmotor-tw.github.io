@@ -7685,34 +7685,6 @@
     ]
   },
   {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 LIKE 150",
-    "stock_number": "3587",
-    "price": 46000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114219987.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2021-光陽-like-150-3587-",
-    "source_product_id": 17859284,
-    "original_name": "【台中旗艦店】2021 光陽 LIKE 150 #3587",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T20:50:53.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 29,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114219987.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114219991.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114219989.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114219990.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114219988.jpeg"
-    ]
-  },
-  {
     "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2023,
@@ -20222,36 +20194,6 @@
     ]
   },
   {
-    "store": "台中太平店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 勁戰6.5代 (ABS+TCS)",
-    "stock_number": "3776",
-    "price": 69000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114327900.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2023-山葉-勁戰6-5代-tcs-3776",
-    "source_product_id": 17510030,
-    "original_name": "優惠 【台中太平店】2023 山葉 勁戰6.5代 (ABS+TCS) #3776",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-10T09:58:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 75000,
-    "mileage": "約 35,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114327900.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114327901.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114327899.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114327902.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114327903.jpeg"
-    ],
-    "previous_price": 75000
-  },
-  {
     "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2020,
@@ -21695,36 +21637,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110802169.jpeg"
     ],
     "previous_price": 40000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2019,
-    "model": "光陽 LIKE 125",
-    "stock_number": "0851",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110802097.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2019-光陽-like-125-0851",
-    "source_product_id": 17437611,
-    "original_name": "優惠 【台中旗艦店】2019 光陽 LIKE 125 #0851",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-30T18:35:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 32000,
-    "mileage": "約 43,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110802097.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110802098.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110802099.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110802100.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110802111.jpeg"
-    ],
-    "previous_price": 36000
   },
   {
     "store": "台中太平店",
