@@ -1,5 +1,35 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2026,
+    "model": "山葉 LIMI 125 (前碟後鼓)",
+    "stock_number": "7503",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114975073.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2026-山葉-limi-125-前碟後鼓-7503",
+    "source_product_id": 17964745,
+    "original_name": "【台南店】2026 山葉 LIMI 125 (前碟後鼓) #7503",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T13:27:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 39XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114975073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975074.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114975072.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "PGO",
     "year": 2018,
