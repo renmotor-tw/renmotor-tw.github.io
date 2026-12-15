@@ -6806,40 +6806,6 @@
     "previous_price": 30000
   },
   {
-    "store": "台南店",
-    "brand": "其他",
-    "year": 2022,
-    "model": "春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器)",
-    "stock_number": "6193",
-    "price": 68000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2022-春風cfmoto-clx-250-碟煞-abs-滑動式離合器-6193",
-    "source_product_id": 17873714,
-    "original_name": "【台南店】2022 春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器) #6193",
-    "cc": 250,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-05T11:56:04.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 134XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352331.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352327.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352328.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114352332.jpeg"
-    ]
-  },
-  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2016,
@@ -12995,17 +12961,18 @@
     "year": 2018,
     "model": "PGO ALPHA MAX 阿法妹 125",
     "stock_number": "1523",
-    "price": 35000,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113474626.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2018-pgo-alpha-max-阿法妹-125-1523-",
     "source_product_id": 17765609,
-    "original_name": "【南台中店】2018 PGO ALPHA MAX 阿法妹 125 #1523",
+    "original_name": "優惠 【南台中店】2018 PGO ALPHA MAX 阿法妹 125 #1523",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-18T20:27:01.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-11-18T20:27:00.000+08:00",
     "categories": [],
+    "compare_at_price": 35000,
     "mileage": "約 293XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113474626.jpeg",
@@ -13013,7 +12980,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113474624.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113474627.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113474628.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "南台中店",
@@ -20039,7 +20007,7 @@
     "year": 2023,
     "model": "三陽 4MICA 125",
     "stock_number": "1810",
-    "price": 62000,
+    "price": 59999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111387097.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-南台中店-2023-三陽-4mica-125-abs-1810-",
     "source_product_id": 17524585,
@@ -20052,7 +20020,7 @@
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 68000,
+    "compare_at_price": 62000,
     "mileage": "約 27XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111387097.jpeg",
@@ -20060,7 +20028,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111387099.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111387101.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111387100.jpeg"
-    ]
+    ],
+    "previous_price": 62000
   },
   {
     "store": "新北中和店",
@@ -21296,7 +21265,7 @@
     "year": 2016,
     "model": "光陽 雷霆S 125 雙碟",
     "stock_number": "3293",
-    "price": 29999,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110957308.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2016-光陽-雷霆s-125-雙碟-3293-",
     "source_product_id": 17460443,
@@ -21307,7 +21276,7 @@
     "as_is": true,
     "source_published_at": "2026-12-03T13:52:00.000+08:00",
     "categories": [],
-    "compare_at_price": 38000,
+    "compare_at_price": 29999,
     "mileage": "約 354XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110957308.jpeg",
@@ -21315,7 +21284,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110957304.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110957307.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110957305.jpeg"
-    ]
+    ],
+    "previous_price": 29999
   },
   {
     "store": "南台中店",
@@ -23266,26 +23236,27 @@
     "year": 2015,
     "model": "光陽 CUE 125 鼓煞",
     "stock_number": "8315",
-    "price": 25000,
+    "price": 22000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/109764649.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-光陽-cue-125-鼓煞-8315-",
     "source_product_id": 17296551,
     "original_name": "優惠 【南台中店】2015 光陽 CUE 125 鼓煞 #8315",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-09T16:54:00.000+08:00",
     "categories": [],
-    "compare_at_price": 28000,
-    "mileage": "約 546XX 公里",
+    "compare_at_price": 25000,
+    "mileage": "約 543XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/109764649.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109764648.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109764645.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109764647.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109764646.jpeg"
-    ]
+    ],
+    "previous_price": 25000
   },
   {
     "store": "台中旗艦店",
