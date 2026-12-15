@@ -1,6 +1,67 @@
 [
   {
     "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 KRV NERO 180 ABS+TCS+KEYLESS 雙碟",
+    "stock_number": "9237",
+    "price": 73000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114997314.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-光陽-krv-nero-180-abs-tcs-keyless-雙碟-9237",
+    "source_product_id": 17967533,
+    "original_name": "【桃園中壢店】2023 光陽 KRV NERO 180 ABS+TCS+KEYLESS 雙碟 #9237",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T20:27:23.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 15,850 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114997314.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997313.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997315.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997316.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997317.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997318.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997320.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997319.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 雷霆 S 150 雙碟",
+    "stock_number": "5961",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114997184.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-光陽-雷霆-s-150-雙碟-5961-",
+    "source_product_id": 17967515,
+    "original_name": "【桃園中壢店】2018 光陽 雷霆 S 150 雙碟 #5961",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T20:25:54.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 8,886 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114997184.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997185.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997189.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997186.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114997187.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2025,
     "model": "山葉 勁戰6.5代 ABS+TCS+KEYLESS 雙碟",
