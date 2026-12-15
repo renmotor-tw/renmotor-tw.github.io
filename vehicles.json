@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉YAMAHA FORCE 155(碟煞)",
+    "stock_number": "3909",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114991189.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2017-山葉yamaha-force-155-碟煞-3909",
+    "source_product_id": 17966834,
+    "original_name": "【高雄店】2017 山葉YAMAHA FORCE 155(碟煞)#3909",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T18:42:36.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 42,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114991189.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991193.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991192.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991191.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991186.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991187.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991184.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114991185.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2025,
