@@ -1,5 +1,68 @@
 [
   {
+    "store": "新竹店",
+    "brand": "PGO",
+    "year": 2018,
+    "model": "PGO TIGRA 150 ABS 雙碟",
+    "stock_number": "8625",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114973600.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2018-pgo-tigra-150-abs-雙碟-8625",
+    "source_product_id": 17964432,
+    "original_name": "【新竹店】2018 PGO TIGRA 150 ABS 雙碟 #8625",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T12:40:06.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 20,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114973600.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973596.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973599.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973598.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973597.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2013,
+    "model": "山葉 勁戰三代125 (前碟後鼓)",
+    "stock_number": "727",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114973579.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2013-山葉-勁戰三代125-前碟後鼓-727",
+    "source_product_id": 17964429,
+    "original_name": "【台南店】2013 山葉 勁戰三代125 (前碟後鼓) #727",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-15T12:39:10.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 487XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114973579.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973577.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973574.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973575.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973569.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973576.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973578.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973573.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114973568.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2022,
@@ -18770,35 +18833,6 @@
     ]
   },
   {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 GP125 鼓煞",
-    "stock_number": "1073",
-    "price": 34000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113398301.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2021-三陽-gp125-鼓煞-1073",
-    "source_product_id": 17758204,
-    "original_name": "【花蓮店】2021 三陽 GP125 鼓煞#1073",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-17T17:26:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113398301.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398509.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398306.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398304.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398307.jpeg"
-    ],
-    "previous_price": 38000
-  },
-  {
     "store": "新北新莊店",
     "brand": "SYM",
     "year": 2022,
@@ -21891,34 +21925,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110678435.jpeg"
     ],
     "previous_price": 53000
-  },
-  {
-    "store": "花蓮店",
-    "brand": "PGO",
-    "year": 2016,
-    "model": "PGO BON 125",
-    "stock_number": "5299",
-    "price": 19999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114359308.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2016-pgo-bon-125-5299",
-    "source_product_id": 17874514,
-    "original_name": "【花蓮店】2016 PGO BON 125#5299",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-05T16:02:12.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 29xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114359308.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359305.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359307.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359306.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359304.jpeg"
-    ]
   },
   {
     "store": "新竹店",
