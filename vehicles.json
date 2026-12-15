@@ -2,6 +2,39 @@
   {
     "store": "高雄店",
     "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉YAMAHA 勁戰六代 UBS 125(碟煞)",
+    "stock_number": "1678",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114992244.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-山葉yamaha-勁戰六代-ubs-125-碟煞-1678",
+    "source_product_id": 17966960,
+    "original_name": "【高雄店】2025 山葉YAMAHA 勁戰六代 UBS 125(碟煞)#1678",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-15T19:22:41.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 9,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114992244.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992245.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992242.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992241.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992243.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992246.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992239.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992240.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992237.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114992238.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
     "year": 2017,
     "model": "山葉YAMAHA FORCE 155(碟煞)",
     "stock_number": "3909",
@@ -19791,34 +19824,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111526144.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111526146.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111526141.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2018,
-    "model": "三陽 JETS 125 ABS",
-    "stock_number": "9357",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112538773.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2018-三陽-jets-125-abs-9357",
-    "source_product_id": 17541298,
-    "original_name": "【新北中和店】2018 三陽 JETS 125 ABS#9357",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-15T12:31:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 30XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112538773.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112538774.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112538775.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112538772.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112538776.jpeg"
     ]
   },
   {
