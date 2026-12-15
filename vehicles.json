@@ -18207,11 +18207,11 @@
     "year": 2025,
     "model": "三陽 JET SR 125 (ABS)",
     "stock_number": "2775",
-    "price": 73000,
+    "price": 68000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112195169.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2025-三陽-jet-sr-125-abs-2775",
     "source_product_id": 17618333,
-    "original_name": "【台中太平店】2025 三陽 JET SR 125 (ABS) #2775",
+    "original_name": "優惠 【台中太平店】2025 三陽 JET SR 125 (ABS) #2775",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -18220,6 +18220,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 73000,
     "mileage": "約 8,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112195169.jpeg",
@@ -18227,7 +18228,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112195171.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112195172.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112195173.jpeg"
-    ]
+    ],
+    "previous_price": 73000
   },
   {
     "store": "高雄店",
@@ -23808,36 +23810,6 @@
       "https://cdn.store-assets.com/s/1336053/i/107861614.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107861610.jpeg"
     ]
-  },
-  {
-    "store": "台中太平店",
-    "brand": "KYMCO",
-    "year": 2009,
-    "model": "光陽 MANY 100  (破盤特價款)",
-    "stock_number": "075",
-    "price": 19000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113934014.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2009-光陽-many-100-075",
-    "source_product_id": 16913473,
-    "original_name": "優惠 【台中太平店】2009 光陽 MANY 100 #075 (破盤特價款)",
-    "cc": 100,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-08-05T15:08:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 28000,
-    "mileage": "約 56,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113934014.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113934017.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113934016.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113934015.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113934018.jpeg"
-    ],
-    "previous_price": 25000
   },
   {
     "store": "台南店",
