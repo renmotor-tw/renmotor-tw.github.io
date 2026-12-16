@@ -5911,19 +5911,20 @@
     "year": 2019,
     "model": "山葉 SMAX 2.0 155 ABS",
     "stock_number": "6790",
-    "price": 55000,
+    "price": 52000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114483713.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-山葉-smax-2-0-155-abs-6790-",
     "source_product_id": 17890909,
-    "original_name": "【桃園中壢店】2019 山葉 SMAX 2.0 155 ABS #6790",
+    "original_name": "優惠 【桃園中壢店】2019 山葉 SMAX 2.0 155 ABS #6790",
     "cc": 155,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-07T20:53:04.000+08:00",
+    "source_published_at": "2026-12-07T20:53:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 55000,
     "mileage": "約 47,832 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114483713.jpeg",
@@ -5937,7 +5938,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114483716.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114483719.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114483722.jpeg"
-    ]
+    ],
+    "previous_price": 55000
   },
   {
     "store": "台南店",
@@ -6809,11 +6811,11 @@
     "year": 2020,
     "model": "三陽 DRG 158 六期 ABS 雙碟",
     "stock_number": "7290",
-    "price": 58000,
+    "price": 55000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-drg-158-六期-abs-雙碟-7290",
     "source_product_id": 17875106,
-    "original_name": "【桃園中壢店】2020 三陽 DRG 158 六期 ABS 雙碟 #7290",
+    "original_name": "優惠 【桃園中壢店】2020 三陽 DRG 158 六期 ABS 雙碟 #7290",
     "cc": 158,
     "km": null,
     "warranty": true,
@@ -6822,6 +6824,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 58000,
     "mileage": "約 42,274 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
@@ -12194,7 +12197,7 @@
     "year": 2016,
     "model": "山葉 BWSR 125 雙碟",
     "stock_number": "2737",
-    "price": 37000,
+    "price": 35000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113708065.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2016-山葉-bwsr-125-雙碟-2737",
     "source_product_id": 17792706,
@@ -14572,7 +14575,7 @@
     "year": 2021,
     "model": "山葉 MT-15 國際檔 貿易車 正叉 ABS 雙碟",
     "stock_number": "9658",
-    "price": 67000,
+    "price": 65000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113289842.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2021-山葉-mt-15-國際檔-貿易車-正叉-abs-雙碟-9658-",
     "source_product_id": 17745554,
@@ -16480,7 +16483,7 @@
     "year": 2022,
     "model": "光陽 LIKE 125 前碟後鼓",
     "stock_number": "7186",
-    "price": 45000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112784848.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2022-光陽-like-125-前碟後鼓-7186-",
     "source_product_id": 17689931,
