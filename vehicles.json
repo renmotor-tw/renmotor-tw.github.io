@@ -18670,11 +18670,11 @@
     "year": 2025,
     "model": "光陽KYMCO 大地名流125(鼓煞)",
     "stock_number": "7319",
-    "price": 48000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112209135.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2025-光陽kymco-大地名流125-鼓煞-7319",
     "source_product_id": 17619561,
-    "original_name": "【高雄店】2025 光陽KYMCO 大地名流125(鼓煞)#7319",
+    "original_name": "優惠 【高雄店】2025 光陽KYMCO 大地名流125(鼓煞)#7319",
     "cc": 125,
     "km": null,
     "warranty": false,
@@ -18683,6 +18683,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 48000,
     "mileage": "約 17,6XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112209135.jpeg",
@@ -18695,7 +18696,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112209128.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112209127.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112209126.jpeg"
-    ]
+    ],
+    "previous_price": 48000
   },
   {
     "store": "台中太平店",
@@ -24124,19 +24126,20 @@
     "year": 2019,
     "model": "光陽KYMCO 新名流 125(鼓煞)",
     "stock_number": "6218",
-    "price": 36000,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/106971102.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2019-光陽kymco-大地名流-125-鼓煞-6218",
     "source_product_id": 16814803,
-    "original_name": "【高雄店】2019 光陽KYMCO 新名流 125(鼓煞) #6218",
+    "original_name": "優惠 【高雄店】2019 光陽KYMCO 新名流 125(鼓煞) #6218",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-07-23T10:55:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 36000,
     "mileage": "約 12,0XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/106971102.jpeg",
@@ -24149,7 +24152,8 @@
       "https://cdn.store-assets.com/s/1336053/i/106971095.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106971097.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/106971100.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "高雄店",
