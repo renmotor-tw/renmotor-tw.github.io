@@ -44,7 +44,29 @@ function clearMfa(){
   $('mfaFactors').replaceChildren();
   $('mfaCode').value='';
 }
-function clearPrivate(){window.RenMotorOps?.clear();clearMfa();records=[];editing=null;schemaReady=false;resetForm();$('ranking').replaceChildren();$('paidNote').textContent='';$('rows').replaceChildren();$('dashboard').hidden=true;$('socialFrame').src='about:blank';$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';$('typeFilter2').value='';render2();page2('overview2');['leads','signed','sold','approved','bonus','paidCount','paidTotal'].forEach(id=>$(id).textContent='0')}
+// Fit the same-origin editor to its content, without changing the editor's access gate.
+const socialFrame=$('socialFrame');
+let socialSizer=null;
+function detachSocialSizer(){socialSizer?.disconnect();socialSizer=null;socialFrame.style.removeProperty('height')}
+socialFrame.addEventListener('load',()=>{
+ detachSocialSizer();
+ if($('dashboard').hidden||socialFrame.getAttribute('src')!=='./social.html')return;
+ const doc=socialFrame.contentDocument;
+ if(!doc?.body||!doc.getElementById('editor'))return;
+ doc.body.style.background='transparent';
+ doc.documentElement.style.overflow='hidden';
+ const header=doc.getElementById('socialHeader');
+ if(header)header.hidden=true;
+ const fit=()=>{
+  if($('dashboard').hidden||$('social2').hidden||socialFrame.contentDocument!==doc)return;
+  const height=Math.max(1,Math.ceil(doc.body.getBoundingClientRect().height));
+  if(socialFrame.style.height!==height+'px')socialFrame.style.height=height+'px';
+ };
+ socialSizer=new ResizeObserver(fit);
+ socialSizer.observe(doc.body);
+ fit();
+});
+function clearPrivate(){window.RenMotorOps?.clear();clearMfa();records=[];editing=null;schemaReady=false;resetForm();$('ranking').replaceChildren();$('paidNote').textContent='';$('rows').replaceChildren();$('dashboard').hidden=true;detachSocialSizer();socialFrame.src='about:blank';$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';$('typeFilter2').value='';render2();page2('overview2');['leads','signed','sold','approved','bonus','paidCount','paidTotal'].forEach(id=>$(id).textContent='0')}
 $('month').value=taipeiDate().slice(0,7);
 $('batchDate23').value=taipeiDate();$('batchDate23').max=taipeiDate();$('batchPay23').onclick=confirmBatch23;for(const k of ['status','sale_date','recognition','recognized_month'])leadForm.elements[k].addEventListener('change',bonusPreview23);
 resetForm();
