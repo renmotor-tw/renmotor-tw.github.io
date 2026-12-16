@@ -1,5 +1,33 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "GOGORO",
+    "year": 2022,
+    "model": "睿能 GOGORO DELIGHT",
+    "stock_number": "5029",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115025789.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2022-睿能-gogoro-delight-5029",
+    "source_product_id": 17971043,
+    "original_name": "【花蓮店】2022 睿能 GOGORO DELIGHT#5029",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-16T12:12:00.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 10,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115025789.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115025785.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115025787.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115025786.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115025784.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SUZUKI",
     "year": 2020,
