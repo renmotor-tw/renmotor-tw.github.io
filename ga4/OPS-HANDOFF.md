@@ -7,4 +7,6 @@
 - 4.5.6：活動橫幅至少50%進入畫面每次頁面一次曝光、參與按鈕點擊；活動識別在 LINE 草稿供人工核對，不認定兌換。活動到期停送事件。
 - 4.5.7：沿用原有 writer、cursor、每小時檢查和每日一次成功寫入。新擴充每份至多18次 Core 查詢加一次 Metadata；低剩餘配額或錯誤即停止擴充，原有基礎報表仍可寫入。報表加 ops 欄位，原有 schema 不變，已有限制與未知狀態，加上 42KB 客戶端安全上限，超過時保留基本報表並標示擴充受限；現有 50KB RPC 限制仍需實際驗證。現有隔日檢查不修改。真實 GA4 資料不得出現在公開預覽。
 ## 正式前手動驗收
-先等待 12/17 09:00 原有首日自動寫入檢查（目前未驗收）。GA4 管理 > 自訂定義，確認/新增事件範圍 vehicle_model、selection_kind、selection_value、campaign_id（需使用者授權；不重複建立，通常需等待處理）。更新既有 Apps Script 程式碼時保留 Script Properties、配對碼、觸發器，只替換為本分支完整的 ga4/程式碼.gs（已內含擴充，不必再新增檔案），不要重跑 setup 或配對，不要額外新增排程。先手動驗證唯讀 buildRenMotorOps_ 測試，核對 Google API 資源報表，再允許下次定期同步。未取得資料不顯示 0。正式部署需使用者同意。沒有實際 GA4 API 回應或手機 UI 驗收前不宣稱完成上線。
+先等待 12/17 09:00 原有首日自動寫入檢查（目前未驗收）。GA4 管理 > 自訂定義，確認/新增事件範圍 vehicle_model、selection_kind、selection_value、campaign_id（需使用者授權；不重複建立，通常需等待處理）。更新既有 Apps Script 程式碼時保留 Script Properties、配對碼、觸發器，只替換為本分支完整的 ga4/程式碼.gs（已內含擴充，不必再新增檔案），不要重跑 setup 或配對，不要額外新增排程。擴充預設關閉；先手動執行 previewRenMotorOpsReport（只讀、記錄狀態，不寫入 Supabase），核對 Google API 報表和自訂維度後，經使用者同意再執行 enableRenMotorOps；disableRenMotorOps 可立即回到原有基本報表。這些函式不建立或刪除觸發器，不重新配對。未取得資料不顯示 0。正式部署需使用者同意。沒有實際 GA4 API 回應或手機 UI 驗收前不宣稱完成上線。
+
+目前不啟用擴充。GA4 既有首份報表已由資料庫唯讀確認，12/17 定期執行尚待驗收。新增查詢的 token 消耗未經真實 API 驗證，不能保證零配額。
