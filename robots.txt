@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renmotor-tw.github.io/sitemap.xml
