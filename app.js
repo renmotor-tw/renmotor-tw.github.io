@@ -264,10 +264,8 @@ function render(reset=false) {
   const note = $('inventoryCategoryNote');
   note.textContent = categoryCopy?.note ?? '';
   note.hidden = !categoryCopy?.note;
-  $('resultCount').textContent = result.length;
   $('fitStatus').textContent=fitActive()?(fitBuckets.priority.length?'全部結果仍保留資料待確認的車款，可以用分類縮小範圍。':'目前沒有優先試坐候選，仍可瀏覽全部結果。'):'';
   updateFinder(result.length);
-  $('pageInfo').textContent = `第 ${result.length ? currentPage : 0} / ${result.length ? totalPages : 0} 頁`;
   $('empty').hidden = result.length > 0;
   $('empty').textContent = categoryCopy
     ? `目前沒有符合條件的${categoryCopy.title}。`
@@ -790,20 +788,9 @@ async function loadVehicles() {
         modelSearchText: normalizeSearchText(`${name} | ${model}`)
       };
     });
-    const updated = $('inventoryUpdated');
-    const modified = updated.dateTime || response.headers.get('Last-Modified');
-    const timestamp = modified ? Date.parse(modified) : NaN;
-    if (Number.isFinite(timestamp)) {
-      const date = new Date(timestamp);
-      updated.dateTime = date.toISOString();
-      updated.textContent = new Intl.DateTimeFormat('zh-TW', {
-        timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric',
-        hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-      }).format(date);
-    }
     inventoryReady = true;
     updateFilters();render(true);
-    $('syncStatus').textContent=`已載入 ${bikes.length} 筆公開商品資料。資料為定期更新，非即時庫存。`;
+    $('syncStatus').textContent='庫存請以門市確認為準。';
     inventoryReady = true;
     garageUI.sync();
     for (const button of inventoryCategoryButtons.values()) button.disabled = false;
@@ -936,5 +923,4 @@ $('previewLine').addEventListener('click',event=>{
   lineInquiry.open({url:createLineChatUrl(message),message,profileUrl:LINE_URL,opener:event.currentTarget});
 });
 
-$('pageSize').textContent = PAGE_SIZE;
 loadVehicles();
