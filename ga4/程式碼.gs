@@ -103,6 +103,7 @@ function buildRenMotorSnapshot_(today) {
       limited:[users,viewers,line,daily,dailyView].some(r=>r.limited)};
   }
   try {
+    if(PropertiesService.getScriptProperties().getProperty('GA4_OPS_ENABLED')!=='1') return snapshot;
     snapshot.ops=buildRenMotorOps_(today,windows);
     if(Utilities.newBlob(JSON.stringify(snapshot)).getBytes().length>42000)
       snapshot.ops={schema:'renmotor-ops-v1',status:'payload_limit',periods:{}};
@@ -146,3 +147,14 @@ function buildRenMotorOps_(today,windows) {
  }
  if(stopped)out.status='partial';return out;
 }
+
+// Read-only preflight: no write RPC, no trigger changes, no credentials in logs.
+function previewRenMotorOpsReport(){
+ const today=taipeiToday_(),windows={'7':shiftDate_(today,-6),'30':shiftDate_(today,-29),month:today.slice(0,7)+'-01'};
+ const result=buildRenMotorOps_(today,windows);
+ console.log(JSON.stringify({status:result.status,queries:result.queryCount,periods:Object.fromEntries(Object.entries(result.periods).map(([key,p])=>[key,p.states]))}));
+ return result;
+}
+// Run manually only after the first scheduled run and read-only preflight pass.
+function enableRenMotorOps(){PropertiesService.getScriptProperties().setProperty('GA4_OPS_ENABLED','1');console.log('已啟用擴充報表；沿用現有排程，無新增觸發器。')}
+function disableRenMotorOps(){PropertiesService.getScriptProperties().deleteProperty('GA4_OPS_ENABLED');console.log('已停用擴充，保留原 GA4 基本報表。')}
