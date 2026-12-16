@@ -9639,19 +9639,20 @@
     "year": 2024,
     "model": "三陽 JET SL 158",
     "stock_number": "6396",
-    "price": 92000,
+    "price": 88000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114090939.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2024-三陽-jet-sl-158-6396",
     "source_product_id": 17844127,
-    "original_name": "【新北中和店】2024 三陽 JET SL 158 #6396",
+    "original_name": "優惠 【新北中和店】2024 三陽 JET SL 158 #6396",
     "cc": 158,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-30T13:07:48.000+08:00",
+    "source_published_at": "2026-11-30T13:07:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 92000,
     "mileage": "約 23XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114090939.jpeg",
@@ -9659,7 +9660,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114090940.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114090941.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114090942.jpeg"
-    ]
+    ],
+    "previous_price": 92000
   },
   {
     "store": "台南店",
@@ -14623,11 +14625,11 @@
     "year": 2021,
     "model": "GOGORO VIVA XL",
     "stock_number": "6572",
-    "price": 36000,
+    "price": 32000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113330980.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2021-viva-xl-6572",
     "source_product_id": 17750819,
-    "original_name": "【新北中和店】2021 GOGORO VIVA XL#6572",
+    "original_name": "優惠 【新北中和店】2021 GOGORO VIVA XL#6572",
     "cc": null,
     "km": null,
     "warranty": false,
@@ -14636,6 +14638,7 @@
     "categories": [
       "electric"
     ],
+    "compare_at_price": 35000,
     "mileage": "約 14XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113330980.jpeg",
@@ -14643,7 +14646,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113330978.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113330979.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113330977.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "新北中和店",
@@ -16140,7 +16144,7 @@
     "year": 2024,
     "model": "三陽 JET SL 158",
     "stock_number": "9573",
-    "price": 90000,
+    "price": 88000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112907456.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2024-光陽-jetsl-158-9573",
     "source_product_id": 17704755,
@@ -16149,11 +16153,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T00:47:45.000+08:00",
+    "source_published_at": "2026-12-16T00:47:00.000+08:00",
     "categories": [
       "126-150"
     ],
-    "compare_at_price": 93000,
+    "compare_at_price": 92000,
     "mileage": "約 14XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112907456.jpeg",
@@ -20031,11 +20035,11 @@
     "year": 2026,
     "model": "台鈴 NEW NEX 125",
     "stock_number": "6528",
-    "price": 62000,
+    "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111578925.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2026-台鈴-new-nex-125-6528",
     "source_product_id": 17549101,
-    "original_name": "【新北中和店】2026 台鈴 NEW NEX 125#6528",
+    "original_name": "優惠 【新北中和店】2026 台鈴 NEW NEX 125#6528",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -20044,6 +20048,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 62000,
     "mileage": "約 12X 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111578925.jpeg",
@@ -20051,7 +20056,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111578922.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111578921.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111578924.jpeg"
-    ]
+    ],
+    "previous_price": 62000
   },
   {
     "store": "新北中和店",
@@ -23318,19 +23324,20 @@
     "year": 2021,
     "model": "山葉 JOG 125",
     "stock_number": "6755",
-    "price": 42000,
+    "price": 40000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110131143.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2021-山葉-jog-125-6755",
     "source_product_id": 17349910,
-    "original_name": "【新北中和店】2021 山葉 JOG 125#6755",
+    "original_name": "優惠 【新北中和店】2021 山葉 JOG 125#6755",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-09-17T16:36:38.000+08:00",
+    "source_published_at": "2026-09-17T16:36:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 43000,
     "mileage": "約 95XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110131143.jpeg",
@@ -23338,7 +23345,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110131140.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110131141.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110131142.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "桃園中壢店",
