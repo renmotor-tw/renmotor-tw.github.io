@@ -9,7 +9,7 @@ const require=createRequire(import.meta.url);
 const stock=(n)=>({id:'https://shop.2motor.tw/products/demo-'+n,productId:String(n),model:'Test model '+n,store:'Test store',price:25000+n,stock_number:String(n)});
 test('canonical homepage loads production shortlist and ops assets without changing inventory and campaigns',()=>{
  const html=read('index.html'),app=read('app.js');
- assert.match(html,/name="renmotor-release" content="V4\.5\.7"/);
+ assert.match(html,/name="renmotor-release" content="V4\.6\.15"/);
  const scripts=['ops-core.js','ops-tracking.js','garage-list.js','garage-ui.js','app.js'].map(f=>html.indexOf('./'+f));
  assert(scripts.every((n,i)=>n>=0&&(!i||n>scripts[i-1])));
  assert.match(html,/id="garageDialog"/);assert.match(app,/garageUI\.actionHtml/);
@@ -17,14 +17,14 @@ test('canonical homepage loads production shortlist and ops assets without chang
  assert(!/homepage-preview|ops-demo|vehicle-knowledge\//.test(html));
  for(const f of ['ops-demo.html','ops-demo.js','homepage-preview.html','homepage-preview-popularity.json'])assert(!existsSync(path(f)));
 });
-test('favorites persist after reload and comparison is limited to three with separate state',()=>{
+test('favorites persist after reload and comparison is limited to five with separate state',()=>{
  const g=require('../garage-list.js'); const data=new Map(), storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
  let a=g.create(storage);
  assert.equal(a.toggle('favorites',stock(1)),'added');
- for(let n=1;n<=3;n++)assert.equal(a.toggle('compare',stock(n)),'added');
- assert.equal(a.toggle('compare',stock(4)),'limit');
- a=g.create(storage);assert.equal(a.state.favorites.length,1);assert.equal(a.state.compare.length,3);
- assert.deepEqual(a.rows('compare',[stock(1)],true).map(x=>x.status),['available','missing','missing']);
+ for(let n=1;n<=5;n++)assert.equal(a.toggle('compare',stock(n)),'added');
+ assert.equal(a.toggle('compare',stock(6)),'limit');
+ a=g.create(storage);assert.equal(a.state.favorites.length,1);assert.equal(a.state.compare.length,5);
+ assert.deepEqual(a.rows('compare',[stock(1)],true).map(x=>x.status),['available','missing','missing','missing','missing']);
  a.clear('compare');assert.equal(a.state.favorites.length,1);
 });
 test('new GA4 events are canonical-host only, allowlisted and campaign events end on expiry',()=>{

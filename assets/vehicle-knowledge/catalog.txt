@@ -1,0 +1,3562 @@
+{
+  "schemaVersion": 1,
+  "version": "4.2.5",
+  "createdAt": "2026-12-16",
+  "description": "車系辨識、年式限定來源參考、編輯用途建議。未驗證車系保留暫定標籤；不得將新款規格當成中古實車規格。",
+  "families": [
+    {
+      "id": "yamaha-001",
+      "brand": "YAMAHA",
+      "name": "JOG",
+      "match": "^(?:JOG)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-002",
+      "brand": "YAMAHA",
+      "name": "勁豪",
+      "match": "^(?:勁豪|AXISZ)",
+      "scores": {
+        "commute": 3,
+        "two": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-003",
+      "brand": "YAMAHA",
+      "name": "LIMI",
+      "match": "^(?:LIMI)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-004",
+      "brand": "YAMAHA",
+      "name": "VINOORA",
+      "match": "^(?:VINOORA)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-005",
+      "brand": "YAMAHA",
+      "name": "RS NEO",
+      "match": "^(?:RSNEO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-006",
+      "brand": "YAMAHA",
+      "name": "RS ZERO",
+      "match": "^(?:RSZERO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-007",
+      "brand": "YAMAHA",
+      "name": "CUXI",
+      "match": "^(?:NEWCUXI|CUXI)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-008",
+      "brand": "YAMAHA",
+      "name": "RAY",
+      "match": "^(?:RAY)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-009",
+      "brand": "YAMAHA",
+      "name": "GTR AERO",
+      "match": "^(?:GTRAERO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-010",
+      "brand": "YAMAHA",
+      "name": "勁戰",
+      "match": "^(?:勁戰|CYGNUS)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "yamaha-010-ref-1",
+          "label": "2023 六代 CYGNUS GRYPHUS（ABS／UBS）",
+          "year": 2023,
+          "match": "(?:勁戰|CYGNUS)\\s*(?:六|6)\\s*代|CYGNUS\\s*GRYPHUS",
+          "market": "TW",
+          "specs": {
+            "cc": 125,
+            "seatMm": 785,
+            "weight": "ABS 127 kg／UBS 123 kg（裝備重量）",
+            "tankL": 6.1
+          },
+          "scores": {
+            "sport": 5,
+            "commute": 4
+          },
+          "reasons": {
+            "sport": "運動取向車系，2023 年式水冷動力及雙後避震，適合重視操控的騎士。",
+            "commute": "125 級距可兼顧通勤；座高及牽車重量建議到店確認。"
+          },
+          "caution": "ABS 與 UBS 規格不同，勿把 TCS、智慧鑰匙視為全車系標配。",
+          "sources": [
+            {
+              "url": "https://www.yamaha-motor.com.tw/news/news_202303_CygnusGryphus.aspx",
+              "title": "YAMAHA 2023 CYGNUS GRYPHUS 發表規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=661&t=6148262",
+              "title": "Mobile01：2020 六代 ABS 賽道試駕（較早年式）",
+              "type": "independent_media",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.yamaha-motor.com.tw/news/news_202303_CygnusGryphus.aspx",
+          "title": "YAMAHA 2023 CYGNUS GRYPHUS 發表規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=661&t=6148262",
+          "title": "Mobile01：2020 六代 ABS 賽道試駕（較早年式）",
+          "type": "independent_media",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "yamaha-011",
+      "brand": "YAMAHA",
+      "name": "FORCE",
+      "match": "^(?:FORCE)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "yamaha-011-ref-1",
+          "label": "2024 FORCE 2.0",
+          "year": 2024,
+          "match": "FORCE\\s*2\\s*\\.\\s*0",
+          "market": "TW",
+          "specs": {
+            "cc": 155,
+            "seatMm": 815,
+            "weight": "130 kg（裝備重量）",
+            "tankL": 6.1
+          },
+          "scores": {
+            "sport": 5,
+            "commute": 4
+          },
+          "reasons": {
+            "sport": "155 水冷引擎與 13 吋輪組，屬運動取向；實際操控取決於車況及設定。",
+            "commute": "具備日常通勤需求的動力；815 mm 座高須留意落腳及停車便利性。"
+          },
+          "caution": "本規格僅參考 2024 FORCE 2.0，非初代 FORCE。",
+          "sources": [
+            {
+              "url": "https://www.yamaha-motor.com.tw/news/news_202402_FORCE20",
+              "title": "YAMAHA 2024 FORCE 2.0 原廠規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://www.yamaha-motor.com.tw/news/news_202110_FORCE20",
+              "title": "YAMAHA FORCE 2.0 世代發表",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.yamaha-motor.com.tw/news/news_202402_FORCE20",
+          "title": "YAMAHA 2024 FORCE 2.0 原廠規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://www.yamaha-motor.com.tw/news/news_202110_FORCE20",
+          "title": "YAMAHA FORCE 2.0 世代發表",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "yamaha-012",
+      "brand": "YAMAHA",
+      "name": "SMAX",
+      "match": "^(?:SMAX)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-013",
+      "brand": "YAMAHA",
+      "name": "BWS",
+      "match": "^(?:水冷BWS|BWS)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-014",
+      "brand": "YAMAHA",
+      "name": "AUGUR",
+      "match": "^(?:AUGUR)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-015",
+      "brand": "YAMAHA",
+      "name": "NMAX",
+      "match": "^(?:NMAX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-016",
+      "brand": "YAMAHA",
+      "name": "XMAX",
+      "match": "^(?:XMAX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-017",
+      "brand": "YAMAHA",
+      "name": "TMAX",
+      "match": "^(?:TMAX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-018",
+      "brand": "YAMAHA",
+      "name": "TRICITY",
+      "match": "^(?:TRICITY)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-019",
+      "brand": "YAMAHA",
+      "name": "MT-15",
+      "match": "^(?:MT15)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-020",
+      "brand": "YAMAHA",
+      "name": "MT-03",
+      "match": "^(?:MT03)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-021",
+      "brand": "YAMAHA",
+      "name": "MT-07",
+      "match": "^(?:MT07)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-022",
+      "brand": "YAMAHA",
+      "name": "MT-09",
+      "match": "^(?:MT09)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-023",
+      "brand": "YAMAHA",
+      "name": "R15",
+      "match": "^(?:R15|YZFR15)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-024",
+      "brand": "YAMAHA",
+      "name": "R3",
+      "match": "^(?:R3321|R3(?=[^0-9]|$)|YZFR3)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-025",
+      "brand": "YAMAHA",
+      "name": "R7",
+      "match": "^(?:R7|YZFR7)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-026",
+      "brand": "YAMAHA",
+      "name": "R6",
+      "match": "^(?:R6|YZFR6)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-027",
+      "brand": "YAMAHA",
+      "name": "R1",
+      "match": "^(?:R1(?=[^0-9]|$)|YZFR1(?=[^0-9]|$))",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-028",
+      "brand": "YAMAHA",
+      "name": "XSR",
+      "match": "^(?:XSR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "yamaha-029",
+      "brand": "YAMAHA",
+      "name": "FZX",
+      "match": "^(?:FZX)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-001",
+      "brand": "SYM",
+      "name": "全新迪爵",
+      "match": "^(?:全新迪爵)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "sym-001-ref-1",
+          "label": "2026 全新迪爵電驅版（碟煞／鼓煞）",
+          "year": 2026,
+          "match": "全新迪爵.*電驅",
+          "market": "TW",
+          "specs": {
+            "cc": 124.9,
+            "weight": "碟煞 101 kg／鼓煞 104 kg（整備重量）"
+          },
+          "scores": {
+            "commute": 5,
+            "two": 3
+          },
+          "reasons": {
+            "commute": "原廠以節能、日常使用為定位；適合以通勤便利為優先的人。",
+            "two": "可列入雙載試坐候選；需實際確認兩人體型、座墊與乘客踏板。"
+          },
+          "caution": "2026 電驅版規格不可套用早期年式，鼓碟煞重量不同。",
+          "sources": [
+            {
+              "url": "https://tw.sym-global.com/2022duke125",
+              "title": "SYM 2026 全新迪爵電驅版規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://tw.sym-global.com/newslist-55-page531",
+              "title": "SYM 全新迪爵電驅版上市資訊",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tw.sym-global.com/2022duke125",
+          "title": "SYM 2026 全新迪爵電驅版規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://tw.sym-global.com/newslist-55-page531",
+          "title": "SYM 全新迪爵電驅版上市資訊",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "sym-002",
+      "brand": "SYM",
+      "name": "新迪爵",
+      "match": "^(?:新迪爵)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-003",
+      "brand": "SYM",
+      "name": "迪爵",
+      "match": "^(?:迪爵|DUKE)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-004",
+      "brand": "SYM",
+      "name": "4MICA",
+      "match": "^(?:4MICA|螞蟻4MICA|螞蟻)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-005",
+      "brand": "SYM",
+      "name": "金發財",
+      "match": "^(?:金發財)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-006",
+      "brand": "SYM",
+      "name": "活力 VIVO",
+      "match": "^(?:活力|VIVO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-007",
+      "brand": "SYM",
+      "name": "CLBCU",
+      "match": "^(?:CLBCU)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-008",
+      "brand": "SYM",
+      "name": "WOO",
+      "match": "^(?:WOO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-009",
+      "brand": "SYM",
+      "name": "MIO",
+      "match": "^(?:MIO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-010",
+      "brand": "SYM",
+      "name": "MII",
+      "match": "^(?:MII)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-011",
+      "brand": "SYM",
+      "name": "GT",
+      "match": "^(?:GTSUPER|GT125)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-012",
+      "brand": "SYM",
+      "name": "FIDDLE DX",
+      "match": "^(?:FIDDLEDX)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-013",
+      "brand": "SYM",
+      "name": "FIDDLE",
+      "match": "^(?:FIDDLE(?!DX))",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-014",
+      "brand": "SYM",
+      "name": "Z1 ATTILA",
+      "match": "^(?:Z1ATTILA)",
+      "scores": {
+        "commute": 3,
+        "sport": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-015",
+      "brand": "SYM",
+      "name": "Z1",
+      "match": "^(?:Z1125|Z1$)",
+      "scores": {
+        "commute": 3,
+        "sport": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-016",
+      "brand": "SYM",
+      "name": "JET",
+      "match": "^(?:NEWJET|JET)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "sym-016-ref-1",
+          "label": "2026 全新 JET SL+ 158（TCS／C-TCS）",
+          "year": 2026,
+          "match": "(?:NEW|全新)\\s*JET\\s*SL\\s*\\+",
+          "market": "TW",
+          "specs": {
+            "cc": 158,
+            "weight": "123 kg（整備重量）",
+            "storageL": 34
+          },
+          "scores": {
+            "sport": 5,
+            "commute": 4
+          },
+          "reasons": {
+            "sport": "此改款強調運動車架及動力，適合偏好靈活騎乘的客人。",
+            "commute": "車廂標示 34 L，兼顧日常收納；安全帽是否能放入仍須實測。"
+          },
+          "caution": "2026 年改款前的 SL+ 不可直接套用；彎道 ABS／TCS 僅特定版本。",
+          "sources": [
+            {
+              "url": "https://tw.sym-global.com/jetsl158",
+              "title": "SYM 全新 JET SL+ 158 產品規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://auto.ltn.com.tw/news/32236",
+              "title": "自由時報汽車頻道：2026 JET 車系改款",
+              "type": "independent_media",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tw.sym-global.com/jetsl158",
+          "title": "SYM 全新 JET SL+ 158 產品規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://auto.ltn.com.tw/news/32236",
+          "title": "自由時報汽車頻道：2026 JET 車系改款",
+          "type": "independent_media",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "sym-017",
+      "brand": "SYM",
+      "name": "DRG",
+      "match": "^(?:DRG)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "sym-017-ref-1",
+          "label": "2026 DRGBT（Keyless／Keyset）",
+          "year": 2026,
+          "match": "DRG\\s*(?:2\\.5|BT)",
+          "market": "TW",
+          "specs": {
+            "cc": 158,
+            "weight": "137 kg（整備重量）"
+          },
+          "scores": {
+            "sport": 5,
+            "commute": 4
+          },
+          "reasons": {
+            "sport": "新款採運動化車架與重心配置，適合在意操控的騎士。",
+            "commute": "可作日常騎乘，建議確認牽車負擔及收納需求。"
+          },
+          "caution": "DRG 不同世代重量、電控與置物空間可能不同；不推定中古車具有原廠新款配備。",
+          "sources": [
+            {
+              "url": "https://tw.sym-global.com/drgbt2",
+              "title": "SYM 2026 DRGBT 產品規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tw.sym-global.com/drgbt2",
+          "title": "SYM 2026 DRGBT 產品規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "sym-018",
+      "brand": "SYM",
+      "name": "FNX",
+      "match": "^(?:FNX)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-019",
+      "brand": "SYM",
+      "name": "KRN",
+      "match": "^(?:KRN)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-020",
+      "brand": "SYM",
+      "name": "FIGHTER",
+      "match": "^(?:FIGHTER)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-021",
+      "brand": "SYM",
+      "name": "MMBCU",
+      "match": "^(?:MMBCU|曼巴)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2,
+        "sport": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "sym-021-ref-1",
+          "label": "2022 初代 MMBCU 試乘",
+          "year": 2022,
+          "match": "MMBCU|曼巴",
+          "market": "TW",
+          "specs": {},
+          "scores": {
+            "tour": 5,
+            "two": 5,
+            "commute": 4,
+            "sport": 4
+          },
+          "reasons": {
+            "tour": "2022 年試乘指出坐姿可調整範圍較大，適合偏好放鬆騎乘的人。",
+            "two": "試乘比較顯示座墊空間較 DRG 寬裕，雙載可列為優先候選。",
+            "commute": "跑旅車系亦可用於通勤，建議確認停車空間與騎士身形。",
+            "sport": "具運動性能，但設定偏舒適巡航；若只重視操控，可同時比較 DRG。"
+          },
+          "caution": "舒適度屬試乘主觀感受，建議實際雙載試坐。",
+          "sources": [
+            {
+              "url": "https://forum.jorsindo.com/thread-2564788-1-1.html",
+              "title": "小老婆機車網：2022 MMBCU 深度試乘",
+              "type": "independent_media",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://forum.jorsindo.com/thread-2568653-1-1.html",
+              "title": "小老婆機車網：2023 車主旅遊心得（個人經驗）",
+              "type": "owner_experience",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        },
+        {
+          "id": "sym-021-ref-2",
+          "label": "2026 MMBCU 電驅版",
+          "year": 2026,
+          "match": "(?:電驅|ZRSG).*|(?:MMBCU|曼巴).*電驅",
+          "market": "TW",
+          "specs": {
+            "cc": 158,
+            "weight": "136 kg（整備重量）"
+          },
+          "scores": {
+            "tour": 5,
+            "commute": 4
+          },
+          "reasons": {
+            "tour": "原廠定位為長途騎乘與跑旅，騎姿設計值得長途用戶試乘。",
+            "commute": "跑旅定位兼顧日常使用，但請依停車環境評估。"
+          },
+          "caution": "只適用電驅版參考規格，不推定較早 MMBCU 有相同重量或裝備。",
+          "sources": [
+            {
+              "url": "https://tw.sym-global.com/mmbcu",
+              "title": "SYM 2026 MMBCU 電驅版規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://forum.jorsindo.com/thread-2564788-1-1.html",
+          "title": "小老婆機車網：2022 MMBCU 深度試乘",
+          "type": "independent_media",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://forum.jorsindo.com/thread-2568653-1-1.html",
+          "title": "小老婆機車網：2023 車主旅遊心得（個人經驗）",
+          "type": "owner_experience",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://tw.sym-global.com/mmbcu",
+          "title": "SYM 2026 MMBCU 電驅版規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "sym-022",
+      "brand": "SYM",
+      "name": "MAXSYM",
+      "match": "^(?:MAXSYM)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-023",
+      "brand": "SYM",
+      "name": "JOYMAX",
+      "match": "^(?:JOYMAX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-024",
+      "brand": "SYM",
+      "name": "JOYRIDE",
+      "match": "^(?:JOYRIDE)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-025",
+      "brand": "SYM",
+      "name": "CRUISYM",
+      "match": "^(?:CRUISYM)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-026",
+      "brand": "SYM",
+      "name": "TTLBT",
+      "match": "^(?:TTLBT)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-027",
+      "brand": "SYM",
+      "name": "ADXTG",
+      "match": "^(?:ADXTG)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-028",
+      "brand": "SYM",
+      "name": "ADX",
+      "match": "^(?:ADX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-029",
+      "brand": "SYM",
+      "name": "野狼",
+      "match": "^(?:野狼|WOLF)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-030",
+      "brand": "SYM",
+      "name": "T1",
+      "match": "^(?:T1150)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-031",
+      "brand": "SYM",
+      "name": "T2",
+      "match": "^(?:T2250)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-032",
+      "brand": "SYM",
+      "name": "SB300",
+      "match": "^(?:SB300)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "sym-033",
+      "brand": "SYM",
+      "name": "T3",
+      "match": "^(?:T3)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-001",
+      "brand": "KYMCO",
+      "name": "大地名流",
+      "match": "^(?:大地名流)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-002",
+      "brand": "KYMCO",
+      "name": "新名流",
+      "match": "^(?:新名流)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-003",
+      "brand": "KYMCO",
+      "name": "名流",
+      "match": "^(?:名流)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-004",
+      "brand": "KYMCO",
+      "name": "GOODWAY",
+      "match": "^(?:GOODWAY)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-005",
+      "brand": "KYMCO",
+      "name": "新豪邁",
+      "match": "^(?:新豪邁)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-006",
+      "brand": "KYMCO",
+      "name": "超級金牌",
+      "match": "^(?:超級金牌)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-007",
+      "brand": "KYMCO",
+      "name": "金牌",
+      "match": "^(?:金牌)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-008",
+      "brand": "KYMCO",
+      "name": "勁多利",
+      "match": "^(?:勁多利)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-009",
+      "brand": "KYMCO",
+      "name": "DOLLAR",
+      "match": "^(?:DOLLAR)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-010",
+      "brand": "KYMCO",
+      "name": "GP",
+      "match": "^(?:GP125|GP$)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "kymco-010-ref-1",
+          "label": "GP 125 七期（現行原廠頁）",
+          "year": null,
+          "match": "GP\\s*125.*七期",
+          "market": "TW",
+          "specs": {},
+          "scores": {
+            "commute": 5
+          },
+          "reasons": {
+            "commute": "原廠強調日常置物及駐車便利，適合以通勤為主要需求。"
+          },
+          "caution": "煞車、儀表及 USB 配備隨型號而異，須核對實車。",
+          "sources": [
+            {
+              "url": "https://www.kymco.com.tw/motor/gp-125-eco7",
+              "title": "KYMCO GP125 七期產品頁",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            },
+            {
+              "url": "https://www.kymco.com.tw/manuals/125",
+              "title": "KYMCO 125 使用手冊索引",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kymco.com.tw/motor/gp-125-eco7",
+          "title": "KYMCO GP125 七期產品頁",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        },
+        {
+          "url": "https://www.kymco.com.tw/manuals/125",
+          "title": "KYMCO 125 使用手冊索引",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "kymco-011",
+      "brand": "KYMCO",
+      "name": "MANY",
+      "match": "^(?:NEWMANY|MANY)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "kymco-011-ref-1",
+          "label": "MANY LED 125（現行原廠頁）",
+          "year": null,
+          "match": "MANY\\s*LED\\s*125",
+          "market": "TW",
+          "specs": {
+            "cc": 125,
+            "seatMm": 755
+          },
+          "scores": {
+            "commute": 5
+          },
+          "reasons": {
+            "commute": "原廠頁面主打較低座高與窄車身，適合在意市區停車便利的騎士。"
+          },
+          "caution": "現行 MANY LED 125 資料僅供版本比較；其他 MANY 110／125 年式勿套用。",
+          "sources": [
+            {
+              "url": "https://www.kymco.com.tw/motor/Many-LED",
+              "title": "KYMCO MANY LED 125 產品頁",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kymco.com.tw/motor/Many-LED",
+          "title": "KYMCO MANY LED 125 產品頁",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "kymco-012",
+      "brand": "KYMCO",
+      "name": "LIKE",
+      "match": "^(?:LIKE|哥倫布)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-013",
+      "brand": "KYMCO",
+      "name": "ROMEO",
+      "match": "^(?:ROMEO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-014",
+      "brand": "KYMCO",
+      "name": "NICE",
+      "match": "^(?:NICE)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-015",
+      "brand": "KYMCO",
+      "name": "CUE",
+      "match": "^(?:CUE)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-016",
+      "brand": "KYMCO",
+      "name": "V2",
+      "match": "^(?:奔騰V2|V2)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-017",
+      "brand": "KYMCO",
+      "name": "XSENSE",
+      "match": "^(?:XSENSE)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-018",
+      "brand": "KYMCO",
+      "name": "CHERRY",
+      "match": "^(?:CHERRY|俏麗)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-019",
+      "brand": "KYMCO",
+      "name": "K1",
+      "match": "^(?:K1)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-020",
+      "brand": "KYMCO",
+      "name": "YOGURT",
+      "match": "^(?:YOGURT|優格)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-021",
+      "brand": "KYMCO",
+      "name": "X-GOING",
+      "match": "^(?:XGOING)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-022",
+      "brand": "KYMCO",
+      "name": "得意",
+      "match": "^(?:得意)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-023",
+      "brand": "KYMCO",
+      "name": "GENIE",
+      "match": "^(?:GENIE)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-024",
+      "brand": "KYMCO",
+      "name": "X-Town",
+      "match": "^(?:XTOWN)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-025",
+      "brand": "KYMCO",
+      "name": "ROMA GT",
+      "match": "^(?:ROMAGT)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-026",
+      "brand": "KYMCO",
+      "name": "AK550",
+      "match": "^(?:AK550)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-027",
+      "brand": "KYMCO",
+      "name": "DOWNTOWN",
+      "match": "^(?:DOWNTOWN)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-028",
+      "brand": "KYMCO",
+      "name": "KRV GT",
+      "match": "^(?:KRVGT)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-029",
+      "brand": "KYMCO",
+      "name": "KXCT",
+      "match": "^(?:KXCT)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-030",
+      "brand": "KYMCO",
+      "name": "XCITING",
+      "match": "^(?:XCITING)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-031",
+      "brand": "KYMCO",
+      "name": "KRV",
+      "match": "^(?:KRV)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-032",
+      "brand": "KYMCO",
+      "name": "RTS",
+      "match": "^(?:RTS)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-033",
+      "brand": "KYMCO",
+      "name": "雷霆",
+      "match": "^(?:雷霆|RACING|RCS)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-034",
+      "brand": "KYMCO",
+      "name": "VJR",
+      "match": "^(?:VJR)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-035",
+      "brand": "KYMCO",
+      "name": "G6",
+      "match": "^(?:G6)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-036",
+      "brand": "KYMCO",
+      "name": "KRIDER",
+      "match": "^(?:KRIDER)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-037",
+      "brand": "KYMCO",
+      "name": "KTR",
+      "match": "^(?:KTR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-038",
+      "brand": "KYMCO",
+      "name": "酷龍",
+      "match": "^(?:酷龍|QUANNON)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kymco-039",
+      "brand": "KYMCO",
+      "name": "K-PIPE",
+      "match": "^(?:KPIPE)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-001",
+      "brand": "PGO",
+      "name": "JBUBU",
+      "match": "^(?:NEWJBUBU|JBUBU)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [
+        {
+          "id": "pgo-001-ref-1",
+          "label": "new J-bubu 125 CBS（現行原廠頁）",
+          "year": null,
+          "match": "NEW\\s*J\\s*[- ]?BUBU\\s*125.*CBS",
+          "market": "TW",
+          "specs": {
+            "cc": 124.8,
+            "weight": "101 kg（乾燥重，非整備重）",
+            "tankL": 5.5
+          },
+          "scores": {
+            "commute": 5
+          },
+          "reasons": {
+            "commute": "CVT 125 級距車型，可作一般市區通勤候選；重量需注意原廠採乾燥重。"
+          },
+          "caution": "不可將現行 CBS 版的規格套到 J-bubu 115 或其他煞車版本。",
+          "sources": [
+            {
+              "url": "https://pgo.com.tw/newjbubu125/",
+              "title": "PGO new J-bubu 125 CBS 產品規格",
+              "type": "manufacturer",
+              "checkedAt": "2026-12-16",
+              "market": "TW"
+            }
+          ],
+          "reviewedAt": "2026-12-16",
+          "status": "source_checked",
+          "ratingType": "editorial",
+          "scopeNote": "參考車型資料，非中古實車配備確認"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pgo.com.tw/newjbubu125/",
+          "title": "PGO new J-bubu 125 CBS 產品規格",
+          "type": "manufacturer",
+          "checkedAt": "2026-12-16",
+          "market": "TW"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "revisionNote": "V4.2.2: scoped source reference added; family remains provisional until full coverage."
+    },
+    {
+      "id": "pgo-002",
+      "brand": "PGO",
+      "name": "BON",
+      "match": "^(?:BON)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-003",
+      "brand": "PGO",
+      "name": "春天",
+      "match": "^(?:春天|SPRING)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-004",
+      "brand": "PGO",
+      "name": "UR1",
+      "match": "^(?:UR1)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-005",
+      "brand": "PGO",
+      "name": "ALPHAMAX",
+      "match": "^(?:ALPHAMAX|阿法妹)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-006",
+      "brand": "PGO",
+      "name": "TIGRA",
+      "match": "^(?:TIGRA|彪虎)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "pgo-007",
+      "brand": "PGO",
+      "name": "TIG 170",
+      "match": "^(?:TIG170)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-001",
+      "brand": "GOGORO",
+      "name": "VIVA XL",
+      "match": "^(?:VIVAXL)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-002",
+      "brand": "GOGORO",
+      "name": "VIVA MIX",
+      "match": "^(?:VIVAMIX)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-003",
+      "brand": "GOGORO",
+      "name": "VIVA",
+      "match": "^(?:VIVA)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-004",
+      "brand": "GOGORO",
+      "name": "Gogoro 3",
+      "match": "^(?:3PLUS|3鑰匙版|3$)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-005",
+      "brand": "GOGORO",
+      "name": "Gogoro 2 Plus",
+      "match": "^(?:2PLUS)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-006",
+      "brand": "GOGORO",
+      "name": "JEGO",
+      "match": "^(?:JEGO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-007",
+      "brand": "GOGORO",
+      "name": "DELIGHT",
+      "match": "^(?:2DELIGHT|DELIGHT)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-008",
+      "brand": "GOGORO",
+      "name": "Gogoro 1 Plus",
+      "match": "^(?:1PLUS)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-009",
+      "brand": "GOGORO",
+      "name": "SUPERSPORT",
+      "match": "^(?:SUPERSPORT)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-010",
+      "brand": "GOGORO",
+      "name": "S2",
+      "match": "^(?:S2)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "gogoro-011",
+      "brand": "GOGORO",
+      "name": "S3",
+      "match": "^(?:S3)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-001",
+      "brand": "SUZUKI",
+      "name": "SALUTO",
+      "match": "^(?:SALUTO)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-002",
+      "brand": "SUZUKI",
+      "name": "SUI",
+      "match": "^(?:SUI)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-003",
+      "brand": "SUZUKI",
+      "name": "SWISH",
+      "match": "^(?:SWISH)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-004",
+      "brand": "SUZUKI",
+      "name": "NEX",
+      "match": "^(?:NEWNEX|NEX)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-005",
+      "brand": "SUZUKI",
+      "name": "ADDRESS",
+      "match": "^(?:ADDRESS)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-006",
+      "brand": "SUZUKI",
+      "name": "GSX-S150",
+      "match": "^(?:GSXS150)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-007",
+      "brand": "SUZUKI",
+      "name": "GSX-R150",
+      "match": "^(?:GSXR150|GSXR小阿魯|小阿魯GSXR150)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-008",
+      "brand": "SUZUKI",
+      "name": "BANDIT",
+      "match": "^(?:GSX150BANDIT|BANDIT)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-009",
+      "brand": "SUZUKI",
+      "name": "GIXXER",
+      "match": "^(?:GIXXER)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "suzuki-010",
+      "brand": "SUZUKI",
+      "name": "BURGMAN",
+      "match": "^(?:BURGMAN)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-001",
+      "brand": "HONDA",
+      "name": "MSX / GROM",
+      "match": "^(?:MSX|GROM)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-002",
+      "brand": "HONDA",
+      "name": "CBR150R",
+      "match": "^(?:CBR150R)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-003",
+      "brand": "HONDA",
+      "name": "CB300F",
+      "match": "^(?:CB300F)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-004",
+      "brand": "HONDA",
+      "name": "CB650R",
+      "match": "^(?:CB650R)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-005",
+      "brand": "HONDA",
+      "name": "HORNET",
+      "match": "^(?:HORNET)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-006",
+      "brand": "HONDA",
+      "name": "CB200X",
+      "match": "^(?:CB200X)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-007",
+      "brand": "HONDA",
+      "name": "NX500",
+      "match": "^(?:NX500)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-008",
+      "brand": "HONDA",
+      "name": "CB500X",
+      "match": "^(?:CB500X)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-009",
+      "brand": "HONDA",
+      "name": "FORZA",
+      "match": "^(?:FORZA)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-010",
+      "brand": "HONDA",
+      "name": "ADV",
+      "match": "^(?:ADV)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-011",
+      "brand": "HONDA",
+      "name": "SUPER CUB",
+      "match": "^(?:SUPERCUB|CUB)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "honda-012",
+      "brand": "HONDA",
+      "name": "REBEL",
+      "match": "^(?:REBEL500)",
+      "scores": {},
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aeon-001",
+      "brand": "AEON",
+      "name": "CO-IN",
+      "match": "^(?:NEWCOIN|COIN)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aeon-002",
+      "brand": "AEON",
+      "name": "MY150",
+      "match": "^(?:MY150)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aeon-003",
+      "brand": "AEON",
+      "name": "BRERA X",
+      "match": "^(?:BRERAX)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aeon-004",
+      "brand": "AEON",
+      "name": "STR300",
+      "match": "^(?:STR300)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "hartford-001",
+      "brand": "HARTFORD",
+      "name": "雲豹",
+      "match": "^(?:雲豹|MINI|VR|HD)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-001",
+      "brand": "KAWASAKI",
+      "name": "Ninja",
+      "match": "^(?:忍者|NINJA)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-002",
+      "brand": "KAWASAKI",
+      "name": "Z125",
+      "match": "^(?:Z125)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-003",
+      "brand": "KAWASAKI",
+      "name": "Z250",
+      "match": "^(?:Z250)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-004",
+      "brand": "KAWASAKI",
+      "name": "Z300",
+      "match": "^(?:Z300)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-005",
+      "brand": "KAWASAKI",
+      "name": "Z400",
+      "match": "^(?:Z400)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-006",
+      "brand": "KAWASAKI",
+      "name": "Z650",
+      "match": "^(?:Z650)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-007",
+      "brand": "KAWASAKI",
+      "name": "Z900",
+      "match": "^(?:Z900)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-008",
+      "brand": "KAWASAKI",
+      "name": "ZX",
+      "match": "^(?:ZX)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "kawasaki-009",
+      "brand": "KAWASAKI",
+      "name": "VERSYS",
+      "match": "^(?:VERSYS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-001",
+      "brand": "VESPA",
+      "name": "Sprint",
+      "match": "^(?:衝刺|SPRINT)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-002",
+      "brand": "VESPA",
+      "name": "Primavera",
+      "match": "^(?:PRIMAVERA)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-003",
+      "brand": "VESPA",
+      "name": "LX",
+      "match": "^(?:LX)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-004",
+      "brand": "VESPA",
+      "name": "ET",
+      "match": "^(?:ET)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-005",
+      "brand": "VESPA",
+      "name": "GTS",
+      "match": "^(?:GTS)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "vespa-006",
+      "brand": "VESPA",
+      "name": "GTV",
+      "match": "^(?:GTV)",
+      "scores": {
+        "commute": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-001",
+      "brand": "BMW",
+      "name": "G310R",
+      "match": "^(?:G310R)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-002",
+      "brand": "BMW",
+      "name": "S1000R",
+      "match": "^(?:S1000R)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-003",
+      "brand": "BMW",
+      "name": "F900R",
+      "match": "^(?:F900R)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-004",
+      "brand": "BMW",
+      "name": "G310GS",
+      "match": "^(?:G310GS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-005",
+      "brand": "BMW",
+      "name": "F750GS",
+      "match": "^(?:F750GS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-006",
+      "brand": "BMW",
+      "name": "F850GS",
+      "match": "^(?:F850GS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-007",
+      "brand": "BMW",
+      "name": "R1250GS",
+      "match": "^(?:R1250GS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-008",
+      "brand": "BMW",
+      "name": "R1300GS",
+      "match": "^(?:R1300GS)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "bmw-009",
+      "brand": "BMW",
+      "name": "C400",
+      "match": "^(?:C400)",
+      "scores": {
+        "tour": 3,
+        "two": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-001",
+      "brand": "APRILIA",
+      "name": "RS125",
+      "match": "^(?:RS125)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-002",
+      "brand": "APRILIA",
+      "name": "RS457",
+      "match": "^(?:RS457)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-003",
+      "brand": "APRILIA",
+      "name": "RS660",
+      "match": "^(?:RS660)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-004",
+      "brand": "APRILIA",
+      "name": "RSV4",
+      "match": "^(?:RSV4)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-005",
+      "brand": "APRILIA",
+      "name": "TUONO",
+      "match": "^(?:TUONO)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-006",
+      "brand": "APRILIA",
+      "name": "GPR",
+      "match": "^(?:GPR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-007",
+      "brand": "APRILIA",
+      "name": "SR GT",
+      "match": "^(?:SRGT)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-008",
+      "brand": "APRILIA",
+      "name": "SR150",
+      "match": "^(?:SR150)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "aprilia-009",
+      "brand": "APRILIA",
+      "name": "SR125",
+      "match": "^(?:SR125)",
+      "scores": {
+        "sport": 3,
+        "commute": 2
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-001",
+      "brand": "CFMOTO",
+      "name": "450SR",
+      "match": "^(?:450SR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-002",
+      "brand": "CFMOTO",
+      "name": "250SR",
+      "match": "^(?:250SR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-003",
+      "brand": "CFMOTO",
+      "name": "300SR",
+      "match": "^(?:300SR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-004",
+      "brand": "CFMOTO",
+      "name": "675SR",
+      "match": "^(?:675SR)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-005",
+      "brand": "CFMOTO",
+      "name": "450NK",
+      "match": "^(?:450NK)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-006",
+      "brand": "CFMOTO",
+      "name": "250NK",
+      "match": "^(?:250NK)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-007",
+      "brand": "CFMOTO",
+      "name": "300NK",
+      "match": "^(?:300NK)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-008",
+      "brand": "CFMOTO",
+      "name": "800NK",
+      "match": "^(?:800NK)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-009",
+      "brand": "CFMOTO",
+      "name": "450MT",
+      "match": "^(?:450MT)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "cfmoto-010",
+      "brand": "CFMOTO",
+      "name": "800MT",
+      "match": "^(?:800MT)",
+      "scores": {
+        "tour": 3,
+        "two": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-001",
+      "brand": "LAMBRETTA",
+      "name": "V125",
+      "match": "^(?:V125)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-002",
+      "brand": "LAMBRETTA",
+      "name": "V200",
+      "match": "^(?:V200)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-003",
+      "brand": "LAMBRETTA",
+      "name": "V Special",
+      "match": "^(?:VSPECIAL)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-004",
+      "brand": "LAMBRETTA",
+      "name": "X125",
+      "match": "^(?:X125)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-005",
+      "brand": "LAMBRETTA",
+      "name": "X300",
+      "match": "^(?:X300)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "lambretta-006",
+      "brand": "LAMBRETTA",
+      "name": "G350",
+      "match": "^(?:G350)",
+      "scores": {
+        "commute": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    },
+    {
+      "id": "其他-001",
+      "brand": "其他",
+      "name": "Harley-Davidson X440",
+      "match": "^(?:哈雷HARLEYDAVIDSONX440|HARLEYDAVIDSONX440|X440)",
+      "scores": {
+        "manual": 3
+      },
+      "status": "provisional",
+      "specs": null,
+      "variants": [],
+      "sources": [],
+      "reviewedAt": null,
+      "revisionNote": "V4.2.1 seed: inherited editorial recommendation; manufacturer evidence pending."
+    }
+  ],
+  "updatedAt": "2026-12-16",
+  "researchPolicy": {
+    "reviewAfterDays": 90,
+    "sort": "unknown first; then unreviewed family by inventory count; review known variants separately",
+    "approval": "human review before production",
+    "scoring": "1–5 editorial, 5 primary, 4 suitable, 3 consider, 1–2 not recommended, unverified family uses inherited provisional 3/2 mapping"
+  }
+}
