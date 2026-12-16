@@ -191,3 +191,158 @@
 
 .renmotor-home #contact .hp-footer-grid>.hp-footer-about,
 .renmotor-home #contact .hp-footer-grid>.line-contact{background:transparent;border:0;box-shadow:none;padding:0}
+
+/* Single-page chooser and one shared result list. */
+.preview-finder-section{padding:24px 0 12px}
+.preview-finder{padding:24px;border-radius:18px;border:1px solid #394635;background:linear-gradient(135deg,#1a2316,#121612)}
+.preview-finder h2{margin:6px 0;font-size:26px}
+.preview-muted{font-size:13px;color:#a8b3a5;margin:8px 0}
+.preview-steps{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;margin:20px 0}
+.preview-steps h3{font-size:14px;color:var(--lime);margin:0 0 10px}
+.preview-options{display:flex;flex-wrap:wrap;gap:7px}
+.preview-options button{border:1px solid #414a3c;border-radius:9px;background:#111810;color:#e0e6db;padding:9px 12px;font:inherit;cursor:pointer}
+.preview-options button[aria-pressed="true"]{background:var(--lime);color:#141911;border-color:var(--lime);font-weight:750}
+.preview-finder-actions{display:flex;flex-wrap:wrap;gap:10px}
+.preview-finder-actions button{cursor:pointer}
+.preview-finder-actions>*{flex:1 1 auto}
+.preview-empty-hint{padding:10px 12px;border:1px solid #6a5638;background:#242018;border-radius:8px;color:#ffdaa0!important}
+.preview-empty-hint button{margin-left:6px;padding:6px 10px;border:1px solid #84704d;border-radius:5px;background:#171a13;color:#f4e8d6;cursor:pointer}
+.preview-active-wrap{scroll-margin-top:var(--header-scroll-offset)}
+.preview-active-filter{margin:16px 0 0;padding:12px 16px;border:1px solid #3d4d32;background:#171e14;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.preview-active-filter p{margin:3px 0 0;font-size:12px;color:#aeb9a7;overflow-wrap:anywhere}
+.preview-finder-actions #previewLine{grid-column:1/-1}
+.preview-active-filter .btn{flex:none;padding:10px}
+.preview-finder-actions .btn{padding:10px 7px}
+.preview-fit{margin-top:14px;padding:13px;border:1px solid #405736;background:#111b10;border-radius:12px}
+.preview-fit h3{font-size:15px;color:var(--lime);margin:0 0 9px}
+.preview-fit details{margin:9px 0;color:#c5d9b9;font-size:12px}
+.preview-fit summary{cursor:pointer}
+.preview-fit p{margin:6px 0}
+.fit-badge{font-size:11px;line-height:1.5;color:#c8eab5;border-left:2px solid #7caa52;padding-left:6px;margin:6px 0}
+.preview-fit-step+.preview-fit-step{margin-top:14px}
+.preview-fit .preview-options{display:flex;flex-wrap:wrap;gap:6px}
+.preview-fit .preview-options button{min-height:36px;padding:7px 10px;font-size:12px}
+.fit-groups[hidden]{display:none!important}
+.fit-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.fit-groups button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:10px;border:1px solid #41523b;background:#172218;color:#dce8d3;border-radius:9px;cursor:pointer;text-align:left}
+.fit-groups button[aria-pressed=true]{border-color:var(--lime);background:#253b14;box-shadow:inset 0 0 0 1px var(--lime)}
+.fit-groups span{font-size:12px}
+.fit-groups strong{font-size:22px;color:var(--lime)}
+.fit-badge.fit-consider{color:#f0d486;border-color:#d6b24e}
+.fit-badge.fit-caution{color:#ffc6a2;border-color:#db8f5b}
+.fit-badge.fit-unknown{color:#b4bdb1;border-color:#7a8677}
+#quickFind{scroll-margin-top:11rem}
+.fit-fold summary{display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none;cursor:pointer;border-radius:12px;min-height:52px}
+.fit-fold summary::-webkit-details-marker{display:none}
+.fit-fold summary:focus-visible{outline:2px solid #deff58;outline-offset:5px}
+#fitFoldTitle{display:block;font-size:clamp(1.2rem,4.7vw,1.8rem);line-height:1.3}
+.fit-fold-toggle{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:8px 10px;border:1px solid #668445;border-radius:10px;color:#e4ff8b;font-size:.9rem}
+#fitFoldCollapse,.fit-fold[hidden]{display:none}
+#fitFold[open] #fitFoldExpand{display:none}
+#fitFold[open] #fitFoldCollapse{display:inline}
+#fitFold[open] .fit-fold-chevron{transform:rotate(180deg)}
+.fit-fold-fields{padding-top:.6rem}
+.fit-fold-close{margin-top:.8rem}
+#previewSelection{margin-top:.85rem}
+@media(max-width:400px){.fit-fold-toggle{font-size:.78rem;padding:7px 8px}}
+
+#quickFind{scroll-margin-top:calc(var(--header-scroll-offset,110px) + 12px)}
+#quickFind.wrap{padding-block:12px 6px}
+#quickFind .preview-finder{width:100%;max-width:none}
+#inventory .preview-active-wrap{margin-bottom:12px}
+@media(max-width:720px){#quickFind .preview-finder{padding:16px}.preview-steps{grid-template-columns:1fr;gap:15px}.fit-groups{grid-template-columns:repeat(2,minmax(0,1fr))}.preview-finder-actions>*{min-height:44px}.preview-active-filter{align-items:flex-start}.preview-active-filter .btn{flex:none;padding:9px}}
+@media(max-width:400px){#quickFind .preview-options button{min-height:40px;padding:7px 9px}#quickFind .preview-finder-actions>*{flex:1 0 auto}}
+
+/* One search input and one set of inventory filters inside the finder. */
+.finder-keyword{margin:2px 0 15px}
+.finder-search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.finder-search-row .btn{min-height:44px}
+.finder-advanced{margin:14px 0;background:#111810;border:1px solid #405736;border-radius:10px;padding:0 12px}
+.finder-advanced summary{display:list-item;min-height:44px;line-height:44px;padding:0 3px;color:#e4ff8b}
+.finder-advanced[open]{padding-bottom:12px}
+.finder-advanced .filter-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.finder-advanced .field-wide{grid-column:1/-1}
+@media(min-width:651px){
+  .ren-home-header .ren-social-brand{--ren-logo-width:44px;--ren-brand-gap:12px}
+  .ren-home-header .ren-social-brand .brand{gap:var(--ren-brand-gap)}
+  .ren-home-header .ren-social-links{margin-inline-start:calc(var(--ren-logo-width) + var(--ren-brand-gap));gap:8px}
+  .ren-home-header .ren-social-links .nav-icon{display:flex;justify-content:flex-start;align-items:center;padding-inline:0;width:30px;height:30px}
+  .ren-home-header .ren-social-links :is(.ig-icon,.threads-icon){width:19px;height:19px}
+}
+
+/* The search drawer borrows the homepage's single form while open. */
+#finderFormHome #finderSmart>summary{display:none}
+#filterDrawer #filterForm{display:flex;flex-direction:column;gap:12px;padding:8px 0 0}
+#filterDrawer .finder-keyword{order:1;margin:0}
+#filterDrawer #finderAdvanced{order:2;margin:0;border:0;padding:0;background:none}
+#filterDrawer #finderAdvanced>summary{display:none}
+#filterDrawer #finderSmart{order:3}
+#filterDrawer .preview-finder-actions{order:4;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#filterDrawer #previewLine{grid-column:1/-1}
+#filterDrawer .drawer-smart-options{background:#111810;border:1px solid #405736;border-radius:10px;padding:0 10px}
+#filterDrawer .drawer-smart-options>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;cursor:pointer;color:#e4ff8b;font-size:14px;list-style:none}
+#filterDrawer .drawer-smart-options>summary::-webkit-details-marker{display:none}
+#filterDrawer .drawer-smart-options>summary::after{content:'⌄';font-size:16px}
+#filterDrawer .drawer-smart-options[open]>summary::after{transform:rotate(180deg)}
+#filterDrawer .drawer-smart-options[open]{padding-bottom:12px}
+#filterDrawer .preview-steps{grid-template-columns:1fr;gap:12px;margin:10px 0}
+#filterDrawer .preview-options button{font-size:12px;padding:7px 9px;min-height:36px}
+#filterDrawer .fit-groups{display:none!important}
+#filterDrawer .filter-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#filterDrawer .field select{width:100%}
+
+/* Compact side-panel controls; inline finder keeps its original choice buttons. */
+.finder-drawer-selects{display:none}
+#filterDrawer .finder-drawer-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;padding:3px 0 2px}
+#filterDrawer .finder-drawer-selects .field-wide{grid-column:1/-1}
+#filterDrawer #finderSmart :is(.preview-steps,.preview-fit,#fitFoldIntro){display:none}
+
+/* The Find button stays white; keep the shared keyboard focus outline. */
+.ren-home-header .nav-actions #openFilters{color:var(--text,#f4f4f4)}
+
+/* Match both desktop Chinese cards' original icon, title and action columns. */
+@media(min-width:851px){
+  html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box){container:ren-gift / inline-size}
+  html:lang(zh) #purchaseCampaign-box>.purchase-banner{
+    grid-template-columns:auto minmax(max-content,1fr) auto auto
+  }
+  html:lang(zh) #purchaseCampaign-box .purchase-banner-copy>strong{white-space:nowrap}
+  html:lang(zh) #purchaseCampaign-box .purchase-banner-amount>strong{
+    font-size:clamp(15px,calc((100cqw - 480px) / 8.2),24px)
+  }
+  @container ren-gift (max-width:629px){
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box)>.purchase-banner{
+      grid-template-columns:auto minmax(0,1fr) auto;
+      grid-template-areas:"icon copy action" "icon benefit action";
+      row-gap:5px
+    }
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-ticket-icon{grid-area:icon}
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-banner-copy{grid-area:copy}
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-banner-copy>strong{font-size:clamp(13px,4cqw,22px)}
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-banner-amount{grid-area:benefit;min-width:0;white-space:normal}
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-banner-amount>strong{font-size:clamp(13px,3.9cqw,23px);line-height:1.15;overflow-wrap:anywhere}
+    html:lang(zh) :is(#purchaseCampaign,#purchaseCampaign-box) .purchase-banner-action{grid-area:action}
+    html:lang(zh) #purchaseCampaign .purchase-banner-amount>strong{font-size:clamp(20px,6.3cqw,35px)}
+    html:lang(zh) #purchaseCampaign .purchase-banner-copy>strong{white-space:nowrap}
+  }
+}
+
+/* The gift widget writes wrapping and font size inline. Override only its
+   desktop Chinese banner, leaving both dialogs, other locales and cash alone. */
+@media(min-width:851px){
+  html:lang(zh) #purchaseCampaign-box>.purchase-banner .purchase-banner-amount{
+    flex-wrap:nowrap!important;white-space:nowrap!important
+  }
+  html:lang(zh) #purchaseCampaign-box>.purchase-banner .purchase-banner-amount>span{
+    flex:none;font-size:clamp(10px,2.3cqw,14px)
+  }
+  html:lang(zh) #purchaseCampaign-box>.purchase-banner .purchase-banner-amount>strong{
+    flex:none;overflow-wrap:normal;
+    font-size:clamp(15px,calc((100cqw - 480px) / 8.2),24px)!important
+  }
+  @container ren-gift (max-width:629px){
+    html:lang(zh) #purchaseCampaign-box>.purchase-banner .purchase-banner-amount>strong{
+      font-size:clamp(10px,calc((100cqw - 252px) / 8.2),23px)!important
+    }
+  }
+}

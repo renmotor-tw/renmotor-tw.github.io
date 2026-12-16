@@ -1,4 +1,10 @@
 (()=>{"use strict";
+ if(location.pathname.endsWith('/smart-fit.html')){
+   const dest=new URL('./',location.href);
+   dest.search=location.search;
+   dest.hash=location.hash||'#quickFind';
+   location.replace(dest.href);return;
+ }
  const fold=document.getElementById("fitFold"),summary=document.getElementById("fitFoldSummary");
  if(!fold||!summary)return;
  const locale={
