@@ -1,5 +1,33 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "SYM",
+    "year": 2017,
+    "model": "三陽 WOO 100",
+    "stock_number": "5798",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115054377.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2017-三陽-woo-100-5798-",
+    "source_product_id": 17974311,
+    "original_name": "【台中太平店】2017 三陽 WOO 100 #5798",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:07:52.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5.6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115054377.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115054376.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115054373.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115054375.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115054374.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2023,
