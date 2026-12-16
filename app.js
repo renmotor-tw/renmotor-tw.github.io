@@ -403,6 +403,23 @@ function setupGallery(photos, model) {
   const stage = gallery.querySelector('.gallery-stage');
   const thumbs = [...gallery.querySelectorAll('[data-photo]')];
   let index = 0;
+  const toggle = gallery.querySelector('.gallery-thumbs-toggle');
+  function scrollSelectedThumb() {
+    const thumb = thumbs[index];
+    const strip = thumb.parentElement;
+    if (!strip.clientWidth) return;
+    if (thumb.offsetLeft < strip.scrollLeft) strip.scrollLeft = thumb.offsetLeft;
+    if (thumb.offsetLeft + thumb.offsetWidth > strip.scrollLeft + strip.clientWidth) {
+      strip.scrollLeft = thumb.offsetLeft + thumb.offsetWidth - strip.clientWidth;
+    }
+  }
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? '收起縮圖' : `查看全部 ${photos.length} 張`;
+    gallery.classList.toggle('show-gallery-thumbs', expanded);
+    if (expanded) scrollSelectedThumb();
+  });
   function show(next) {
     index = (next + photos.length) % photos.length;
     const photo = document.createElement('img');
@@ -411,12 +428,7 @@ function setupGallery(photos, model) {
     stage.querySelector('.gallery-image').replaceChildren(photo);
     gallery.querySelector('.gallery-count').textContent = `${index + 1} / ${photos.length}`;
     thumbs.forEach((thumb, i) => thumb.setAttribute('aria-pressed', i === index));
-    const thumb = thumbs[index];
-    const strip = thumb.parentElement;
-    if (thumb.offsetLeft < strip.scrollLeft) strip.scrollLeft = thumb.offsetLeft;
-    if (thumb.offsetLeft + thumb.offsetWidth > strip.scrollLeft + strip.clientWidth) {
-      strip.scrollLeft = thumb.offsetLeft + thumb.offsetWidth - strip.clientWidth;
-    }
+    scrollSelectedThumb();
   }
   thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => show(i)));
   gallery.querySelector('.gallery-prev').addEventListener('click', () => show(index - 1));
@@ -456,6 +468,38 @@ function vehicleDateCell(label, timestamp) {
   return `<div class="detail-cell"><small>${label}</small><strong><time datetime="${date.toISOString()}">${vehicleDateFormat.format(date)}</time></strong></div>`;
 }
 
+// The homepage has no rider profile. Use the same catalog for model-family
+// purposes, and give general tryout advice rather than a personalized fit claim.
+const homeAdvicePurposes = Object.freeze({
+  commute:'日常通勤', sport:'運動操控', tour:'舒適跑旅', two:'雙載實用', manual:'街車／仿賽'
+});
+let homeAdviceCatalog;
+function loadHomeAdviceCatalog() {
+  if (!homeAdviceCatalog) {
+    homeAdviceCatalog = fetch('./assets/vehicle-knowledge/catalog.txt', {cache:'no-cache'})
+      .then(r => { if (!r.ok) throw new Error('Catalog unavailable'); return r.json(); })
+      .then(catalog => window.RenMotorKnowledge.build(catalog))
+      .catch(() => { homeAdviceCatalog = null; return null; });
+  }
+  return homeAdviceCatalog;
+}
+function updateHomeAdvice(b) {
+  const card = $('modalContent').querySelector('[data-home-advice]');
+  loadHomeAdviceCatalog().then(index => {
+    if (!card?.isConnected || activeVehicle !== b) return;
+    const purposes = index?.research(b)?.family
+      ? Object.entries(homeAdvicePurposes).map(([key,label]) => [label,index.recommendation(b,key).level])
+        .filter(([,level]) => level > 0).sort((a,b) => b[1] - a[1])
+      : [];
+    if (purposes.length) {
+      card.querySelector('[data-home-advice-use]').innerHTML =
+        '<div class="advice-label">適合用途（車系參考）</div><div class="knowledge-chips">' +
+        purposes.map(([label]) => '<span class="knowledge-chip">'+escapeHTML(label)+'</span>').join('') + '</div>';
+    }
+    card.dataset.adviceState = index ? 'ready' : 'unavailable';
+  });
+}
+
 function showVehicleDetail(b, opener = document.activeElement) {
   closeVehiclePreview();
   lineInquiry.close();
@@ -463,7 +507,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
   activeVehicle = b;
   const vehicleName = b.original_name || b.model;
   const hash = vehicleHash(b);
-  const vehicleUrl = hash ? new URL(hash, window.location.origin).href : '';
+  const vehicleUrl = hash ? new URL(hash, 'https://renmotor-tw.github.io/').href : '';
   const lineMessage = createVehicleInquiryMessage(b, vehicleUrl);
   const lineChatUrl = createLineChatUrl(lineMessage);
   const photos = [...new Set(b.image_urls.map(imageUrl).filter(Boolean))];
@@ -472,8 +516,9 @@ function showVehicleDetail(b, opener = document.activeElement) {
   const controls = photos.length > 1 ? `
     <button type="button" class="gallery-prev" aria-label="上一張照片">‹</button>
     <button type="button" class="gallery-next" aria-label="下一張照片">›</button>
-    <span class="gallery-count" aria-live="polite">1 / ${photos.length}</span>` : '';
-  const thumbnails = photos.length > 1 ? `<div class="gallery-thumbs">${photos.map((url, i) =>
+    <span class="gallery-count" aria-live="polite">1 / ${photos.length}</span>
+    <button type="button" class="gallery-thumbs-toggle" aria-controls="vehiclePhotoThumbs" aria-expanded="false">查看全部 ${photos.length} 張</button>` : '';
+  const thumbnails = photos.length > 1 ? `<div class="gallery-thumbs" id="vehiclePhotoThumbs">${photos.map((url, i) =>
     `<button type="button" data-photo="${i}" aria-label="查看第 ${i + 1} 張照片" aria-pressed="${i === 0}"><img src="${escapeHTML(url)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
   $('modalContent').innerHTML=`<section class="vehicle-gallery" aria-label="車輛照片">
     <div class="gallery-stage"><div class="gallery-image">${photos.length ? `<img src="${escapeHTML(photos[0])}" alt="${escapeHTML(b.model)} 第 1 張照片">` : '<div class="no-image">暫無照片</div>'}</div>${controls}</div>
@@ -482,6 +527,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
   <div class="modal-info"><div class="eyebrow">${escapeHTML(b.store||'門市待確認')}</div><h2 id="modalTitle">${escapeHTML(vehicleName)}</h2>
   <div class="vehicle-preview-actions">
     ${vehicleBadge(b, true)}
+    ${vehiclePreviewButton('contract-trigger services-preview-trigger', 'servicesPreview', '<svg class="services-trigger-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.4c1.35 1.05 2.82 1.6 4.5 1.72v3.05c0 2.17-1.55 4.15-4.5 5.74-2.95-1.59-4.5-3.57-4.5-5.74V4.12c1.68-.12 3.15-.67 4.5-1.72Z" fill="#5de99a" stroke="#17261d" stroke-width="1.15"/><path d="m11.95 7.65 1.35 1.35 2.65-2.85" fill="none" stroke="#17261d" stroke-width="1.2"/><path d="M5.2 15.35 7.5 14.2c.85-.42 1.67-.45 2.64-.12l4.3 1.4c.72.23 1.13.72 1.13 1.48l4.27-2.2a1.6 1.6 0 0 1 1.6 2.74l-5.36 3.14a3.65 3.65 0 0 1-2.67.48L5.2 19.5Z" fill="#eac69c" stroke="#332b23" stroke-width="1.18"/><path d="m10.55 17.44 3.37.71c.83.17 1.47-.29 1.64-1.19" fill="none" stroke="#332b23" stroke-width="1.05"/><path d="M2.1 14.45h3.1v6.7H2.1z" fill="#91c9fb" stroke="#253343" stroke-width="1.17"/></svg> 保障服務')}
     ${vehiclePreviewButton('contract-trigger', 'contractPreview', '<span aria-hidden="true">📜</span> 定型化契約預覽')}
   </div>
   <div class="price">${money(b.price)}</div>
@@ -494,24 +540,24 @@ function showVehicleDetail(b, opener = document.activeElement) {
     ${vehicleDateCell('官方上架時間', b.sourcePublishedAt)}
     ${b.sourceUpdatedAt === b.sourcePublishedAt ? '' : vehicleDateCell('官方更新時間', b.sourceUpdatedAt)}
   </div>
+  <section class="vehicle-knowledge compact-advice" data-home-advice>
+    <h3>💡 阿人選車建議</h3>
+    <div data-home-advice-use><p>目前沒有可確認的試坐資料，建議到店試坐。</p></div>
+    <div class="advice-fit"><div class="advice-label">📏 身形適配</div>
+      <p>建議到店試坐確認落腳及操控感受。</p><p>男女皆可，依個人身形評估。</p>
+    </div>
+    <p class="knowledge-disclaimer">車系建議與參考規格不代表實車配備；落腳及操控因人而異，請現場試坐確認。</p>
+  </section>
+  </div>
   <section class="vehicle-contact" aria-labelledby="vehicleContactTitle">
     <h3 id="vehicleContactTitle">看中這台車了嗎？</h3>
     <p>透過阿人車庫找到喜歡的車款後，歡迎使用貳輪嶼官方 LINE 進行諮詢，我們將協助您確認車輛資訊、安排賞車及後續購車事宜。</p>
     <button class="line-btn line-action" id="openVehicleLineDialog" type="button" aria-haspopup="dialog" aria-controls="vehicleLineDialog">透過貳輪嶼官方 LINE 詢問</button>
     <p class="vehicle-contact-note">※ 點擊後將導向貳輪嶼全公司官方 LINE，建議提供車輛名稱或截圖，並告知客服『從阿人車庫 RenMotor_ 看到此車』。</p>
-  </section>
-  <section class="vehicle-services" aria-labelledby="servicesTitle">
-    <h3 id="servicesTitle">保障服務</h3>
-    <ul>
-      <li>✅ 買賣履約保證，交易更安心</li>
-      <li>✅ 保證無重大事故、無泡水、非 AB 車</li>
-      <li>✅ 可無卡分期 &amp; 提供六期零利率</li>
-      <li>✅ 車換車補價差，提供線上估價</li>
-      <li>✅ 可協助托運，全台配送</li>
-    </ul>
-  </section></div>`;
+  </section>`;
   modal.classList.add('open');
   garageUI.sync();
+  updateHomeAdvice(b);
   setupGallery(photos, b.model);
   setupVehiclePreviewTriggers();
   $('openVehicleLineDialog').addEventListener('click', event => {

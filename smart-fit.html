@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="renmotor-release" content="V4.6.42">
 <meta name="theme-color" content="#090909">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' https://cdn.store-assets.com https://www.googletagmanager.com https://*.google-analytics.com; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
@@ -21,14 +22,16 @@
 }
 </script>
 <link rel="stylesheet" href="./i18n.css?v=1">
-<script defer src="./i18n-site.js?v=4ca8f32e6eef"></script>
-<script defer src="./i18n-finance.js?v=9079f96e14dc"></script>
+<script defer src="./i18n-site.js?v=4642"></script>
+<script defer src="./i18n-finance.js?v=4642"></script>
 <script defer src="./smart-fit-i18n.js?v=4615"></script>
-<script defer src="./i18n.js?v=afd8d412afe9"></script>
+<script defer src="./i18n.js?v=4642"></script>
 <link rel="stylesheet" href="./smart-fit.css?v=4615">
+<link rel="stylesheet" href="./home-layout.css?v=4615">
+<link rel="stylesheet" href="./renmotor-fit-layout.css?v=4642">
 </head>
 <body class="homepage-preview">
-<header><div id="ren-language-root" class="ren-language-root"></div><div class="wrap nav">
+<header><div id="ren-language-root" class="ren-language-root"><div class="ren-mobile-social" aria-label="社群連結"><a class="nav-icon" href="https://www.instagram.com/renmotor_/" target="_blank" rel="noopener noreferrer" aria-label="查看阿人車庫 Instagram 動態"><span class="ig-icon" aria-hidden="true"></span></a><a class="nav-icon" href="https://www.threads.com/@renmotor_" target="_blank" rel="noopener noreferrer" aria-label="查看阿人車庫 Threads 動態"><svg class="threads-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948s.928 1.509 1.005 2.644q.492.207.905.484c1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.2 6.2 0 0 0-1.528-.161"/></svg></a></div></div><div class="wrap nav">
   <a class="brand" href="./" aria-label="RenMotor 首頁">
     <img class="logo" src="./ren-logo.png" alt="阿人車庫 Logo">
     <div>RenMotor_<small>阿人車庫<span lang="en"> · RIDE YOUR WAY</span></small></div>
@@ -41,9 +44,8 @@
     <a href="#contact"><span aria-hidden="true">📢</span> 聯絡我們</a>
   </nav>
   <div class="nav-actions"><button id="previewMenu" class="nav-icon preview-menu" type="button" aria-label="展開選單" aria-expanded="false">☰</button>
-    <button class="nav-icon nav-filter" id="openFilters" type="button" aria-label="篩選車款" aria-haspopup="dialog" aria-controls="filterDrawer" aria-expanded="false">
-      <span class="search-icon" aria-hidden="true"></span>
-    </button>
+    <button class="nav-icon nav-filter" id="openFilters" type="button" aria-label="篩選車款" aria-haspopup="dialog" aria-controls="filterDrawer" aria-expanded="false"><svg class="ren-action-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m15.4 15.4 4.7 4.7"/></svg><span class="ren-nav-label" data-hpt="find">找車</span></button>
+    <button id="garageNav" type="button" class="nav-icon garage-nav" aria-label="收藏｜比較" aria-haspopup="dialog"><svg class="ren-action-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 8.8c0 4.3-8.8 9.7-8.8 9.7S3.2 13.1 3.2 8.8a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/></svg><span class="ren-nav-label fit-garage-label">收藏｜比較</span><small id="garageNavCount">0</small></button>
     <a class="nav-icon" href="https://www.instagram.com/renmotor_/" target="_blank" rel="noopener noreferrer" aria-label="查看阿人車庫 Instagram 動態"><span class="ig-icon" aria-hidden="true"></span></a>
     <a class="nav-icon" href="https://www.threads.com/@renmotor_" target="_blank" rel="noopener noreferrer" aria-label="查看阿人車庫 Threads 動態"><svg class="threads-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948s.928 1.509 1.005 2.644q.492.207.905.484c1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.2 6.2 0 0 0-1.528-.161"/></svg></a>
   </div>
@@ -55,12 +57,7 @@
 <div class="preview-quick-search"><label for="previewSearch">已經有想看的車款？</label><div><input id="previewSearch" type="search" autocomplete="off" placeholder="搜尋車款、品牌或車輛編號"><button class="btn primary" id="previewSearchBtn" type="button">搜尋</button></div></div>
   <div class="stats"><div class="stat"><strong>REAL</strong><span>真實車況資訊</span></div><div class="stat"><strong>CARE</strong><span>用心整理每台車</span></div><div class="stat"><strong>RIDE</strong><span>找到適合你的車</span></div></div></div>
 
-<div class="preview-hero-side"><section class="hero-about" aria-labelledby="hero-about-title">
-  <h2 id="hero-about-title">關於阿人車庫</h2>
-  <p>阿人車庫 RenMotor_ 由貳輪嶼中古機車在職業務獨立建立，提供中古機車資訊展示、選車建議與賞車諮詢服務。</p>
-  <p>本網站所有 LINE 聯繫按鈕及 QR Code，皆導向<strong>『貳輪嶼中古機車』全公司官方 LINE 帳號</strong>，並非連結錯誤，請安心使用。</p>
-  <p class="hero-about-note">※ 阿人車庫 RenMotor_ 為個人建立之車輛展示平台，非貳輪嶼官方網站。</p>
-</section>
+<div class="preview-hero-side">
 <section class="preview-promotion" id="previewPromotion" aria-labelledby="previewPromotionTitle" hidden>
   <div class="preview-promotion-heading"><h2 id="previewPromotionTitle">🎁 限時購車活動</h2><span>LIMITED OFFERS</span></div>
   <div class="purchase-campaign" id="purchaseCampaign" hidden>
@@ -82,13 +79,36 @@
   </button>
 </div>
 </section></div>
-<section class="preview-finder-section" id="quickFind"><div class="preview-finder"><div class="eyebrow">FIND YOUR RIDE</div><h2>阿人智慧選車</h2><p class="preview-muted">依騎乘需求、預算與身形選車，也可以直接逛全部車款。</p>
+<div class="wrap hp-features fit-shared-rails" id="hp-featured" aria-label="精選車款">
+<section class="hp-section" data-hp-rail="new" aria-labelledby="hp-new-title">
+  <div class="hp-head"><div><h2 id="hp-new-title"><span aria-hidden="true">🔥</span> <span data-hpt="newTitle">最新上架</span></h2></div>
+  <div class="hp-controls" role="group" aria-labelledby="hp-new-title">
+    <button type="button" data-hp-prev aria-label="往左看一台" aria-controls="hp-new-track" disabled>‹</button>
+    <button type="button" data-hp-next aria-label="往右看一台" aria-controls="hp-new-track" disabled>›</button>
+    <button type="button" data-hp-toggle aria-pressed="false" aria-controls="hp-new-track" disabled>暫停</button>
+  </div></div>
+  <div class="hp-track" id="hp-new-track" role="region" tabindex="0" aria-labelledby="hp-new-title"><p class="hp-empty" data-hpt="loading">正在載入公開庫存…</p></div>
+  <div class="hp-foot"><span data-hpt="newDesc">依商城標示的上架時間排序</span><a href="#inventory" data-hpt="all">看全部車款 ↘</a></div>
+</section>
+<section class="hp-section" data-hp-rail="picks" aria-labelledby="hp-picks-title">
+  <div class="hp-head"><div><h2 id="hp-picks-title"><span aria-hidden="true">✦</span> <span data-hpt="picksTitle">阿人精選</span></h2></div>
+  <div class="hp-controls" role="group" aria-labelledby="hp-picks-title">
+    <button type="button" data-hp-prev aria-label="往左看一台" aria-controls="hp-picks-track" disabled>‹</button>
+    <button type="button" data-hp-next aria-label="往右看一台" aria-controls="hp-picks-track" disabled>›</button>
+    <button type="button" data-hp-toggle aria-pressed="false" aria-controls="hp-picks-track" disabled>暫停</button>
+  </div></div>
+  <div class="hp-track" id="hp-picks-track" role="region" tabindex="0" aria-labelledby="hp-picks-title"><p class="hp-empty" data-hpt="loading">正在載入公開庫存…</p></div>
+  <div class="hp-foot"><span data-hpt="picksDesc">通勤、雙載、運動與檔車，先看幾台不同路線</span><a href="#inventory" data-hpt="all">看全部車款 ↘</a></div>
+</section><p class="hp-empty" id="hp-unavailable" hidden data-hpt="unavailable">暫時無法取得車單。請稍後重試或聯絡官方 LINE 確認庫存。</p></div>
+<section class="preview-finder-section" id="quickFind"><section class="preview-finder fit-fold" aria-labelledby="fitFoldTitle"><details id="fitFold"><summary id="fitFoldSummary"><span><span class="eyebrow">FIND YOUR RIDE</span><strong id="fitFoldTitle">阿人智慧選車</strong></span><span class="fit-fold-toggle"><span id="fitFoldExpand">展開選車</span><span id="fitFoldCollapse">收起選車</span><span class="fit-fold-chevron" aria-hidden="true">⌄</span></span></summary>
+<div class="fit-fold-fields"><p class="preview-muted" id="fitFoldIntro">依用途和預算找車，身高可以不填。</p>
 <div class="preview-steps"><div><h3>01　平常主要怎麼騎？</h3><div class="preview-options" role="group" aria-label="主要用途"><button type="button" data-purpose="" aria-pressed="true">不限用途</button><button type="button" data-purpose="commute" aria-pressed="false">🛵 日常通勤</button><button type="button" data-purpose="sport" aria-pressed="false">⚡ 運動操控</button><button type="button" data-purpose="tour" aria-pressed="false">🛣️ 舒適跑旅</button><button type="button" data-purpose="two" aria-pressed="false">👥 雙載實用</button><button type="button" data-purpose="manual" aria-pressed="false">🏍️ 街車／仿賽</button></div></div>
 <div><h3>02　預算大概多少？</h3><div class="preview-options" role="group" aria-label="預算"><button type="button" data-budget="" aria-pressed="true">不限預算</button><button type="button" data-budget="under" aria-pressed="false">未滿 3 萬</button><button type="button" data-budget="30to40" aria-pressed="false">3–4 萬</button><button type="button" data-budget="40to50" aria-pressed="false">4–5 萬</button><button type="button" data-budget="50to60" aria-pressed="false">5–6 萬</button><button type="button" data-budget="60to80" aria-pressed="false">6–8 萬</button><button type="button" data-budget="high" aria-pressed="false">8 萬以上</button></div></div></div>
-<div class="preview-fit"><div class="preview-fit-step"><h3>03　你的身高？（選填）</h3><div class="preview-options" role="group" aria-label="身高"><button type="button" data-height-band="" aria-pressed="true">不限身高</button><button type="button" data-height-band="le150" aria-pressed="false">150 cm 以下</button><button type="button" data-height-band="151-155" aria-pressed="false">151–155 cm</button><button type="button" data-height-band="156-160" aria-pressed="false">156–160 cm</button><button type="button" data-height-band="161-165" aria-pressed="false">161–165 cm</button><button type="button" data-height-band="166-170" aria-pressed="false">166–170 cm</button><button type="button" data-height-band="171-175" aria-pressed="false">171–175 cm</button><button type="button" data-height-band="176-180" aria-pressed="false">176–180 cm</button><button type="button" data-height-band="ge181" aria-pressed="false">181 cm 以上</button></div></div><div class="preview-fit-step"><h3>04　希望的騎乘體驗？（選填）</h3><div class="preview-options" role="group" aria-label="騎乘體驗"><button type="button" data-ride-fit="" aria-pressed="true">不限</button><button type="button" data-ride-fit="flat" aria-pressed="false">希望雙腳平踩</button><button type="button" data-ride-fit="slight" aria-pressed="false">可接受微踮腳</button><button type="button" data-ride-fit="light" aria-pressed="false">輕巧好牽</button><button type="button" data-ride-fit="space" aria-pressed="false">腿部空間寬敞</button></div></div><p class="preview-muted">身高僅供選車參考，實際落腳與操控感受建議到店確認。</p><p id="fitStatus" class="preview-muted" aria-live="polite"></p><div id="fitGroups" class="fit-groups" hidden><button type="button" data-fit-group="all" aria-pressed="true">全部結果</button><button type="button" data-fit-group="recommended" aria-pressed="false"><span>🟢 優先試坐</span><strong id="fitCountPriority">0</strong></button><button type="button" data-fit-group="consider" aria-pressed="false"><span>🟡 可考慮</span><strong id="fitCountConsider">0</strong></button><button type="button" data-fit-group="caution" aria-pressed="false"><span>🟠 需留意</span><strong id="fitCountCaution">0</strong></button><button type="button" data-fit-group="unknown" aria-pressed="false"><span>⚪ 待研究</span><strong id="fitCountUnknown">0</strong></button></div></div>
+<div class="preview-fit"><div class="preview-fit-step"><h3>03　你的身高？（選填）</h3><div class="preview-options" role="group" aria-label="身高"><button type="button" data-height-band="" aria-pressed="true">不限身高</button><button type="button" data-height-band="le150" aria-pressed="false">150 cm 以下</button><button type="button" data-height-band="151-155" aria-pressed="false">151–155 cm</button><button type="button" data-height-band="156-160" aria-pressed="false">156–160 cm</button><button type="button" data-height-band="161-165" aria-pressed="false">161–165 cm</button><button type="button" data-height-band="166-170" aria-pressed="false">166–170 cm</button><button type="button" data-height-band="171-175" aria-pressed="false">171–175 cm</button><button type="button" data-height-band="176-180" aria-pressed="false">176–180 cm</button><button type="button" data-height-band="ge181" aria-pressed="false">181 cm 以上</button></div></div><p class="preview-muted">身高僅供選車參考，實際落腳與操控感受建議到店確認。</p><p id="fitStatus" class="preview-muted" aria-live="polite"></p><div id="fitGroups" class="fit-groups" hidden><button type="button" data-fit-group="all" aria-pressed="true">全部結果</button><button type="button" data-fit-group="recommended" aria-pressed="false"><span>🟢 優先試坐</span><strong id="fitCountPriority">0</strong></button><button type="button" data-fit-group="consider" aria-pressed="false"><span>🟡 可考慮</span><strong id="fitCountConsider">0</strong></button><button type="button" data-fit-group="caution" aria-pressed="false"><span>🟠 需留意</span><strong id="fitCountCaution">0</strong></button><button type="button" data-fit-group="unknown" aria-pressed="false"><span>⚪ 建議到店確認</span><strong id="fitCountUnknown">0</strong></button></div></div>
 <div class="preview-finder-actions"><button type="button" id="previewApply" class="btn primary">查看符合車款 ↘</button><button type="button" id="previewReset" class="btn ghost">清除選擇／全部車款</button><a id="previewLine" class="btn ghost" href="https://line.me/R/ti/p/%40motor1688" target="_blank" rel="noopener noreferrer">帶著需求詢問 LINE</a></div>
-<div id="previewSelection" class="preview-muted" aria-live="polite"><span id="previewSelectedPurpose">不限用途</span> · <span id="previewSelectedBudget">不限預算</span> · <strong id="previewMatchesCount">—</strong> <span id="fitCountLabel">台符合目前條件</span></div><p id="previewMatchNote" class="preview-muted">身高和騎乘偏好只用來提供試坐建議，不會把資料不足的車排除。</p><div class="preview-knowledge-note" hidden><strong id="previewKnowledgeSummary">—</strong></div><p id="previewNoResults" class="preview-empty-hint" hidden><span>目前條件沒有符合車款，可以調整預算或直接詢問 LINE。</span> <button type="button" id="previewRelaxBudget">不限預算</button></p></div></section>
-</div></section>
+</div></details>
+<div id="previewSelection" class="preview-muted" aria-live="polite"><span id="previewSelectedPurpose">不限用途</span> · <span id="previewSelectedBudget">不限預算</span> · <strong id="previewMatchesCount">—</strong> <span id="fitCountLabel">台符合目前條件</span></div><p id="previewMatchNote" class="preview-muted">身高只用來提供試坐建議，不會把資料不足的車排除。</p><div class="preview-knowledge-note" hidden><strong id="previewKnowledgeSummary">—</strong></div><p id="previewNoResults" class="preview-empty-hint" hidden><span>目前條件沒有符合車款，可以調整預算或直接詢問 LINE。</span> <button type="button" id="previewRelaxBudget">不限預算</button></p></div></section>
+</section></section>
 <section class="section" id="inventory" aria-labelledby="inventory-title"><div class="wrap">
   <h2 class="visually-hidden" id="inventory-title">車庫現有車款</h2>
   <div class="preview-active-wrap" id="previewActiveWrap" hidden><div class="preview-active-filter"><div><strong>目前搜尋條件</strong><p id="previewActiveLabels"></p></div><button type="button" class="btn ghost" id="previewClearAll">清除全部條件</button></div></div>
@@ -135,6 +155,7 @@
     </div>
     <button class="btn ghost" id="clearInventoryCategory" type="button">清除分類</button>
   </div>
+  <div class="garage-toolbar"><div><strong>我的選車清單</strong><p>先收藏喜歡的車，再挑選最多 5 台比較。</p></div><div class="garage-toolbar-actions"><button type="button" class="btn ghost" id="garageFavorites">♡ <span>我的收藏</span> <b id="garageFavCount">0</b></button><button type="button" class="btn primary" id="garageCompare">⚖ <span>車輛比較</span> <b id="garageCompareCount">0/5</b></button></div></div>
   <div class="cards" id="cards"></div><div class="empty" id="empty" hidden>沒有符合條件的車款，試試調整搜尋條件。</div><div class="pagination" id="pagination" aria-label="車輛分頁"></div>
   <p class="notice">※ 資料來源：貳輪嶼公開商城。車輛可能已售出、調價或下架，歡迎透過 LINE 詢問確認。本網站非即時庫存保證。</p>
 </div></section>
@@ -165,19 +186,20 @@
   </div>
 </div></section>
 </main>
-<footer id="contact"><div class="wrap footer-row">
+<footer id="contact"><div class="wrap footer-row hp-footer-grid">
   <div>
     <div class="footer-brand">Ren<span>Motor_</span> 阿人車庫</div>
     <div class="footer-note">中古機車精選 · FIND YOUR RIDE</div>
     <div class="footer-disclaimer">車況、價格與保固以實際確認及書面約定為準。</div>
     <div class="footer-copyright">© 2026 阿人車庫製作.</div>
   </div>
+  <section id="about-renmotor" class="hp-footer-about" aria-labelledby="hp-footer-about-title"><h2 id="hp-footer-about-title" data-hpt="about">關於阿人車庫</h2><p data-hpt="aboutA">阿人車庫由貳輪嶼中古機車在職業務獨立建立，提供選車建議、車款展示與賞車諮詢，並非貳輪嶼官方網站。</p><p data-hpt="aboutB">首頁「找阿人聊車」通往阿人車庫官方 LINE；其他車款詢問、聯繫按鈕和 QR Code 仍通往貳輪嶼官方 LINE。實際銷售、簽約及交易依公司流程辦理。</p></section>
   <section class="line-contact" aria-labelledby="line-contact-title">
     <div>
       <h2 id="line-contact-title">有喜歡的車輛嗎？</h2>
       <p>透過阿人車庫找到心儀的車款後，歡迎透過貳輪嶼官方 LINE 聯繫，進行車輛諮詢、車況確認及賞車安排。</p>
       <a class="line-action" id="lineAddFriend" data-line-contact href="https://line.me/R/ti/p/%40motor1688" target="_blank" rel="noopener noreferrer">聯繫貳輪嶼官方 LINE</a>
-      <p class="line-contact-note">※ 阿人車庫為貳輪嶼在職業務獨立建立之展示平台，所有車輛實際銷售、簽約及交易依貳輪嶼公司流程辦理。</p>
+
     </div>
     <img class="line-qr" src="./line-qr.png?v=bb7c1af05fe2" width="120" height="120" loading="lazy" alt="掃描 QR Code 加入貳輪嶼車業官方 LINE @motor1688">
   </section>
@@ -260,6 +282,8 @@
           <option value="LAMBRETTA">Lambretta 蘭美達</option>
           <option value="CFMOTO">CFMOTO 春風</option>
           <option value="APRILIA">Aprilia 艾普利亞</option>
+          <option value="KTM">KTM</option>
+          <option value="BRIXTON">BRIXTON 布里克斯頓</option>
         </select>
       </div>
       <div class="field">
@@ -332,13 +356,23 @@
 <template id="asIsPreview" data-heading="現況車款">
   <p class="as-is-notice"><span aria-hidden="true">❌</span>此現況車不適用保固事項權益</p>
 </template>
+<template id="servicesPreview" data-heading="保障服務">
+  <ul class="services-preview-list">
+      <li>✅ 買賣履約保證，交易更安心</li>
+      <li>✅ 保證無重大事故、無泡水、非 AB 車</li>
+      <li>✅ 可無卡分期 &amp; 提供六期零利率</li>
+      <li>✅ 車換車補價差，提供線上估價</li>
+      <li>✅ 可協助托運，全台配送</li>
+    </ul>
+</template>
 <template id="contractPreview" data-heading="定型化契約預覽">
   <article class="contract-paper">
     <div class="contract-paper-heading">
       <h4>注意事項說明，請詳閱：</h4>
       <a href="./contract-notice.png?v=cb372cf6031f" target="_blank" rel="noopener">查看清晰圖片</a>
     </div>
-    <ol class="contract-clauses">
+    <p data-ren-contract-original-note hidden>目前僅提供中文契約原文。</p>
+    <ol class="contract-clauses" lang="zh-Hant" data-ren-original>
       <li>本合約為定型化契約，適用《消費者保護法》之規定，本公司於簽約前，已提供客戶合理期間以審閱合約全部條款。客戶已收訖本合約範本，並已充分審閱、理解所有條款內容，且無任何異議。客戶簽署本合約，即視為已行使其契約審閱權利。</li>
       <li>交易若非買方本人親辦，代理人須保證有買賣權限，並應提供車主與代理人的證件予賣方影印存查，並請填妥以下車主與代理人詳細資料，以保障雙方權益。</li>
       <li>買方委託賣方辦理手續之身分證件，交易完成前不得聲明作廢或辦理申請補發，違者依據刑法第二一四條究辦，得處三年以下有期徒刑。</li>
@@ -354,11 +388,16 @@
     </ol>
   </article>
 </template>
+<dialog id="garageDialog" class="garage-dialog" aria-labelledby="garageTitle"><div class="garage-heading"><div><div class="eyebrow">YOUR GARAGE</div><h2 id="garageTitle">我的選車清單</h2></div><button id="garageClose" type="button" class="garage-close" aria-label="關閉選車清單">×</button></div><div class="garage-tabs" role="group" aria-label="選車清單分類"><button type="button" data-garage-tab="favorites" aria-pressed="true"><span>♡ 我的收藏</span><b id="garageTabFav">0</b></button><button type="button" data-garage-tab="compare" aria-pressed="false"><span>⚖ 車輛比較</span><b id="garageTabCompare">0/5</b></button></div><div class="garage-list-tools"><p class="garage-note" id="garageNotice" role="status"></p><button id="garageClearAll" class="garage-clear-all" type="button" disabled>一鍵清除收藏</button></div><div id="garageContent"></div><div class="garage-dialog-footer"><button class="btn ghost" type="button" id="garageBack">繼續找車</button><button class="btn primary" type="button" id="garageLine" hidden>透過官方 LINE 詢問選取車款</button></div><p class="garage-note">清單儲存在此瀏覽器，無須登入；庫存及價格以門市確認為準。</p></dialog><button id="garageQuickCompare" class="garage-quick" type="button" hidden aria-haspopup="dialog"><span>⚖ 車輛比較</span><b id="garageQuickCount">0/5</b></button><div id="garageToast" class="garage-toast" role="status" aria-live="polite" hidden></div>
 <div class="toast" id="toast"></div>
 <script src="./qrcode.js?v=510f3b947ecf"></script>
 <script src="./line-inquiry.js?v=ce624268be6f"></script>
 <script src="./assets/vehicle-knowledge/engine.js?v=4615"></script>
 <script src="./assets/vehicle-knowledge/rider-fit.js?v=4615"></script>
-<script src="./smart-fit.js?v=4615"></script>
+<script src="./garage-list.js?v=4615"></script>
+<script src="./garage-ui.js?v=4615"></script>
+<script src="./smart-fit.js?v=4642"></script>
+<script src="./home-rails.js?v=4642"></script>
+<script src="./renmotor-fit-controls.js?v=4642"></script>
 </body>
 </html>

@@ -1,0 +1,193 @@
+/* RenMotor V4.6.42: verified responsive layout, cascade order intentional. */
+/* V4.6.24 preview: photo-first rails, isolated from the official website. */
+.fit-shared-rails .hp-section{border:0;border-radius:0;background:transparent;padding:0;margin:0 0 24px}
+.fit-shared-rails .hp-head{margin-bottom:9px}
+.fit-shared-rails .hp-track{--rail-gap:12px;gap:var(--rail-gap);padding:0 0 7px;scroll-snap-type:x mandatory}
+.fit-shared-rails .hp-track>.hp-card{flex:0 0 calc((100% - 36px)/4);width:calc((100% - 36px)/4);border:0;background:transparent;border-radius:0;scroll-snap-align:start}
+.fit-shared-rails .hp-track>.hp-card:focus-visible{outline-offset:-2px}
+.fit-shared-rails .hp-photo{aspect-ratio:1/1;background:transparent;border-radius:8px}
+.fit-shared-rails .hp-photo img{object-fit:contain}
+.fit-shared-rails .hp-body{padding:6px 1px 3px}
+.fit-shared-rails .hp-body strong{white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.3;min-height:2.6em}
+@media(max-width:640px){
+  .fit-shared-rails .hp-track{--rail-gap:8px}
+  .fit-shared-rails .hp-track>.hp-card{flex-basis:calc((100% - 16px)/3);width:calc((100% - 16px)/3)}
+  .fit-shared-rails .hp-body strong{font-size:12px}
+  .fit-shared-rails .hp-body b{font-size:12px;white-space:nowrap}
+}
+
+.fit-shared-rails .hp-photo .hp-subject{z-index:1}
+
+/* Round the displayed photo, not the outer square around uncropped photos. */
+.fit-shared-rails .hp-photo .hp-subject{border-radius:8px}
+.fit-shared-rails .hp-photo .hp-subject{margin:auto}
+.fit-shared-rails .hp-photo.is-portrait .hp-subject{width:auto;height:100%}
+.fit-shared-rails .hp-photo.is-landscape .hp-subject{width:100%;height:auto}
+
+/* Keep original photo pixels unscaled relative to one another; square only the outside composition. */
+.fit-shared-rails .hp-photo .hp-square-compose{position:absolute;inset:0;width:100%;height:100%;display:block;border-radius:8px;pointer-events:none}
+.fit-shared-rails .hp-photo.has-square-compose .hp-subject{opacity:0}
+
+@media (min-width:851px){
+ .homepage-preview .fit-shared-rails .hp-track{scroll-snap-type:none}
+}
+@media (min-width:971px){
+ /* Equal flexible space between the three content blocks, not centered text. */
+ .homepage-preview #contact .hp-footer-grid{
+   grid-template-columns:fit-content(23%) minmax(0,1fr) minmax(0,32%) minmax(0,1fr) minmax(0,33%);
+   column-gap:clamp(12px,1.5vw,24px);
+   align-items:start;
+ }
+ .homepage-preview #contact .hp-footer-grid>:first-child{grid-column:1;justify-self:start}
+ .homepage-preview #contact .hp-footer-grid>.hp-footer-about{grid-column:3;text-align:left}
+ .homepage-preview #contact .hp-footer-grid>.line-contact{grid-column:5;justify-self:stretch}
+ .homepage-preview #contact .hp-footer-grid>.line-contact{grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:12px}
+ .homepage-preview #contact .hp-footer-grid .line-contact .line-qr{width:112px;height:112px;max-width:none;justify-self:end}
+}
+
+/* Keep the contract paper and the service preview in the existing dark dialog theme. */
+#vehiclePreview[data-kind="contractPreview"] .contract-paper{background:#1b1b1b;color:#f5f5f5}
+#vehiclePreview[data-kind="contractPreview"] .contract-paper-heading{border-color:#444}
+#vehiclePreview[data-kind="contractPreview"] .contract-paper-heading a{color:#c8e991}
+.services-preview-trigger{display:inline-flex;align-items:center;gap:5px}
+.services-preview-trigger .services-trigger-icon{flex:none}
+.services-preview-list{margin:0;padding:0;list-style:none}
+.services-preview-list li+li{margin-top:5px}
+
+/* Desktop puts the existing inquiry card directly beneath the photo column.
+   On narrow screens the DOM stays in photo–details–inquiry order. */
+@media (min-width:691px){
+  #modalContent{grid-template-rows:max-content minmax(0,1fr)}
+  #modalContent>.vehicle-gallery{grid-area:1 / 1}
+  #modalContent>.modal-info{grid-area:1 / 2 / span 2 / 3}
+  #modalContent>.vehicle-contact{grid-area:2 / 1;align-self:start;margin:0 16px 16px;min-width:0}
+}
+@media (max-width:690px){
+  #modalContent>.vehicle-contact{margin:2px 16px 16px;min-width:0}
+}
+
+/* Thumbnails remain visible in the phone gallery; desktop has a compact viewer. */
+#modalContent .gallery-thumbs-toggle{display:none}
+@media (min-width:691px){
+  #modalContent .vehicle-gallery:not(.show-gallery-thumbs)>.gallery-thumbs{display:none}
+  #modalContent .gallery-stage .gallery-thumbs-toggle{
+    display:block;top:auto;bottom:8px;left:8px;transform:none;
+    width:auto;height:auto;min-height:32px;padding:4px 10px;
+    font:inherit;font-size:.8125rem;font-weight:650;color:#fff;background:#080808ed;
+  }
+  #modalContent .gallery-thumbs-toggle:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+}
+
+/* Use the approved finder card design only inside the home preview vehicle detail. */
+#modalContent .vehicle-knowledge{border:1px solid #3f5133;background:#161e13;border-radius:12px;padding:14px;margin:16px 0;overflow-wrap:anywhere}
+#modalContent .vehicle-knowledge h3{color:var(--lime);margin:0 0 8px}
+#modalContent .vehicle-knowledge .knowledge-family{font-weight:750;margin:5px 0;color:#e4ebde}
+#modalContent .vehicle-knowledge p,#modalContent .vehicle-knowledge li,#modalContent .vehicle-knowledge small{font-size:12px;color:#b9c6b2;line-height:1.65}
+#modalContent .knowledge-chips{display:flex;gap:5px;flex-wrap:wrap}
+#modalContent .knowledge-chip{padding:4px 7px;border:1px solid #4d633a;border-radius:5px;color:#d6ff3f;font-size:11px}
+#modalContent .vehicle-knowledge details{border-top:1px solid #384b30;margin-top:12px;padding-top:10px}
+#modalContent .vehicle-knowledge summary{color:#d6ff3f;cursor:pointer;font-size:13px;font-weight:750}
+#modalContent .vehicle-knowledge .knowledge-warning{color:#ffcf8a}
+#modalContent .vehicle-knowledge h4{font-size:13px;margin:10px 0}
+#modalContent .compact-advice{padding:13px}
+#modalContent .compact-advice h3{font-size:16px}
+#modalContent .advice-label{color:#dce8d3;font-weight:700;font-size:12px;margin:8px 0 6px}
+#modalContent .compact-advice .knowledge-chip{font-size:12px;padding:4px 8px}
+#modalContent .advice-fit{border-top:1px solid #384b30;margin-top:12px;padding-top:3px}
+#modalContent .advice-fit p{margin:4px 0}
+#modalContent .compact-advice .knowledge-disclaimer{font-size:11px}
+
+/* Localized gift title and benefit occupy separate rows; keep the cash banner unchanged. */
+@media(min-width:561px){
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box>.purchase-banner{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"icon copy action" "icon benefit action";
+    column-gap:clamp(10px,1.6vw,24px);
+    row-gap:6px;
+  }
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box .purchase-ticket-icon{grid-area:icon}
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box .purchase-banner-copy{grid-area:copy;min-width:0}
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box .purchase-banner-amount{grid-area:benefit;column-gap:6px;row-gap:4px;min-width:0}
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box :is(.purchase-banner-copy strong,.purchase-banner-amount strong){white-space:normal;overflow-wrap:anywhere;line-height:1.2}
+  html:is(:lang(en),:lang(vi)) #purchaseCampaign-box .purchase-banner-action{grid-area:action;padding-inline-start:clamp(8px,1.2vw,20px)}
+}
+.ren-home-header .ren-mobile-social,.ren-home-header #homeMenuToggle{display:none}
+@media(max-width:650px){
+  .ren-home-header .ren-language-root{display:flex;align-items:center;justify-content:flex-end;gap:7px;padding-inline:10px}
+  .ren-home-header .ren-mobile-social{display:flex;align-items:center;gap:3px;flex:none;margin-inline-end:auto}
+  .ren-home-header .ren-mobile-social .nav-icon{display:inline-flex;align-items:center;justify-content:center;width:35px;min-width:35px;height:36px;padding:0}
+  .ren-home-header .ren-mobile-social :is(.ig-icon,.threads-icon){width:19px;height:19px}
+  .ren-home-header .ren-language-switch{flex-wrap:nowrap;gap:4px}
+  .ren-home-header .ren-language-switch button{white-space:nowrap}
+  .ren-home-header .ren-social-links,.ren-home-header:not(.home-menu-open) .navlinks{display:none}
+  .ren-home-header #homeMenuToggle{display:grid;place-items:center;min-width:38px;width:38px;min-height:40px;padding:0;font-size:1.25rem}
+  .ren-home-header.home-menu-open .navlinks{display:grid;grid-template-columns:minmax(0,1fr);gap:0;white-space:normal}
+  .ren-home-header .navlinks a{width:100%}
+  .ren-home-header .brand{gap:8px}
+}
+@media(max-width:365px){
+  .ren-home-header .ren-language-root{gap:5px;padding-inline:7px}
+  .ren-home-header .ren-mobile-social .nav-icon{width:31px;min-width:31px}
+  .ren-home-header .ren-language-switch button{gap:4px;padding-inline:5px;font-size:11px}
+  .ren-home-header .nav-actions :is(#homeMenuToggle,#openFilters,#garageNav){width:34px;min-width:34px;padding-inline:0}
+}
+
+/* Preview routes must reuse the same approved rail controller. Loading the
+   old home-rails.js on the companion home restores continuous mobile motion. */
+.ren-home-approved-rails .hp-photo.is-square-crop .hp-subject{
+  width:100%;height:100%;object-fit:cover
+}
+@media(min-width:641px) and (max-width:650px){
+  :is(.ren-home-approved-rails,.homepage-preview .fit-shared-rails) .hp-track{--rail-gap:8px}
+  :is(.ren-home-approved-rails,.homepage-preview .fit-shared-rails) .hp-track>.hp-card{
+    flex-basis:calc((100% - 16px)/3);width:calc((100% - 16px)/3)
+  }
+}
+@media(min-width:851px){
+  .ren-home-approved-rails .hp-track{scroll-snap-type:none}
+  .ren-home-approved-rails .hp-track>.hp-card{
+    flex-basis:clamp(171px,17vw,230px);width:clamp(171px,17vw,230px)
+  }
+}
+
+/* Keep actions on one baseline in both previews. Put the counter in flow
+   so it cannot float over the icons or outside the button. */
+:is(.ren-home-header,.homepage-preview header) .nav-actions :is(#openFilters,#garageNav){
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  width:auto;min-width:40px;height:40px;min-height:40px;margin-inline:0;padding-inline:7px;
+  white-space:nowrap;line-height:1
+}
+:is(.ren-home-header,.homepage-preview header) .nav-actions .ren-action-icon{
+  display:block;width:20px;height:20px;flex:0 0 20px
+}
+:is(.ren-home-header,.homepage-preview header) .nav-actions .ren-nav-label{
+  display:block;font-size:12px;line-height:1.2
+}
+:is(.ren-home-header,.homepage-preview header) #garageNavCount{
+  position:static;min-width:16px;height:16px;line-height:1;flex:none
+}
+@media(max-width:650px){
+  :is(.ren-home-header,.homepage-preview header) .nav-actions #openFilters .ren-nav-label{display:none}
+  :is(.ren-home-header,.homepage-preview header) .nav-actions :is(#openFilters,#garageNav){
+    min-width:34px;height:44px;min-height:44px;padding-inline:4px;gap:3px
+  }
+}
+@media(max-width:365px){
+  :is(.ren-home-header,.homepage-preview header) .nav-actions #garageNav .ren-nav-label{font-size:10px}
+}
+@media (min-width:971px){
+ /* Equal flexible space between the three content blocks, not centered text. */
+ .renmotor-home #contact .hp-footer-grid{
+   grid-template-columns:fit-content(23%) minmax(0,1fr) minmax(0,32%) minmax(0,1fr) minmax(0,33%);
+   column-gap:clamp(12px,1.5vw,24px);
+   align-items:start;
+ }
+ .renmotor-home #contact .hp-footer-grid>:first-child{grid-column:1;justify-self:start}
+ .renmotor-home #contact .hp-footer-grid>.hp-footer-about{grid-column:3;text-align:left}
+ .renmotor-home #contact .hp-footer-grid>.line-contact{grid-column:5;justify-self:stretch}
+ .renmotor-home #contact .hp-footer-grid>.line-contact{grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:12px}
+ .renmotor-home #contact .hp-footer-grid .line-contact .line-qr{width:112px;height:112px;max-width:none;justify-self:end}
+}
+
+.renmotor-home #contact .hp-footer-grid>.hp-footer-about,
+.renmotor-home #contact .hp-footer-grid>.line-contact{background:transparent;border:0;box-shadow:none;padding:0}

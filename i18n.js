@@ -2,6 +2,19 @@
 'use strict';
 const map = new Map(Object.entries(window.RenMotorTranslations || {}).map(([key,value])=>[key.trim().replace(/\s+/g,' '),value]));
 for(const [key,value] of Object.entries({
+  "先收藏喜歡的車，再挑選最多 5 台比較。": [
+    "Save your favorites, then compare up to 5 vehicles.",
+    "Lưu xe yêu thích rồi chọn tối đa 5 xe để so sánh."
+  ],
+  "最多比較 5 台，請先移除一台。": [
+    "Compare up to 5 vehicles. Remove one first.",
+    "Chỉ so sánh tối đa 5 xe. Hãy xóa một xe trước."
+  ],
+  "最多比較 5 台車；未在最新庫存的車款不會列入 LINE 詢問。": [
+    "Compare up to 5. Unlisted vehicles are excluded from LINE inquiries.",
+    "So sánh tối đa 5 xe. Xe không có trong danh sách hiện tại sẽ không được hỏi qua LINE."
+  ],
+
   "我的收藏": [
     "Favorites",
     "Yêu thích"
@@ -162,14 +175,15 @@ const langIndex=()=>lang==='vi'?1:0;
 const pair=(en,vi)=>lang==='vi'?vi:en;
 const lookup=s=>map.get(s.trim().replace(/\s+/g,' '))?.[langIndex()];
 const cities={'新北':['New Taipei','Tân Bắc'],'台南':['Tainan','Đài Nam'],'臺南':['Tainan','Đài Nam'],'新竹':['Hsinchu','Tân Trúc'],'桃園':['Taoyuan','Đào Viên'],'花蓮':['Hualien','Hoa Liên'],'台中':['Taichung','Đài Trung'],'臺中':['Taichung','Đài Trung'],'高雄':['Kaohsiung','Cao Hùng'],'新莊':['Xinzhuang','Tân Trang'],'中和':['Zhonghe','Trung Hòa'],'樹林':['Shulin','Thụ Lâm'],'南台中':['South Taichung','Nam Đài Trung'],'太平':['Taiping','Thái Bình'],'旗艦':['Flagship','Cửa hàng chính'],'台中旗艦':['Taichung flagship','Cửa hàng chính Đài Trung']};
-const brands=/^(YAMAHA|SYM|KYMCO|HONDA|SUZUKI|KAWASAKI|GOGORO|AEON|HARTFORD|PGO|VESPA|BMW|Lambretta|CFMOTO|Aprilia)(?:\s+[\u3400-\u9fff／]+)$/;
+const brands=/^(YAMAHA|SYM|KYMCO|HONDA|SUZUKI|KAWASAKI|GOGORO|AEON|HARTFORD|PGO|VESPA|BMW|Lambretta|CFMOTO|Aprilia|BRIXTON)(?:\s+[\u3400-\u9fff／]+)$/;
 function tr(input) {
   const raw=String(input??'');
   if(lang==='zh-Hant'||!(/[\u3400-\u9fff]/.test(raw)))return raw;
   const s=raw.trim().replace(/\s+/g,' ');
   let v=lookup(s),m;
   if(v!==undefined)return raw.replace(raw.trim(),v);
-  if((m=s.match(/^(\d+)\s*期$/)))v=pair(m[1]+' installments',m[1]+' kỳ');
+  if((m=s.match(/^查看全部\s*(\d+)\s*張$/)))v=pair('View all '+m[1]+(m[1]==='1'?' photo':' photos'),'Xem tất cả '+m[1]+' ảnh');
+  else if((m=s.match(/^(\d+)\s*期$/)))v=pair(m[1]+' installments',m[1]+' kỳ');
   else if((m=s.match(/^第\s*(\d+)\s*[～–-]\s*(\d+)\s*期(?:每期\s*(NT\$\s*[\d,]+))?$/)))v=pair('Installments '+m[1]+'–'+m[2]+(m[3]?' · '+m[3]+' each':''),'Kỳ '+m[1]+'–'+m[2]+(m[3]?' · '+m[3]+'/kỳ':''));
   else if((m=s.match(/^第\s*(\d+)\s*期$/)))v=pair('Installment '+m[1],'Kỳ '+m[1]);
   else if((m=s.match(/^前\s*(\d+)\s*期每月$/)))v=pair('Each of the first '+m[1]+' installments','Mỗi tháng trong '+m[1]+' kỳ đầu');
@@ -251,6 +265,7 @@ let titleOriginal=document.title;
 function apply(){
   document.documentElement.lang=lang;
   document.title=tr(titleOriginal);
+  document.querySelectorAll('[data-ren-contract-original-note]').forEach(el=>{const hide=lang==='zh-Hant';if(el.hidden!==hide)el.hidden=hide;});
   const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
   let node;while((node=walker.nextNode()))localizeNode(node);
   document.body.querySelectorAll('[placeholder],[aria-label],[title],[alt]').forEach(localizeAttrs);

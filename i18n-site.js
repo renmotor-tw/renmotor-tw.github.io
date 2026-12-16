@@ -1168,3 +1168,86 @@ window.RenMotorTranslations = {
     "Giá ưu đãi"
   ]
 };
+
+Object.assign(window.RenMotorTranslations,{
+  "限時購車贈好禮": [
+    "Limited-time purchase gift",
+    "Quà tặng mua xe có thời hạn"
+  ],
+  "贈": [
+    "Free gift",
+    "Tặng"
+  ],
+  "慢慢騎手機支架": [
+    "Man Man Qi phone mount",
+    "Giá đỡ điện thoại Man Man Qi"
+  ],
+  "※兩項優惠活動只適用購車，不適用販售車輛(收購車輛)": [
+    "※ Both offers apply only when you buy a vehicle, not when you sell one to us.",
+    "※ Hai ưu đãi chỉ áp dụng khi bạn mua xe, không áp dụng khi bạn bán xe cho cửa hàng."
+  ],
+  "・兩項優惠不能同時使用，一台車選其中一項！！": [
+    "• Offers cannot be combined. Choose one per vehicle.",
+    "• Không áp dụng đồng thời hai ưu đãi. Mỗi xe chỉ được chọn một ưu đãi."
+  ],
+  "限時購車活動": [
+    "Limited-time purchase offers",
+    "Ưu đãi mua xe có thời hạn"
+  ],
+  "智慧選車｜阿人車庫 RenMotor": [
+    "Smart finder — RenMotor",
+    "Tìm xe phù hợp — RenMotor"
+  ],
+  "展開選車": [
+    "Open smart finder",
+    "Mở công cụ tìm xe"
+  ],
+  "收起選車": [
+    "Collapse smart finder",
+    "Thu gọn công cụ tìm xe"
+  ],
+  "依用途和預算找車，身高可以不填。": [
+    "Find a bike by use and budget. Height is optional.",
+    "Tìm xe theo nhu cầu và ngân sách. Chiều cao không bắt buộc."
+  ],
+  "身高只用來提供試坐建議，不會把資料不足的車排除。": [
+    "We use height only to suggest bikes to try in store. Bikes with limited data remain in the results.",
+    "Chiều cao chỉ dùng để gợi ý xe nên ngồi thử. Xe chưa đủ dữ liệu vẫn xuất hiện trong kết quả."
+  ],
+  "身高和騎乘偏好只用來提供試坐建議，不會把資料不足的車排除。": [
+    "Height and riding preferences only inform in-store fit suggestions. Bikes with limited data remain in the results.",
+    "Chiều cao và sở thích lái xe chỉ dùng để gợi ý xe nên ngồi thử. Xe chưa đủ dữ liệu vẫn xuất hiện."
+  ],
+  "身高": [
+    "Height",
+    "Chiều cao"
+  ],
+  "騎乘體驗": [
+    "Riding preferences",
+    "Sở thích lái xe"
+  ],
+  "歡迎洽詢適合的騎乘用途。": [
+    "Ask us what kind of riding this bike suits.",
+    "Hãy hỏi chúng tôi xe này phù hợp với nhu cầu sử dụng nào."
+  ],
+  "收藏｜比較": [
+    "Saved / Compare",
+    "Đã lưu / So sánh"
+  ],
+  "比較": [
+    "Compare",
+    "So sánh"
+  ],
+  "精選車款": [
+    "Featured vehicles",
+    "Xe nổi bật"
+  ],
+  "收起縮圖": [
+    "Hide thumbnails",
+    "Ẩn ảnh thu nhỏ"
+  ],
+  "目前僅提供中文契約原文。": [
+    "The contract is currently available only in the original Chinese.",
+    "Hiện chỉ có bản hợp đồng gốc bằng tiếng Trung."
+  ]
+});

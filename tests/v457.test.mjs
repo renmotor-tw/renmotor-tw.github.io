@@ -9,12 +9,16 @@ const require=createRequire(import.meta.url);
 const stock=(n)=>({id:'https://shop.2motor.tw/products/demo-'+n,productId:String(n),model:'Test model '+n,store:'Test store',price:25000+n,stock_number:String(n)});
 test('canonical homepage loads production shortlist and ops assets without changing inventory and campaigns',()=>{
  const html=read('index.html'),app=read('app.js');
- assert.match(html,/name="renmotor-release" content="V4\.6\.15"/);
+ assert.match(html,/name="renmotor-release" content="V4\.6\.42"/);
  const scripts=['ops-core.js','ops-tracking.js','garage-list.js','garage-ui.js','app.js'].map(f=>html.indexOf('./'+f));
  assert(scripts.every((n,i)=>n>=0&&(!i||n>scripts[i-1])));
  assert.match(html,/id="garageDialog"/);assert.match(app,/garageUI\.actionHtml/);
  assert.match(html,/purchaseCampaign/);assert.match(app,/fetch\('\.\/vehicles\.json/);
- assert(!/homepage-preview|ops-demo|vehicle-knowledge\//.test(html));
+ assert(!/homepage-preview|ops-demo|noindex|renmotor-language-preview\.html/.test(html));
+ assert.match(html,/assets\/vehicle-knowledge\/engine\.js/);
+ assert.match(html,/\.\/smart-fit\.html#quickFind/);
+ assert.match(read("smart-fit.html"),/\.\/home-rails\.js\?v=4642/);
+ assert.match(app,/data-home-advice/);
  for(const f of ['ops-demo.html','ops-demo.js','homepage-preview.html','homepage-preview-popularity.json'])assert(!existsSync(path(f)));
 });
 test('favorites persist after reload and comparison is limited to five with separate state',()=>{

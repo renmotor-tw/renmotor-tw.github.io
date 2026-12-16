@@ -320,13 +320,14 @@ function render(reset=false) {
   $('cards').innerHTML=pageBikes.map(b=>{
     const image=imageUrl(b.image_url);
     const img=image?`<img src="${escapeHTML(image)}" alt="${escapeHTML(b.model)} 車輛照片" loading="lazy">`:'<div class="no-image">暫無照片</div>';
-    return `<article class="bike-card" tabindex="0" role="button" data-id="${escapeHTML(b.id)}" aria-label="查看 ${escapeHTML(b.model)}">
+    return `<article class="bike-card" data-id="${escapeHTML(b.id)}">
     <div class="bike-img">${img}${vehicleBadge(b)}</div>
     <div class="card-body"><div class="store-name">${escapeHTML(b.store||'門市待確認')}</div><div class="card-title">${escapeHTML(b.original_name||b.model)}</div>
     <div class="specs"><span>${b.year??'年份未提供'} 年</span><span>編號 ${escapeHTML(b.stock_number||'未提供')}</span></div>
-    ${fitBadge(b)}<div class="price-row"><div class="price">${money(b.price)}</div><span class="details-link">查看車輛 ↗</span></div></div></article>`;
+    ${fitBadge(b)}<div class="price-row"><div class="price">${money(b.price)}</div><button type="button" class="garage-detail-link" aria-label="查看 ${escapeHTML(b.model)}">查看車輛 ↗</button></div><div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div></div></article>`;
   }).join('');
-  $('cards').querySelectorAll('.bike-card').forEach(el=>{el.addEventListener('click',()=>openDetail(el.dataset.id));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(el.dataset.id)}})});
+  $('cards').querySelectorAll('.bike-card').forEach(el=>el.addEventListener('click',()=>openDetail(el.dataset.id)));
+  garageUI.sync();
   renderPages(totalPages,result.length);
   previewUpdate(result.length);
   $('fitStatus').textContent=fitActive()?(fitBuckets.priority.length?'全部結果仍保留資料待確認的車款，可以用分類縮小範圍。':'目前沒有優先試坐候選，仍可瀏覽全部結果。'):' ';
@@ -458,6 +459,23 @@ function setupGallery(photos, model) {
   const stage = gallery.querySelector('.gallery-stage');
   const thumbs = [...gallery.querySelectorAll('[data-photo]')];
   let index = 0;
+  const toggle = gallery.querySelector('.gallery-thumbs-toggle');
+  function scrollSelectedThumb() {
+    const thumb = thumbs[index];
+    const strip = thumb.parentElement;
+    if (!strip.clientWidth) return;
+    if (thumb.offsetLeft < strip.scrollLeft) strip.scrollLeft = thumb.offsetLeft;
+    if (thumb.offsetLeft + thumb.offsetWidth > strip.scrollLeft + strip.clientWidth) {
+      strip.scrollLeft = thumb.offsetLeft + thumb.offsetWidth - strip.clientWidth;
+    }
+  }
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? '收起縮圖' : `查看全部 ${photos.length} 張`;
+    gallery.classList.toggle('show-gallery-thumbs', expanded);
+    if (expanded) scrollSelectedThumb();
+  });
   function show(next) {
     index = (next + photos.length) % photos.length;
     const photo = document.createElement('img');
@@ -466,12 +484,7 @@ function setupGallery(photos, model) {
     stage.querySelector('.gallery-image').replaceChildren(photo);
     gallery.querySelector('.gallery-count').textContent = `${index + 1} / ${photos.length}`;
     thumbs.forEach((thumb, i) => thumb.setAttribute('aria-pressed', i === index));
-    const thumb = thumbs[index];
-    const strip = thumb.parentElement;
-    if (thumb.offsetLeft < strip.scrollLeft) strip.scrollLeft = thumb.offsetLeft;
-    if (thumb.offsetLeft + thumb.offsetWidth > strip.scrollLeft + strip.clientWidth) {
-      strip.scrollLeft = thumb.offsetLeft + thumb.offsetWidth - strip.clientWidth;
-    }
+    scrollSelectedThumb();
   }
   thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => show(i)));
   gallery.querySelector('.gallery-prev').addEventListener('click', () => show(index - 1));
@@ -527,8 +540,9 @@ function showVehicleDetail(b, opener = document.activeElement) {
   const controls = photos.length > 1 ? `
     <button type="button" class="gallery-prev" aria-label="上一張照片">‹</button>
     <button type="button" class="gallery-next" aria-label="下一張照片">›</button>
-    <span class="gallery-count" aria-live="polite">1 / ${photos.length}</span>` : '';
-  const thumbnails = photos.length > 1 ? `<div class="gallery-thumbs">${photos.map((url, i) =>
+    <span class="gallery-count" aria-live="polite">1 / ${photos.length}</span>
+    <button type="button" class="gallery-thumbs-toggle" aria-controls="vehiclePhotoThumbs" aria-expanded="false">查看全部 ${photos.length} 張</button>` : '';
+  const thumbnails = photos.length > 1 ? `<div class="gallery-thumbs" id="vehiclePhotoThumbs">${photos.map((url, i) =>
     `<button type="button" data-photo="${i}" aria-label="查看第 ${i + 1} 張照片" aria-pressed="${i === 0}"><img src="${escapeHTML(url)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
   $('modalContent').innerHTML=`<section class="vehicle-gallery" aria-label="車輛照片">
     <div class="gallery-stage"><div class="gallery-image">${photos.length ? `<img src="${escapeHTML(photos[0])}" alt="${escapeHTML(b.model)} 第 1 張照片">` : '<div class="no-image">暫無照片</div>'}</div>${controls}</div>
@@ -537,9 +551,10 @@ function showVehicleDetail(b, opener = document.activeElement) {
   <div class="modal-info"><div class="eyebrow">${escapeHTML(b.store||'門市待確認')}</div><h2 id="modalTitle">${escapeHTML(vehicleName)}</h2>
   <div class="vehicle-preview-actions">
     ${vehicleBadge(b, true)}
+    ${vehiclePreviewButton('contract-trigger services-preview-trigger', 'servicesPreview', '<svg class="services-trigger-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.4c1.35 1.05 2.82 1.6 4.5 1.72v3.05c0 2.17-1.55 4.15-4.5 5.74-2.95-1.59-4.5-3.57-4.5-5.74V4.12c1.68-.12 3.15-.67 4.5-1.72Z" fill="#5de99a" stroke="#17261d" stroke-width="1.15"/><path d="m11.95 7.65 1.35 1.35 2.65-2.85" fill="none" stroke="#17261d" stroke-width="1.2"/><path d="M5.2 15.35 7.5 14.2c.85-.42 1.67-.45 2.64-.12l4.3 1.4c.72.23 1.13.72 1.13 1.48l4.27-2.2a1.6 1.6 0 0 1 1.6 2.74l-5.36 3.14a3.65 3.65 0 0 1-2.67.48L5.2 19.5Z" fill="#eac69c" stroke="#332b23" stroke-width="1.18"/><path d="m10.55 17.44 3.37.71c.83.17 1.47-.29 1.64-1.19" fill="none" stroke="#332b23" stroke-width="1.05"/><path d="M2.1 14.45h3.1v6.7H2.1z" fill="#91c9fb" stroke="#253343" stroke-width="1.17"/></svg> 保障服務')}
     ${vehiclePreviewButton('contract-trigger', 'contractPreview', '<span aria-hidden="true">📜</span> 定型化契約預覽')}
   </div>
-  <div class="price">${money(b.price)}</div>
+  <div class="price">${money(b.price)}</div><div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div>
   <div class="detail-grid">
     <div class="detail-cell"><small>年份</small><strong>${b.year??'未提供'}</strong></div>
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
@@ -549,22 +564,13 @@ function showVehicleDetail(b, opener = document.activeElement) {
     ${b.sourceUpdatedAt === b.sourcePublishedAt ? '' : vehicleDateCell('官方更新時間', b.sourceUpdatedAt)}
   </div>
   ${knowledgeDetail(b)}
+  </div>
   <section class="vehicle-contact" aria-labelledby="vehicleContactTitle">
     <h3 id="vehicleContactTitle">看中這台車了嗎？</h3>
     <p>透過阿人車庫找到喜歡的車款後，歡迎使用貳輪嶼官方 LINE 進行諮詢，我們將協助您確認車輛資訊、安排賞車及後續購車事宜。</p>
     <button class="line-btn line-action" id="openVehicleLineDialog" type="button" aria-haspopup="dialog" aria-controls="vehicleLineDialog">透過貳輪嶼官方 LINE 詢問</button>
     <p class="vehicle-contact-note">※ 點擊後將導向貳輪嶼全公司官方 LINE，建議提供車輛名稱或截圖，並告知客服『從阿人車庫 RenMotor_ 看到此車』。</p>
-  </section>
-  <section class="vehicle-services" aria-labelledby="servicesTitle">
-    <h3 id="servicesTitle">保障服務</h3>
-    <ul>
-      <li>✅ 買賣履約保證，交易更安心</li>
-      <li>✅ 保證無重大事故、無泡水、非 AB 車</li>
-      <li>✅ 可無卡分期 &amp; 提供六期零利率</li>
-      <li>✅ 車換車補價差，提供線上估價</li>
-      <li>✅ 可協助托運，全台配送</li>
-    </ul>
-  </section></div>`;
+  </section>`;
   modal.classList.add('open');
   setupGallery(photos, b.model);
   setupVehiclePreviewTriggers();
@@ -711,6 +717,8 @@ function inventoryBrand(value, name, model) {
   const listing = (name + ' ' + model).normalize('NFKC');
   if (/GOGORO|睿能/i.test(listing)) return 'GOGORO';
   const brandAliases = [
+    ['KTM', /^KTM$/u, /(?:^|[^A-Z0-9])KTM(?=$|[^A-Z])/i],
+    ['BRIXTON', /^(?:BRIXTON(?:\s*布里克斯頓)?|布里克斯頓)$/u, /布里克斯頓|(?:^|[^A-Z0-9])BRIXTON(?=$|[^A-Z])/i],
     ['APRILIA', /^(?:APRILIA(?:\s*(?:艾普利亞|阿普利亞))?|艾普利亞|阿普利亞)$/u, /艾普利亞|阿普利亞|(?:^|[^A-Z0-9])APRILIA(?=$|[^A-Z0-9])/i],
     ['LAMBRETTA', /^(?:LAMBRETTA(?:\s*蘭美達)?|蘭美達)$/u, /蘭美達|(?:^|[^A-Z0-9])LAMBRETTA(?=$|[^A-Z])/i],
     ['CFMOTO', /^(?:CF[\s-]*MOTO(?:\s*春風)?|春風)$/u, /春風|(?:^|[^A-Z0-9])CF[\s-]*MOTO(?=$|[^A-Z])/i],
@@ -793,6 +801,21 @@ async function loadVehicles(refresh=false) {
     console.error('RenMotor load error:',error);
   } finally {previewInventoryLoading=false;}
 }
+const garageUI=window.RenGarageUI({
+  bikes:()=>bikes,ready:()=>inventoryReady,escape:escapeHTML,image:imageUrl,money,
+  detail:openDetail,url:b=>vehicleHash(b)?'https://renmotor-tw.github.io/'+vehicleHash(b):'',
+  line:(message,opener)=>{dismissVehicleDetail();lineInquiry.open({
+    url:createLineChatUrl(message),message,profileUrl:LINE_URL,opener,title:'透過官方 LINE 詢問選取車款'
+  });}
+});
+const fitGarageCap=document.querySelector('#garageNav .fit-garage-label');
+function fitGarageLang(){
+  const lang=document.documentElement.lang.toLowerCase().split('-')[0];
+  const label=({en:'Saved / Compare',vi:'Lưu / So sánh'})[lang]||'收藏｜比較';
+  fitGarageCap.textContent=label;document.getElementById('garageNav').setAttribute('aria-label',label);
+}
+new MutationObserver(fitGarageLang).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+fitGarageLang();
 $('pageSize').textContent = PAGE_SIZE;
 
 function previewTrack(event,params={}){
