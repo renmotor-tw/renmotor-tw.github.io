@@ -275,7 +275,7 @@ function render(reset=false) {
     const img=image?`<img src="${escapeHTML(image)}" alt="${escapeHTML(b.model)} 車輛照片" loading="lazy">`:'<div class="no-image">暫無照片</div>';
     return `<article class="bike-card" data-id="${escapeHTML(b.id)}">
     <div class="bike-img">${img}${vehicleBadge(b)}</div>
-    <div class="card-body"><div class="store-name">${escapeHTML(b.store||'門市待確認')}</div><div class="card-title">${escapeHTML(b.original_name||b.model)}</div>
+    <div class="card-body"><div class="store-name">${escapeHTML(b.store||'門市待確認')}</div><div class="card-title"><span class="grid-full-title">${escapeHTML(b.original_name||b.model)}</span><span class="grid-short-title">${escapeHTML([b.year,b.model].filter(Boolean).join(' '))}</span></div>
     <div class="specs"><span>${b.year??'年份未提供'} 年</span><span>編號 ${escapeHTML(b.stock_number||'未提供')}</span></div>
     ${fitBadge(b)}<div class="price-row"><div class="price">${money(b.price)}</div><button type="button" class="details-link">查看車輛 ↗</button></div><div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div></div></article>`;
   }).join('');
