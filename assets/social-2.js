@@ -67,18 +67,12 @@ function filtered(s,now=Date.now(),dataset=inventory.items){
 }
 function fmt(n){return n.toLocaleString('zh-TW')}
 function title(s){return (s.store||'全台門市')+'｜'+PURPOSES[s.purpose]+(s.budget?'・NT$ '+fmt(s.budget)+' 內':'・不限預算')+(s.mode==='new'?'｜'+MODES.new:'')}
-const STYLES=[
- ['門市聊天',(s,p)=>p==='不限用途'?'最近在找一台順手的車嗎？這幾台可以先看看。':'最近在找適合'+p+'的車嗎？我先挑了幾台給你看。','有喜歡的車，跟我說是哪一台，我幫你確認。','你比較喜歡哪一台？回我聊聊。'],
- ['快速車單',()=> '先看車名和價格，喜歡的再比車況。','有想比較的兩台，直接把車名傳給我。','想看哪台？回我車名就好。'],
- ['提問開場',(s,p)=>p==='不限用途'?'如果現在要換車，你比較在意預算、車況，還是騎起來順不順？':'挑'+p+'的車，你最在意哪一點？先拿這幾台當比較。','跟我說你平常怎麼騎，我再幫你縮小範圍。','你最在意的是什麼？可以跟我說。'],
- ['賞車邀約',()=> '先看照片。有喜歡的車，建議留點時間到店試坐。','想安排賞車，可以先問庫存和門市時間。','看中了？出發前先跟我確認庫存。'],
- ['預算找車',s=>s.budget?'預算抓 '+fmt(s.budget)+' 元內的話，這幾台可以放進比較清單。':'還沒定預算的話，可以先把這幾台放在一起比。','除了車價，你也可以跟我說希望的總預算。','有預算上限嗎？回我，我幫你找。']
-];
-const rotKey='renmotor-social-rotation-v4610';
+const STYLES=['通勤路線','預算怎麼抓','兩台一起比','門市選車','第一次買中古','好不好牽','平常雙載','安全帽放哪','保固怎麼問','照片先看哪裡','車價與里程','滑圖看車'];
+const rotKey='renmotor-social-rotation-v4656';
 let mixCache={day:null,batches:{},styles:{}};
 const taipeiDay=(ms=Date.now())=>Math.floor((ms+28800000)/86400000);
 const mod=(n,m)=>((n%m)+m)%m;
-const offset=n=>Number.isSafeInteger(n)&&n>=0?n:0;
+const offset=n=>Number.isSafeInteger(n)&&n>=0&&n<=1000000?n:0;
 const carKey=s=>JSON.stringify([s.store,s.purpose,s.budget,s.mode]);
 const toneKey=s=>JSON.stringify([carKey(s),s.platform]);
 function mixOn(day){
@@ -87,22 +81,115 @@ function mixOn(day){
  return mixCache={day,batches:{},styles:{}};
 }
 function saveMix(){try{localStorage.setItem(rotKey,JSON.stringify(mixCache))}catch{}}
-function toneFor(s,day){return mod(day+offset(mixOn(day).styles[toneKey(s)]),STYLES.length)}
-function batchStride(size,n){return size>=n*2?n:1}
-function dailyPick(pool,n,day,manual=0){
- if(pool.length<=n)return pool.slice();
- const start=mod(day*batchStride(pool.length,n)+offset(manual),pool.length);
- return Array.from({length:n},(_,i)=>pool[(start+i)%pool.length]);
+function toneFor(s,day){const storeOffset=s.store?Math.max(0,STORES.indexOf(s.store))+1:0;const order=Object.keys(PURPOSES).indexOf(s.purpose);return mod(day+storeOffset+order+offset(mixOn(day).styles[toneKey(s)]),STYLES.length)}
+function listingGroups(rows,s){
+ const groups=new Map();
+ for(const b of rows){
+  const key=String(kinds(b).family||b.model).trim().toUpperCase();
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(b);
+ }
+ const pool=[...groups.entries()];
+ if(s.mode!=='new'){
+  const hash=x=>{let h=2166136261;for(const c of x)h=Math.imul(h^c.codePointAt(0),16777619);return h>>>0};
+  const order=k=>hash(k+'|'+carKey(s));
+  pool.sort((a,b)=>order(a[0])-order(b[0])||a[0].localeCompare(b[0]));
+ }
+ return pool.map(x=>x[1]);
+}
+function dailyPick(pool,n,day,round=0){
+ if(!pool.length)return [];
+ const size=Math.min(n,pool.length);
+ const step=offset(round);
+ if(pool.length<=n)return pool.map(group=>group[mod(day+step,group.length)]);
+ const start=(day+step)*size;
+ return Array.from({length:size},(_,i)=>{
+  const pos=start+i,group=pool[mod(pos,pool.length)];
+  return group[mod(Math.floor(pos/pool.length),group.length)];
+ });
 }
 function fmtCaption(s,chosen,tone){
  if(!chosen.length)return '';
- const [label,lead,end,ig]=STYLES[tone], head=title(s), purpose=PURPOSES[s.purpose];
- const cars=chosen.map(x=>'・'+x.model+'｜$'+fmt(x.price));
- const fresh=s.mode==='new'?['車單只選近 7 天新上架。']:[];
- if(s.platform==='instagram')return [head,lead(s,purpose),...cars.slice(0,2),ig].join('\n');
- return [head,'',lead(s,purpose),...fresh,...cars,'',end,'實際車況、價格以門市確認為準。'].join('\n');
+ const story=s.platform==='instagram';
+ // Stories show this same pair on page one; never mention a bike from a later slide.
+ const shown=story?chosen.slice(0,2):chosen;
+ const region=s.store||(new Set(shown.map(b=>b.store)).size===1?shown[0].store:'不同門市');
+ const scene={a:'日常騎',c:'每天通勤',l:'好停、好牽',s:'想找運動型速克達',d:'常要載人',t:'週末會跑遠一點',g:'平常要載東西',m:'想找檔車',r:'想找仿賽',e:'想找街車'}[s.purpose]||'日常騎';
+ const price=b=>'$'+fmt(b.price);
+ const model=b=>String(b.model||'').replace(/\s*[(（].*$/,'').trim()||String(b.model||'');
+ const first=shown[mod(tone,shown.length)], second=shown.length>1?shown[mod(tone+1,shown.length)]:null;
+ const where=b=>region==='不同門市'?'（'+b.store+'）':'';
+ const pick=b=>model(b)+' '+price(b)+where(b);
+ const few=shown.length===1?'這台':'這組';
+ const budget=s.budget?'車價 '+fmt(s.budget)+' 元內':'還沒抓好預算';
+ const nearest=region==='不同門市'?'先看哪間你方便過去':'要過來前可以先找我';
+ const pairs=[
+  [
+   region+'｜'+scene+'，你一趟大概都騎多久？',
+   '像是住家到公司十幾分鐘，跟每天還要接人、跑一趟賣場，挑車的重點就不太一樣。'+few+'先看圖，'+pick(first)+' 也在裡面。',
+   '你把平常的路線跟我說一下，我比較好幫你挑。'
+  ],
+  [
+   s.budget?budget+'，先看你想留多少錢給其他費用。':'還沒抓預算，可以先看這篇的車價。',
+   '像 '+pick(first)+'，這是車價。如果你手上的預算是含過戶、規費一起算，跟我說總額，我再幫你確認。',
+   '預算直接報一個數字就好，不用先選好車。'
+  ],
+  [
+   second?'這兩台你會先看哪台？':'這台有在你的名單裡嗎？',
+   second?pick(first)+'，跟 '+pick(second)+'。同樣是在看中古，不同年份、里程或車況都會差，先挑你在意的比。':'圖裡這台是 '+pick(first)+'。如果你手上有另一台在猶豫，也可以拿來一起看。',
+   '丟車名給我，我幫你把兩台的資訊放在一起。'
+  ],
+  [
+   region==='不同門市'?'今天這組不在同一家，先別跑錯門市。':region+'想看中古車的，可以先滑一下這組圖。',
+   '像 '+model(first)+' 在'+first.store+'，標價 '+price(first)+'。'+(second&&second.store!==first.store?model(second)+' 則在'+second.store+'。':'你想看哪個角度也可以先問。'),
+   nearest+'，我幫你確認在庫。'
+  ],
+  [
+   '第一次看中古車，先問有沒有需要整理的地方。',
+   '價格當然要看，但輪胎、煞車和這台的保固條件也可以一起問。圖裡像 '+pick(first)+'，有興趣就直接問這一台，不用把整份規格先背起來。',
+   '看不懂車況照的地方，也可以截圖傳給我。'
+  ],
+  [
+   '家裡停車位很窄的話，我會先試牽一下。',
+   '車騎起來跟熄火往後拉是兩回事。像 '+pick(first)+'，如果你把它放進候選，到店可以自己牽一次，也試一下立中柱。',
+   '跟我說你平常停哪種車位，我們挑幾台來試。'
+  ],
+  [
+   '平常會載人的話，有空就兩個人一起來看車。',
+   '後座腿有沒有地方放、上下車會不會卡，一個人看照片很難感覺。'+pick(first)+' 是這組其中一台，可以先從你喜歡的看起。',
+   '主要是自己騎，還是會固定載人？你可以直接跟我說。'
+  ],
+  [
+   '你那頂安全帽，買車當天可以一起帶來。',
+   '就算都叫全罩，帽型不一樣，放不放得進去還是要試。圖裡 '+pick(first)+'，你如果有興趣，現場放自己的帽子最準。',
+   '雨衣、包包也常放車廂的話，記得一起算進去。'
+  ],
+  [
+   '看中古車，順手問一下這台是保固車還是現況車。',
+   '拿圖裡的 '+pick(first)+' 當例子，要問的是「這台保哪些、怎麼算」，不要只看到兩個字就當成每台都一樣。',
+   '你傳車名或截圖，我再照那台的資料跟你說。'
+  ],
+  [
+   '滑車照的時候，別只停在第一張。',
+   '像這組的 '+pick(first)+'，想看腳踏板、座墊或車殼近一點，都可以直接問。你介意哪個地方，也可以先說。',
+   '先看清楚再決定要不要跑一趟，省時間。'
+  ],
+  [
+   '年份一樣，價格還是可能差一截。',
+   second?'像這組的 '+pick(first)+' 跟 '+pick(second)+'，先別急著只比數字；各自的里程、車況和保固條件都可以問。':'拿 '+pick(first)+' 來說，可以把里程、車況跟你原本在看的車一起比。',
+   '有一台別處看到的也沒關係，把你在意的差別丟給我。'
+  ],
+  [
+   region+'｜'+(s.budget?budget+'的幾個選擇':'中古機車先看這組'),
+   '今天車照直接放圖裡。想先看 '+model(first)+' 的，這台 '+price(first)+'，車在'+first.store+'。',
+   '有喜歡的就回車名給我，我是阿人 🙌'
+  ]
+ ];
+ const [open,body,close]=pairs[tone]||pairs[0];
+ const fresh=s.mode==='new'?'這篇只放近 7 天上架的車。':'';
+ if(story)return [open,pick(first),fresh,close].filter(Boolean).join('\n');
+ return [open,body,fresh,close].filter(Boolean).join('\n\n');
 }
-function sample(rows,limit=5){const keys=new Set(),out=[];for(const b of rows){let k=kinds(b).family||b.model;k=String(k).trim().toUpperCase();if(keys.has(k))continue;keys.add(k);out.push(b);if(out.length===limit)break}return out}
 function landingLink(s){
  const u=new URL('social.html',HOME);
  u.searchParams.set('v','1');
@@ -139,7 +226,7 @@ function labelFresh(){return freshness+(inventory.stamp?'｜同步 '+stamp(inven
 let generated=null;
 function knobs(){$('hotBox').hidden=$('mode').value!=='hot';$('customWrap').hidden=$('budget').value!=='custom'}
 function update(){
- knobs();const s=selected();const {rows,unknown}=filtered(s);const pool=sample(rows,Infinity),day=taipeiDay(),mix=mixOn(day),tone=toneFor(s,day);
+ knobs();const s=selected();const {rows,unknown}=filtered(s);const pool=listingGroups(rows,s),day=taipeiDay(),mix=mixOn(day),tone=toneFor(s,day);
  const chosen=dailyPick(pool,s.quantity,day,offset(mix.batches[carKey(s)]));const url=s.mode==='hot'||s.budget===null?'':landingLink(s);
  $('fresh').textContent=labelFresh();$('draft').value=fmtCaption(s,chosen,tone);
  $('targetUrl').value=hosted&&rows.length?url:'';
@@ -160,8 +247,8 @@ function update(){
 }
 function showMixInfo(){
  const active=!stale&&!!generated?.chosen.length;
- $('rewrite').disabled=!active;$('reroll').disabled=!active||generated.pool.length<=generated.s.quantity;
- $('mixInfo').textContent=!active?'':STYLES[generated.tone][0]+'｜台灣日期每日換稿'+(generated.pool.length<=generated.s.quantity?'｜符合條件的不同車系已全部列出。':'');
+ $('rewrite').disabled=!active;$('reroll').disabled=!active||generated.rows<=generated.chosen.length;
+ $('mixInfo').textContent=!active?'':STYLES[generated.tone]+'｜'+generated.rows+' 台・'+generated.pool.length+' 個車系'+(generated.rows<=generated.chosen.length?'｜已列出所有符合車輛。':generated.pool.length<generated.s.quantity*2?'｜車系較少，換批時可能重複車系。':'｜換批優先不重複車系。');
 }
 function confirmReplace(){return !edited||confirm('這會取代你手動編輯的草稿，確定繼續？')}
 function rewrite(){
@@ -172,10 +259,10 @@ function rewrite(){
  edited=false;showMixInfo();note('只換寫法，車款、照片和順序都保留。');
 }
 function reroll(){
- if(stale||!generated?.chosen.length||generated.pool.length<=generated.s.quantity||!confirmReplace())return;
+ if(stale||!generated?.chosen.length||generated.rows<=generated.chosen.length||!confirmReplace())return;
  const p=generated,day=taipeiDay(),mix=mixOn(day),key=carKey(p.s);
- mix.batches[key]=offset(mix.batches[key])+batchStride(p.pool.length,p.s.quantity);
- if(day!==p.day)mix.styles[toneKey(p.s)]=mod(p.tone-day,STYLES.length);
+ mix.batches[key]=offset(mix.batches[key])+1;
+ if(day!==p.day){const k=toneKey(p.s);mix.styles[k]=mod(p.tone-toneFor(p.s,day)+offset(mix.styles[k]),STYLES.length);}
  saveMix();update();note('已換一批車，保留目前寫法；文案和圖檔已對齊。');
 }
 function paintCustomer(){const {rows,unknown}=filtered(initial);$('landingTitle').textContent=title(initial);$('landingCopy').textContent='這頁沿用貼文的門市、用途和預算，不用重新篩。車系用途供參考，仍以實車為準。';$('landingCount').textContent='符合 '+rows.length+' 台';$('landingFresh').textContent=labelFresh()+(initial.mode==='new'&&unknown?' 上架時間未提供的車不計入本週新上架。':'');$('landingCars').replaceChildren(...rows.slice(0,shown).map(b=>card(b,initial)));$('landingEmpty').hidden=rows.length>0;$('more').hidden=rows.length<=shown;}
@@ -187,7 +274,7 @@ if(customer){
  const store=$('store');store.replaceChildren(new Option('全台 '+STORES.length+' 間門市',''),...STORES.map(s=>new Option(s,s)));store.value=initial.store;
  $('purpose').replaceChildren(...Object.entries(PURPOSES).map(([k,v])=>new Option(v,k)));$('purpose').value=initial.purpose;
  $('budget').value=BUDGETS.includes(initial.budget)?String(initial.budget):'custom';if($('budget').value==='custom')$('customBudget').value=String(initial.budget);$('platform').value=initial.platform;$('mode').value=initial.mode;
- $('generate').onclick=()=>{if(confirmReplace())update()};$('rewrite').onclick=rewrite;$('reroll').onclick=reroll;$('draft').oninput=()=>{edited=true};
+ $('generate').onclick=()=>{if(!stale&&generated?.chosen.length){rewrite();return;}if(confirmReplace())update()};$('rewrite').onclick=rewrite;$('reroll').onclick=reroll;$('draft').oninput=()=>{edited=true};
  for(const id of ['store','budget','purpose','platform','mode','customBudget','hotMetric','quantity'])$(id).onchange=()=>{knobs();stale=true;$('copyLink').disabled=true;$('copyDraft').disabled=true;$('customerLink').hidden=true;showMixInfo();if(typeof refreshKit==='function')refreshKit();note('條件有變更，按「產生文案」更新。');};
  $('copyDraft').onclick=()=>{if(stale||!generated?.rows)return;const txt=$('draft').value.trim();const add=$('includeLink').checked&&hosted;if(txt) copy(add?txt+'\n'+generated.url:txt,add?'文案＋連結':'文案')};
  $('copyLink').onclick=()=>{if(!stale&&hosted&&generated?.rows)copy(generated.url,'連結')};

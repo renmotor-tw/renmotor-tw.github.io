@@ -46,18 +46,27 @@ function clearMfa(){
 }
 // Fit the same-origin editor to its content, without changing the editor's access gate.
 const socialFrame=$('socialFrame');
-let socialSizer=null;
-function detachSocialSizer(){socialSizer?.disconnect();socialSizer=null;socialFrame.style.removeProperty('height')}
+let socialSizer=null,socialFit=null,socialLoading=false;
+const socialEditorSrc='./social.html?editor=4656';
+function socialEditorDocument(){try{const doc=socialFrame.contentDocument;return doc?.URL===new URL(socialEditorSrc,location.href).href&&doc.getElementById('editor')?doc:null}catch{return null}}
+function detachSocialSizer(){socialSizer?.disconnect();socialSizer=null;socialFit=null;socialFrame.style.removeProperty('height')}
+function openSocialEditor(){
+ if($('dashboard').hidden||$('social2').hidden)return;
+ if(socialEditorDocument()){socialFit?.();requestAnimationFrame(()=>socialFit?.());return;}
+ if(socialLoading)return;
+ socialLoading=true;socialFrame.src=socialEditorSrc;
+}
 socialFrame.addEventListener('load',()=>{
  detachSocialSizer();
- if($('dashboard').hidden||socialFrame.getAttribute('src')!=='./social.html')return;
- const doc=socialFrame.contentDocument;
- if(!doc?.body||!doc.getElementById('editor'))return;
+ const doc=socialEditorDocument();
+ if(!doc&&socialLoading&&socialFrame.contentDocument?.URL==='about:blank')return;
+ socialLoading=false;
+ if($('dashboard').hidden||!doc?.body)return;
  doc.body.style.background='transparent';
  doc.documentElement.style.overflow='hidden';
  const header=doc.getElementById('socialHeader');
  if(header)header.hidden=true;
- const fit=()=>{
+ const fit=socialFit=()=>{
   if($('dashboard').hidden||$('social2').hidden||socialFrame.contentDocument!==doc)return;
   const height=Math.max(1,Math.ceil(doc.body.getBoundingClientRect().height));
   if(socialFrame.style.height!==height+'px')socialFrame.style.height=height+'px';
@@ -66,7 +75,8 @@ socialFrame.addEventListener('load',()=>{
  socialSizer.observe(doc.body);
  fit();
 });
-function clearPrivate(){window.RenMotorOps?.clear();clearMfa();records=[];editing=null;schemaReady=false;resetForm();$('ranking').replaceChildren();$('paidNote').textContent='';$('rows').replaceChildren();$('dashboard').hidden=true;detachSocialSizer();socialFrame.src='about:blank';$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';$('typeFilter2').value='';render2();page2('overview2');['leads','signed','sold','approved','bonus','paidCount','paidTotal'].forEach(id=>$(id).textContent='0')}
+window.addEventListener('pageshow',openSocialEditor);
+function clearPrivate(){window.RenMotorOps?.clear();clearMfa();records=[];editing=null;schemaReady=false;resetForm();$('ranking').replaceChildren();$('paidNote').textContent='';$('rows').replaceChildren();$('dashboard').hidden=true;detachSocialSizer();socialLoading=false;socialFrame.src='about:blank';$('logout').hidden=true;$('login').hidden=false;$('password').value='';$('search').value='';$('typeFilter2').value='';render2();page2('overview2');['leads','signed','sold','approved','bonus','paidCount','paidTotal'].forEach(id=>$(id).textContent='0')}
 $('month').value=taipeiDate().slice(0,7);
 $('batchDate23').value=taipeiDate();$('batchDate23').max=taipeiDate();$('batchPay23').onclick=confirmBatch23;for(const k of ['status','sale_date','recognition','recognized_month'])leadForm.elements[k].addEventListener('change',bonusPreview23);
 resetForm();
@@ -221,7 +231,7 @@ $('syncRefresh').addEventListener('click',loadSyncMonitor);
 function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 $('export').addEventListener('click',()=>{const fields=['inquiry_date','customer_code','line_identifier','customer_area','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','paid_date','paid_amount','inquiry_type','last_contact_date','followup_date','note'];const labels=['詢問日期','客戶代號','LINE 客戶識別','所在地','車款','編號','門市','來源','狀態','成交日期','認列狀態','認列日期','實際發放日期','實際發放金額','首次詢問類型','最後聯繫日期','下次追蹤日期','備註'];const csv=[labels,...selectedRows().map(r=>fields.map(f=>f==='status'?displayStatus(r.status):r[f]))].map(row=>row.map(csvCell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='renmotor-crm-'+($('month').value||'all')+'.csv';a.click();URL.revokeObjectURL(url)});
 
-function page2(id){const audit=$('auditFrame');const auditSrc=id==='audit2'&&!$('dashboard').hidden?'./assets/vehicle-knowledge/audit.html':'about:blank';if(audit.getAttribute('src')!==auditSrc)audit.setAttribute('src',auditSrc);if(id==='social2'&&!$('dashboard').hidden&&$('socialFrame').getAttribute('src')!=='./social.html')$('socialFrame').src='./social.html';document.querySelectorAll('.page2').forEach(e=>e.hidden=e.id!==id);document.querySelectorAll('#nav2 button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);if(b.dataset.page===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('pageTitle21').textContent=({overview2:'業績總覽',form2:'快速建檔',cases2:'案件管理',bonus2:'獎金管理',traffic2:'營運數據中心',social2:'社群文案',audit2:'車款資訊盤點',syncMonitor:'系統監控'})[id]||'業績總覽'}
+function page2(id){const audit=$('auditFrame');const auditSrc=id==='audit2'&&!$('dashboard').hidden?'./assets/vehicle-knowledge/audit.html':'about:blank';if(audit.getAttribute('src')!==auditSrc)audit.setAttribute('src',auditSrc);document.querySelectorAll('.page2').forEach(e=>e.hidden=e.id!==id);if(id==='social2')openSocialEditor();document.querySelectorAll('#nav2 button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);if(b.dataset.page===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('pageTitle21').textContent=({overview2:'業績總覽',form2:'快速建檔',cases2:'案件管理',bonus2:'獎金管理',traffic2:'營運數據中心',social2:'社群文案',audit2:'車款資訊盤點',syncMonitor:'系統監控'})[id]||'業績總覽'}
 function mode2(smart){$('quick2').hidden=!smart;$('smart2').classList.toggle('primary',smart);$('manual2').classList.toggle('primary',!smart)}
 function dup2(){const u=safeChatUrl(leadForm.elements.line_chat_url.value.trim()),found=u&&records.find(r=>r.id!==editing&&safeChatUrl(r.line_chat_url)===u);$('dup2').replaceChildren();if(found){const b=document.createElement('button');b.type='button';b.textContent='已有相同 LINE 對話：'+found.customer_code+'，編輯原案件';b.onclick=()=>edit(found);$('dup2').append(b)}}
 function key2(r){return safeChatUrl(r.line_chat_url)||r.customer_code||r.id}
