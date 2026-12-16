@@ -34,10 +34,10 @@ const $ = id => document.getElementById(id);
 const LINE_URL = $('lineAddFriend').href;
 const LINE_ID = new URL(LINE_URL).pathname.split('/').at(-1);
 const LINE_INQUIRY = '您好，我是從阿人車庫看到這台車，想詢問車輛資訊。';
-const LINE_CONTACT_MESSAGE = [
+const LINE_CONTACT_MESSAGE = RenMotorOpsTracking.appendSource([
   '您好，我是從外部網站-阿人車庫搜尋看見您們的線上車庫！',
   '在麻煩您們介紹及建議我車輛的部分😊'
-].join('\n');
+].join('\n'));
 
 function createVehicleInquiryMessage(b, vehicleUrl) {
   const store = String(b.store || '門市待確認').trim() || '門市待確認';
@@ -49,14 +49,14 @@ function createVehicleInquiryMessage(b, vehicleUrl) {
     .some(match => match[1] === stockNumber);
   if (stockNumber && !hasStockNumber) name += ` #${stockNumber}`;
 
-  return [
+  return RenMotorOpsTracking.appendSource([
     LINE_INQUIRY,
     ...(vehicleUrl ? [vehicleUrl] : []),
     '',
     `車款：${name}`,
     `門市：${store}`,
     '來源：阿人車庫-業務阿人介紹'
-  ].join('\n');
+  ].join('\n'));
 }
 
 function createLineChatUrl(message) {
@@ -640,6 +640,8 @@ filterForm.addEventListener('submit', event => {
   event.preventDefault();
   filterDrawer.close();
   activeFilters = readFilters();
+  for(const [kind,id] of [['brand','brandFilter'],['category','categoryFilter'],['warranty','warrantyFilter']]) RenMotorOpsTracking.choice(kind,activeFilters[id]);
+  if(activeFilters.search.trim())RenMotorOpsTracking.choice('search','used');
   refreshInventory();
 });
 $('resetBtn').addEventListener('click', () => {

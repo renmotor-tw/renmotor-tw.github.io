@@ -84,7 +84,7 @@
     const card = document.createElement('article');
     card.className = 'purchase-overview-card';
     const isGift = Boolean(campaign.gift);
-    const message = `阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`;
+    const message = RenMotorOpsTracking.appendSource(`阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`,campaign.gift?'gift_20270131':'discount_20270120');
     const url = createLineChatUrl(message);
     const qrUrl = new URL('./', location.href);
     qrUrl.searchParams.set('purchase-line', campaign.endsOn);
@@ -241,7 +241,7 @@
     byId('purchaseSubtitleDiscount').textContent = `${discount}`;
   }
 
-  const message = `阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`;
+  const message = RenMotorOpsTracking.appendSource(`阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`,campaign.gift?'gift_20270131':'discount_20270120');
   const url = createLineChatUrl(message);
   joinLink.addEventListener('click', event => {
     if (!checkExpiry()) return;
