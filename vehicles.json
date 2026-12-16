@@ -1,5 +1,138 @@
 [
   {
+    "store": "台南店",
+    "brand": "SUZUKI",
+    "year": 2020,
+    "model": "台鈴 GSX-R 150 (KEYLESS/ABS/貿易車/碟煞)",
+    "stock_number": "1659",
+    "price": 58000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026781.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2020-台鈴-gsx-r-150-keyless-abs-貿易車-碟煞-1659",
+    "source_product_id": 17970942,
+    "original_name": "【台南店】2020 台鈴 GSX-R 150 (KEYLESS/ABS/貿易車/碟煞) #1659",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T11:38:03.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 19,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115026781.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026786.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026783.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026789.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026784.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026782.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026787.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026788.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026785.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026780.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SUZUKI",
+    "year": 2026,
+    "model": "鈴木SUZUKI NEW NEX 125(碟煞)",
+    "stock_number": "0665",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026745.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2026-鈴木suzuki-new-nex-125-碟煞-0665",
+    "source_product_id": 17970936,
+    "original_name": "【高雄店】2026 鈴木SUZUKI NEW NEX 125(碟煞)#0665",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-16T11:35:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 1,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115026745.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026751.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026749.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026747.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026746.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026743.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026750.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026742.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026744.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026748.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "PGO",
+    "year": 2021,
+    "model": "PGO UR2 KEYLESS (碟煞)",
+    "stock_number": "2526",
+    "price": 18000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026532.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2021-pgo-ur2-keyless-碟煞-2526",
+    "source_product_id": 17970910,
+    "original_name": "【台南店】2021 PGO UR2 KEYLESS (碟煞) #2526",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-16T11:30:00.000+08:00",
+    "categories": [
+      "electric",
+      "green-50"
+    ],
+    "mileage": "約 3,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115026532.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026534.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026536.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026535.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026533.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026530.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026528.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026531.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026529.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉YAMAHA 勁戰六代(碟煞)(ABS)",
+    "stock_number": "6737",
+    "price": 69999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026454.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-山葉yamaha-勁戰六代-碟煞-abs-6737",
+    "source_product_id": 17970903,
+    "original_name": "【高雄店】2022 山葉YAMAHA 勁戰六代(碟煞)(ABS)#6737",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T11:26:59.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 25,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115026454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026457.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026460.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026458.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026459.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026456.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026452.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115026455.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2020,
