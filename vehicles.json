@@ -1,6 +1,203 @@
 [
   {
     "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 AUGUR 155",
+    "stock_number": "7759",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038664.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-山葉-augur-155-7759",
+    "source_product_id": 17972607,
+    "original_name": "【新北中和店】2023 山葉 AUGUR 155#7759",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:59:39.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 17XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038664.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038665.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038666.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038667.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038668.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SUZUKI",
+    "year": 2019,
+    "model": "台鈴 GSX-R 小阿魯 150",
+    "stock_number": "2517",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038546.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-台鈴-gsx-r-小阿魯-150-2517",
+    "source_product_id": 17972593,
+    "original_name": "【新北中和店】2019 台鈴 GSX-R 小阿魯 150 #2517",
+    "cc": 150,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-16T15:57:49.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 16XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038545.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038548.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET SR 125 ABS",
+    "stock_number": "1231",
+    "price": 58000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038456.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-三陽-jet-sr-125-abs-1231",
+    "source_product_id": 17972576,
+    "original_name": "【新北中和店】2020 三陽 JET SR 125 ABS #1231",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:55:29.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 37XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038456.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038455.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038457.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038458.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "2770",
+    "price": 49000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038384.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-勁戰五代-125-雙碟-2770",
+    "source_product_id": 17972568,
+    "original_name": "【新北中和店】2020 山葉 勁戰五代 125 雙碟 #2770",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:53:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 51XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038383.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038386.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 勁豪 125 碟煞",
+    "stock_number": "6087",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038326.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-山葉-勁豪-125-碟煞-6087",
+    "source_product_id": 17972559,
+    "original_name": "【新北中和店】2017 山葉 勁豪 125 碟煞#6087",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:52:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 15XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038323.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰六代 125 ABS 雙碟",
+    "stock_number": "6067",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038053.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-山葉-勁戰六代-125-abs-雙碟-6067-",
+    "source_product_id": 17972514,
+    "original_name": "【新竹店】2020 山葉 勁戰六代 125 ABS 雙碟 #6067",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:46:48.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 31,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038053.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038054.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038056.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038057.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038055.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2014,
+    "model": "山葉 勁戰三代 125 前碟後鼓",
+    "stock_number": "5608",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115038024.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2014-山葉-勁戰三代-125-前碟後鼓-5608-",
+    "source_product_id": 17972496,
+    "original_name": "【新竹店】2014 山葉 勁戰三代 125 前碟後鼓 #5608",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T15:43:55.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 21,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115038024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038027.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038025.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038026.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115038028.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "GOGORO",
     "year": 2021,
     "model": "GOGORO VIVA MIX BELT",
