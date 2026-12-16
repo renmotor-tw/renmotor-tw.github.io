@@ -6576,35 +6576,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 R15 V3 倒叉",
-    "stock_number": "6651",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114367692.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-山葉-r15-v3-倒叉-6651-",
-    "source_product_id": 17875571,
-    "original_name": "【台中旗艦店】2018 山葉 R15 V3 倒叉 #6651",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-07T15:44:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 24,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114367692.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367693.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367694.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367695.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367696.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "GOGORO",
     "year": 2022,
     "model": "睿能GOGORO VIVA XL",
@@ -24300,36 +24271,6 @@
       "https://cdn.store-assets.com/s/1336053/i/105831330.jpeg"
     ],
     "previous_price": 43000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2018,
-    "model": "光陽 LIKE 150",
-    "stock_number": "3818",
-    "price": 31000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/105191498.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2018-光陽-like-150-3818-",
-    "source_product_id": 16498010,
-    "original_name": "優惠 【台中旗艦店】2018 光陽 LIKE 150 #3818",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-09T10:10:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "compare_at_price": 34000,
-    "mileage": "約 19,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/105191498.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/105191504.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/105191505.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/105191506.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/105191507.jpeg"
-    ],
-    "previous_price": 40000
   },
   {
     "store": "新竹店",
