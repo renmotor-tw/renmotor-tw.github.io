@@ -1,6 +1,203 @@
 [
   {
     "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 MT-15 倒叉 ABS TCS",
+    "stock_number": "1895",
+    "price": 85000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056567.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-山葉-mt-15-倒叉-abs-tcs-1895",
+    "source_product_id": 17974555,
+    "original_name": "【台中旗艦店】2025 山葉 MT-15 倒叉 ABS TCS#1895",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:55:56.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 2,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056567.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056568.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056569.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056580.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 雷霆S150 RACINGS 雙碟",
+    "stock_number": "8698",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056411.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2017-光陽-雷霆s150-racings-雙碟-8698-",
+    "source_product_id": 17974533,
+    "original_name": "【台中旗艦店】2017 光陽 雷霆S150 RACINGS 雙碟 #8698",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:52:46.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 46,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056411.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056413.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056412.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056414.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056415.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉 RS NEO 125",
+    "stock_number": "0720",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056312.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2024-山葉-rs-neo-125-0720",
+    "source_product_id": 17974518,
+    "original_name": "【台中旗艦店】2024 山葉 RS NEO 125 #0720",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:49:55.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056312.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056314.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056315.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056313.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056316.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "PGO",
+    "year": 2015,
+    "model": "PGO JBUBU 115",
+    "stock_number": "3853",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056150.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2015-pgo-jbubu-115-3853",
+    "source_product_id": 17974502,
+    "original_name": "【台中旗艦店】2015 PGO JBUBU 115 #3853",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:47:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 26,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056152.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056151.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056154.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056153.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 NEW JET SL+ 158 C-TCS 雙碟 電推",
+    "stock_number": "7295",
+    "price": 108000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056050.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2026-三陽-new-jet-sl-158-c-tcs-雙碟-電推-7295",
+    "source_product_id": 17974492,
+    "original_name": "【桃園中壢店】2026 三陽 NEW JET SL+ 158 C-TCS 雙碟 電推 #7295",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:45:12.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 1,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056050.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056053.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056051.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056054.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056052.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 NEW MANY 125",
+    "stock_number": "0061",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056022.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-光陽-new-many-125-0061",
+    "source_product_id": 17974490,
+    "original_name": "【台中旗艦店】2025 光陽 NEW MANY 125 #0061",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:45:01.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 10,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115056022.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056023.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056020.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115056021.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 MMBCU 小改款",
+    "stock_number": "9363",
+    "price": 98000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115055831.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2026-三陽-mmbcu-小改款-9363-",
+    "source_product_id": 17974467,
+    "original_name": "【台中旗艦店】2026 三陽 MMBCU 小改款#9363",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T20:42:12.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 9,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115055831.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115055833.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115055832.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115055830.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115055834.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
     "brand": "KYMCO",
     "year": 2026,
     "model": "光陽 RTS 135 TCS",
@@ -5491,34 +5688,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114537136.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114537137.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114537138.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2011,
-    "model": "三陽 T1 150",
-    "stock_number": "382",
-    "price": 15000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114537174.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2011-三陽-t1-150-382",
-    "source_product_id": 17897549,
-    "original_name": "【台中旗艦店】2011 三陽 T1 150 #382",
-    "cc": 150,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-08T18:09:30.000+08:00",
-    "categories": [
-      "white-manual"
-    ],
-    "mileage": "約 32,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114537174.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114537175.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114537176.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114537177.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114537179.jpeg"
     ]
   },
   {
