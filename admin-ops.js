@@ -22,7 +22,28 @@ function refresh(){root.replaceChildren();const h=make('div',null,'ops-top');h.a
  if(range)root.append(note(range.start+' — '+range.end+' · Asia/Taipei'));
  const cards=make('div',null,'ops-kpis');[base?.users,base?.viewers,base?.line,crm?.leads,crm?.sales].forEach((v,i)=>{const d=make('div',null,'ops-kpi');d.append(make('span',w(4+i)),make('strong',n(v)));cards.append(d)});root.append(cards);
  const grid=()=>make('div',null,'ops-grid');
- const g=grid(),trend=panel('📊 '+w(9));if(base&&Array.isArray(base.days)&&base.days.length){const t=make('div',null,'ops-trend'),max=Math.max(1,...base.days.flatMap(r=>[r.users||0,r.viewers||0]));for(const r of base.days){const c=make('div',null,'ops-col'),bars=make('div',null,'ops-bars');for(const [v,label] of [[r.users,w(4)],[r.viewers,w(5)]]){const b=make('i');b.style.height=(Number.isSafeInteger(v)&&v>=0?Math.min(100,v/max*100):0)+'%';b.title=r.date+' '+label+' '+n(v);bars.append(b)}c.append(bars,make('small',String(r.date).slice(5)));t.append(c)}trend.append(t,note(w(45)))}else trend.append(empty(w(35)));
+
+ const g=grid(),trend=panel('📊 '+w(9));trend.classList.add('ops-trend-panel');
+ if(base&&Array.isArray(base.days)&&base.days.length){
+  const legend=make('div',null,'ops-legend');
+  legend.append(make('span',w(4),'ops-legend-users'),make('span',w(5),'ops-legend-viewers'));
+  const t=make('div',null,'ops-trend'),days=base.days;
+  t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label',w(9));
+  const max=Math.max(1,...days.flatMap(r=>[r.users||0,r.viewers||0]));
+  const step=days.length>21?5:days.length>12?3:1;
+  days.forEach((r,i)=>{
+   const c=make('div',null,'ops-col'),bars=make('div',null,'ops-bars');
+   for(const [v,label] of [[r.users,w(4)],[r.viewers,w(5)]]){
+    const b=make('i');b.style.height=(Number.isSafeInteger(v)&&v>=0?Math.min(100,v/max*100):0)+'%';
+    b.title=r.date+' '+label+' '+n(v);bars.append(b);
+   }
+   const last=days.length-1;
+   const tick=i===0||i===last||i%step===0&&last-i>=Math.max(1,Math.ceil(step*.65));
+   const date=make('small',String(r.date).slice(5),tick?'ops-date ops-tick':'ops-date');
+   c.append(bars,date);t.append(c);
+  });
+  trend.append(legend,t,note(w(45)));
+ }else trend.append(empty(w(35)));
  const src=panel('📱 '+w(10));src.append(table([w(11),w(12),w(13),w(14),w(15)],C.channels.map(c=>[channelLabel(c),n(ext?.sessions?.[c]),n(ext?.lineClicks?.[c]),n(crm?.byChannel?.[c]?.leads),n(crm?.byChannel?.[c]?.converted)])),note(w(41)));if(!ext?.sessions||!ext?.lineClicks)src.append(note(state(ext?.states?.sessions)));if(crm)src.append(note(w(53)+'：'+(crm.leads?(100*crm.converted/crm.leads).toFixed(1)+'%':'—')));g.append(trend,src);root.append(g);
  const g2=grid(),popular=panel('🔥 '+w(16)),rt=make('div',null,'ops-tabs ops-rank-tabs');['views','line','inquiries','favorites','compare'].forEach((k,i)=>rt.append(button(w(17+i),rank===k,()=>{rank=k;refresh()})));popular.append(rt);const list=rank==='inquiries'?crm?.inquiries:ext?.ranks?.[rank];const event={views:'vehicle_detail_view',line:'line_inquiry_click',favorites:'ren_favorite_add',compare:'ren_compare_add'}[rank];popular.append(note(w(23)+'：'+n(rank==='inquiries'?null:ext?.count?.[event])));popular.append(Array.isArray(list)&&list.length?table([w(22),w(23)],list.slice(0,10).map(r=>[String(r[0]).slice(0,200),n(r[1])])):empty(rank==='inquiries'?w(54):state(ext?.states?.ranks)),note(w(43)));
  const demand=panel('🔎 '+w(24));demand.append(ext?.choices?.length?table([w(25),w(26),w(27)],ext.choices.filter(r=>C.allowed[r[0]]?.includes(r[1])).map(r=>[choiceLabel(r[0]),r[1],n(r[2])])):empty(state(ext?.states?.choices)),note(w(44)));g2.append(popular,demand);root.append(g2);
