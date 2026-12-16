@@ -1378,18 +1378,18 @@
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2020,
-    "model": "山葉 MT-15 叉",
+    "model": "山葉 MT-15 正叉",
     "stock_number": "8537",
     "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114944376.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-mt-15-叉-8537",
     "source_product_id": 17958569,
-    "original_name": "【新北中和店】2020 山葉 MT-15 叉 #8537",
+    "original_name": "【新北中和店】2020 山葉 MT-15 正叉 #8537",
     "cc": 155,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-14T16:42:50.000+08:00",
+    "source_published_at": "2026-12-14T16:42:00.000+08:00",
     "categories": [
       "151-249",
       "white-manual"
@@ -10061,11 +10061,11 @@
     "year": 2024,
     "model": "宏佳騰AEON BRERA X 300(碟煞)(ABS)",
     "stock_number": "8137",
-    "price": 108000,
+    "price": 98000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113935237.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2024-宏佳騰aeon-brera-x-300-碟煞-abs-8137",
     "source_product_id": 17825259,
-    "original_name": "【高雄店】2024 宏佳騰AEON BRERA X 300(碟煞)(ABS)#8137",
+    "original_name": "優惠 【高雄店】2024 宏佳騰AEON BRERA X 300(碟煞)(ABS)#8137",
     "cc": 300,
     "km": null,
     "warranty": false,
@@ -10074,6 +10074,7 @@
     "categories": [
       "heavy"
     ],
+    "compare_at_price": 108000,
     "mileage": "約 7,3XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113935237.jpeg",
@@ -10086,7 +10087,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113935243.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113935234.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113935238.jpeg"
-    ]
+    ],
+    "previous_price": 108000
   },
   {
     "store": "新北新莊店",
