@@ -34,10 +34,10 @@ const $ = id => document.getElementById(id);
 const LINE_URL = $('lineAddFriend').href;
 const LINE_ID = new URL(LINE_URL).pathname.split('/').at(-1);
 const LINE_INQUIRY = '您好，我是從阿人車庫看到這台車，想詢問車輛資訊。';
-const LINE_CONTACT_MESSAGE = [
+const LINE_CONTACT_MESSAGE = RenMotorOpsTracking.appendSource([
   '您好，我是從外部網站-阿人車庫搜尋看見您們的線上車庫！',
   '在麻煩您們介紹及建議我車輛的部分😊'
-].join('\n');
+].join('\n'));
 
 function createVehicleInquiryMessage(b, vehicleUrl) {
   const store = String(b.store || '門市待確認').trim() || '門市待確認';
@@ -49,14 +49,14 @@ function createVehicleInquiryMessage(b, vehicleUrl) {
     .some(match => match[1] === stockNumber);
   if (stockNumber && !hasStockNumber) name += ` #${stockNumber}`;
 
-  return [
+  return RenMotorOpsTracking.appendSource([
     LINE_INQUIRY,
     ...(vehicleUrl ? [vehicleUrl] : []),
     '',
     `車款：${name}`,
     `門市：${store}`,
     '來源：阿人車庫-業務阿人介紹'
-  ].join('\n');
+  ].join('\n'));
 }
 
 function createLineChatUrl(message) {
@@ -266,13 +266,14 @@ function render(reset=false) {
   $('cards').innerHTML=pageBikes.map(b=>{
     const image=imageUrl(b.image_url);
     const img=image?`<img src="${escapeHTML(image)}" alt="${escapeHTML(b.model)} 車輛照片" loading="lazy">`:'<div class="no-image">暫無照片</div>';
-    return `<article class="bike-card" tabindex="0" role="button" data-id="${escapeHTML(b.id)}" aria-label="查看 ${escapeHTML(b.model)}">
+    return `<article class="bike-card" data-id="${escapeHTML(b.id)}">
     <div class="bike-img">${img}${vehicleBadge(b)}</div>
     <div class="card-body"><div class="store-name">${escapeHTML(b.store||'門市待確認')}</div><div class="card-title">${escapeHTML(b.original_name||b.model)}</div>
     <div class="specs"><span>${b.year??'年份未提供'} 年</span><span>編號 ${escapeHTML(b.stock_number||'未提供')}</span></div>
-    <div class="price-row"><div class="price">${money(b.price)}</div><span class="details-link">查看車輛 ↗</span></div></div></article>`;
+    <div class="price-row"><div class="price">${money(b.price)}</div><button type="button" class="details-link">查看車輛 ↗</button></div><div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div></div></article>`;
   }).join('');
-  $('cards').querySelectorAll('.bike-card').forEach(el=>{el.addEventListener('click',()=>openDetail(el.dataset.id));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(el.dataset.id)}})});
+  $('cards').querySelectorAll('.bike-card').forEach(el=>el.addEventListener('click',()=>openDetail(el.dataset.id)));
+  garageUI.sync();
   renderPages(totalPages,result.length);
 }
 function renderPages(total,count) {
@@ -484,6 +485,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
     ${vehiclePreviewButton('contract-trigger', 'contractPreview', '<span aria-hidden="true">📜</span> 定型化契約預覽')}
   </div>
   <div class="price">${money(b.price)}</div>
+  <div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div>
   <div class="detail-grid">
     <div class="detail-cell"><small>年份</small><strong>${b.year??'未提供'}</strong></div>
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
@@ -509,6 +511,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
     </ul>
   </section></div>`;
   modal.classList.add('open');
+  garageUI.sync();
   setupGallery(photos, b.model);
   setupVehiclePreviewTriggers();
   $('openVehicleLineDialog').addEventListener('click', event => {
@@ -640,6 +643,8 @@ filterForm.addEventListener('submit', event => {
   event.preventDefault();
   filterDrawer.close();
   activeFilters = readFilters();
+  for(const [kind,id] of [['brand','brandFilter'],['category','categoryFilter'],['warranty','warrantyFilter']]) RenMotorOpsTracking.choice(kind,activeFilters[id]);
+  if(activeFilters.search.trim())RenMotorOpsTracking.choice('search','used');
   refreshInventory();
 });
 $('resetBtn').addEventListener('click', () => {
@@ -687,6 +692,7 @@ async function loadVehicles() {
       }
       return {
         id: String(b.source_url || i),
+        productId: /^\d+$/.test(String(b.source_product_id||''))?String(b.source_product_id):'',
         store, brand, model, original_name: name, stock_number: stockNumber,
         year: Number.isInteger(b.year) ? b.year : null,
         price,
@@ -717,6 +723,7 @@ async function loadVehicles() {
     updateFilters();render(true);
     $('syncStatus').textContent=`已載入 ${bikes.length} 筆公開商品資料。資料為定期更新，非即時庫存。`;
     inventoryReady = true;
+    garageUI.sync();
     for (const button of inventoryCategoryButtons.values()) button.disabled = false;
     syncVehicleDetail();
   } catch(error) {
@@ -726,5 +733,12 @@ async function loadVehicles() {
     console.error('RenMotor load error:',error);
   }
 }
+const garageUI=window.RenGarageUI({
+  bikes:()=>bikes,ready:()=>inventoryReady,escape:escapeHTML,image:imageUrl,money,
+  detail:openDetail,url:b=>vehicleHash(b)?'https://renmotor-tw.github.io/'+vehicleHash(b):'',
+  line:(message,opener)=>{dismissVehicleDetail();lineInquiry.open({
+    url:createLineChatUrl(message),message,profileUrl:LINE_URL,opener,title:'透過官方 LINE 詢問選取車款'
+  });}
+});
 $('pageSize').textContent = PAGE_SIZE;
 loadVehicles();

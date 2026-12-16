@@ -16,13 +16,14 @@
     const w = words();
     el('ga4Heading').textContent = w[0];
     el('ga4Pair').textContent = w[12];
-    if (!db || el('dashboard').hidden || el('traffic2').hidden) return;
+    if (!db || el('dashboard').hidden || el('traffic2').hidden) { window.RenMotorOps?.clear(); return; }
     try {
       const {data,error} = await db.from('renmotor_ga4_daily').select('report_date,received_at,snapshot')
         .order('report_date',{ascending:false}).limit(1).maybeSingle();
       if (current !== revision) return;
       if (error) throw error;
-      if (!data) { message.textContent = w[10]; return; }
+      if (!data) { message.textContent = w[10]; window.RenMotorOps?.update(null); return; }
+      window.RenMotorOps?.update(data.snapshot,data.report_date,data.received_at);
       message.textContent = w[8]+' '+data.report_date+' · '+w[9]+' '+new Date(data.received_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+' (Asia/Taipei)';
       const header = table.createTHead().insertRow();
       for (const label of w.slice(1,5)) {
@@ -38,7 +39,7 @@
           row.insertCell().textContent = value ?? '—';
         }
       });
-    } catch { if (current === revision) message.textContent = w[11]; }
+    } catch { if (current === revision) { message.textContent = w[11]; window.RenMotorOps?.update(null,null,null,true); } }
   }
   el('ga4Pair').onclick = async () => {
     const w = words();

@@ -1,6 +1,160 @@
 (() => {
 'use strict';
 const map = new Map(Object.entries(window.RenMotorTranslations || {}).map(([key,value])=>[key.trim().replace(/\s+/g,' '),value]));
+for(const [key,value] of Object.entries({
+  "我的收藏": [
+    "Favorites",
+    "Yêu thích"
+  ],
+  "我的選車清單": [
+    "My shortlist",
+    "Danh sách xe của tôi"
+  ],
+  "車輛比較": [
+    "Compare vehicles",
+    "So sánh xe"
+  ],
+  "先收藏喜歡的車，再挑選最多 3 台比較。": [
+    "Save your favorites, then compare up to 3 vehicles.",
+    "Lưu xe yêu thích rồi chọn tối đa 3 xe để so sánh."
+  ],
+  "關閉選車清單": [
+    "Close the shortlist",
+    "Đóng danh sách xe"
+  ],
+  "選車清單分類": [
+    "Shortlist tabs",
+    "Các mục trong danh sách xe"
+  ],
+  "♡ 我的收藏": [
+    "♡ Favorites",
+    "♡ Yêu thích"
+  ],
+  "⚖ 車輛比較": [
+    "⚖ Compare vehicles",
+    "⚖ So sánh xe"
+  ],
+  "一鍵清除收藏": [
+    "Clear favorites",
+    "Xóa mục yêu thích"
+  ],
+  "一鍵清除比較": [
+    "Clear comparison",
+    "Xóa danh sách so sánh"
+  ],
+  "繼續找車": [
+    "Keep browsing",
+    "Tiếp tục tìm xe"
+  ],
+  "透過官方 LINE 詢問選取車款": [
+    "Ask about selected vehicles on LINE",
+    "Hỏi về xe đã chọn qua LINE"
+  ],
+  "清單儲存在此瀏覽器，無須登入；庫存及價格以門市確認為準。": [
+    "Saved in this browser without signing in. Confirm availability and prices with the store.",
+    "Lưu trong trình duyệt này, không cần đăng nhập. Vui lòng xác nhận xe còn hàng và giá với cửa hàng."
+  ],
+  "收藏": [
+    "Save",
+    "Lưu"
+  ],
+  "已收藏": [
+    "Saved",
+    "Đã lưu"
+  ],
+  "加入比較": [
+    "Add to compare",
+    "Thêm để so sánh"
+  ],
+  "已加入比較": [
+    "Added to comparison",
+    "Đã thêm vào danh sách so sánh"
+  ],
+  "已移除比較": [
+    "Removed from comparison",
+    "Đã xóa khỏi danh sách so sánh"
+  ],
+  "已取消收藏": [
+    "Removed from favorites",
+    "Đã xóa khỏi mục yêu thích"
+  ],
+  "最多比較 3 台，請先移除一台。": [
+    "Compare up to 3 vehicles. Remove one first.",
+    "Chỉ so sánh tối đa 3 xe. Hãy xóa một xe trước."
+  ],
+  "收藏清單已達上限。": [
+    "Your favorites list is full.",
+    "Danh sách yêu thích đã đầy."
+  ],
+  "庫存清單中": [
+    "Listed in inventory",
+    "Có trong danh sách xe"
+  ],
+  "目前未在庫存（可能已下架）": [
+    "Not in current inventory (may be delisted)",
+    "Không có trong danh sách hiện tại (có thể đã gỡ)"
+  ],
+  "庫存待確認": [
+    "Availability unconfirmed",
+    "Chưa xác nhận còn hàng"
+  ],
+  "移除車款": [
+    "Remove vehicle",
+    "Xóa xe"
+  ],
+  "車輛比較表": [
+    "Vehicle comparison table",
+    "Bảng so sánh xe"
+  ],
+  "比較項目": [
+    "Specifications",
+    "Thông số"
+  ],
+  "保固類型": [
+    "Warranty type",
+    "Loại bảo hành"
+  ],
+  "所在門市": [
+    "Store",
+    "Cửa hàng"
+  ],
+  "此瀏覽器無法儲存清單，關閉頁面後可能遺失。": [
+    "This browser cannot save your list. It may be lost when closed.",
+    "Trình duyệt không thể lưu danh sách. Dữ liệu có thể mất khi đóng trang."
+  ],
+  "最多比較 3 台車；未在最新庫存的車款不會列入 LINE 詢問。": [
+    "Compare up to 3. Unlisted vehicles are excluded from LINE inquiries.",
+    "So sánh tối đa 3 xe. Xe không có trong danh sách hiện tại sẽ không được hỏi qua LINE."
+  ],
+  "收藏可保留車款，未在最新庫存的車會保留紀錄。": [
+    "Favorites keep a record even after a vehicle is delisted.",
+    "Mục yêu thích vẫn lưu xe đã gỡ khỏi danh sách."
+  ],
+  "還沒有收藏車款": [
+    "No favorites yet",
+    "Chưa có xe yêu thích"
+  ],
+  "還沒有比較車款": [
+    "No vehicles selected",
+    "Chưa chọn xe để so sánh"
+  ],
+  "回到車庫，點選車卡上的收藏或加入比較。": [
+    "Use Save or Add to compare on any listing.",
+    "Chọn Lưu hoặc Thêm để so sánh ngay trên tin đăng."
+  ],
+  "手機可左右滑動比較。未提供的規格請向門市確認。": [
+    "Swipe sideways on a phone. Ask the store about missing details.",
+    "Vuốt ngang trên điện thoại. Hỏi cửa hàng về thông số còn thiếu."
+  ],
+  "已清除全部收藏": [
+    "Favorites cleared",
+    "Đã xóa toàn bộ mục yêu thích"
+  ],
+  "已清除全部比較": [
+    "Comparison cleared",
+    "Đã xóa toàn bộ danh sách so sánh"
+  ]
+})) map.set(key,value);
 const key = 'renmotor-language-v1';
 let lang = 'zh-Hant';
 try { const saved=localStorage.getItem(key); if(['zh-Hant','en','vi'].includes(saved))lang=saved; } catch {}

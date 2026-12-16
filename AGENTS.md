@@ -27,3 +27,10 @@
 ## 交接
 - 做到一半、或準備換工具（用量上限）時，更新 `HANDOFF.md`：目前進度、已做的決定與原因、暫時寫死的地方、下一步。
 - 接手時先讀本檔與 `HANDOFF.md`，再看 `git log -10`。
+
+## V4.5.7 正式版型、選車清單及營運數據
+- 正式版以 GitHub Pages `main` 為正本，Vercel 由 `renmotor-vercel` 原有鏡像流程同步；不得將預覽分支整支升為正式。任何發布不得覆蓋 `vehicles.json`、`sync-status.json` 或變更庫存排程。
+- 正式首頁使用 `garage-list.js` 及 `garage-ui.js`，只在買家的瀏覽器保存收藏與比較清單，不需登入。比較最多 3 台；下架車保留參考，禁止加入 LINE 詢問。
+- 追蹤只送往正式 Pages 既有 GA4，鏡像與開發預覽不重複送；只使用白名單事件/值，搜尋只紀錄有無。不傳客戶資料或自由搜尋字串；CRM 來源由有授權的業務核對後儲存。
+- 營運數據中心僅使用已授權的正式 Supabase GA4 快照與 CRM；沒有擴充報表或維度時顯示尚未收到／—，不以測試資料或 0 填補。程式上線不等於 Apps Script 已安裝或換版。依 `ga4/OPS-HANDOFF.md` 核查，不重建觸發器或覆蓋正式資料。
+- 回歸：`node --test tests/v457.test.mjs`、`python -B -m unittest -q test_sync_motor`。先確認瀏覽器收藏、三車上限、活動、語系、管理限制及兩站路徑，再發布。測試用假資料僅存在本機測試，禁止帶入正式快照。

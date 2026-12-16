@@ -84,7 +84,8 @@
     const card = document.createElement('article');
     card.className = 'purchase-overview-card';
     const isGift = Boolean(campaign.gift);
-    const message = `阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`;
+    const opsId = isGift ? 'gift_20270131' : 'discount_20270120';
+    const message = RenMotorOpsTracking.appendSource(`阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`,campaign.gift?'gift_20270131':'discount_20270120');
     const url = createLineChatUrl(message);
     const qrUrl = new URL('./', location.href);
     qrUrl.searchParams.set('purchase-line', campaign.endsOn);
@@ -101,7 +102,7 @@
         <button type="button" class="purchase-copy">複製密語</button>
       </div>
       <p class="purchase-overview-rules">${isGift ? '加入指定官方 LINE，輸入通關密語，購車時出示 LINE 對話紀錄；亦可出示紙箱影片截圖或說出折扣碼 BOX1110，符合其一即可。' : '加入指定官方 LINE，輸入指定通關密語，購車時出示 LINE 對話紀錄即可核對優惠。'}</p>
-      <div class="purchase-dialog-actions purchase-overview-actions"><a class="purchase-join" target="_blank" rel="noopener noreferrer" href="${LINE_URL}">立即參與活動 ↗</a></div>`;
+      <div class="purchase-dialog-actions purchase-overview-actions"><a class="purchase-join" data-ops-campaign="${opsId}" target="_blank" rel="noopener noreferrer" href="${LINE_URL}">立即參與活動 ↗</a></div>`;
     const copy = card.querySelector('button');
     const input = card.querySelector('input');
     copy.addEventListener('click', async () => {
@@ -171,6 +172,8 @@
   initCampaign(campaigns[1], giftBanner, giftDialog, '-box');
 
   function initCampaign(campaign, banner, dialog, suffix) {
+  const opsId = campaign.gift ? 'gift_20270131' : 'discount_20270120';
+  banner.dataset.opsBanner=opsId;
   const byId = id => document.getElementById(id + suffix);
 
   const dayMs = 24 * 60 * 60 * 1000;
@@ -241,7 +244,8 @@
     byId('purchaseSubtitleDiscount').textContent = `${discount}`;
   }
 
-  const message = `阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`;
+  joinLink.dataset.opsCampaign=opsId;
+  const message = RenMotorOpsTracking.appendSource(`阿人車庫看見，我要參加${campaign.title}活動：${campaign.passphrase}`,campaign.gift?'gift_20270131':'discount_20270120');
   const url = createLineChatUrl(message);
   joinLink.addEventListener('click', event => {
     if (!checkExpiry()) return;
