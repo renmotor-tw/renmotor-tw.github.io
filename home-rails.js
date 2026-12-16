@@ -71,20 +71,41 @@
     const track=section.querySelector(".hp-track"),prev=section.querySelector("[data-hp-prev]"),next=section.querySelector("[data-hp-next]"),toggle=section.querySelector("[data-hp-toggle]");
     let count=0,paused=reduced.matches,hover=false,focused=false,visible=false,touch=false,holdUntil=0,advanceAt=0,lastFrame=0,carry=0;
     const stepWidth=()=>count>1?track.children[1].offsetLeft-track.children[0].offsetLeft:0;
-    const cycle=()=>stepWidth()*count;
+    let cards=[], desktopCycle=0;
+    function desktopCopies(){
+      if(!desktopRail.matches||count<2)return 1;
+      const first=track.children[0], second=track.children[1];
+      const period=(second.getBoundingClientRect().left-first.getBoundingClientRect().left)*count;
+      if(period<=0)return 1;
+      desktopCycle=period;
+      // Leave a whole viewport of repeated cards beyond the loop seam.
+      const gap=parseFloat(getComputedStyle(track).columnGap)||0;
+      return Math.max(1,Math.ceil((track.clientWidth+gap+2)/period));
+    }
     const advanceDelay=section.dataset.hpRail==='new'?4100:4700;
     function controls(){
       const lastCard=track.children[count-1];
       const first=track.children[0];
-      const overflow=Boolean(count>1&&lastCard.offsetLeft+lastCard.offsetWidth-first.offsetLeft>track.clientWidth+1);
+      desktopCycle=0;
+      const copies=desktopCopies(), total=count*(1+copies);
+      const overflow=Boolean(count>1&&(desktopCycle>0||lastCard.offsetLeft+lastCard.offsetWidth-first.offsetLeft>track.clientWidth+1));
+      if(count){
+        if(desktopCycle&&track.scrollLeft>desktopCycle)track.scrollLeft%=desktopCycle;
+        while(track.children.length>total)track.lastElementChild.remove();
+        if(track.children.length<total){
+          const extra=document.createDocumentFragment();
+          for(let i=track.children.length;i<total;i++)extra.append(buildCard(cards[i%count],true));
+          track.append(extra);
+        }
+        for(let i=count;i<track.children.length;i++)track.children[i].hidden=!overflow;
+      }
       prev.disabled=next.disabled=toggle.disabled=!overflow;
-      track.querySelectorAll(".hp-card[aria-hidden]").forEach(el=>el.hidden=!overflow);
       prev.setAttribute("aria-label",tr("prev"));next.setAttribute("aria-label",tr("next"));
       toggle.textContent=tr(paused?"play":"pause");toggle.setAttribute("aria-pressed",String(paused));
     }
     function paint(list){
-      count=list.length;
-      track.replaceChildren(...list.map(b=>buildCard(b,false)),...list.map(b=>buildCard(b,true)));
+      cards=list;count=list.length;
+      track.replaceChildren(...list.map(b=>buildCard(b,false)));
       if(!count){const p=document.createElement("p");p.className="hp-empty";p.dataset.hpt="empty";p.textContent=tr("empty");track.append(p);}
       track.scrollLeft=0;advanceAt=performance.now()+advanceDelay;controls();
     }
@@ -109,6 +130,7 @@
     track.addEventListener("wheel",hold,{passive:true});track.addEventListener("keydown",hold);
     track.addEventListener("scroll",()=>{if(touch||performance.now()<holdUntil)hold();},{passive:true});
     reduced.addEventListener("change",e=>{if(e.matches){paused=true;controls();}});
+    desktopRail.addEventListener("change",controls);
     new ResizeObserver(controls).observe(track);
     new IntersectionObserver(([entry])=>visible=entry.isIntersecting).observe(track);
     function frame(now){
@@ -118,7 +140,7 @@
         advanceAt=Math.max(advanceAt,now+advanceDelay);
         carry=0;
       }else if(desktopRail.matches&&!reduced.matches){
-        const length=cycle();
+        const length=desktopCycle;
         carry+=dt*(section.dataset.hpRail==="new"?.023:.019);
         if(length>0&&carry>=1){
           const pixels=Math.floor(carry);carry-=pixels;
