@@ -118,7 +118,7 @@ $('mfaForm').addEventListener('submit',async e=>{
     clearMfa();
     await load();
     $('dashboard').hidden=false;
-    if(location.hash==='#social')page2('social2');else if(location.hash==='#analytics')page2('traffic2');
+    if(location.hash==='#social')page2('social2');else if(location.hash==='#analytics')page2('traffic2');else if(location.hash==='#audit')page2('audit2');
     $('logout').hidden=false;
     void loadSyncMonitor();
     notify(schemaReady?'已登入私人後台。':'已登入，請先完成資料庫升級。');
@@ -199,7 +199,7 @@ $('syncRefresh').addEventListener('click',loadSyncMonitor);
 function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 $('export').addEventListener('click',()=>{const fields=['inquiry_date','customer_code','line_identifier','customer_area','vehicle','stock_number','store','source','status','sale_date','recognition','recognized_date','paid_date','paid_amount','inquiry_type','last_contact_date','followup_date','note'];const labels=['詢問日期','客戶代號','LINE 客戶識別','所在地','車款','編號','門市','來源','狀態','成交日期','認列狀態','認列日期','實際發放日期','實際發放金額','首次詢問類型','最後聯繫日期','下次追蹤日期','備註'];const csv=[labels,...selectedRows().map(r=>fields.map(f=>f==='status'?displayStatus(r.status):r[f]))].map(row=>row.map(csvCell).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='renmotor-crm-'+($('month').value||'all')+'.csv';a.click();URL.revokeObjectURL(url)});
 
-function page2(id){if(id==='social2'&&!$('dashboard').hidden&&$('socialFrame').getAttribute('src')!=='./social.html')$('socialFrame').src='./social.html';document.querySelectorAll('.page2').forEach(e=>e.hidden=e.id!==id);document.querySelectorAll('#nav2 button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);if(b.dataset.page===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('pageTitle21').textContent=({overview2:'業績總覽',form2:'快速建檔',cases2:'案件管理',bonus2:'獎金管理',traffic2:'營運數據中心',social2:'社群文案',syncMonitor:'系統監控'})[id]||'業績總覽'}
+function page2(id){const audit=$('auditFrame');const auditSrc=id==='audit2'&&!$('dashboard').hidden?'./assets/vehicle-knowledge/audit.html':'about:blank';if(audit.getAttribute('src')!==auditSrc)audit.setAttribute('src',auditSrc);if(id==='social2'&&!$('dashboard').hidden&&$('socialFrame').getAttribute('src')!=='./social.html')$('socialFrame').src='./social.html';document.querySelectorAll('.page2').forEach(e=>e.hidden=e.id!==id);document.querySelectorAll('#nav2 button').forEach(b=>{b.classList.toggle('active',b.dataset.page===id);if(b.dataset.page===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});$('pageTitle21').textContent=({overview2:'業績總覽',form2:'快速建檔',cases2:'案件管理',bonus2:'獎金管理',traffic2:'營運數據中心',social2:'社群文案',audit2:'車款資訊盤點',syncMonitor:'系統監控'})[id]||'業績總覽'}
 function mode2(smart){$('quick2').hidden=!smart;$('smart2').classList.toggle('primary',smart);$('manual2').classList.toggle('primary',!smart)}
 function dup2(){const u=safeChatUrl(leadForm.elements.line_chat_url.value.trim()),found=u&&records.find(r=>r.id!==editing&&safeChatUrl(r.line_chat_url)===u);$('dup2').replaceChildren();if(found){const b=document.createElement('button');b.type='button';b.textContent='已有相同 LINE 對話：'+found.customer_code+'，編輯原案件';b.onclick=()=>edit(found);$('dup2').append(b)}}
 function key2(r){return safeChatUrl(r.line_chat_url)||r.customer_code||r.id}
