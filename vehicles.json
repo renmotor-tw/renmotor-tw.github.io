@@ -1,5 +1,64 @@
 [
   {
+    "store": "新竹店",
+    "brand": "PGO",
+    "year": 2025,
+    "model": "PGO NEW JBUBU 115 CBS 雙碟",
+    "stock_number": "1686",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115081708.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2025-pgo-new-jbubu-115-cbs-雙碟-1686",
+    "source_product_id": 17977058,
+    "original_name": "【新竹店】2025 PGO NEW JBUBU 115 CBS 雙碟 #1686",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-17T10:37:11.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3,328 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115081708.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081711.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081710.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081709.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081712.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 NEW MANY 125 ABS 雙碟",
+    "stock_number": "0335",
+    "price": 76000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115081677.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2026-光陽-new-many-125-abs-雙碟-0335",
+    "source_product_id": 17977055,
+    "original_name": "【新竹店】2026 光陽 NEW MANY 125 ABS 雙碟 #0335",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-17T10:35:30.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 6,338 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115081677.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081681.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081679.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081678.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081683.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081680.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081676.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115081682.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2025,
@@ -1633,19 +1692,20 @@
     "year": 2024,
     "model": "光陽 新豪邁 125 碟煞 VCS",
     "stock_number": "5331",
-    "price": 44000,
+    "price": 43999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114944824.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-光陽-新豪邁-125-碟煞-vcs-5331",
     "source_product_id": 17958989,
-    "original_name": "【新北中和店】2024 光陽 新豪邁 125 碟煞 VCS#5331",
+    "original_name": "優惠 【新北中和店】2024 光陽 新豪邁 125 碟煞 VCS#5331",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-14T16:50:33.000+08:00",
+    "source_published_at": "2026-12-14T16:50:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 48000,
     "mileage": "約 8XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114944824.jpeg",
@@ -1653,7 +1713,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114944823.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114944822.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114944825.jpeg"
-    ]
+    ],
+    "previous_price": 44000
   },
   {
     "store": "新北中和店",
@@ -16206,19 +16267,20 @@
     "year": 2022,
     "model": "光陽 新豪邁 125 碟煞 VCS",
     "stock_number": "2795",
-    "price": 43000,
+    "price": 40000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112934012.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2022-光陽-新豪邁-125-碟煞-vcs-2795",
     "source_product_id": 17706950,
-    "original_name": "【新北中和店】2022 光陽 新豪邁 125 碟煞 VCS #2795",
+    "original_name": "優惠 【新北中和店】2022 光陽 新豪邁 125 碟煞 VCS #2795",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-10T11:01:04.000+08:00",
+    "source_published_at": "2026-11-10T11:01:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 43000,
     "mileage": "約 12XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112934012.jpeg",
@@ -16226,7 +16288,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112934011.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112934010.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112934009.jpeg"
-    ]
+    ],
+    "previous_price": 43000
   },
   {
     "store": "新北中和店",
@@ -16947,19 +17010,20 @@
     "year": 2020,
     "model": "三陽 新迪爵 125 碟煞",
     "stock_number": "8081",
-    "price": 46000,
+    "price": 40000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112762837.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-三陽-新迪爵-125-碟煞-8081",
     "source_product_id": 17687107,
-    "original_name": "【新北中和店】2020 三陽 新迪爵 125 碟煞 #8081",
+    "original_name": "優惠 【新北中和店】2020 三陽 新迪爵 125 碟煞 #8081",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-06T20:27:02.000+08:00",
+    "source_published_at": "2026-11-06T20:27:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 2XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112762837.jpeg",
@@ -16967,7 +17031,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112762841.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112762840.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112762838.jpeg"
-    ]
+    ],
+    "previous_price": 46000
   },
   {
     "store": "新北中和店",
@@ -20442,11 +20507,11 @@
     "year": 2020,
     "model": "光陽 新名流 125 ABS",
     "stock_number": "8013",
-    "price": 39000,
+    "price": 36000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111470795.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-光陽-新名流-125-abs-8013",
     "source_product_id": 17535047,
-    "original_name": "【新北中和店】2020 光陽 新名流 125 ABS#8013",
+    "original_name": "優惠 【新北中和店】2020 光陽 新名流 125 ABS#8013",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -20455,6 +20520,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 39000,
     "mileage": "約 41XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111470795.jpeg",
@@ -20462,7 +20528,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111470796.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111470798.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111470794.jpeg"
-    ]
+    ],
+    "previous_price": 39000
   },
   {
     "store": "台南店",
@@ -22259,11 +22326,11 @@
     "year": 2020,
     "model": "光陽 新名流 125 ABS",
     "stock_number": "2180",
-    "price": 37000,
+    "price": 36000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110832170.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-光陽-新名流-125-abs-2180",
     "source_product_id": 17443740,
-    "original_name": "【新北中和店】2020 光陽 新名流 125 ABS#2180",
+    "original_name": "優惠 【新北中和店】2020 光陽 新名流 125 ABS#2180",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -22272,6 +22339,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 39000,
     "mileage": "約 20XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110832170.jpeg",
@@ -22279,7 +22347,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110832168.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110832166.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110832169.jpeg"
-    ]
+    ],
+    "previous_price": 37000
   },
   {
     "store": "台南店",
@@ -23181,21 +23250,23 @@
     "year": 2016,
     "model": "光陽 雷霆S125 RACINGS 雙碟",
     "stock_number": "9758",
-    "price": 36000,
+    "price": 30000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110377144.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2016-光陽-雷霆s125-racings-雙碟-9758",
     "source_product_id": 17385550,
-    "original_name": "【新北中和店】2016 光陽 雷霆S125 RACINGS 雙碟#9758",
+    "original_name": "優惠 【新北中和店】2016 光陽 雷霆S125 RACINGS 雙碟#9758",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
+    "compare_at_price": 36000,
     "source_published_at": "2026-09-22T15:46:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
     "mileage": "約 33XXX 公里",
-    "image_urls": []
+    "image_urls": [],
+    "previous_price": 36000
   },
   {
     "store": "新北中和店",
