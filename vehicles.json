@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽KYMCO LIKE 125(碟煞)(ABS)",
+    "stock_number": "9212",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115082456.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-光陽kymco-like-125-碟煞-abs-9212",
+    "source_product_id": 17977144,
+    "original_name": "【高雄店】2022 光陽KYMCO LIKE 125(碟煞)(ABS)#9212",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-17T11:06:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115082456.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082458.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082457.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082459.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082455.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082450.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082452.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "PGO",
     "year": 2025,
@@ -429,19 +462,20 @@
     "year": 2023,
     "model": "山葉 AUGUR 155",
     "stock_number": "7759",
-    "price": 70000,
+    "price": 66000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115038664.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-山葉-augur-155-7759",
     "source_product_id": 17972607,
-    "original_name": "【新北中和店】2023 山葉 AUGUR 155#7759",
+    "original_name": "優惠 【新北中和店】2023 山葉 AUGUR 155#7759",
     "cc": 155,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T15:59:39.000+08:00",
+    "source_published_at": "2026-12-16T15:59:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 70000,
     "mileage": "約 17XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115038664.jpeg",
@@ -449,7 +483,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115038666.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115038667.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115038668.jpeg"
-    ]
+    ],
+    "previous_price": 70000
   },
   {
     "store": "新北中和店",
@@ -3198,19 +3233,20 @@
     "year": 2017,
     "model": "光陽 CUE 100",
     "stock_number": "1762",
-    "price": 26000,
+    "price": 22000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-光陽-cue-100-1762",
     "source_product_id": 17941479,
-    "original_name": "【新北中和店】2017 光陽 CUE 100#1762",
+    "original_name": "優惠 【新北中和店】2017 光陽 CUE 100#1762",
     "cc": 100,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-12-11T18:30:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 26000,
     "mileage": "約 24XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
@@ -3218,7 +3254,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114826510.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114826513.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114826514.jpeg"
-    ]
+    ],
+    "previous_price": 26000
   },
   {
     "store": "新北中和店",
@@ -5644,6 +5681,34 @@
     ]
   },
   {
+    "store": "台中旗艦店",
+    "brand": "PGO",
+    "year": 2021,
+    "model": "PGO SPRING 125 ABS",
+    "stock_number": "6082",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114537224.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-pgo-spring-125-abs-6082",
+    "source_product_id": 17897564,
+    "original_name": "【台中旗艦店】2021 PGO SPRING 125 ABS #6082",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-17T11:10:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 28,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114537224.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114537225.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114537226.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114537227.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114537228.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "SYM",
     "year": 2023,
@@ -7760,19 +7825,20 @@
     "year": 2019,
     "model": "光陽 CUE 100",
     "stock_number": "5755",
-    "price": 27000,
+    "price": 25000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114324061.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-光陽-cue-100-5755",
     "source_product_id": 17870718,
-    "original_name": "【新北中和店】2019 光陽 CUE 100 #5755",
+    "original_name": "優惠 【新北中和店】2019 光陽 CUE 100 #5755",
     "cc": 100,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T16:53:50.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-04T16:53:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 28000,
     "mileage": "約 24XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114324061.jpeg",
@@ -7780,7 +7846,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114324062.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114324060.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114324063.jpeg"
-    ]
+    ],
+    "previous_price": 27000
   },
   {
     "store": "新北中和店",
@@ -12895,7 +12962,7 @@
     "year": 2024,
     "model": "山葉 AUGUR 155",
     "stock_number": "1231",
-    "price": 72000,
+    "price": 68000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113627556.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2024-山葉-augur-155-1231",
     "source_product_id": 17783494,
@@ -23257,15 +23324,21 @@
     "original_name": "優惠 【新北中和店】2016 光陽 雷霆S125 RACINGS 雙碟#9758",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "compare_at_price": 36000,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-09-22T15:46:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 36000,
     "mileage": "約 33XXX 公里",
-    "image_urls": [],
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/110377144.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110377147.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110377145.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110377146.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110377143.jpeg"
+    ],
     "previous_price": 36000
   },
   {
