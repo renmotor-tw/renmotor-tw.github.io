@@ -54,7 +54,7 @@ function filtered(s,now=Date.now(),dataset=inventory.items){
  if(s.mode==='hot'||s.budget===null)return {rows:[],unknown:0};
  const seen=new Set(),unknown=new Set(),r=[];
  for(const b of dataset){
-  if(!b||!validURL(b.source_url,'shop.2motor.tw')?.pathname.includes('/products/')||!Number.isFinite(b.price)||b.price<=0||s.budget&&b.price>s.budget||s.store&&b.store!==s.store||s.purpose!=='a'&&!kinds(b)[s.purpose]||seen.has(b.source_url))continue;
+  if(!b||!validURL(b.source_url,'shop.2motor.tw')?.pathname.includes('/products/')||!Number.isFinite(b.price)||b.price<=0||s.budget&&b.price>s.budget||s.store&&RenMotorStores.key(b.store)!==s.store||s.purpose!=='a'&&!kinds(b)[s.purpose]||seen.has(b.source_url))continue;
   const p=saneDate(b.source_published_at);
   if(s.mode==='new'){
    if(!Number.isFinite(p)){unknown.add(b.source_url);continue}
@@ -66,7 +66,7 @@ function filtered(s,now=Date.now(),dataset=inventory.items){
  return {rows:r.map(x=>x.b),unknown:unknown.size}
 }
 function fmt(n){return n.toLocaleString('zh-TW')}
-function title(s){return (s.store||'全台門市')+'｜'+PURPOSES[s.purpose]+(s.budget?'・NT$ '+fmt(s.budget)+' 內':'・不限預算')+(s.mode==='new'?'｜'+MODES.new:'')}
+function title(s){return (RenMotorStores.label(s.store)||'全台門市')+'｜'+PURPOSES[s.purpose]+(s.budget?'・NT$ '+fmt(s.budget)+' 內':'・不限預算')+(s.mode==='new'?'｜'+MODES.new:'')}
 const STYLES=['通勤路線','預算怎麼抓','兩台一起比','門市選車','第一次買中古','好不好牽','平常雙載','安全帽放哪','保固怎麼問','照片先看哪裡','車價與里程','滑圖看車'];
 const rotKey='renmotor-social-rotation-v4656';
 let mixCache={day:null,batches:{},styles:{}};
@@ -113,12 +113,12 @@ function fmtCaption(s,chosen,tone){
  const story=s.platform==='instagram';
  // Stories show this same pair on page one; never mention a bike from a later slide.
  const shown=story?chosen.slice(0,2):chosen;
- const region=s.store||(new Set(shown.map(b=>b.store)).size===1?shown[0].store:'不同門市');
+ const region=RenMotorStores.label(s.store)||(new Set(shown.map(b=>RenMotorStores.key(b.store))).size===1?RenMotorStores.label(shown[0].store):'不同門市');
  const scene={a:'日常騎',c:'每天通勤',l:'好停、好牽',s:'想找運動型速克達',d:'常要載人',t:'週末會跑遠一點',g:'平常要載東西',m:'想找檔車',r:'想找仿賽',e:'想找街車'}[s.purpose]||'日常騎';
  const price=b=>'$'+fmt(b.price);
  const model=b=>String(b.model||'').replace(/\s*[(（].*$/,'').trim()||String(b.model||'');
  const first=shown[mod(tone,shown.length)], second=shown.length>1?shown[mod(tone+1,shown.length)]:null;
- const where=b=>region==='不同門市'?'（'+b.store+'）':'';
+ const where=b=>region==='不同門市'?'（'+RenMotorStores.label(b.store)+'）':'';
  const pick=b=>model(b)+' '+price(b)+where(b);
  const few=shown.length===1?'這台':'這組';
  const budget=s.budget?'車價 '+fmt(s.budget)+' 元內':'還沒抓好預算';
@@ -141,7 +141,7 @@ function fmtCaption(s,chosen,tone){
   ],
   [
    region==='不同門市'?'今天這組不在同一家，先別跑錯門市。':region+'想看中古車的，可以先滑一下這組圖。',
-   '像 '+model(first)+' 在'+first.store+'，標價 '+price(first)+'。'+(second&&second.store!==first.store?model(second)+' 則在'+second.store+'。':'你想看哪個角度也可以先問。'),
+   '像 '+model(first)+' 在'+RenMotorStores.label(first.store)+'，標價 '+price(first)+'。'+(second&&RenMotorStores.key(second.store)!==RenMotorStores.key(first.store)?model(second)+' 則在'+RenMotorStores.label(second.store)+'。':'你想看哪個角度也可以先問。'),
    nearest+'，我幫你確認在庫。'
   ],
   [
@@ -181,7 +181,7 @@ function fmtCaption(s,chosen,tone){
   ],
   [
    region+'｜'+(s.budget?budget+'的幾個選擇':'中古機車先看這組'),
-   '今天車照直接放圖裡。想先看 '+model(first)+' 的，這台 '+price(first)+'，車在'+first.store+'。',
+   '今天車照直接放圖裡。想先看 '+model(first)+' 的，這台 '+price(first)+'，車在'+RenMotorStores.label(first.store)+'。',
    '有喜歡的就回車名給我，我是阿人 🙌'
   ]
  ];
@@ -210,13 +210,13 @@ function detail(b,s){
  try{clean=decodeURIComponent(slug)}catch{clean=slug}
  return HOME+'?utm_source='+s.platform+'&utm_medium=social#vehicle/'+encodeURIComponent(clean)
 }
-function line(b){return 'https://line.me/R/oaMessage/%40motor1688/?'+encodeURIComponent('您好，我從阿人車庫看到「'+b.model+(b.stock_number?' #'+b.stock_number:'')+'」，想詢問 '+b.store+' 庫存與安排試坐。')}
+function line(b){return 'https://line.me/R/oaMessage/%40motor1688/?'+encodeURIComponent('您好，我從阿人車庫看到「'+b.model+(b.stock_number?' #'+b.stock_number:'')+'」，想詢問 '+RenMotorStores.label(b.store)+' 庫存與安排試坐。')}
 function e(tag,cls,text){const x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;return x}
 function a(label,href){const x=e('a','',label);x.href=href;x.target='_blank';x.rel='noopener noreferrer';return x}
 function card(b,s){
  const n=e('article','bike'), p=e('div','img','照片請看原車資料'), body=e('div','bike-body');const src=image(b);
  if(src){const img=e('img');img.alt=b.model;img.src=src.href;img.loading='lazy';img.addEventListener('error',()=>img.remove(),{once:true});p.append(img)}
- body.append(e('strong','',b.model),e('span','',b.store+'｜NT$ '+fmt(b.price)+(b.stock_number?'｜#'+b.stock_number:'')));
+ body.append(e('strong','',b.model),e('span','',RenMotorStores.label(b.store)+'｜NT$ '+fmt(b.price)+(b.stock_number?'｜#'+b.stock_number:'')));
  if(s.mode==='new')body.append(e('span','', '上架 '+stamp(b.source_published_at)));
  body.append(a(customer?'看原車資料 ↗':'看車圖與原車資料 ↗',detail(b,s)));if(customer)body.append(a('LINE 問車 ↗',line(b)));
  n.dataset.store=b.store;n.dataset.price=b.price;n.append(p,body);return n
@@ -271,7 +271,7 @@ $('editor').hidden=customer||!canOpen;$('customer').hidden=!customer||!canOpen;
 if(customer){
  $('goBack').href=HOME;$('more').onclick=()=>{shown+=9;paintCustomer()};paintCustomer();
 }else if(canOpen){
- const store=$('store');store.replaceChildren(new Option('全台 '+STORES.length+' 間門市',''),...STORES.map(s=>new Option(s,s)));store.value=initial.store;
+ const store=$('store');store.replaceChildren(new Option('全台 '+STORES.length+' 間門市',''),...STORES.map(s=>new Option(RenMotorStores.label(s),s)));store.value=initial.store;
  $('purpose').replaceChildren(...Object.entries(PURPOSES).map(([k,v])=>new Option(v,k)));$('purpose').value=initial.purpose;
  $('budget').value=BUDGETS.includes(initial.budget)?String(initial.budget):'custom';if($('budget').value==='custom')$('customBudget').value=String(initial.budget);$('platform').value=initial.platform;$('mode').value=initial.mode;
  $('generate').onclick=()=>{if(!stale&&generated?.chosen.length){rewrite();return;}if(confirmReplace())update()};$('rewrite').onclick=rewrite;$('reroll').onclick=reroll;$('draft').oninput=()=>{edited=true};

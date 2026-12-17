@@ -180,6 +180,8 @@ function tr(input) {
   const raw=String(input??'');
   if(lang==='zh-Hant'||!(/[\u3400-\u9fff]/.test(raw)))return raw;
   const s=raw.trim().replace(/\s+/g,' ');
+  const storeName=window.RenMotorStores?.label(s,lang);
+  if(storeName&&storeName!==s)return raw.replace(raw.trim(),storeName);
   let v=lookup(s),m;
   if(v!==undefined)return raw.replace(raw.trim(),v);
   if((m=s.match(/^查看全部\s*(\d+)\s*張$/)))v=pair('View all '+m[1]+(m[1]==='1'?' photo':' photos'),'Xem tất cả '+m[1]+' ảnh');

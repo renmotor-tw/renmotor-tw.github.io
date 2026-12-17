@@ -60,7 +60,7 @@ function story(g,plan,page,photos,loading=false){
  g.fillStyle=grad;g.fillRect(0,0,1080,450);
  g.fillStyle='#d9fc54';g.fillRect(60,185,100,8);
  fit(g,'阿人車庫 RenMotor',62,150,850,48,'#def963',780);
- fit(g,(plan.s.store||'全台門市')+'｜'+PURPOSES[plan.s.purpose],62,286,956,77);
+ fit(g,(RenMotorStores.label(plan.s.store)||'全台門市')+'｜'+PURPOSES[plan.s.purpose],62,286,956,77);
  fit(g,plan.s.budget?'NT$ '+fmt(plan.s.budget)+' 內':'不限預算',64,373,940,49,'#def963',740);
  for(let slot=0;slot<2;slot++){
   const i=page*2+slot,b=plan.chosen[i];if(!b)break;
@@ -72,7 +72,7 @@ function story(g,plan,page,photos,loading=false){
   fit(g,String(i+1).padStart(2,'0'),107,y+65,65,34,'#15200b',850);
   fit(g,b.model,88,y+443,887,51);
   fit(g,'NT$ '+fmt(b.price),88,y+510,470,52,'#def963',800);
-  fit(g,b.store+(b.stock_number?'  #'+b.stock_number:''),601,y+506,380,34,'#dbebd6',650)
+  fit(g,RenMotorStores.label(b.store)+(b.stock_number?'  #'+b.stock_number:''),601,y+506,380,34,'#dbebd6',650)
  }
  fit(g,'價格、庫存與車況請以門市確認為準',60,1793,890,36,'#d4e1d1',620);
  fit(g,'第 '+(page+1)+' / '+count,60,1853,890,31,'#def963',720);

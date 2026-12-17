@@ -65,7 +65,7 @@
     },{once:true});
     img.addEventListener("error",()=>{const label=document.createElement("span");label.dataset.hpt="noPhoto";label.textContent=tr("noPhoto");frame.replaceChildren(label);},{once:true});frame.append(img);img.src=src;
     const body=document.createElement("span");body.className="hp-body";
-    const meta=document.createElement("small");meta.textContent=[b.store,b.year].filter(Boolean).join(" · ");
+    const meta=document.createElement("small");const branch=document.createElement("span");branch.textContent=RenMotorStores.label(b.store);meta.append(branch);if(b.year)meta.append((branch.textContent?" · ":"")+b.year);
     const title=document.createElement("strong");title.textContent=b.model;title.title=b.model;
     const price=document.createElement("b");if(b.price>0)price.textContent="NT$ "+b.price.toLocaleString("zh-TW");else{price.dataset.hpt="priceNA";price.textContent=tr("priceNA");}
     body.append(meta,title,price);a.append(frame,body);return a;

@@ -40,10 +40,8 @@ const LINE_CONTACT_MESSAGE = RenMotorOpsTracking.appendSource([
 ].join('\n'));
 
 function createVehicleInquiryMessage(b, vehicleUrl) {
-  const store = String(b.store || '門市待確認').trim() || '門市待確認';
-  const prefix = `【${store}】`;
-  const originalName = String(b.original_name || b.model || '車款待確認').trim();
-  let name = originalName.startsWith(prefix) ? originalName.slice(prefix.length).trim() : originalName;
+  const store = RenMotorStores.label(b.store || '門市待確認');
+  let name = RenMotorStores.stripPrefix(b.original_name || b.model || '車款待確認', b.store);
   const stockNumber = String(b.stock_number || '').trim().replace(/^[#＃]\s*/, '');
   const hasStockNumber = [...name.matchAll(/[#＃]\s*([A-Za-z0-9_-]+)/g)]
     .some(match => match[1] === stockNumber);
@@ -138,15 +136,15 @@ function vehicleCategories(bike, brand, model) {
   if (brand === 'VESPA') groups.push('vespa');
   return groups;
 }
-function setOptions(id, values, defaultLabel) {
+function setOptions(id, values, defaultLabel, label=v=>v) {
   const el = $(id), old = el.value;
   el.replaceChildren(new Option(defaultLabel, ''));
-  values.filter(Boolean).sort((a,b)=>a.localeCompare(b,'zh-Hant')).forEach(v => el.add(new Option(v,v)));
+  values.filter(Boolean).sort((a,b)=>a.localeCompare(b,'zh-Hant')).forEach(v => el.add(new Option(label(v),v)));
   if ([...el.options].some(o=>o.value===old)) el.value=old;
 }
 function updateFilters() {
   const stores = [...new Set(bikes.map(b => b.store))];
-  setOptions('storeFilter', stores, '全部門市');
+  setOptions('storeFilter', stores, '全部門市', RenMotorStores.label);
   updateStoreKeywords(stores);
 }
 function normalizeSearchText(text) {
@@ -166,7 +164,7 @@ function updateStoreKeywords(stores) {
     const city = storeCities.find(city => name.includes(city));
     const shortName = name.replace(/店$/, '');
     const branch = city && shortName.startsWith(city) ? shortName.slice(city.length) : '';
-    for (const keyword of [name, shortName, city, branch, branch && branch + '店']) {
+    for (const keyword of [name, shortName, city, branch, branch && branch + '店', ...RenMotorStores.keywords(store)]) {
       if (!keyword || keyword === '門市待確認') continue;
       if (!keywords.has(keyword)) keywords.set(keyword, new Set());
       keywords.get(keyword).add(store);
@@ -275,7 +273,7 @@ function render(reset=false) {
     const img=image?`<img src="${escapeHTML(image)}" alt="${escapeHTML(b.model)} 車輛照片" loading="lazy">`:'<div class="no-image">暫無照片</div>';
     return `<article class="bike-card" data-id="${escapeHTML(b.id)}">
     <div class="bike-img">${img}${vehicleBadge(b)}</div>
-    <div class="card-body"><div class="store-name">${escapeHTML(b.store||'門市待確認')}</div><div class="card-title"><span class="grid-full-title">${escapeHTML(b.original_name||b.model)}</span><span class="grid-short-title">${escapeHTML([b.year,b.model].filter(Boolean).join(' '))}</span></div>
+    <div class="card-body"><div class="store-name">${escapeHTML(RenMotorStores.label(b.store||'門市待確認'))}</div><div class="card-title"><span class="grid-full-title">${escapeHTML(b.original_name||b.model)}</span><span class="grid-short-title">${escapeHTML([b.year,b.model].filter(Boolean).join(' '))}</span></div>
     <div class="specs"><span>${b.year??'年份未提供'} 年</span><span>編號 ${escapeHTML(b.stock_number||'未提供')}</span></div>
     ${fitBadge(b)}<div class="price-row"><div class="price">${money(b.price)}</div><button type="button" class="details-link">查看車輛 ↗</button></div><div class="garage-card-actions">${garageUI.actionHtml(b,'favorites','garage-action')}${garageUI.actionHtml(b,'compare','garage-action')}</div></div></article>`;
   }).join('');
@@ -531,7 +529,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
     <div class="gallery-stage"><div class="gallery-image">${photos.length ? `<img src="${escapeHTML(photos[0])}" alt="${escapeHTML(b.model)} 第 1 張照片">` : '<div class="no-image">暫無照片</div>'}</div>${controls}</div>
     ${thumbnails}
   </section>
-  <div class="modal-info"><div class="eyebrow">${escapeHTML(b.store||'門市待確認')}</div><h2 id="modalTitle">${escapeHTML(vehicleName)}</h2>
+  <div class="modal-info"><div class="eyebrow">${escapeHTML(RenMotorStores.label(b.store||'門市待確認'))}</div><h2 id="modalTitle">${escapeHTML(vehicleName)}</h2>
   <div class="vehicle-preview-actions">
     ${vehicleBadge(b, true)}
     ${vehiclePreviewButton('contract-trigger services-preview-trigger', 'servicesPreview', '<svg class="services-trigger-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.4c1.35 1.05 2.82 1.6 4.5 1.72v3.05c0 2.17-1.55 4.15-4.5 5.74-2.95-1.59-4.5-3.57-4.5-5.74V4.12c1.68-.12 3.15-.67 4.5-1.72Z" fill="#5de99a" stroke="#17261d" stroke-width="1.15"/><path d="m11.95 7.65 1.35 1.35 2.65-2.85" fill="none" stroke="#17261d" stroke-width="1.2"/><path d="M5.2 15.35 7.5 14.2c.85-.42 1.67-.45 2.64-.12l4.3 1.4c.72.23 1.13.72 1.13 1.48l4.27-2.2a1.6 1.6 0 0 1 1.6 2.74l-5.36 3.14a3.65 3.65 0 0 1-2.67.48L5.2 19.5Z" fill="#eac69c" stroke="#332b23" stroke-width="1.18"/><path d="m10.55 17.44 3.37.71c.83.17 1.47-.29 1.64-1.19" fill="none" stroke="#332b23" stroke-width="1.05"/><path d="M2.1 14.45h3.1v6.7H2.1z" fill="#91c9fb" stroke="#253343" stroke-width="1.17"/></svg> 保障服務')}
@@ -542,7 +540,7 @@ function showVehicleDetail(b, opener = document.activeElement) {
   <div class="detail-grid">
     <div class="detail-cell"><small>年份</small><strong>${b.year??'未提供'}</strong></div>
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
-    <div class="detail-cell"><small>門市</small><strong>${escapeHTML(b.store||'待確認')}</strong></div>
+    <div class="detail-cell"><small>門市</small><strong>${escapeHTML(RenMotorStores.label(b.store||'待確認'))}</strong></div>
     <div class="detail-cell"><small>里程</small><strong>${escapeHTML(b.mileage || '未提供')}</strong></div>
     ${vehicleDateCell('官方上架時間', b.sourcePublishedAt)}
     ${b.sourceUpdatedAt === b.sourcePublishedAt ? '' : vehicleDateCell('官方更新時間', b.sourceUpdatedAt)}
@@ -754,8 +752,8 @@ async function loadVehicles() {
     if(!Array.isArray(data))throw new Error('資料格式錯誤');
     bikes = data.map((b, i) => {
       const model = String(b.model || '');
-      const name = String(b.original_name || model);
-      const store = String(b.store || '門市待確認');
+      const name = RenMotorStores.title(b.original_name || model);
+      const store = RenMotorStores.key(b.store || '門市待確認');
       const stockNumber = String(b.stock_number || '');
       const brand = inventoryBrand(b.brand, name, model);
       const asIs = b.as_is === true || `${name} ${model} ${b.description || ''}`.includes('現況');
@@ -870,7 +868,7 @@ function updateFinder(count){
   $('previewSelectedBudget').textContent=finderBudgetNames[finderBudget]||'不限預算';
   $('previewMatchesCount').textContent=count;
   $('previewNoResults').hidden=!inventoryReady||count>0;
-  const labels=[homeAdvicePurposes[finderPurpose],finderBudgetNames[finderBudget],fitBandLabels[riderFit.band]&&riderFit.band?fitBandLabels[riderFit.band]:'',activeFilters.search,activeFilters.storeFilter,activeFilters.brandFilter,activeFilters.categoryFilter&&$('categoryFilter').querySelector('option[value="'+CSS.escape(activeFilters.categoryFilter)+'"]')?.textContent,activeFilters.warrantyFilter&&inventoryCategoryCopy[activeFilters.warrantyFilter]?.title,offersOnly?'優惠車款':''].filter(Boolean);
+  const labels=[homeAdvicePurposes[finderPurpose],finderBudgetNames[finderBudget],fitBandLabels[riderFit.band]&&riderFit.band?fitBandLabels[riderFit.band]:'',activeFilters.search,RenMotorStores.label(activeFilters.storeFilter),activeFilters.brandFilter,activeFilters.categoryFilter&&$('categoryFilter').querySelector('option[value="'+CSS.escape(activeFilters.categoryFilter)+'"]')?.textContent,activeFilters.warrantyFilter&&inventoryCategoryCopy[activeFilters.warrantyFilter]?.title,offersOnly?'優惠車款':''].filter(Boolean);
   $('previewActiveWrap').hidden=!labels.length;
   $('previewActiveLabels').textContent=labels.join(' · ');
   filterToggle.classList.toggle('has-filters',Boolean(labels.length));
