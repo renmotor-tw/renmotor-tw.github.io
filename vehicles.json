@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽SYM JET SL 158(碟煞)(ABS+TCS)",
+    "stock_number": "5728",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115082986.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2024-三陽sym-jet-sl-158-碟煞-abs-tcs-5728",
+    "source_product_id": 17977177,
+    "original_name": "【高雄店】2024 三陽SYM JET SL 158(碟煞)(ABS+TCS)#5728",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-17T11:17:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 13,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115082986.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082990.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082988.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082994.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082995.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082989.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082991.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082993.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082987.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115082992.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "KYMCO",
     "year": 2022,
     "model": "光陽KYMCO LIKE 125(碟煞)(ABS)",
