@@ -16,8 +16,11 @@
   const distinct=ls=>[...new Map(ls.map(v=>[v.slug,v])).values()];
   function select(data){
     const usable=data.filter(b=>b.model&&b.slug&&photo(b.image_url));
-    return {new:distinct(usable.filter(b=>Number.isFinite(b.sourcePublishedAt)&&b.sourcePublishedAt<=Date.now()).sort((a,b)=>b.sourcePublishedAt-a.sourcePublishedAt)).slice(0,10),
-      picks:distinct(pickIds.map(id=>usable.find(b=>b.productId===id)).filter(Boolean))};
+    const newest=distinct(usable.filter(b=>Number.isFinite(b.sourcePublishedAt)&&b.sourcePublishedAt<=Date.now()).sort((a,b)=>b.sourcePublishedAt-a.sourcePublishedAt));
+    const manual=distinct(pickIds.map(id=>usable.find(b=>b.productId===id)).filter(Boolean));
+    // Recommendation fallback only. Do not present this list as GA4 popularity.
+    const picks=distinct([...manual,...newest,...usable]).slice(0,8);
+    return {new:newest.slice(0,10),picks};
   }
   // Visually checked 1108×1477 source photos. Unreviewed photos stay uncropped.
   const squareCropByPhoto=Object.freeze({"/s/1336053/i/115038053.jpeg":50,"/s/1336053/i/115038024.jpeg":50,"/s/1336053/i/114164117.jpeg":50,"/s/1336053/i/113570373.jpeg":61,"/s/1336053/i/114971444.jpeg":50,"/s/1336053/i/114811089.jpeg":62,"/s/1336053/i/112551491.jpeg":35,"/s/1336053/i/115036089.jpeg":81,"/s/1336053/i/114893225.jpeg":74,"/s/1336053/i/114783139.jpeg":63});
