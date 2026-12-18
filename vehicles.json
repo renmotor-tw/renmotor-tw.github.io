@@ -1,5 +1,33 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 AUGUR 155",
+    "stock_number": "9937",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115142736.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-山葉-augur-155-9937",
+    "source_product_id": 17985718,
+    "original_name": "【新北中和店】2023 山葉 AUGUR 155#9937",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-18T17:10:51.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": null,
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115142736.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115142734.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115142733.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115142737.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115142735.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "AEON",
     "year": 2014,
@@ -8306,6 +8334,40 @@
     "previous_price": 30000
   },
   {
+    "store": "台南店",
+    "brand": "其他",
+    "year": 2022,
+    "model": "春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器)",
+    "stock_number": "6193",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-春風cfmoto-clx-250-碟煞-abs-滑動式離合器-6193",
+    "source_product_id": 17873714,
+    "original_name": "【台南店】2022 春風CFMOTO CLX 250 (碟煞/ABS/滑動式離合器) #6193",
+    "cc": 250,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-18T18:31:24.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 134XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114352329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114352332.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2016,
@@ -10421,7 +10483,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-28T15:27:47.000+08:00",
+    "source_published_at": "2026-12-18T18:31:24.000+08:00",
     "categories": [
       "up-to-125"
     ],
