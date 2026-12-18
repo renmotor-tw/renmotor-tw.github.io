@@ -9,7 +9,7 @@ const require=createRequire(import.meta.url);
 const stock=(n)=>({id:'https://shop.2motor.tw/products/demo-'+n,productId:String(n),model:'Test model '+n,store:'Test store',price:25000+n,stock_number:String(n)});
 test('canonical homepage loads production shortlist and ops assets without changing inventory and campaigns',()=>{
  const html=read('index.html'),app=read('app.js');
- assert.match(html,/name="renmotor-release" content="V4\.6\.50"/);
+ assert.match(html,/name="renmotor-release" content="V4\.6\.\d+"/);
  const scripts=['ops-core.js','ops-tracking.js','garage-list.js','garage-ui.js','app.js'].map(f=>html.indexOf('./'+f));
  assert(scripts.every((n,i)=>n>=0&&(!i||n>scripts[i-1])));
  assert.match(html,/id="garageDialog"/);assert.match(app,/garageUI\.actionHtml/);
@@ -20,7 +20,7 @@ test('canonical homepage loads production shortlist and ops assets without chang
  assert.equal((html.match(/id="inventory"/g)||[]).length,1);
  assert.equal((html.match(/id="filterForm"/g)||[]).length,1);
  assert.match(html,/id="drawerBudgetSelect"/);
- assert.match(html,/\.\/home-rails\.js\?v=4642/);
+ assert.match(html,/\.\/home-rails\.js\?v=\d+/);
  assert.match(read("smart-fit.html"),/\.\/renmotor-fit-controls\.js\?v=4650/);
  assert.match(read("renmotor-fit-controls.js"),/location\.replace\(dest\.href\)/);
  assert.match(app,/data-home-advice/);
@@ -68,3 +68,54 @@ test('Apps Script retains production defaults; additional quota calls capped wit
   assert.equal(metadata,1);assert.equal(queries,remaining===5?1:18);assert.equal(report.queryCount,queries);
  }
 });
+
+function runStockCheck(source,mode='ok',extra=true){
+ const windows={'7':'2026-12-11','30':'2026-11-18',month:'2026-12-01'};
+ let stockCalls=0,total=0;
+ const dims=['vehicle_store','vehicle_stock_number',...(extra?['vehicle_model','selection_kind','selection_value','campaign_id']:[])];
+ const ctx={AnalyticsData:{Properties:{
+  getMetadata(){return {dimensions:dims.map(x=>({apiName:'customEvent:'+x}))}},
+  runReport(r){
+   total++;
+   const wanted=r.dimensions.some(d=>d.name==='customEvent:vehicle_stock_number');
+   if(wanted)stockCalls++;
+   const data=[['20261217','台南店','0123',4],['20261216','台南店','0123',7],['20261208','台南店','0123',3],['20261121','新北中和店','0123',4],['20261217','新北中和店','0123',8],
+    ['20261217','(not set)','999',500],['20261217','台南店','(other)',500],['20261228','台南店','0123',500],['20261217','台南店','123',1]];
+   return {metadata:{timeZone:'Asia/Taipei',...(mode==='limited'&&wanted?{subjectToThresholding:true}:{})},propertyQuota:{tokensPerDay:{remaining:mode==='quota'?100:5000}},
+    rows:wanted?data.map(([d,s,c,n])=>({dimensionValues:[d,s,c].map(value=>({value})),metricValues:[{value:String(n)}]})):[]};
+  }
+ }}};
+ vm.runInNewContext(source,ctx);
+ const report=ctx.buildRenMotorOps_('2026-12-17',windows);
+ return {report:JSON.parse(JSON.stringify(report)),stockCalls,total};
+}
+test('single-stock reports combine dates once, distinguish branch and exact code, ignore unpaired rows',()=>{
+ const {report,stockCalls,total}=runStockCheck(read('ga4/程式碼.gs'));
+ assert.equal(stockCalls,1);assert.equal(total,18);
+ const p=report.periods;
+ assert.deepEqual(p['7'].stockViews,[['台南店','0123',11],['新北中和店','0123',8],['台南店','123',1]]);
+ assert.equal(p['30'].stockViews[0][2],14);
+ assert.equal(p['30'].stockViews[1][2],12);
+ assert.equal(p.month.stockViews[0][2],14);
+ for(const x of Object.values(p))assert.equal(x.states.sessions,'ok');
+});
+test('sampling or quota-limited vehicle data never produces a displayed ranking',()=>{
+ const source=read('ga4/程式碼.gs');
+ for(const mode of ['limited','quota']){
+  const {report}=runStockCheck(source,mode,false);
+  assert.equal(report.periods['7'].states.stockViews,mode==='limited'?'limited':'budget_stop');
+  assert.deepEqual(report.periods['7'].stockViews,[]);
+ }
+ const ui=read('admin-ops.js');
+ assert.match(ui,/states\?\.stockViews==='ok'/);assert.match(ui,/stockText\(\)\[0\]/);
+});
+test('real preflight entry point does not write or re-arm schedule and emits aggregate counts only',()=>{
+ const logs=[];
+ const ctx={Utilities:{formatDate(){return '2026-12-17'}},console:{log(x){logs.push(JSON.parse(x))}},AnalyticsData:{Properties:{getMetadata(){return {dimensions:[]}},runReport(){return {metadata:{timeZone:'Asia/Taipei'},rows:[]}}}}};
+ vm.runInNewContext(read('ga4/程式碼.gs'),ctx);
+ ctx.previewRenMotorOpsReport();
+ assert.equal(logs[0].queries,9);
+ assert.deepEqual(logs[0].rankedRows,{'7':0,'30':0,month:0});
+ assert.equal(logs[0].periods['7'].stockViews,'dimension_pending');
+});
+

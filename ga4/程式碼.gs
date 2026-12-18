@@ -133,17 +133,43 @@ function buildRenMotorOps_(today,windows) {
  function sums(r){if(!['ok','limited'].includes(r.status))return null;const v=Object.fromEntries(channels.map(c=>[c,r.status==='ok'&&r.rows.length?0:null]));for(const x of r.rows){const c=channel(x.d[0]);v[c]=(v[c]??0)+x.n}return v}
  function status(r){return r.status}
  function modelRows(r,name){return r.rows.filter(x=>x.d[0]===name&&x.d[1]&&!['(not set)','(other)'].includes(x.d[1])).slice(0,10).map(x=>[x.d[1].slice(0,100),x.n])}
- for(const [k,start] of Object.entries(windows)){
+ let stockReport;
+ const stockDimensions=['customEvent:vehicle_store','customEvent:vehicle_stock_number'];
+ function stockRowsFor(start){
+  if(stockReport.status!=='ok')return [];
+  const min=start.replace(/-/g,''),max=today.replace(/-/g,''), byVehicle=new Map();
+  for(const row of stockReport.rows){
+   const [date,rawStore,rawStock]=row.d;
+   const store=String(rawStore||'').trim(),code=String(rawStock||'').trim();
+   if(!/^\d{8}$/.test(date)||date<min||date>max||!/^[\p{Script=Han}]{2,12}店$/u.test(store)||!/^\d{3,8}$/.test(code)||row.n<=0)continue;
+   const key=JSON.stringify([store,code]);
+   const count=(byVehicle.get(key)?.[2]||0)+row.n;
+   if(!Number.isSafeInteger(count))return null;
+   byVehicle.set(key,[store,code,count]);
+  }
+  return [...byVehicle.values()].sort((a,b)=>b[2]-a[2]||a[0].localeCompare(b[0],'zh-TW')||a[1].localeCompare(b[1])).slice(0,10);
+ }
+ const windowEntries=Object.entries(windows);
+ const optional=(remainingCore,start,dimensions,metric,names,limit)=>{
+  if(out.queryCount>=18-remainingCore){out.status='partial';return {status:'budget_stop',rows:[]};}
+  return run(start,dimensions,metric,names,limit);
+ };
+ for(const [index,[k,start]] of windowEntries.entries()){
+ const remainingCore=(windowEntries.length-index-1)*3;
  const session=run(start,['sessionSource'],'sessions'),click=run(start,['sessionSource'],'eventCount',['line_inquiry_click']);
  const tally=run(start,['eventName'],'eventCount',events,30);
- const model=dims.has('customEvent:vehicle_model')?run(start,['eventName','customEvent:vehicle_model'],'eventCount',events.slice(0,4),200):{status:'dimension_pending',rows:[]};
- const choice=dims.has('customEvent:selection_kind')&&dims.has('customEvent:selection_value')?run(start,['customEvent:selection_kind','customEvent:selection_value'],'eventCount',['ren_filter_choice'],100):{status:'dimension_pending',rows:[]};
- const camp=dims.has('customEvent:campaign_id')?run(start,['eventName','customEvent:campaign_id'],'eventCount',events.slice(5),30):{status:'dimension_pending',rows:[]};
+ if(!stockReport){stockReport=stockDimensions.every(d=>dims.has(d))?
+  run(windowEntries.map(([,date])=>date).sort()[0],['date',...stockDimensions],'eventCount',['vehicle_detail_view'],10000):
+  {status:'dimension_pending',rows:[]};}
+ const stockViews=stockRowsFor(start);
+ const model=dims.has('customEvent:vehicle_model')?optional(remainingCore,start,['eventName','customEvent:vehicle_model'],'eventCount',events.slice(0,4),200):{status:'dimension_pending',rows:[]};
+ const choice=dims.has('customEvent:selection_kind')&&dims.has('customEvent:selection_value')?optional(remainingCore,start,['customEvent:selection_kind','customEvent:selection_value'],'eventCount',['ren_filter_choice'],100):{status:'dimension_pending',rows:[]};
+ const camp=dims.has('customEvent:campaign_id')?optional(remainingCore,start,['eventName','customEvent:campaign_id'],'eventCount',events.slice(5),30):{status:'dimension_pending',rows:[]};
  const count=Object.fromEntries(tally.rows.filter(x=>events.includes(x.d[0])).map(x=>[x.d[0],x.n]));
  const ranks={views:modelRows(model,'vehicle_detail_view'),line:modelRows(model,'line_inquiry_click'),favorites:modelRows(model,'ren_favorite_add'),compare:modelRows(model,'ren_compare_add')};
  const choices=choice.rows.filter(x=>allowed[x.d[0]]?.includes(x.d[1])).slice(0,20).map(x=>[x.d[0],x.d[1],x.n]);
  const campaigns=Object.fromEntries(keys.map(id=>[id,{exposure:camp.rows.find(x=>x.d[0]==='ren_campaign_exposure'&&x.d[1]===id)?.n??null,click:camp.rows.find(x=>x.d[0]==='ren_campaign_click'&&x.d[1]===id)?.n??null}]));
- out.periods[k]={sessions:sums(session),lineClicks:sums(click),count,ranks,choices,campaigns,states:{sessions:status(session),lineClicks:status(click),events:status(tally),ranks:status(model),choices:status(choice),campaigns:status(camp)}};
+ out.periods[k]={sessions:sums(session),lineClicks:sums(click),count,ranks,stockViews:stockViews||[],choices,campaigns,states:{stockViews:stockViews===null?'error':status(stockReport),sessions:status(session),lineClicks:status(click),events:status(tally),ranks:status(model),choices:status(choice),campaigns:status(camp)}};
  }
  if(stopped)out.status='partial';return out;
 }
@@ -152,9 +178,10 @@ function buildRenMotorOps_(today,windows) {
 function previewRenMotorOpsReport(){
  const today=taipeiToday_(),windows={'7':shiftDate_(today,-6),'30':shiftDate_(today,-29),month:today.slice(0,7)+'-01'};
  const result=buildRenMotorOps_(today,windows);
- console.log(JSON.stringify({status:result.status,queries:result.queryCount,periods:Object.fromEntries(Object.entries(result.periods).map(([key,p])=>[key,p.states]))}));
+ console.log(JSON.stringify({status:result.status,queries:result.queryCount,rankedRows:Object.fromEntries(Object.entries(result.periods).map(([key,p])=>[key,p.stockViews?.length||0])),periods:Object.fromEntries(Object.entries(result.periods).map(([key,p])=>[key,p.states]))}));
  return result;
 }
 // Run manually only after the first scheduled run and read-only preflight pass.
 function enableRenMotorOps(){PropertiesService.getScriptProperties().setProperty('GA4_OPS_ENABLED','1');console.log('已啟用擴充報表；沿用現有排程，無新增觸發器。')}
 function disableRenMotorOps(){PropertiesService.getScriptProperties().deleteProperty('GA4_OPS_ENABLED');console.log('已停用擴充，保留原 GA4 基本報表。')}
+
