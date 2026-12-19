@@ -123,7 +123,15 @@ function setMode(k,fromUser){
   showText();
   if(fromUser)note('已切換文案模板。');
 }
-function showText(){ $('caption').textContent=$('draft').value; }
+function refreshIgLink(){
+  const a=$('igPublish');
+  if(!row||!slug($('url').value)){a.removeAttribute('href');return;}
+  const u=new URL('https://renmotor-ig-connect-50da71mj.blissfulcourt1.chatgpt.site/');
+  const draft={url:row.source_url,caption:$('draft').value.slice(0,4400),photos:media.filter(x=>/\.jpe?g$/i.test(new URL(x).pathname)).slice(0,5)};
+  u.hash='draft='+encodeURIComponent(JSON.stringify(draft));
+  a.href=u.href;
+}
+function showText(){ $('caption').textContent=$('draft').value; refreshIgLink(); }
 function downloadControls(){
   $('downloadOne').disabled=$('downloadFive').disabled=$('downloadAll').disabled=!media.length||downloading;
   $('photo').setAttribute('aria-disabled',String(!media.length||downloading));
@@ -178,7 +186,7 @@ $('copy').addEventListener('click',async()=>{
 });
 function move(by){if(media.length>1){current=(current+by+media.length)%media.length;showPhoto();}}
 $('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
-$('cover').onclick=()=>{if(media.length>1){media.unshift(media.splice(current,1)[0]);current=0;showPhoto();note('首圖已調整。');}};
+$('cover').onclick=()=>{if(media.length>1){media.unshift(media.splice(current,1)[0]);current=0;showPhoto();refreshIgLink();note('首圖已調整。');}};
 function saveBlob(blob,name){
   const u=URL.createObjectURL(blob);
   const a=document.createElement('a');
