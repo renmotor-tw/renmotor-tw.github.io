@@ -86,3 +86,9 @@
 ## GA4 私人後台單台車排行
 - 用單次 GA4 日期＋門市＋庫存編號聚合查詢，再於近7日、近30日、本月各自彙總。只給登入後台讀取；排除 (not set)、無效或零次記錄。抽樣、門檻或截斷時不顯示名次。
 - 保留額度、42 KB 報表限制與原寫入排程；低額度不冒充零資料。驗證先跑 previewRenMotorOpsReport，不初始化、不重配對。
+
+## 進階選車需求追蹤（離線候選）
+- 需求報表只統計標準事件 `ren_filter_choice`，參數為 `selection_kind`、`selection_value`。首頁選擇用途／預算生效時才送出；側欄只有點套用且相較打開時有變更才送出。舊 finder 事件保留供原統計，不納入本報表；不限、取消、重選同一值不計這份報表。
+- KTM、BRIXTON 前台/Apps Script/私人後台的品牌資料一致，由 ops-core 支援顯示。只收白名單代碼、仍只送往主站 GA4，不傳使用者輸入的身高或搜尋文字。
+- 維度需另核對 GA4 事件範圍 `selection_kind`／`selection_value`，車款細分仍需獨立的 `vehicle_model`。不以舊 finder 事件倒填排行，不修改排程或現貨。
+- 驗收 `node --test tests/ga4-finder-choice.test.cjs tests/v457.test.mjs`。

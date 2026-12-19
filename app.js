@@ -719,9 +719,15 @@ paintAdvancedLabel();
 filterForm.addEventListener('submit', event => {
   event.preventDefault();
   if(finderCatalogStatus==='loading')return;
+  const previousBrand=activeFilters.brandFilter;
   activeFilters=readFilters();
   if(drawerReset)offersOnly=false;
-  for(const [kind,id] of [['brand','brandFilter'],['category','categoryFilter'],['warranty','warrantyFilter']])RenMotorOpsTracking.choice(kind,activeFilters[id]);
+  if(activeFilters.brandFilter!==previousBrand)RenMotorOpsTracking.choice('brand',activeFilters.brandFilter);
+  for(const [kind,id] of [['category','categoryFilter'],['warranty','warrantyFilter']])RenMotorOpsTracking.choice(kind,activeFilters[id]);
+  if(filterDrawer.open&&drawerSnapshot){
+    if(finderPurpose!==drawerSnapshot.purpose)RenMotorOpsTracking.choice('purpose',finderPurpose);
+    if(finderBudget!==drawerSnapshot.budget)RenMotorOpsTracking.choice('budget',finderBudget);
+  }
   if(activeFilters.search)RenMotorOpsTracking.choice('search','used');
   trackFinder('finder_results_view',{purpose:finderPurpose||'all',budget:finderBudget||'all'});
   if(filterDrawer.open){drawerApplied=true;filterDrawer.close();return;}
@@ -884,12 +890,17 @@ async function chooseFinderPurpose(key){
     finderCatalog=index;
     if(!index){finderCatalogStatus='unavailable';paintFinderStatus();paintFinderChoices();return;}
   }
+  const previousPurpose=finderPurpose;
   finderCatalogStatus='';paintFinderStatus();finderPurpose=key;fitGroup='all';
+  if(!filterDrawer.open&&key!==previousPurpose)RenMotorOpsTracking.choice('purpose',key);
   trackFinder('finder_purpose_select',{purpose:key||'all'});
   onFinderChoice();
 }
 function chooseFinderBudget(key){
-  finderBudget=key;fitGroup='all';trackFinder('finder_budget_select',{budget:key||'all'});onFinderChoice();
+  const previousBudget=finderBudget;
+  finderBudget=key;fitGroup='all';
+  if(!filterDrawer.open&&key!==previousBudget)RenMotorOpsTracking.choice('budget',key);
+  trackFinder('finder_budget_select',{budget:key||'all'});onFinderChoice();
 }
 function chooseFinderHeight(key){
   riderFit.band=key;fitGroup='all';onFinderChoice();
