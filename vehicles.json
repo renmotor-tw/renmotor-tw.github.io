@@ -2,6 +2,63 @@
   {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 R15V3 155 ABS 雙碟 正叉 國際檔 公司車",
+    "stock_number": "2668",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115204466.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-山葉-r15v3-155-abs-雙碟-正叉-國際檔-公司車-2668",
+    "source_product_id": 17992444,
+    "original_name": "【桃園中壢店】2021 山葉 R15V3 155 ABS 雙碟 正叉 國際檔 公司車 #2668",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T18:30:32.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115204466.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204469.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204468.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204470.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204465.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 MMBCU 158 ABS+TCS 雙碟",
+    "stock_number": "2396",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115204415.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-mmbcu-158-abs-tcs-雙碟-2396-",
+    "source_product_id": 17992439,
+    "original_name": "【桃園中壢店】2024 三陽 MMBCU 158 ABS+TCS 雙碟 #2396",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T18:29:08.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 11,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115204415.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204417.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204419.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204418.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115204416.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 勁戰五代 125 ABS 雙碟",
     "stock_number": "8207",
