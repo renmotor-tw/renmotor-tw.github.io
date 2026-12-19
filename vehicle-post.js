@@ -48,7 +48,7 @@ function draft(row,mode,extra){
   const km=mileage(row.mileage);if(km)out.push('🛣 使用里程：'+km);
   if(d.region)out.push('📍 看車地點：'+d.region);
   if(Number.isSafeInteger(row.price)&&row.price>0)out.push('💰 預售金額：$'+row.price.toLocaleString('en-US')+'〔規費另計〕');
-  if(d.warranty==='yes'&&mode==='asIs')out.push('📌 本車有保固，保固內容依門市條款。','⭐️歡迎到店看車、確認車況');
+  if(d.warranty==='yes')out.push('📌 本車有保固，保固內容依門市條款。','⭐️歡迎到店看車、確認車況');
   if(d.warranty==='no')out.push(ev?'📌 本車為特價電動車，不提供車輛保固。':'📌 本車以現況出售，不提供車輛保固。','⭐️歡迎到店看車、確認車況');
   out.push('','📩 聯絡方式、預約賞車：','私訊告知姓名、電話','預計前往日期、時間即可 👍','','🔧 車況補充');
   if(!ev)out.push('✔ 引擎順、無異音');
@@ -58,7 +58,7 @@ function draft(row,mode,extra){
   out.push('','📌 補充說明','⭐ 過戶流程可協助；'+(ev?'電池資費方案可私訊詢問':'車換車、分期方案可詢問'),'','📌 想找更多車款可搜尋：','阿人車庫 RenMotor｜中古機車查詢與購車諮詢','','#二手機車 #中古車買賣 #阿人車庫'+(ev?' #電動機車':''));
   return out.join('\n');
 }
-if(typeof module!=='undefined'&&module.exports){module.exports={city,slug,find,details,mileage,photos,draft};return;}
+if(typeof module!=='undefined'&&module.exports){module.exports={city,slug,find,details,mileage,photos,draft,modeError};return;}
 // Direct links go through the existing private-admin sign-in. No private data is passed to this frame.
 try {
   if (window.top===window || !window.parent.document.getElementById('dashboard') || window.parent.document.getElementById('dashboard').hidden) {
@@ -69,12 +69,20 @@ const $=id=>document.getElementById(id);
 const buttonList=[...document.querySelectorAll('[data-kind]')];
 let row=null, mode='', current=0, media=[], request=0, rendered='', stockDate=null;
 function note(t){$('status').textContent=t;}
+function modeError(d,k){
+  if(k==='electric'&&!d.electric)return '這台在庫存中不是電動車，請用目前的建議模板。';
+  if(k==='asIs'&&d.warranty==='yes')return '這台庫存標示為保固車，不能切成現況車文案。請用保固車模板。';
+  if(k==='warranty'&&d.warranty==='no')return '這台庫存標示為無保固，不能切成保固車文案。';
+  if(k==='warranty'&&d.warranty==='unknown')return '這台的保固狀態未確認，請先核對原商品頁。';
+  return '';
+}
 function setMode(k,fromUser){
   if(!row||!label[k])return;
-  if(k==='electric'&&!details(row).electric){note('這台在庫存中不是電動車，請選保固車或現況車模板。');return;}
+  const d=details(row), blocked=modeError(d,k);
+  if(blocked){note(blocked);return;}
   if(fromUser&&$('draft').value!==rendered&&!window.confirm('切換模板會重新產生草稿，要繼續嗎？'))return;
   mode=k;for(const b of buttonList)b.setAttribute('aria-pressed',String(b.dataset.kind===k));
-  const d=details(row);const missing=[];
+  const missing=[];
   if(!d.region)missing.push('看車地點待確認');
   if(!row.price)missing.push('價格待確認');
   if(d.warranty==='unknown')missing.push('保固待確認');
@@ -82,6 +90,7 @@ function setMode(k,fromUser){
   $('review').textContent=keepReason+'發文前請核對庫存、實際車況及車照使用權；同步資料不代表現場檢測結果。'+(missing.length?' '+missing.join('、')+'。':'')+(stockDate?' 庫存更新：'+stockDate+'。':'');
   $('draft').value=rendered=draft(row,mode,$('extra').value);
   showText();
+  if(fromUser)note('已切換文案模板。');
 }
 function showText(){ $('caption').textContent=$('draft').value; }
 function showPhoto(){
