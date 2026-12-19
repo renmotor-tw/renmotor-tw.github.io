@@ -58,7 +58,38 @@ function draft(row,mode,extra){
   out.push('','📌 補充說明','⭐ 過戶流程可協助；'+(ev?'電池資費方案可私訊詢問':'車換車、分期方案可詢問'),'','📌 想找更多車款可搜尋：','阿人車庫 RenMotor｜中古機車查詢與購車諮詢','','#二手機車 #中古車買賣 #阿人車庫'+(ev?' #電動機車':''));
   return out.join('\n');
 }
-if(typeof module!=='undefined'&&module.exports){module.exports={city,slug,find,details,mileage,photos,draft,modeError};return;}
+// Store the original bytes without resampling or re-encoding the photos.
+function crc32(bytes){
+  let crc=0xffffffff;
+  for(const byte of bytes)crc=(crc>>>8)^crcTable[(crc^byte)&255];
+  return (crc^0xffffffff)>>>0;
+}
+const crcTable=Uint32Array.from({length:256},(_,n)=>{
+  for(let i=0;i<8;i++)n=(n>>>1)^((n&1)?0xedb88320:0);
+  return n>>>0;
+});
+function zipOriginals(files){
+  const local=[],central=[];
+  const enc=new TextEncoder();
+  const hdr=(n,magic)=>{
+    const b=new Uint8Array(n),d=new DataView(b.buffer);
+    const u16=(p,v)=>d.setUint16(p,v,true),u32=(p,v)=>d.setUint32(p,v,true);
+    u32(0,magic);return {b,u16,u32};
+  };
+  let offset=0,csize=0;
+  for(const {name,bytes} of files){
+    const n=enc.encode(name),size=bytes.length,crc=crc32(bytes);
+    const l=hdr(30,0x04034b50),c=hdr(46,0x02014b50);
+    l.u16(4,20);l.u16(6,0x800);l.u16(12,0x21);l.u32(14,crc);l.u32(18,size);l.u32(22,size);l.u16(26,n.length);
+    c.u16(4,20);c.u16(6,20);c.u16(8,0x800);c.u16(14,0x21);c.u32(16,crc);c.u32(20,size);c.u32(24,size);c.u16(28,n.length);c.u32(42,offset);
+    local.push(l.b,n,bytes);central.push(c.b,n);
+    offset+=l.b.length+n.length+size;csize+=c.b.length+n.length;
+  }
+  const end=hdr(22,0x06054b50);
+  end.u16(8,files.length);end.u16(10,files.length);end.u32(12,csize);end.u32(16,offset);
+  return new Blob([...local,...central,end.b],{type:'application/zip'});
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={city,slug,find,details,mileage,photos,draft,modeError,zipOriginals};return;}
 // Direct links go through the existing private-admin sign-in. No private data is passed to this frame.
 try {
   if (window.top===window || !window.parent.document.getElementById('dashboard') || window.parent.document.getElementById('dashboard').hidden) {
@@ -67,7 +98,7 @@ try {
 } catch {window.location.replace('./admin.html#vehicle-post');return;}
 const $=id=>document.getElementById(id);
 const buttonList=[...document.querySelectorAll('[data-kind]')];
-let row=null, mode='', current=0, media=[], request=0, rendered='', stockDate=null;
+let row=null, mode='', current=0, media=[], request=0, rendered='', stockDate=null, downloading=false;
 function note(t){$('status').textContent=t;}
 function modeError(d,k){
   if(k==='electric'&&!d.electric)return '這台在庫存中不是電動車，請用目前的建議模板。';
@@ -93,6 +124,10 @@ function setMode(k,fromUser){
   if(fromUser)note('已切換文案模板。');
 }
 function showText(){ $('caption').textContent=$('draft').value; }
+function downloadControls(){
+  $('downloadOne').disabled=$('downloadFive').disabled=$('downloadAll').disabled=!media.length||downloading;
+  $('photo').setAttribute('aria-disabled',String(!media.length||downloading));
+}
 function showPhoto(){
   const p=$('photo'),u=media[current];
   $('counter').textContent=media.length?(current+1)+' / '+media.length:'';
@@ -100,9 +135,10 @@ function showPhoto(){
   p.hidden=!u;
   if(u){p.onerror=()=>{p.hidden=true;$('emptyPhoto').hidden=false};p.src=u;}else p.removeAttribute('src');
   $('prev').disabled=$('next').disabled=media.length<2;$('cover').disabled=media.length<2;
-  $('photoLink').hidden=!u;if(u)$('photoLink').href=u;else $('photoLink').removeAttribute('href');
+  downloadControls();$('photoLink').hidden=!u;if(u)$('photoLink').href=u;else $('photoLink').removeAttribute('href');
 }
 function reset(){
+  clearPhotoFiles();$('photoStatus').textContent='';
   row=null;media=[];current=0;rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
   $('photo').removeAttribute('src');$('photoLink').removeAttribute('href');
   for(const b of buttonList){b.disabled=true;b.setAttribute('aria-pressed','false');}
@@ -143,7 +179,79 @@ $('copy').addEventListener('click',async()=>{
 function move(by){if(media.length>1){current=(current+by+media.length)%media.length;showPhoto();}}
 $('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
 $('cover').onclick=()=>{if(media.length>1){media.unshift(media.splice(current,1)[0]);current=0;showPhoto();note('首圖已調整。');}};
-let start=null;
+function saveBlob(blob,name){
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download=name;
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),60000);
+}
+function clearPhotoFiles(){
+  const box=$('photoFiles');
+  for(const a of box.querySelectorAll('a'))setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+  box.replaceChildren();
+  box.hidden=true;
+}
+function saveSeparatePhotos(files){
+  clearPhotoFiles();
+  const box=$('photoFiles');
+  const links=files.map(({name,bytes,type},i)=>{
+    const a=document.createElement('a');
+    a.className='link';
+    a.href=URL.createObjectURL(new Blob([bytes],{type}));
+    a.download=name;
+    a.textContent='下載第 '+(i+1)+' 張';
+    box.append(a);
+    return a;
+  });
+  box.hidden=false;
+  for(const link of links)link.click();
+}
+async function downloadPhotos(kind){
+  const multiple=kind!=='one';
+  if(downloading||!media[current]||!row)return;
+  downloading=true;downloadControls();
+  const ticket=request, state=$('photoStatus');
+  const targets=multiple?media.slice(0,kind==='five'?5:media.length).map((url,index)=>({url,index})):[{url:media[current],index:current}];
+  const stem=[row.model,row.stock_number].map(x=>clean(x).replace(/[<>:"/\\|?*]/g,'-').slice(0,60)).filter(Boolean).join('-')||'車輛原圖';
+  const cap=80*1024*1024;let total=0;
+  try{
+    const files=[];
+    for(const {url,index} of targets){
+      if(ticket!==request)return;
+      state.textContent=multiple?'正在整理原圖 '+(files.length+1)+' / '+targets.length+'…':'正在下載原圖…';
+      const response=await fetch(url,{credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',signal:typeof AbortSignal.timeout==='function'?AbortSignal.timeout(20000):undefined});
+      const type=(response.headers.get('content-type')||'').split(';')[0];
+      if(!response.ok||!/^image\/(?:jpeg|png|webp|avif)$/i.test(type))throw Error('image');
+      if(Number(response.headers.get('content-length'))>cap-total)throw Error('size');
+      const bytes=new Uint8Array(await response.arrayBuffer());
+      total+=bytes.length;
+      if(!bytes.length)throw Error('image');
+      if(total>cap)throw Error('size');
+      const ext=type.toLowerCase().split('/')[1].replace('jpeg','jpg');
+      files.push({name:String(index+1).padStart(2,'0')+'-'+stem+'.'+ext,bytes,type});
+    }
+    if(ticket!==request)return;
+    if(kind==='five'){
+      saveSeparatePhotos(files);
+      state.textContent='已送出 '+files.length+' 張獨立原圖下載。若瀏覽器擋住多檔下載，可以點下方逐張補下載。';
+    } else if(kind==='all'){
+      saveBlob(zipOriginals(files),stem+'-原圖.zip');
+      state.textContent='已送出 '+files.length+' 張原圖的 ZIP 下載。';
+    } else {
+      saveBlob(new Blob([files[0].bytes],{type:files[0].type}),files[0].name);
+      state.textContent='已送出這張原圖的下載。';
+    }
+  }catch(e){
+    if(ticket===request)state.textContent=e.message==='size'?'照片檔案太大，請改用「下載這張」或「開啟原圖」。':'暫時無法下載原圖，請稍後重試，或直接開啟原圖儲存。';
+  }finally{downloading=false;downloadControls();}
+}
+$('downloadOne').onclick=()=>downloadPhotos('one');
+$('downloadFive').onclick=()=>downloadPhotos('five');
+$('downloadAll').onclick=()=>downloadPhotos('all');
+$('photo').onclick=()=>{if(performance.now()-lastSwipe>350)downloadPhotos('one');};
+$('photo').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();downloadPhotos('one');}});
+let start=null, lastSwipe=-Infinity;
 $('stage').addEventListener('touchstart',e=>{start=e.changedTouches[0].clientX;},{passive:true});
-$('stage').addEventListener('touchend',e=>{if(start===null)return;const dx=e.changedTouches[0].clientX-start;start=null;if(Math.abs(dx)>38)move(dx<0?1:-1);},{passive:true});
+$('stage').addEventListener('touchend',e=>{if(start===null)return;const dx=e.changedTouches[0].clientX-start;start=null;if(Math.abs(dx)>38){lastSwipe=performance.now();move(dx<0?1:-1);}},{passive:true});
 })();
