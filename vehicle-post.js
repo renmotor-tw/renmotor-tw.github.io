@@ -124,13 +124,39 @@ function setMode(k,fromUser){
   if(fromUser)note('已切換文案模板。');
 }
 let igBusy=false;
+const priorityPhotos=new Set();
+const igJpeg=u=>typeof u==='string'&&/\.jpe?g$/i.test(new URL(u).pathname);
+function igPhotos(){
+  const eligible=media.filter(igJpeg);
+  if(!eligible.length)return [];
+  return [...new Set([eligible[0],...priorityPhotos,...eligible])].slice(0,10);
+}
+function updateIgPriority(){
+  const u=media[current], b=$('igPriority');
+  const flagged=priorityPhotos.has(u);
+  b.disabled=!igJpeg(u)||u===media.find(igJpeg);
+  b.setAttribute('aria-pressed',String(flagged));
+  b.textContent=flagged?'取消傷痕照優先':'傷痕照優先';
+  $('igPhotoCount').textContent=media.length?'本次 IG 最多帶入 '+igPhotos().length+' 張。首圖優先，標記的傷痕照排在首圖後。':'';
+}
+$('igPriority').onclick=()=>{
+  const u=media[current];
+  if(!igJpeg(u)||u===media.find(igJpeg))return;
+  if(priorityPhotos.has(u)){priorityPhotos.delete(u);note('已取消這張傷痕照的優先排序。');}
+  else{
+    const cover=media.find(igJpeg);
+    if([...priorityPhotos].filter(x=>x!==cover).length>=9){note('已選 9 張優先照；請取消一張再加入。');return;}
+    priorityPhotos.add(u);note('這張傷痕照會排在 IG 首圖後的優先照片中。');
+  }
+  updateIgPriority();
+};
 function refreshIgLink(){
   $('igPublish').disabled=igBusy||!row||!slug($('url').value);
 }
 $('igPublish').onclick=async()=>{
  if(!row||igBusy)return;
  const item=row, caption=$('draft').value.trim();
- const photos=media.filter(x=>/\.jpe?g$/i.test(new URL(x).pathname)).slice(0,5);
+ const photos=igPhotos();
  if(!caption||Array.from(caption).length>2200){note('請確認 IG 文案長度在 1～2,200 字。');return;}
  if(!photos.length){note('這台車沒有可發布的 JPEG 原圖。');return;}
  if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」及 '+photos.length+' 張照片公開發布到 @renmotor_？請先確認文案、車況和照片使用權。'))return;
@@ -156,11 +182,12 @@ function showPhoto(){
   p.hidden=!u;
   if(u){p.onerror=()=>{p.hidden=true;$('emptyPhoto').hidden=false};p.src=u;}else p.removeAttribute('src');
   $('prev').disabled=$('next').disabled=media.length<2;$('cover').disabled=media.length<2;
-  downloadControls();$('photoLink').hidden=!u;if(u)$('photoLink').href=u;else $('photoLink').removeAttribute('href');
+  updateIgPriority();downloadControls();$('photoLink').hidden=!u;if(u)$('photoLink').href=u;else $('photoLink').removeAttribute('href');
 }
 function reset(){
+  priorityPhotos.clear();
   clearPhotoFiles();$('photoStatus').textContent='';$('igResult').hidden=true;
-  row=null;media=[];current=0;rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
+  row=null;media=[];current=0;updateIgPriority();rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
   $('photo').removeAttribute('src');$('photoLink').removeAttribute('href');
   for(const b of buttonList){b.disabled=true;b.setAttribute('aria-pressed','false');}
 }
