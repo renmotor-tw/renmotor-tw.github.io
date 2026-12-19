@@ -1630,35 +1630,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2025,
-    "model": "山葉 MT-15 倒叉 ABS TCS",
-    "stock_number": "1895",
-    "price": 85000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115056567.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-山葉-mt-15-倒叉-abs-tcs-1895",
-    "source_product_id": 17974555,
-    "original_name": "【台中旗艦店】2025 山葉 MT-15 倒叉 ABS TCS#1895",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T20:55:56.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 2,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115056567.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115056568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115056570.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115056569.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115056580.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "KYMCO",
     "year": 2017,
     "model": "光陽 雷霆S150 RACINGS 雙碟",
@@ -4766,35 +4737,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "GOGORO",
-    "year": 2022,
-    "model": "睿能 GOGORO SUPERSPORT ABS+TCS 雙碟",
-    "stock_number": "2690",
-    "price": 47000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114782860.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-睿能-gogoro-supersport-abs-tcs-雙碟-2690-",
-    "source_product_id": 17936082,
-    "original_name": "【桃園中壢店】2022 睿能 GOGORO SUPERSPORT ABS+TCS 雙碟 #2690",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-11T10:27:02.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 11,019 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114782860.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114782855.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114782856.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114782857.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114782858.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114782859.jpeg"
-    ]
-  },
-  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2023,
@@ -6590,34 +6532,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114538788.jpeg"
     ],
     "previous_price": 33000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 KRV 180 MOTO",
-    "stock_number": "0877",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114538603.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-光陽-krv-180-moto-0877",
-    "source_product_id": 17897804,
-    "original_name": "【台中旗艦店】2023 光陽 KRV 180 MOTO #0877",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T13:26:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 13,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114538603.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538604.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538605.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538606.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538607.jpeg"
-    ]
   },
   {
     "store": "台中旗艦店",
@@ -9919,38 +9833,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114164382.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114164384.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114164385.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 4MICA 150 前碟後鼓",
-    "stock_number": "5591",
-    "price": 66000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114164302.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2023-三陽-4mica-150-前碟後鼓-5591",
-    "source_product_id": 17853257,
-    "original_name": "【台南店】2023 三陽 4MICA 150 前碟後鼓#5591",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-01T17:26:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 240XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114164302.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164309.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164308.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164304.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164307.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164306.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164305.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164303.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114164310.jpeg"
     ]
   },
   {
@@ -17917,34 +17799,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112547694.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112547693.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112547692.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "GOGORO",
-    "year": 2021,
-    "model": "GOGORO 2 DELIGHT",
-    "stock_number": "3272",
-    "price": 26000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112547645.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-南台中店-2021-gogoro-2-delight-3272",
-    "source_product_id": 17660290,
-    "original_name": "【南台中店】2021 GOGORO 2 DELIGHT #3272",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-03T18:44:26.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 346XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112547645.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112547646.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112547648.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112547649.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112547647.jpeg"
     ]
   },
   {
