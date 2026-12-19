@@ -47,8 +47,17 @@ function clearMfa(){
 // Fit the same-origin editor to its content, without changing the editor's access gate.
 const socialFrame=$('socialFrame');
 const vehiclePostFrame=$('vehiclePostFrame');
+window.renmotorIgRequest=async function(caller,operation,draft){
+ if(caller!==vehiclePostFrame?.contentWindow||$('dashboard').hidden||$('vehiclePost2').hidden||!db||!['check','publish'].includes(operation))throw Error('請從已登入的私人後台開啟貼網址發車。');
+ const {data,error}=await db.auth.getSession();
+ if(error||!data?.session?.access_token)throw Error('後台登入已失效。請在原頁重新登入。');
+ const res=await fetch('https://renmotor-ig-gateway-erlg52gz.blissfulcourt1.chatgpt.site/api/'+operation,{method:'POST',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',
+ headers:{'Content-Type':'application/json',Authorization:'Bearer '+data.session.access_token},body:JSON.stringify(draft||{})});
+ const j=await res.json();if(!res.ok)throw Error(j.error||'目前無法連到發文系統。');return j;
+};
+
 let vehiclePostSizer=null;
-const vehiclePostSrc='./vehicle-post.html?editor=20261219';
+const vehiclePostSrc='./vehicle-post.html?editor=20261219-inline';
 function detachVehiclePostSizer(){vehiclePostSizer?.disconnect();vehiclePostSizer=null;}
 function resetVehiclePost(){detachVehiclePostSizer();vehiclePostFrame.src='about:blank';vehiclePostFrame.style.removeProperty('height');}
 function openVehiclePost(){
