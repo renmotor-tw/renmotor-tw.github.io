@@ -123,14 +123,27 @@ function setMode(k,fromUser){
   showText();
   if(fromUser)note('已切換文案模板。');
 }
+let igBusy=false;
 function refreshIgLink(){
-  const a=$('igPublish');
-  if(!row||!slug($('url').value)){a.removeAttribute('href');return;}
-  const u=new URL('https://renmotor-ig-connect-50da71mj.blissfulcourt1.chatgpt.site/');
-  const draft={url:row.source_url,caption:$('draft').value.slice(0,4400),photos:media.filter(x=>/\.jpe?g$/i.test(new URL(x).pathname)).slice(0,5)};
-  u.hash='draft='+encodeURIComponent(JSON.stringify(draft));
-  a.href=u.href;
+  $('igPublish').disabled=igBusy||!row||!slug($('url').value);
 }
+$('igPublish').onclick=async()=>{
+ if(!row||igBusy)return;
+ const item=row, caption=$('draft').value.trim();
+ const photos=media.filter(x=>/\.jpe?g$/i.test(new URL(x).pathname)).slice(0,5);
+ if(!caption||Array.from(caption).length>2200){note('請確認 IG 文案長度在 1～2,200 字。');return;}
+ if(!photos.length){note('這台車沒有可發布的 JPEG 原圖。');return;}
+ if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」及 '+photos.length+' 張照片公開發布到 @renmotor_？請先確認文案、車況和照片使用權。'))return;
+ igBusy=true;refreshIgLink();$('igResult').hidden=true;note('正在上傳照片與發布，請不要關閉或重複點擊。');
+ try{
+  const send=window.parent.renmotorIgRequest;
+  if(typeof send!=='function')throw Error('請重新整理後台以載入同頁發文。');
+  const j=await send(window,'publish',{url:item.source_url,caption,photos,confirm:true});
+  note(j.ok?'已發布到 @renmotor_。':(j.error||'尚未確認發布結果，請先到 IG 查看。'));
+  if(j.permalink&&/^https:\/\/www\.instagram\.com\/p\/[A-Za-z0-9_-]+\/?$/.test(j.permalink)){$('igResult').href=j.permalink;$('igResult').hidden=false;}
+ }catch(e){note(e instanceof TypeError?'目前沒有收到結果。請先到 IG 查看，不要連按重發。':e.message);}
+ finally{igBusy=false;refreshIgLink();}
+};
 function showText(){ $('caption').textContent=$('draft').value; refreshIgLink(); }
 function downloadControls(){
   $('downloadOne').disabled=$('downloadFive').disabled=$('downloadAll').disabled=!media.length||downloading;
@@ -146,7 +159,7 @@ function showPhoto(){
   downloadControls();$('photoLink').hidden=!u;if(u)$('photoLink').href=u;else $('photoLink').removeAttribute('href');
 }
 function reset(){
-  clearPhotoFiles();$('photoStatus').textContent='';
+  clearPhotoFiles();$('photoStatus').textContent='';$('igResult').hidden=true;
   row=null;media=[];current=0;rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
   $('photo').removeAttribute('src');$('photoLink').removeAttribute('href');
   for(const b of buttonList){b.disabled=true;b.setAttribute('aria-pressed','false');}
