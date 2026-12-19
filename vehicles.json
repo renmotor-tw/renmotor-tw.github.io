@@ -1,5 +1,109 @@
 [
   {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉 勁豪 125 鼓煞",
+    "stock_number": "0586",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192268.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-山葉-勁豪-125-鼓煞-0586-",
+    "source_product_id": 17990560,
+    "original_name": "【南台中店】2024 山葉 勁豪 125 鼓煞 #0586",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T11:25:11.000+08:00",
+    "categories": [],
+    "mileage": "約 3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115192268.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192267.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192266.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192270.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192269.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "GOGORO",
+    "year": 2024,
+    "model": "GOGORO VIVA MIX BELT",
+    "stock_number": "0337",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192223.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-gogoro-viva-mix-belt-0337-",
+    "source_product_id": 17990531,
+    "original_name": "【南台中店】2024 GOGORO VIVA MIX BELT #0337",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-19T11:21:42.000+08:00",
+    "categories": [],
+    "mileage": "約 4XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115192223.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192222.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192221.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192224.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192225.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 GP 125 鼓煞",
+    "stock_number": "1512",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192154.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-光陽-gp-125-鼓煞-1512-",
+    "source_product_id": 17990521,
+    "original_name": "【南台中店】2021 光陽 GP 125 鼓煞 #1512",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T11:18:39.000+08:00",
+    "categories": [],
+    "mileage": "約 280XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115192154.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192155.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192153.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192156.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192157.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2011,
+    "model": "光陽 MANY 110 碟煞",
+    "stock_number": "119",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192034.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2011-光陽-many-110-碟煞-119-",
+    "source_product_id": 17990505,
+    "original_name": "【南台中店】2011 光陽 MANY 110 碟煞 #119",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T11:15:55.000+08:00",
+    "categories": [],
+    "mileage": "約 350XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115192034.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192033.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192032.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192036.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115192035.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "KAWASAKI",
     "year": 2022,
@@ -5557,36 +5661,6 @@
     "store": "新北新莊店",
     "brand": "KYMCO",
     "year": 2023,
-    "model": "【新莊三重店】 光陽 KRV 180 NERO",
-    "stock_number": "9017",
-    "price": 69999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114579360.jpg",
-    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2023-光陽-krv-180-nero-9017-1",
-    "source_product_id": 17902483,
-    "original_name": "優惠 【新北新莊店】【新莊三重店】2023 光陽 KRV 180 NERO #9017",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T14:20:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 73000,
-    "mileage": "約 12XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114579360.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579361.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579362.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579363.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579364.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579365.jpg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "KYMCO",
-    "year": 2023,
     "model": "【新莊三重店】 光陽 KRV 180 MOTO",
     "stock_number": "5259",
     "price": 72000,
@@ -5795,36 +5869,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114578872.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114578868.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114578869.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "KYMCO",
-    "year": 2025,
-    "model": "【新莊三重店】 光陽 RTS 165 ABS + TCS",
-    "stock_number": "7309",
-    "price": 90000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114578734.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2025-光陽-rts-165-abs-tcs-7309",
-    "source_product_id": 17902397,
-    "original_name": "【新北新莊店】【新莊三重店】2025 光陽 RTS 165 ABS + TCS #7309",
-    "cc": 165,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T14:01:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 24XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114578734.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578735.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578733.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578732.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578730.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578731.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114578729.jpeg"
     ]
   },
   {
@@ -20913,34 +20957,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111387100.jpeg"
     ],
     "previous_price": 62000
-  },
-  {
-    "store": "新北中和店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 LIKE 150 COLOMBO",
-    "stock_number": "7196",
-    "price": 63000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111377208.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2023-光陽-like-150-colombo-7196",
-    "source_product_id": 17523723,
-    "original_name": "【新北中和店】2023 光陽 LIKE 150 COLOMBO#7196",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-12T18:18:51.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 17XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111377208.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111377209.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111377207.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111377206.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111377210.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
