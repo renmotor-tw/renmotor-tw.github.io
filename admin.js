@@ -62,7 +62,7 @@ window.renmotorIgRequest=async function(caller,operation,draft){
 };
 
 let vehiclePostSizer=null;
-const vehiclePostSrc='./vehicle-post.html?editor=20261219-threads1';
+const vehiclePostSrc='./vehicle-post.html?editor=20261219-square1';
 function detachVehiclePostSizer(){vehiclePostSizer?.disconnect();vehiclePostSizer=null;}
 function resetVehiclePost(){detachVehiclePostSizer();vehiclePostFrame.src='about:blank';vehiclePostFrame.style.removeProperty('height');}
 function openVehiclePost(){
