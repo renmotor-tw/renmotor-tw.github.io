@@ -141,6 +141,53 @@ function updateIgPhotoCount(){
   $('igPhotoCount').textContent=count?'IG 依貳輪嶼商品頁原順序帶入 '+count+' 張；下載首圖的設定不影響發文。':'無法確認原圖順序或包含不支援的格式，暫不發文。';
 }
 
+let cropIndex=0,cropPositions=[],cropChoice='square';
+const layoutLang=(()=>{try{return (localStorage.getItem('renmotor-lang')||document.documentElement.lang||'zh').toLowerCase().slice(0,2);}catch{return 'zh';}})();
+const lt=(zh,en,vi)=>layoutLang==='en'?en:layoutLang==='vi'?vi:zh;
+const layoutName=()=>cropChoice==='square'?lt('1:1 方形滿版','1:1 square','Khung vuông 1:1'):lt('保留原圖','Original photos','Giữ ảnh gốc');
+for(const [id,labels] of Object.entries({
+ layoutLegend:['發文照片版型','Post photo layout','Bố cục ảnh bài đăng'],
+ squareLabel:['1:1 方形滿版（預設）','1:1 square (default)','Khung vuông 1:1 (mặc định)'],
+ originalLabel:['保留原圖','Original photos','Giữ ảnh gốc'],
+ layoutHelp:['按箭頭逐張看裁切，不需逐張勾選。','Use the arrows to review crops. No per-photo confirmation.','Dùng mũi tên để xem ảnh cắt. Không cần xác nhận từng ảnh.'],
+ offsetLabel:['裁切位置','Crop position','Vị trí cắt'],
+ cropFallback:['會裁到，整組改回原圖','Restore all originals','Khôi phục tất cả ảnh gốc']
+}))$(id).textContent=lt(...labels);
+$('cropPrev').setAttribute('aria-label',lt('上一張裁切預覽','Previous photo','Ảnh trước'));
+$('cropNext').setAttribute('aria-label',lt('下一張裁切預覽','Next photo','Ảnh tiếp theo'));
+$('cropImage').alt=lt('發文裁切預覽','Post crop preview','Xem trước ảnh cắt');
+function cropArgs(photos){
+ return cropChoice==='square'?{crop:Object.freeze(photos.map((_,i)=>cropPositions[i]??50))}:{};
+}
+function cropConfirmation(){
+ return cropChoice==='square'?lt('請先確認裁切沒有遮到車身或傷痕。','Check that the crop preserves the bike and any damage.','Hãy kiểm tra để ảnh không cắt mất thân xe hoặc vết trầy.'):'';
+}
+function showCrop(){
+ const photos=igPhotos(row),image=$('cropImage'),url=photos[cropIndex]||'',position=cropPositions[cropIndex]??50;
+ $('cropPanel').hidden=cropChoice!=='square'||!photos.length;
+ if(url&&image.getAttribute('src')!==url)image.src=url;
+ if(!url&&image.hasAttribute('src'))image.removeAttribute('src');
+ const ratio=image.naturalWidth&&image.naturalHeight?image.naturalWidth/image.naturalHeight:0;
+ image.style.objectPosition=ratio>1?position+'% 50%':'50% '+position+'%';
+ $('cropCount').textContent=photos.length?(cropIndex+1)+' / '+photos.length:'';
+ $('cropOffset').value=position;
+ const locked=igBusy||!!combinedSeen.get(slug(row?.source_url));
+ $('layoutSquare').disabled=$('layoutOriginal').disabled=$('cropOffset').disabled=$('cropFallback').disabled=locked;
+ $('cropPrev').disabled=locked||cropIndex<=0;
+ $('cropNext').disabled=locked||cropIndex+1>=photos.length;
+}
+function setCropChoice(choice,notice=true){
+ cropChoice=choice;$('layoutSquare').checked=choice==='square';$('layoutOriginal').checked=choice==='original';
+ $('cropStatus').textContent=notice&&choice==='original'?lt('已切回整組原圖，順序不變。','All original photos restored in the same order.','Đã khôi phục ảnh gốc theo đúng thứ tự.'):'';
+ showCrop();
+}
+$('layoutSquare').onchange=()=>setCropChoice('square');
+$('layoutOriginal').onchange=$('cropFallback').onclick=()=>setCropChoice('original');
+$('cropPrev').onclick=()=>{if(cropIndex>0){cropIndex--;showCrop();}};
+$('cropNext').onclick=()=>{if(cropIndex+1<igPhotos(row).length){cropIndex++;showCrop();}};
+$('cropOffset').oninput=()=>{cropPositions[cropIndex]=Number($('cropOffset').value);showCrop();};
+$('cropImage').onload=()=>{$('cropStatus').textContent='';showCrop();};
+$('cropImage').onerror=()=>{$('cropStatus').textContent=lt('這張照片預覽不完整，可改回整組原圖。','This preview did not load. You can restore all originals.','Không tải được ảnh xem trước. Có thể khôi phục toàn bộ ảnh gốc.');};
 let threadsEdited=false,retryBody=null;
 const combinedSeen=new Map();
 const threadLength=()=>Array.from($('threadsDraft').value.trim()).length;
@@ -207,8 +254,8 @@ async function sendDual(key,body,prior){
 async function publishBoth(item,caption,photos){
  const count=threadLength(),threadCaption=$('threadsDraft').value.trim();
  if(count<1||count>500){note('Threads 文案請保留 1～500 字。可分開修改，IG 文案不受影響。');$('threadsDraft').focus();return;}
- if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」和同一批 '+photos.length+' 張照片公開發布到 IG 與 Threads 的 @renmotor_？請核對兩份文案、車況和照片使用權。'))return;
- const shared=Object.freeze(photos.slice()), base={url:item.source_url,photos:shared,confirm:true};
+ if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」和同一批 '+photos.length+' 張照片公開發布到 IG 與 Threads 的 @renmotor_？版型：'+layoutName()+'。'+cropConfirmation()+'請核對兩份文案、車況和照片使用權。'))return;
+ const shared=Object.freeze(photos.slice()), base={url:item.source_url,photos:shared,confirm:true,...cropArgs(photos)};
  const prior={ig:{message:'準備發布…'},threads:{message:'準備發布…'},body:Object.freeze({...base,caption:threadCaption})};
  combinedSeen.set(slug(item.source_url),prior);
  igBusy=true;retryBody=null;$('igResult').hidden=true;refreshIgLink();showPriorResult(prior);
@@ -233,7 +280,7 @@ $('threadsDraft').oninput=()=>{threadsEdited=true;refreshThreads();};
 $('threadsReset').onclick=()=>{threadsEdited=false;$('threadsDraft').value=$('draft').value;refreshThreads();};
 function refreshIgLink(){
   $('igPublish').disabled=igBusy||!row||!slug($('url').value)||combinedSeen.has(slug(row?.source_url));
-  refreshThreads();
+  refreshThreads();showCrop();
 }
 $('igPublish').onclick=async()=>{
  if(!row||igBusy||combinedSeen.has(slug(row.source_url)))return;
@@ -242,12 +289,12 @@ $('igPublish').onclick=async()=>{
  if(!caption||Array.from(caption).length>2200){note('請確認 IG 文案長度在 1～2,200 字。');return;}
  if(!photos.length){note('無法依商品頁原順序帶入 JPEG 照片，沒有發出貼文。');return;}
  if($('threadsToggle').checked){await publishBoth(item,caption,photos);return;}
- if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」及 '+photos.length+' 張照片公開發布到 @renmotor_？請先確認文案、車況和照片使用權。'))return;
+ if(!window.confirm('確定將「'+clean(item.model)+' #'+clean(item.stock_number)+'」及 '+photos.length+' 張照片公開發布到 @renmotor_？版型：'+layoutName()+'。'+cropConfirmation()+'請先確認文案、車況和照片使用權。'))return;
  igBusy=true;refreshIgLink();$('igResult').hidden=true;note('正在上傳照片與發布，請不要關閉或重複點擊。');
  try{
   const send=window.parent.renmotorIgRequest;
   if(typeof send!=='function')throw Error('請重新整理後台以載入同頁發文。');
-  const j=await send(window,'publish',{url:item.source_url,caption,photos,confirm:true});
+  const j=await send(window,'publish',{url:item.source_url,caption,photos,confirm:true,...cropArgs(photos)});
   note(j.ok?'已發布到 @renmotor_。':(j.error||'尚未確認發布結果，請先到 IG 查看。'));
   if(j.permalink&&/^https:\/\/www\.instagram\.com\/p\/[A-Za-z0-9_-]+\/?$/.test(j.permalink)){$('igResult').href=j.permalink;$('igResult').hidden=false;}
  }catch(e){note(e instanceof TypeError?'目前沒有收到結果。請先到 IG 查看，不要連按重發。':e.message);}
@@ -270,7 +317,7 @@ function showPhoto(){
 function reset(){
   threadsEdited=false;retryBody=null;$('threadsToggle').checked=false;clearDualResults();
   clearPhotoFiles();$('photoStatus').textContent='';$('igResult').hidden=true;
-  row=null;media=[];current=0;updateIgPhotoCount();rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
+  row=null;media=[];current=0;cropIndex=0;cropPositions=[];setCropChoice('square',false);updateIgPhotoCount();rendered='';$('result').hidden=true;$('extra').value='';$('draft').value='';showText();
   $('photo').removeAttribute('src');$('photoLink').removeAttribute('href');
   for(const b of buttonList){b.disabled=true;b.setAttribute('aria-pressed','false');}
 }
