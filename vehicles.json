@@ -1,5 +1,42 @@
 [
   {
+    "store": "台南店",
+    "brand": "KAWASAKI",
+    "year": 2022,
+    "model": "Kawasaki W175 前碟後鼓 (ABS/國際五檔/貿易商車)",
+    "stock_number": "2886",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115191783.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-kawasaki-w175-前碟後鼓-abs-國際五檔-貿易商車-2886",
+    "source_product_id": 17990468,
+    "original_name": "【台南店】2022 Kawasaki W175 前碟後鼓 (ABS/國際五檔/貿易商車) #2886",
+    "cc": 175,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T11:06:00.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 27XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115191783.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191772.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191784.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191781.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191774.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191777.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191776.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191779.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191782.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191778.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191780.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191773.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115191775.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "GOGORO",
     "year": 2022,
@@ -23078,11 +23115,11 @@
     "year": 2022,
     "model": "光陽 MANY 110 碟煞",
     "stock_number": "5383",
-    "price": 52000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110444575.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-南台中店-2022-光陽-many-110-碟煞-5383-",
     "source_product_id": 17395275,
-    "original_name": "【南台中店】2022 光陽 MANY 110 碟煞 #5383",
+    "original_name": "優惠 【南台中店】2022 光陽 MANY 110 碟煞 #5383",
     "cc": 110,
     "km": null,
     "warranty": true,
@@ -23091,6 +23128,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 48000,
     "mileage": "約 260XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110444575.jpeg",
@@ -23098,7 +23136,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110444574.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110444578.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110444576.jpeg"
-    ]
+    ],
+    "previous_price": 52000
   },
   {
     "store": "南台中店",
