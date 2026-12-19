@@ -1,5 +1,89 @@
 [
   {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "三陽 JETS 125 ABS 雙碟",
+    "stock_number": "0781",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115196771.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2019-三陽-jets-125-abs-雙碟-0781",
+    "source_product_id": 17991218,
+    "original_name": "【新竹店】2019 三陽 JETS 125 ABS 雙碟 #0781",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T14:39:12.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 20,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115196771.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196772.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196773.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196775.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196774.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SUZUKI",
+    "year": 2020,
+    "model": "台鈴 SWISH 125 前碟後鼓",
+    "stock_number": "8603",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115196691.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-台鈴-swish-125-前碟後鼓-8603-",
+    "source_product_id": 17991206,
+    "original_name": "【新竹店】2020 台鈴 SWISH 125 前碟後鼓 #8603",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-19T14:37:42.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 27,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115196691.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196695.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196694.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196692.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196693.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2012,
+    "model": "光陽 CANDY 110 前碟後鼓",
+    "stock_number": "208",
+    "price": 20000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115196586.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2012-光陽-candy-110-前碟後鼓-208",
+    "source_product_id": 17991195,
+    "original_name": "【新竹店】2012 光陽 CANDY 110 前碟後鼓 #208",
+    "cc": 110,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-19T14:35:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 33,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115196586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196585.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196589.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115196588.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2026,
@@ -3238,34 +3322,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114933966.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114933964.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114933963.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2024,
-    "model": "光陽 RTS 135 ABS+TCS+KEYLESS 雙碟",
-    "stock_number": "0328",
-    "price": 70000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114926814.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-光陽-rts-135-abs-tcs-keyless-雙碟-0328",
-    "source_product_id": 17955108,
-    "original_name": "【桃園中壢店】2024 光陽 RTS 135 ABS+TCS+KEYLESS 雙碟 #0328",
-    "cc": 135,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-14T13:01:07.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 20,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114926814.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926815.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926816.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926813.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926812.jpeg"
     ]
   },
   {
@@ -14220,19 +14276,20 @@
     "year": 2023,
     "model": "三陽 CLBCU 鑰匙版",
     "stock_number": "1992",
-    "price": 63000,
+    "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113456813.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2023-三陽-clbcu-鑰匙版-1992",
     "source_product_id": 17763498,
-    "original_name": "【新北中和店】2023 三陽 CLBCU 鑰匙版 #1992",
+    "original_name": "優惠 【新北中和店】2023 三陽 CLBCU 鑰匙版 #1992",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-18T15:18:25.000+08:00",
+    "source_published_at": "2026-11-18T15:18:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 62000,
     "mileage": "約 30XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113456813.jpeg",
@@ -14240,7 +14297,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113456811.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113456815.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113456814.jpeg"
-    ]
+    ],
+    "previous_price": 63000
   },
   {
     "store": "台中太平店",
@@ -14389,19 +14447,20 @@
     "year": 2023,
     "model": "三陽 CLBCU 鑰匙版",
     "stock_number": "5906",
-    "price": 63000,
+    "price": 58000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113453436.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2023-三陽-clbcu-鑰匙版-5906",
     "source_product_id": 17763128,
-    "original_name": "【新北中和店】2023 三陽 CLBCU 鑰匙版 #5906",
+    "original_name": "優惠 【新北中和店】2023 三陽 CLBCU 鑰匙版 #5906",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-18T14:25:03.000+08:00",
+    "source_published_at": "2026-11-18T14:25:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 62000,
     "mileage": "約 19XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113453436.jpeg",
@@ -14409,7 +14468,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113453435.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113453438.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113453437.jpeg"
-    ]
+    ],
+    "previous_price": 63000
   },
   {
     "store": "新北中和店",
