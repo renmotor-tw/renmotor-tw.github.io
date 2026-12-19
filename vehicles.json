@@ -1,5 +1,65 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "HONDA",
+    "year": 2018,
+    "model": "本田 CRF 150L (倒叉/國際5檔/貿易商車)",
+    "stock_number": "8829",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115198463.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2018-本田-crf-150l-倒叉-國際5檔-貿易商車-8829",
+    "source_product_id": 17991400,
+    "original_name": "【新北樹林店】2018 本田 CRF 150L (倒叉/國際5檔/貿易商車)#8829",
+    "cc": 150,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-19T15:37:54.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 74XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115198463.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198461.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198460.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198459.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198462.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198458.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 R15M V4 倒叉 (ABS+TCS/進檔快排/倒叉/貿易商車)",
+    "stock_number": "6278",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115198394.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-山葉-r15m-v4-倒叉-abs-tcs-進檔快排-倒叉-貿易商車-6278",
+    "source_product_id": 17991393,
+    "original_name": "【新北樹林店】2025 山葉 R15M V4 倒叉 (ABS+TCS/進檔快排/倒叉/貿易商車) #6278",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-19T15:33:33.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 40XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115198394.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198395.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198396.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198392.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198397.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115198393.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "SYM",
     "year": 2019,
