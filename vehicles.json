@@ -20015,36 +20015,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "SUZUKI",
-    "year": 2026,
-    "model": "台鈴 NEW NEX 125",
-    "stock_number": "6528",
-    "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111578925.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2026-台鈴-new-nex-125-6528",
-    "source_product_id": 17549101,
-    "original_name": "優惠 【新北中和店】2026 台鈴 NEW NEX 125#6528",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-16T16:32:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 62000,
-    "mileage": "約 12X 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111578925.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111578923.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111578922.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111578921.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111578924.jpeg"
-    ],
-    "previous_price": 62000
-  },
-  {
-    "store": "新北中和店",
     "brand": "SYM",
     "year": 2022,
     "model": "三陽 Fiddle Lt 115",
