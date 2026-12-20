@@ -21223,11 +21223,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "compare_at_price": 55000,
     "source_published_at": "2026-10-07T16:48:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 55000,
     "mileage": "約 43XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111173060.jpeg",
