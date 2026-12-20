@@ -1083,34 +1083,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "GOGORO",
-    "year": 2023,
-    "model": "GOGORO VIVA XL",
-    "stock_number": "1698",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115145925.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-gogoro-viva-xl-1698",
-    "source_product_id": 17983785,
-    "original_name": "【新北中和店】2023 GOGORO VIVA XL#1698",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-18T12:22:02.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 1XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115145925.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145924.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145928.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145927.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145926.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2018,
     "model": "山葉 SMAX 155 LED ABS",
@@ -2955,32 +2927,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114976521.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114976522.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114976524.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "SYM",
-    "year": 2017,
-    "model": "三陽 MIO 115 碟煞",
-    "stock_number": "5857",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114976450.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2017-三陽-mio-115-碟煞-5857-",
-    "source_product_id": 17964960,
-    "original_name": "【南台中店】2017 三陽 MIO 115 碟煞 #5857",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-15T13:56:25.000+08:00",
-    "categories": [],
-    "mileage": "約 145XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114976450.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114976448.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114976447.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114976451.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114976449.jpeg"
     ]
   },
   {
