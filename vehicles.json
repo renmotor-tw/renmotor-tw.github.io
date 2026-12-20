@@ -7532,6 +7532,34 @@
   },
   {
     "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 FIDDLE DX 150 CBS",
+    "stock_number": "1986",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114469574.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-三陽-fiddle-dx-150-cbs-1986",
+    "source_product_id": 17889512,
+    "original_name": "【新北中和店】2021 三陽 FIDDLE DX 150 CBS #1986",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-20T20:51:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 41XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114469574.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114469575.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114469571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114469572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114469573.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2018,
     "model": "山葉 勁戰五代 125 ABS",
@@ -14623,34 +14651,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113383507.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113383502.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113383499.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "PGO",
-    "year": 2015,
-    "model": "PGO JBUBU 115",
-    "stock_number": "2182",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113378115.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2015-pgo-jbubu-115-2182-1",
-    "source_product_id": 17755921,
-    "original_name": "【新北中和店】2015 PGO JBUBU 115#2182",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-17T15:17:15.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 20XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113378115.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113378160.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113378111.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113378113.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113378112.jpeg"
     ]
   },
   {
