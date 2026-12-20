@@ -42,7 +42,10 @@ function syncRenMotorGA4() {
     if (!day || !token) throw Error('請先執行 setupRenMotorGA4');
     if (day > today) return;
     if (day === today && Number(Utilities.formatDate(new Date(), RENMOTOR_TZ, 'H')) < 8) return;
-    const report = buildRenMotorSnapshot_(day);
+    let featured=null;
+    const rankToken=day===today ? p.getProperty('GA4_FEATURED_GITHUB_TOKEN') : null;
+    const cleanSince=day===today ? p.getProperty('GA4_FEATURED_CLEAN_SINCE') : null;
+    const report = buildRenMotorSnapshot_(day,rankToken&&renFeaturedDate_(cleanSince)&&cleanSince<=shiftDate_(day,-7)? value=>featured=value : null);
     const response = UrlFetchApp.fetch(GA4_RPC, {
       method: 'post', contentType: 'application/json', muteHttpExceptions: true,
       headers: {apikey: GA4_PUBLIC_KEY},
@@ -52,6 +55,11 @@ function syncRenMotorGA4() {
     if (status < 200 || status >= 300) throw Error('後台寫入失敗 HTTP ' + status + '，請檢查配對與連線');
     p.setProperty('GA4_NEXT', shiftDate_(day, 1));
     console.log('已寫入報表 ' + day);
+    // Side output only, after the original report writes and advances its cursor.
+    if(rankToken&&featured&&featured.status==='ok'){
+      try{renFeaturedPublish_(rankToken,featured);}
+      catch(_){console.log('阿人精選未更新；原報表已正常入庫。');}
+    }
   } finally { lock.releaseLock(); }
 }
 
@@ -62,7 +70,7 @@ function exportRenMotorSnapshot() {
   return snapshot;
 }
 
-function buildRenMotorSnapshot_(today) {
+function buildRenMotorSnapshot_(today,onFeatured) {
   const windows = {'7': shiftDate_(today,-6), '30': shiftDate_(today,-29), month: today.slice(0,7)+'-01'};
   const snapshot = {schema:'renmotor-ga4-aggregate-v1',host:RENMOTOR_HOST,
     timezone:RENMOTOR_TZ,generatedAt:new Date().toISOString(),periods:{}};
@@ -104,7 +112,7 @@ function buildRenMotorSnapshot_(today) {
   }
   try {
     if(PropertiesService.getScriptProperties().getProperty('GA4_OPS_ENABLED')!=='1') return snapshot;
-    snapshot.ops=buildRenMotorOps_(today,windows);
+    snapshot.ops=buildRenMotorOps_(today,windows,onFeatured);
     if(Utilities.newBlob(JSON.stringify(snapshot)).getBytes().length>42000)
       snapshot.ops={schema:'renmotor-ops-v1',status:'payload_limit',periods:{}};
   } catch(e) { snapshot.ops={schema:'renmotor-ops-v1',status:'unavailable',periods:{}}; }
@@ -112,7 +120,7 @@ function buildRenMotorSnapshot_(today) {
 }
 
 // V4.5.2–4.5.7: append to the existing GA4 Apps Script. No new trigger or writer token.
-function buildRenMotorOps_(today,windows) {
+function buildRenMotorOps_(today,windows,onFeatured) {
  const out={schema:'renmotor-ops-v1',status:'ok',periods:{},queryCount:0};
  const channels=['threads','instagram','google','direct','other','unknown'];
  const keys=['discount_20270120','gift_20270131'];
@@ -171,6 +179,7 @@ function buildRenMotorOps_(today,windows) {
  const campaigns=Object.fromEntries(keys.map(id=>[id,{exposure:camp.rows.find(x=>x.d[0]==='ren_campaign_exposure'&&x.d[1]===id)?.n??null,click:camp.rows.find(x=>x.d[0]==='ren_campaign_click'&&x.d[1]===id)?.n??null}]));
  out.periods[k]={sessions:sums(session),lineClicks:sums(click),count,ranks,stockViews:stockViews||[],choices,campaigns,states:{stockViews:stockViews===null?'error':status(stockReport),sessions:status(session),lineClicks:status(click),events:status(tally),ranks:status(model),choices:status(choice),campaigns:status(camp)}};
  }
+ if(typeof onFeatured==='function')onFeatured(renFeaturedClosed_(today,stockReport));
  if(stopped)out.status='partial';return out;
 }
 
@@ -185,3 +194,83 @@ function previewRenMotorOpsReport(){
 function enableRenMotorOps(){PropertiesService.getScriptProperties().setProperty('GA4_OPS_ENABLED','1');console.log('已啟用擴充報表；沿用現有排程，無新增觸發器。')}
 function disableRenMotorOps(){PropertiesService.getScriptProperties().deleteProperty('GA4_OPS_ENABLED');console.log('已停用擴充，保留原 GA4 基本報表。')}
 
+
+// Homepage weekly picks. No extra GA4 report, trigger, or fields in the private report.
+function renFeaturedDate_(s){
+  if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;
+  try{return shiftDate_(s,0)===s;}catch(_){return false;}
+}
+function renFeaturedKey_(store,stock){
+  store=String(store??'').trim().normalize('NFKC');
+  stock=String(stock??'').trim().normalize('NFKC');
+  if(store==='新莊三重門市'||store==='新莊三重店')store='新北新莊店';
+  return /^[\p{Script=Han}]{2,12}店$/u.test(store)&&/^\d{3,8}$/.test(stock)?JSON.stringify([store,stock]):'';
+}
+function renFeaturedClosed_(today,report){
+  const start=shiftDate_(today,-7),end=shiftDate_(today,-1);
+  if(report?.status!=='ok'||!Array.isArray(report.rows))return {status:'unavailable',start,end};
+  const from=start.replace(/-/g,''),to=end.replace(/-/g,''),totals=new Map(),seen=new Set();
+  for(const row of report.rows){
+    const [date,store,stock]=row.d;
+    if(!/^\d{8}$/.test(date)||date<from||date>to)continue;
+    const key=renFeaturedKey_(store,stock);
+    if(!key||row.n===0)continue;
+    const group=JSON.stringify([date,key]);
+    if(!Number.isSafeInteger(row.n)||row.n<0||seen.has(group))return {status:'unavailable',start,end};
+    seen.add(group);
+    const next=(totals.get(key)||0)+row.n;
+    if(!Number.isSafeInteger(next))return {status:'unavailable',start,end};
+    totals.set(key,next);
+  }
+  return {status:'ok',start,end,ranked:[...totals].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:a[0]>b[0]?1:0)).map(x=>x[0])};
+}
+function renFeaturedProject_(rank,inventory){
+  if(rank.status!=='ok'||!Array.isArray(inventory)||!inventory.length||!Array.isArray(rank.ranked))throw Error('invalid input');
+  const available=new Map(),ambiguous=new Set(),used=new Set();
+  for(const v of inventory){
+    if(!v)continue;
+    const k=renFeaturedKey_(v.store,v.stock_number),p=String(v.source_product_id??'');
+    if(!k||!v.model||!/^\d{5,18}$/.test(p)||!/^https:\/\/cdn\.store-assets\.com\/s\/1336053\/i\/[^\s?#]+(?:[?#].*)?$/.test(v.image_url||''))continue;
+    if(available.has(k)&&available.get(k)!==p)ambiguous.add(k);
+    else available.set(k,p);
+  }
+  const ids=[];
+  for(const k of rank.ranked){
+    const p=available.get(k);
+    if(p&&!ambiguous.has(k)&&!used.has(p)){ids.push(p);used.add(p);}
+    if(ids.length===24)break;
+  }
+  return {schema:'renmotor-featured-v1',start:rank.start,end:rank.end,ids};
+}
+function renFeaturedPublish_(token,rank){
+  if(rank.end!==shiftDate_(taipeiToday_(),-1))return;
+  const inv=UrlFetchApp.fetch('https://renmotor-tw.github.io/vehicles.json',{muteHttpExceptions:true});
+  if(inv.getResponseCode()!==200)throw Error('inventory');
+  const payload=JSON.stringify(renFeaturedProject_(rank,JSON.parse(inv.getContentText())))+'\n';
+  const url='https://api.github.com/repos/renmotor-tw/renmotor-tw.github.io/contents/home-featured.json';
+  const headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  const prev=UrlFetchApp.fetch(url+'?ref=main',{headers,muteHttpExceptions:true});
+  // Require the release to seed its own empty feed before allowing automated writes.
+  if(prev.getResponseCode()!==200)throw Error('feed not ready');
+  const row=JSON.parse(prev.getContentText());
+  if(row.type!=='file'||row.path!=='home-featured.json'||!row.sha||row.encoding!=='base64'||typeof row.content!=='string')throw Error('not a feed');
+  const oldText=Utilities.newBlob(Utilities.base64Decode(row.content.replace(/\s/g,''))).getDataAsString();
+  const old=JSON.parse(oldText);
+  if(old.schema!=='renmotor-featured-v1'||(renFeaturedDate_(old.end)&&old.end>rank.end))throw Error('unexpected feed');
+  if(oldText===payload)return;
+  const result=UrlFetchApp.fetch(url,{method:'put',headers,contentType:'application/json',muteHttpExceptions:true,
+    payload:JSON.stringify({branch:'main',message:'更新阿人精選七日榜',sha:row.sha,content:Utilities.base64Encode(payload)})});
+  if(result.getResponseCode()!==200)throw Error('feed not written');
+  console.log('阿人精選已更新 '+rank.end);
+}
+// Read-only preflight: no publish, no property writes, no stock IDs/counts in execution logs.
+function previewRenMotorFeatured(){
+  const today=taipeiToday_(),start=shiftDate_(today,-7),end=shiftDate_(today,-1);
+  const configured=PropertiesService.getScriptProperties().getProperty('GA4_FEATURED_CLEAN_SINCE');
+  const wins={'7':shiftDate_(today,-6),'30':shiftDate_(today,-29),month:today.slice(0,7)+'-01'};
+  let rank=null;
+  const ops=buildRenMotorOps_(today,wins,r=>rank=r);
+  const inv=UrlFetchApp.fetch('https://renmotor-tw.github.io/vehicles.json',{muteHttpExceptions:true});
+  const matched=rank?.status==='ok'&&inv.getResponseCode()===200?renFeaturedProject_(rank,JSON.parse(inv.getContentText())).ids.length:null;
+  console.log(JSON.stringify({start,end,stockStatus:rank?.status||'unavailable',matched,queries:ops.queryCount,eligible:renFeaturedDate_(configured)&&configured<=start}));
+}

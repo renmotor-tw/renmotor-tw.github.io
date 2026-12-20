@@ -137,3 +137,5 @@
 #garageDialog .garage-table th:first-child{position:sticky;left:0}
 
 .ren-social-brand{display:grid;justify-items:start}.ren-social-links{display:flex;gap:6px;margin-left:54px}.ren-social-links .nav-icon{height:27px;width:30px;min-width:30px}.ren-social-links .threads-icon{width:17px;height:17px}.nav-actions .nav-icon{width:auto;min-width:42px;padding:0 9px;gap:6px}.nav-actions .garage-nav>span:first-child{font-size:23px;line-height:1}.ren-nav-label{font-size:12px;white-space:nowrap}@media(max-width:540px){.nav-actions .ren-nav-label{display:none}.ren-social-links{margin-left:40px}.nav-actions .nav-icon{padding:0 6px}}
+
+.hp-body .hp-weekly-hot{display:table;margin:0 0 4px;width:max-content;max-width:100%;border:1px solid #b6ef60;border-radius:999px;padding:2px 6px;color:#c1fa78;font-weight:700;font-size:.66rem;line-height:1.25;white-space:normal}
