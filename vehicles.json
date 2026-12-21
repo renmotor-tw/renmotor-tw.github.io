@@ -2,6 +2,34 @@
   {
     "store": "台中旗艦店",
     "brand": "SYM",
+    "year": 2018,
+    "model": "三陽 JET S 125 ABS",
+    "stock_number": "5170",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115292277.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-三陽-jet-s-125-abs-5170",
+    "source_product_id": 18005229,
+    "original_name": "【台中旗艦店】2018 三陽 JET S 125 ABS #5170",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:16:21.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 64,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115292277.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292278.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292279.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292280.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292281.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
     "year": 2015,
     "model": "三陽 JET S 125",
     "stock_number": "3636",
@@ -5028,34 +5056,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114862128.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114862126.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114862124.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "GOGORO",
-    "year": 2023,
-    "model": "睿能 GOGORO SUPER SPORT TCS+ABS 雙碟",
-    "stock_number": "2511",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114861382.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2023-睿能-gogoro-super-sport-tcs-abs-雙碟-3622",
-    "source_product_id": 17946044,
-    "original_name": "【新竹店】2023 睿能 GOGORO SUPER SPORT TCS+ABS 雙碟 #2511",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-12T18:40:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 7,9XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114861382.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114861383.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114861385.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114861384.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114861386.jpeg"
     ]
   },
   {
@@ -12924,34 +12924,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113796260.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796259.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796263.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "GOGORO",
-    "year": null,
-    "model": "2021睿能 GOGORO VIVA MIX SBS 雙碟",
-    "stock_number": "7189",
-    "price": 32000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113796063.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021睿能-gogoro-viva-mix-sbs-雙碟-7189",
-    "source_product_id": 17805328,
-    "original_name": "【新竹店】2021睿能 GOGORO VIVA MIX SBS 雙碟 #7189",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-24T20:46:55.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 13,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113796063.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796067.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796066.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796065.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796064.jpeg"
     ]
   },
   {
@@ -24917,36 +24889,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113008064.jpeg"
     ],
     "previous_price": 49999
-  },
-  {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2017,
-    "model": "三陽 Z1 ATTILA 125",
-    "stock_number": "3306",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/100914989.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2017-三陽-z1-attila-3306",
-    "source_product_id": 15857808,
-    "original_name": "優惠 【新竹店】2017 三陽 Z1 ATTILA 125 #3306",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-03-20T21:36:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 36000,
-    "mileage": "約 37,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/100914989.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100914988.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100914992.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100914990.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/100914991.jpeg"
-    ],
-    "previous_price": 32000
   },
   {
     "store": "台南店",
