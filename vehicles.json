@@ -1495,19 +1495,20 @@
     "year": 2023,
     "model": "光陽 KRV MOTO 180 ABS+TCS+KEYLESS 雙碟",
     "stock_number": "8791",
-    "price": 80000,
+    "price": 77000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115144903.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-光陽-krv-moto-180-abs-tcs-keyless-雙碟-8791",
     "source_product_id": 17983615,
-    "original_name": "【桃園中壢店】2023 光陽 KRV MOTO 180 ABS+TCS+KEYLESS 雙碟 #8791",
+    "original_name": "優惠 【桃園中壢店】2023 光陽 KRV MOTO 180 ABS+TCS+KEYLESS 雙碟 #8791",
     "cc": 180,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-18T11:48:33.000+08:00",
+    "source_published_at": "2026-12-18T11:48:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 80000,
     "mileage": "約 19,043 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115144903.jpeg",
@@ -1520,7 +1521,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115144910.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115144901.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115144909.jpeg"
-    ]
+    ],
+    "previous_price": 80000
   },
   {
     "store": "新北中和店",
@@ -4687,20 +4689,21 @@
     "year": 2018,
     "model": "台鈴 GSX-S 150 ABS 雙碟 國際檔",
     "stock_number": "1839",
-    "price": 52000,
+    "price": 49000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114832330.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-台鈴-gsx-s-150-abs-雙碟-國際檔-1839",
     "source_product_id": 17942125,
-    "original_name": "【桃園中壢店】2018 台鈴 GSX-S 150 ABS 雙碟 國際檔 #1839",
+    "original_name": "優惠 【桃園中壢店】2018 台鈴 GSX-S 150 ABS 雙碟 國際檔 #1839",
     "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-11T19:11:26.000+08:00",
+    "source_published_at": "2026-12-11T19:11:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 16,174 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114832330.jpeg",
@@ -4711,7 +4714,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114832328.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114832327.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114832332.jpeg"
-    ]
+    ],
+    "previous_price": 52000
   },
   {
     "store": "新北中和店",
@@ -6792,19 +6796,20 @@
     "year": 2018,
     "model": "山葉 勁戰四代 125 雙碟",
     "stock_number": "7930",
-    "price": 48000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114569866.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-山葉-勁戰四代-125-雙碟-7930-",
     "source_product_id": 17901025,
-    "original_name": "【桃園中壢店】2018 山葉 勁戰四代 125 雙碟 #7930",
+    "original_name": "優惠 【桃園中壢店】2018 山葉 勁戰四代 125 雙碟 #7930",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-09T10:37:41.000+08:00",
+    "source_published_at": "2026-12-09T10:37:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 48000,
     "mileage": "約 49,590 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114569866.jpeg",
@@ -6817,7 +6822,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114569864.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114569860.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114569858.jpeg"
-    ]
+    ],
+    "previous_price": 48000
   },
   {
     "store": "台中旗艦店",
@@ -20712,7 +20718,7 @@
     "year": 2024,
     "model": "三陽 JET SL+ 158 ABS+TCS 雙碟",
     "stock_number": "2656",
-    "price": 88000,
+    "price": 85000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111308771.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2024-三陽-jet-sl-158-abs-tcs-雙碟-2656",
     "source_product_id": 17512329,
