@@ -1,5 +1,33 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 NICE 100",
+    "stock_number": "6250",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-三陽-nice-100-6250",
+    "source_product_id": 18004803,
+    "original_name": "【花蓮店】2021 三陽 NICE 100 #6250",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:52:37.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287569.jpeg"
+    ]
+  },
+  {
     "store": "台中太平店",
     "brand": "GOGORO",
     "year": 2019,
@@ -14300,7 +14328,7 @@
     "model": "光陽 G6 150",
     "stock_number": "621",
     "price": 25000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113505116.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115288560.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2013-光陽-g6-150-621",
     "source_product_id": 17769198,
     "original_name": "【台中太平店】2013 光陽 G6 150 #621",
@@ -14308,17 +14336,17 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-11-19T12:39:36.000+08:00",
+    "source_published_at": "2026-11-19T12:39:00.000+08:00",
     "categories": [
       "126-150"
     ],
     "mileage": "約 67,XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113505116.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113505114.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113505115.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113505113.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113505117.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115288560.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288562.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288561.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288558.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288559.jpeg"
     ]
   },
   {
@@ -21206,7 +21234,7 @@
     "model": "三陽 DRG 七期 (ABS+TCS)",
     "stock_number": "5138",
     "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111256474.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115288917.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2022-三陽-drg-七期-5138-",
     "source_product_id": 17498976,
     "original_name": "優惠 【台中太平店】2022 三陽 DRG 七期 (ABS+TCS)#5138",
@@ -21221,11 +21249,11 @@
     "compare_at_price": 68000,
     "mileage": "約 32,XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111256474.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111256470.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111256472.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111256473.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111256471.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115288917.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288916.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288914.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288915.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288918.jpeg"
     ]
   },
   {
@@ -21235,7 +21263,7 @@
     "model": "三陽 MII 110 碟煞",
     "stock_number": "7507",
     "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111255453.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115289027.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2016-三陽-mii-110-碟煞-7507",
     "source_product_id": 17498724,
     "original_name": "優惠 【台中太平店】2016 三陽 MII 110 碟煞 #7507",
@@ -21250,11 +21278,11 @@
     "compare_at_price": 34000,
     "mileage": "約 40,XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111255453.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111255449.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111255450.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111255451.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111255452.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115289027.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289025.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289026.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289023.jpeg"
     ],
     "previous_price": 33000
   },
