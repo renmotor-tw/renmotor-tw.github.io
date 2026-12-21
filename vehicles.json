@@ -1,5 +1,224 @@
 [
   {
+    "store": "新北新莊店",
+    "brand": "GOGORO",
+    "year": 2018,
+    "model": "【新莊三重店】 睿能 GOGORO 2 DELIGHT",
+    "stock_number": "1115",
+    "price": 27000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115286443.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2018-睿能-gogoro-2-delight-1115",
+    "source_product_id": 18004607,
+    "original_name": "【新北新莊店】【新莊三重店】2018 睿能 GOGORO 2 DELIGHT #1115",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-21T17:23:49.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 11XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115286443.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286441.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286442.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286438.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286439.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286440.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "【新莊三重店】 三陽 FIGHTER 150 六代 ABS",
+    "stock_number": "3892",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115286291.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2019-三陽-fighter-150-六代-abs-3892",
+    "source_product_id": 18004595,
+    "original_name": "【新北新莊店】【新莊三重店】2019 三陽 FIGHTER 150 六代 ABS #3892",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:22:24.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 22XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115286291.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286285.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286290.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286286.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286288.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286287.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "【新莊三重店】 三陽 DRG 2.5 電推 KEYLESS",
+    "stock_number": "5662",
+    "price": 108000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115286165.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2026-三陽-drg-2-5-電推-keyless-5662",
+    "source_product_id": 18004589,
+    "original_name": "【新北新莊店】【新莊三重店】2026 三陽 DRG 2.5 電推 KEYLESS #5662",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:21:16.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 52XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115286165.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286170.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286169.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286166.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286167.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286168.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286161.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286162.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286163.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286164.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "【新莊三重店】 山葉 勁戰五代 125 ABS",
+    "stock_number": "2230",
+    "price": 56000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115286038.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2020-山葉-勁戰五代-125-abs-2230",
+    "source_product_id": 18004572,
+    "original_name": "【新北新莊店】【新莊三重店】2020 山葉 勁戰五代 125 ABS #2230",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:19:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 38XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115286038.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286033.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286037.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286034.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286035.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286036.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115286032.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "AEON",
+    "year": 2022,
+    "model": "【新莊三重店】 宏佳騰 NEW COIN 125",
+    "stock_number": "3321",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115285970.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-宏佳騰-new-coin-125-3321",
+    "source_product_id": 18004568,
+    "original_name": "【新北新莊店】【新莊三重店】2022 宏佳騰 NEW COIN 125 #3321",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:18:40.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 53XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115285970.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285971.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285975.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285974.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285972.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285968.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285965.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285967.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285969.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285973.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "【新莊三重店】 三陽 Z1 ATTILA 125",
+    "stock_number": "8098",
+    "price": 58000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115285904.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-三陽-z1-attila-125-8098",
+    "source_product_id": 18004562,
+    "original_name": "【新北新莊店】【新莊三重店】2022 三陽 Z1 ATTILA 125 #8098",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:17:28.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115285904.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285905.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285903.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285906.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285900.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285902.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285901.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "【新莊三重店】 三陽 野狼傳奇 125",
+    "stock_number": "9588",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115285782.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-三陽-野狼傳奇-125-9588",
+    "source_product_id": 18004553,
+    "original_name": "【新北新莊店】【新莊三重店】2022 三陽 野狼傳奇 125 #9588",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-21T17:16:10.000+08:00",
+    "categories": [
+      "up-to-125",
+      "white-manual"
+    ],
+    "mileage": "約 67XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115285782.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285784.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285786.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285783.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285785.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285779.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285781.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285778.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285780.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115285777.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2022,
