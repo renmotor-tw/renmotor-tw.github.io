@@ -1,6 +1,90 @@
 [
   {
     "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 DOLLAR 150 碟煞",
+    "stock_number": "7017",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115289957.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2025-光陽-dollar-150-碟煞-7017",
+    "source_product_id": 18004969,
+    "original_name": "【新北中和店】2025 光陽 DOLLAR 150 碟煞 #7017",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:23:05.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 2XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115289957.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289958.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289955.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289956.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 新迪爵 125 碟煞",
+    "stock_number": "5873",
+    "price": 44000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115289749.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-新迪爵-125-碟煞-5873",
+    "source_product_id": 18004923,
+    "original_name": "【新北中和店】2024 三陽 新迪爵 125 碟煞 #5873",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:18:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 12XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115289749.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289752.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289750.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289751.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289753.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 VJR 125",
+    "stock_number": "1630",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115289639.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2016-光陽-vjr-125-1630",
+    "source_product_id": 18004900,
+    "original_name": "【新北中和店】2016 光陽 VJR 125 #1630",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:13:13.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 31XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115289639.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289640.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289641.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289638.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289637.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "SYM",
     "year": 2024,
     "model": "三陽 MMBCU",
@@ -14666,7 +14750,7 @@
     "model": "山葉 BWSR 125",
     "stock_number": "7538",
     "price": 39000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113454674.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115289820.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2016-山葉-bwsr-125-7538",
     "source_product_id": 17763251,
     "original_name": "【台中太平店】2016 山葉 BWSR 125 #7538",
@@ -14674,17 +14758,17 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-18T14:48:26.000+08:00",
+    "source_published_at": "2026-11-18T14:48:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
     "mileage": "約 56,XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113454674.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113454676.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113454673.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113454675.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113454672.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115289820.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289821.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289819.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289817.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115289818.jpeg"
     ]
   },
   {
