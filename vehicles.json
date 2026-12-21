@@ -3573,40 +3573,6 @@
     "previous_price": 79999
   },
   {
-    "store": "台南店",
-    "brand": "SUZUKI",
-    "year": 2020,
-    "model": "台鈴 GSX-R 150 (KEYLESS/ABS/貿易車/碟煞)",
-    "stock_number": "1659",
-    "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026781.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2020-台鈴-gsx-r-150-keyless-abs-貿易車-碟煞-1659",
-    "source_product_id": 17970942,
-    "original_name": "【台南店】2020 台鈴 GSX-R 150 (KEYLESS/ABS/貿易車/碟煞) #1659",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T11:38:00.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 19,XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115026781.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026786.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026783.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026789.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026784.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026782.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026787.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026788.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026780.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115041372.jpeg"
-    ]
-  },
-  {
     "store": "高雄店",
     "brand": "SUZUKI",
     "year": 2026,
@@ -8886,7 +8852,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-05T20:51:49.000+08:00",
+    "source_published_at": "2026-12-05T20:51:00.000+08:00",
     "categories": [
       "151-249",
       "white-manual"
@@ -14229,45 +14195,6 @@
     ]
   },
   {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2022,
-    "model": "山葉 R15Mv4(ABS+TCS/進檔快排/貿易商車)",
-    "stock_number": "9701",
-    "price": 78000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113592325.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2022-山葉-r15v4m-abs-tcs-進檔快排-9701",
-    "source_product_id": 17779349,
-    "original_name": "【台南店】2022 山葉 R15Mv4(ABS+TCS/進檔快排/貿易商車) #9701",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T00:02:02.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 119XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113592325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592328.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592316.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592320.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592317.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592327.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592319.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592318.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592321.jpeg"
-    ]
-  },
-  {
     "store": "台中旗艦店",
     "brand": "KYMCO",
     "year": 2017,
@@ -18160,7 +18087,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-05T16:49:40.000+08:00",
+    "source_published_at": "2026-11-05T16:49:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -21561,12 +21488,12 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "compare_at_price": 140000,
     "source_published_at": "2026-10-13T19:18:00.000+08:00",
     "categories": [
       "up-to-125",
       "white-manual"
     ],
+    "compare_at_price": 140000,
     "mileage": "約 7,7XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111292950.jpeg",
@@ -24141,56 +24068,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111235298.jpeg"
     ],
     "previous_price": 65000
-  },
-  {
-    "store": "台南店",
-    "brand": "KYMCO",
-    "year": 2016,
-    "model": "光陽 VJR 110 前碟後鼓",
-    "stock_number": "8587",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109856184.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2016-光陽-vjr-110-前碟後鼓-1156",
-    "source_product_id": 17312391,
-    "original_name": "優惠 【台南店】2016 光陽 VJR 110 前碟後鼓 #8587",
-    "cc": 110,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-02T14:58:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 32000,
-    "mileage": "約 361XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109856184.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856079.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856084.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856077.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856076.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856060.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856063.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856068.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856061.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856067.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856071.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856070.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856069.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856062.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856065.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856073.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856081.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856075.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856083.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856074.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856080.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856078.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856064.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856066.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856072.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109856082.jpeg"
-    ]
   },
   {
     "store": "台南店",
