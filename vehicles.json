@@ -1,5 +1,35 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 勁戰六代 125 (ABS)",
+    "stock_number": "8768",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115274762.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-山葉-勁戰六代125-abs-8768",
+    "source_product_id": 18003620,
+    "original_name": "【台南店】2022 山葉 勁戰六代 125 (ABS) #8768",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T15:20:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 258XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115274762.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274756.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274760.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274759.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274757.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274755.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115274758.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2021,
@@ -3492,34 +3522,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114944374.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114944372.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114944373.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 勁戰五代 125 雙碟",
-    "stock_number": "6915",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114944159.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-勁戰五代-125-雙碟-6915",
-    "source_product_id": 17958262,
-    "original_name": "【新北中和店】2020 山葉 勁戰五代 125 雙碟 #6915",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-14T16:38:42.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 38XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114944159.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114944157.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114944158.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114944155.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114944156.jpeg"
     ]
   },
   {
