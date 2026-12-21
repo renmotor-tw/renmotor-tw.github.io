@@ -2,6 +2,93 @@
   {
     "store": "新北中和店",
     "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 FORCE 155",
+    "stock_number": "3252",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261684.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-山葉-force-155-3252",
+    "source_product_id": 18001588,
+    "original_name": "【新北中和店】2021 山葉 FORCE 155 #3252",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:19:40.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 18XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115261684.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261685.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261683.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261687.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 FIDDLE DX 158 ABS+TCS 雙碟",
+    "stock_number": "2707",
+    "price": 90000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261297.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-三陽-fiddle-dx-158-abs-tcs-雙碟-2707",
+    "source_product_id": 18001537,
+    "original_name": "【桃園中壢店】2025 三陽 FIDDLE DX 158 ABS+TCS 雙碟 #2707",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:12:58.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 8,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115261297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261298.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261299.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261300.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261301.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 JET SL 125 ABS 雙碟",
+    "stock_number": "0558",
+    "price": 72000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261215.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-三陽-jet-sl-125-abs-雙碟-0558",
+    "source_product_id": 18001526,
+    "original_name": "【桃園中壢店】2022 三陽 JET SL 125 ABS 雙碟 #0558",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:11:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8,399 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115261215.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261218.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261216.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261214.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261219.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261213.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261217.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261220.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
     "year": 2017,
     "model": "山葉 BWSR 125",
     "stock_number": "3878",
@@ -14,7 +101,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T13:10:36.000+08:00",
+    "source_published_at": "2026-12-21T13:10:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
