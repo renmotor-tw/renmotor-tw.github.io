@@ -1,6 +1,90 @@
 [
   {
     "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 LIKE 150 COLOMBO",
+    "stock_number": "9983",
+    "price": 53000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115268516.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-光陽-like-150-colombo-9983",
+    "source_product_id": 18002468,
+    "original_name": "【新北中和店】2021 光陽 LIKE 150 COLOMBO #9983",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T14:08:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 28XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115268516.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268518.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268514.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268517.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268515.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 勁戰六代 125 ABS 雙碟",
+    "stock_number": "8165",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115268250.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-山葉-勁戰六代-125-abs-雙碟-8165",
+    "source_product_id": 18002436,
+    "original_name": "【桃園中壢店】2021 山葉 勁戰六代 125 ABS 雙碟 #8165",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T14:07:10.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 11,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115268250.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268248.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268251.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268249.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115268247.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 雷霆S150 RACINGS ABS",
+    "stock_number": "9533",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115267297.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-光陽-雷霆s150-racings-abs-9533",
+    "source_product_id": 18002249,
+    "original_name": "【新北中和店】2019 光陽 雷霆S150 RACINGS ABS #9533",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T14:02:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 33XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115267297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115267300.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115267301.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115267299.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115267298.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2021,
     "model": "山葉 JOG 125",
@@ -14,7 +98,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T13:51:56.000+08:00",
+    "source_published_at": "2026-12-21T13:51:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -42,7 +126,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T13:19:40.000+08:00",
+    "source_published_at": "2026-12-21T13:19:00.000+08:00",
     "categories": [
       "151-249"
     ],
