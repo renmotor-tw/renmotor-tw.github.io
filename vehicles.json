@@ -1,6 +1,90 @@
 [
   {
     "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 勁戰四代 125",
+    "stock_number": "617",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115290492.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2015-山葉-勁戰四代-125-617",
+    "source_product_id": 18005032,
+    "original_name": "【新北中和店】2015 山葉 勁戰四代 125 #617",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:35:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 35XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115290492.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290493.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290490.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290491.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290494.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 CLBCU 鑰匙版",
+    "stock_number": "5159",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115290322.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-三陽-clbcu-鑰匙版-5159",
+    "source_product_id": 18005018,
+    "original_name": "【新北中和店】2024 三陽 CLBCU 鑰匙版 #5159",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:33:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 7XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115290322.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290321.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290324.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 大地名流 125",
+    "stock_number": "3683",
+    "price": 44000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115290168.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2024-光陽-大地名流-125-3683",
+    "source_product_id": 18005004,
+    "original_name": "【新北中和店】2024 光陽 大地名流 125 #3683",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T18:29:27.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 32XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115290168.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290172.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290169.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290170.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115290171.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2025,
     "model": "光陽 DOLLAR 150 碟煞",
