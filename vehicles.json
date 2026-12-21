@@ -4811,34 +4811,6 @@
   {
     "store": "台中旗艦店",
     "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 FORCE 155",
-    "stock_number": "8000",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893856.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-山葉-force-155-8000",
-    "source_product_id": 17951582,
-    "original_name": "【台中旗艦店】2018 山葉 FORCE 155 #8000",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-13T14:31:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 38,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114893856.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893858.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893859.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893857.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893860.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
     "year": 2022,
     "model": "山葉 FORCE 2.0 155",
     "stock_number": "8895",
@@ -22633,32 +22605,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110907529.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907531.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907532.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 Vinoora 小小兵 125 UBS",
-    "stock_number": "8532",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2023-山葉-vinoora-小小兵-125-ubs-8532",
-    "source_product_id": 17453755,
-    "original_name": "【南台中店】2023 山葉 Vinoora 小小兵 125 UBS #8532",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-02T16:20:33.000+08:00",
-    "categories": [],
-    "mileage": "約 113XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907044.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907045.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907048.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907047.jpeg"
     ]
   },
   {
