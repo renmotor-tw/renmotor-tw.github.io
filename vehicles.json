@@ -1,5 +1,89 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 SL-158",
+    "stock_number": "9573",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-9573",
+    "source_product_id": 18005380,
+    "original_name": "【花蓮店】2024 三陽 SL-158 #9573",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:37:16.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 14xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293203.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293205.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293201.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 SL-158",
+    "stock_number": "1238",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-1238",
+    "source_product_id": 18005366,
+    "original_name": "【花蓮店】2024 三陽 SL-158 #1238",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:34:43.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293053.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293055.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293054.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293052.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 K1-150",
+    "stock_number": "0595",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2026-光陽-k1-150-0595",
+    "source_product_id": 18005311,
+    "original_name": "【花蓮店】2026 光陽 K1-150 #0595",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:29:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 14xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288903.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288905.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288907.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288904.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "SYM",
     "year": 2018,
@@ -2560,6 +2644,35 @@
       "https://cdn.store-assets.com/s/1336053/i/115111952.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115111951.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115111947.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉 勁戰六代 125 UBS",
+    "stock_number": "3102",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115111551.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2024-山葉-勁戰六代-125-ubs-3102-",
+    "source_product_id": 17980479,
+    "original_name": "【新北樹林店】2024 山葉 勁戰六代 125 UBS #3102",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:34:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 116XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115111551.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115111550.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115111549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115111553.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115111554.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115111552.jpeg"
     ]
   },
   {
@@ -21448,12 +21561,12 @@
     "km": null,
     "warranty": false,
     "as_is": true,
+    "compare_at_price": 140000,
     "source_published_at": "2026-10-13T19:18:00.000+08:00",
     "categories": [
       "up-to-125",
       "white-manual"
     ],
-    "compare_at_price": 140000,
     "mileage": "約 7,7XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111292950.jpeg",
