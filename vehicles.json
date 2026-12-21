@@ -3,6 +3,34 @@
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2021,
+    "model": "山葉 JOG 125",
+    "stock_number": "7598",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115266297.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-山葉-jog-125-7598",
+    "source_product_id": 18001942,
+    "original_name": "【新北中和店】2021 山葉 JOG 125 #7598",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:51:56.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 7XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115266297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115266296.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115266293.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115266295.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115266294.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2021,
     "model": "山葉 FORCE 155",
     "stock_number": "3252",
     "price": 52000,
