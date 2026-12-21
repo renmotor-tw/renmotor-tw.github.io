@@ -1,5 +1,61 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "9776",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-山葉-勁戰五代-125-雙碟-9776",
+    "source_product_id": 18004696,
+    "original_name": "【花蓮店】2020 山葉 勁戰五代 125 雙碟 #9776",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:32:20.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 45xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287328.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 雷霆S150 RACINGS ABS",
+    "stock_number": "0906",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-雷霆s150-racings-abs-0906",
+    "source_product_id": 18004674,
+    "original_name": "【花蓮店】2021 光陽 雷霆S150 RACINGS ABS #0906",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:29:32.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 42xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287023.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287022.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287019.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "GOGORO",
     "year": 2018,
