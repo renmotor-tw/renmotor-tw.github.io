@@ -1,5 +1,66 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 BWSR 125",
+    "stock_number": "3878",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261076.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-山葉-bwsr-125-3878",
+    "source_product_id": 18001518,
+    "original_name": "【新北中和店】2017 山葉 BWSR 125 #3878",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:10:36.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 48XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115261076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261074.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL 125 ABS+TCS 雙碟",
+    "stock_number": "7855",
+    "price": 85000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261062.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-jet-sl-125-abs-tcs-雙碟-7855-",
+    "source_product_id": 18001491,
+    "original_name": "【桃園中壢店】2024 三陽 JET SL 125 ABS+TCS 雙碟 #7855",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T13:09:59.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 8,885 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115261062.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261060.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261061.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261059.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261058.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261056.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261057.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261063.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261065.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115261064.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2025,
@@ -672,34 +733,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115169648.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115169651.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115169652.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 JET SL 125 ABS+TCS 雙碟",
-    "stock_number": "7855",
-    "price": 85000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115169554.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-jet-sl-125-abs-tcs-雙碟-7855-",
-    "source_product_id": 17986776,
-    "original_name": "【桃園中壢店】2024 三陽 JET SL 125 ABS+TCS 雙碟 #7855",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-18T19:08:18.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 8,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115169554.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115169553.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115169550.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115169552.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115169551.jpeg"
     ]
   },
   {
@@ -11963,34 +11996,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113796610.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796612.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113796611.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽 JET SL 125 ABS 雙碟",
-    "stock_number": "0558",
-    "price": 72000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113796318.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2022-三陽-jet-sl-125-abs-雙碟-0558",
-    "source_product_id": 17805372,
-    "original_name": "【桃園中壢店】2022 三陽 JET SL 125 ABS 雙碟 #0558",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T20:50:15.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 8,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113796318.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796320.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796319.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796317.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113796321.jpeg"
     ]
   },
   {
