@@ -1,5 +1,174 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2015,
+    "model": "三陽 JET S 125",
+    "stock_number": "3636",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115292225.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2015-三陽-jet-s-125-3636",
+    "source_product_id": 18005224,
+    "original_name": "【台中旗艦店】2015 三陽 JET S 125 #3636",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:15:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 62,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115292225.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292229.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292226.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292228.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292227.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "HONDA",
+    "year": 2024,
+    "model": "本田 CBR 150R",
+    "stock_number": "7937",
+    "price": 110000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115292102.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2024-本田-cbr-150r-7937",
+    "source_product_id": 18005214,
+    "original_name": "【台中旗艦店】2024 本田 CBR 150R #7937",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:13:00.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 6,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115292102.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292105.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292103.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292106.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292107.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "9222",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115292061.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-山葉-勁戰五代-125-雙碟-9222",
+    "source_product_id": 18005206,
+    "original_name": "【台中旗艦店】2020 山葉 勁戰五代 125 雙碟 #9222",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:10:38.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 35,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115292061.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292066.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292062.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292063.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292064.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 水冷 BWS 125",
+    "stock_number": "0263",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115292014.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-山葉-水冷-bws-125-0263",
+    "source_product_id": 18005201,
+    "original_name": "【台中旗艦店】2022 山葉 水冷 BWS 125 #0263",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:09:10.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 17,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115292014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292017.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292018.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115292016.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 4MICA 150",
+    "stock_number": "2771",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115291917.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-三陽-4mica-150-2771",
+    "source_product_id": 18005194,
+    "original_name": "【台中旗艦店】2021 三陽 4MICA 150 #2771",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:07:28.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 29,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115291917.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291922.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291918.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291919.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291920.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 CUE 100",
+    "stock_number": "3760",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115291891.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2016-光陽-cue-100-3760",
+    "source_product_id": 18005187,
+    "original_name": "【台中旗艦店】2016 光陽 CUE 100 #3760",
+    "cc": 100,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-21T19:05:55.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 32,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115291891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291899.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115291896.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2015,
