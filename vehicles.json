@@ -1,6 +1,106 @@
 [
   {
     "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽KYMCO RTS 135(碟煞)(ABS/TCS/KEYLESS)",
+    "stock_number": "9297",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115325011.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2024-光陽kymco-rts-135-碟煞-abs-tcs-keyless-9297",
+    "source_product_id": 18009169,
+    "original_name": "【高雄店】2024 光陽KYMCO RTS 135(碟煞)(ABS/TCS/KEYLESS)#9297",
+    "cc": 135,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-22T12:55:44.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 8,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115325011.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325010.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325007.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325009.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325008.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325012.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325013.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115325016.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2015,
+    "model": "三陽SYM 野狼150(碟煞)",
+    "stock_number": "8320",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115324582.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2015-三陽sym-野狼150-碟煞-8320",
+    "source_product_id": 18009126,
+    "original_name": "【高雄店】2015 三陽SYM 野狼150(碟煞)#8320",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T12:46:27.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 13,6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115324582.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324589.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324585.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324584.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324580.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324583.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324581.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324588.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 R15Mv4 155 魔爪版 (雙碟/ABS+TCS/公司車/進檔快排)",
+    "stock_number": "8709",
+    "price": 85000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115324205.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-山葉-r15mv4-155-魔爪版-雙碟-abs-tcs-公司車-進檔快排-8709",
+    "source_product_id": 18009092,
+    "original_name": "【台南店】2022 山葉 R15Mv4 155 魔爪版 (雙碟/ABS+TCS/公司車/進檔快排) #8709",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T12:41:00.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 58XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115324205.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324211.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324212.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324199.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324218.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324204.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115324201.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2021,
     "model": "山葉YAMAHA MT-15(碟煞)(ABS)",
