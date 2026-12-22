@@ -1,6 +1,95 @@
 [
   {
     "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2021,
+    "model": "光陽 KRV 180 TCS",
+    "stock_number": "5963",
+    "price": 64999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-krv-180-tcs-5963",
+    "source_product_id": 18008189,
+    "original_name": "【花蓮店】2021 光陽 KRV 180 TCS #5963",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T10:39:14.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 38xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316007.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316009.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316010.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316005.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 BWS水冷 125",
+    "stock_number": "7987",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-山葉-bws水冷-125-7987",
+    "source_product_id": 18008172,
+    "original_name": "【花蓮店】2021 山葉 BWS水冷 125 #7987",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T10:35:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 43xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315650.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315651.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315648.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315647.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SR 125 CBS 雙碟",
+    "stock_number": "3628",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115315090.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-三陽-jet-sr-125-cbs-雙碟-3628",
+    "source_product_id": 18008168,
+    "original_name": "【桃園中壢店】2023 三陽 JET SR 125 CBS 雙碟 #3628",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T10:34:11.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 21,727 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115315090.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315097.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315091.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315092.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315094.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315096.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315093.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315095.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315098.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315089.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
     "brand": "SYM",
     "year": 2024,
     "model": "三陽 SL-158",
@@ -15302,34 +15391,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113516115.jpeg"
     ],
     "previous_price": 40000
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2018,
-    "model": "三陽 新迪爵 125 前碟後鼓",
-    "stock_number": "0983",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113398154.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2018-三陽-新迪爵-125-前碟後鼓-0983-",
-    "source_product_id": 17758113,
-    "original_name": "【桃園中壢店】2018 三陽 新迪爵 125 前碟後鼓 #0983",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-17T17:21:23.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 55,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113398154.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398156.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398155.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398157.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113398158.jpeg"
-    ]
   },
   {
     "store": "桃園中壢店",
