@@ -1,5 +1,45 @@
 [
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 JET SL 158 (ABS+TCS/碟煞)",
+    "stock_number": "7725",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115328641.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2025-三陽-jet-sl-158-abs-tcs-碟煞-7725",
+    "source_product_id": 18009633,
+    "original_name": "【台南店】2025 三陽 JET SL 158 (ABS+TCS/碟煞) #7725",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T14:25:16.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115328641.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328630.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328635.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328639.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328631.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328636.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328643.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328637.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328634.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328644.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328632.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328629.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328627.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328633.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328628.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328640.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115328642.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2019,
@@ -7276,36 +7316,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114579181.jpg",
       "https://cdn.store-assets.com/s/1336053/i/114579182.jpg",
       "https://cdn.store-assets.com/s/1336053/i/114579183.jpg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "PGO",
-    "year": 2020,
-    "model": "【新莊三重店】  PGO BON 125 ABS",
-    "stock_number": "0685",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114579148.jpg",
-    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2020-pgo-bon-125-abs-0685",
-    "source_product_id": 17902453,
-    "original_name": "優惠 【新北新莊店】【新莊三重店】 2020 PGO BON 125 ABS #0685",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T14:14:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 38000,
-    "mileage": "約 69XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114579148.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579149.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579150.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579151.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579152.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579154.jpg"
     ]
   },
   {
