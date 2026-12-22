@@ -1,5 +1,27 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2015,
+    "model": "光陽 金牌 125",
+    "stock_number": "2359",
+    "price": 31000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115343022.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2015-光陽-金牌-125-2359",
+    "source_product_id": 18011390,
+    "original_name": "【新北樹林店】2015 光陽 金牌 125 #2359",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T17:12:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 472XX 公里",
+    "image_urls": []
+  },
+  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2014,
@@ -4179,35 +4201,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115037383.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115037385.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115037387.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "HONDA",
-    "year": 2022,
-    "model": "本田 CB150R ABS 雙碟 貿易車",
-    "stock_number": "3721",
-    "price": 108000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115036089.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-本田-cb150r-abs-雙碟-貿易車-3721",
-    "source_product_id": 17972211,
-    "original_name": "【桃園中壢店】2022 本田 CB150R ABS 雙碟 貿易車 #3721",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T15:09:24.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 12,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115036089.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115036090.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115036093.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115036092.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115036091.jpeg"
     ]
   },
   {
@@ -13250,35 +13243,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113825727.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825728.jpg",
       "https://cdn.store-assets.com/s/1336053/i/113825729.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2015,
-    "model": "光陽 金牌 125",
-    "stock_number": "2359",
-    "price": 31000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825532.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2015-光陽-金牌-125-2359-1",
-    "source_product_id": 17809706,
-    "original_name": "【新北樹林店】2015 光陽 金牌 125 #2359",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-25T12:31:27.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 472XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825532.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825533.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825534.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825535.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825536.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825537.jpg"
     ]
   },
   {
