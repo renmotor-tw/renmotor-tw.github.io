@@ -1,5 +1,55 @@
 [
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "三陽 Woo 100 鼓煞",
+    "stock_number": "5026",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115358752.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2019-三陽-woo-100-鼓煞-5026",
+    "source_product_id": 18013418,
+    "original_name": "【台南店】2019 三陽 Woo 100 鼓煞#5026",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T20:43:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29,8XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115358752.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358765.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358756.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358766.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358761.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358758.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358759.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358745.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358751.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358757.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358750.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358755.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358753.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358763.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358746.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358762.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358760.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358769.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358754.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358768.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358764.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358749.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358743.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358744.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358748.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358747.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115358767.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2019,
@@ -2344,36 +2394,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115198992.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115198989.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115198996.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "HONDA",
-    "year": 2018,
-    "model": "本田 CRF 150L (倒叉/國際5檔/貿易商車)",
-    "stock_number": "8829",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115198463.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2018-本田-crf-150l-倒叉-國際5檔-貿易商車-8829",
-    "source_product_id": 17991400,
-    "original_name": "【新北樹林店】2018 本田 CRF 150L (倒叉/國際5檔/貿易商車)#8829",
-    "cc": 150,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-19T15:37:00.000+08:00",
-    "categories": [
-      "126-150",
-      "white-manual"
-    ],
-    "mileage": "約 74XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115198463.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115198461.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115198460.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115198459.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115198462.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115198458.jpeg"
     ]
   },
   {
@@ -13997,11 +14017,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
+    "compare_at_price": 58000,
     "source_published_at": "2026-11-24T15:18:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 58000,
     "mileage": "約 11XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113764555.jpeg",
