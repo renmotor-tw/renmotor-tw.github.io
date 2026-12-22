@@ -5013,7 +5013,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-13T14:32:49.000+08:00",
+    "source_published_at": "2026-12-13T14:32:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -9391,7 +9391,7 @@
     "year": 2023,
     "model": "光陽 KRV 180 MOTO",
     "stock_number": "5137",
-    "price": 64999,
+    "price": 62999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113405604.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-光陽-krv-180-moto-5137",
     "source_product_id": 17758858,
@@ -10055,7 +10055,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-03T19:40:14.000+08:00",
+    "source_published_at": "2026-12-03T19:40:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -15374,7 +15374,7 @@
     "year": 2018,
     "model": "山葉 BWSR 125",
     "stock_number": "5705",
-    "price": 38000,
+    "price": 34999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112657474.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2018-山葉-bwsr-125-5705",
     "source_product_id": 17499413,
@@ -15432,7 +15432,7 @@
     "year": 2024,
     "model": "光陽 LIKE 125",
     "stock_number": "6288",
-    "price": 52000,
+    "price": 49999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110418964.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2024-光陽-like-125-6288",
     "source_product_id": 17392589,
@@ -15462,7 +15462,7 @@
     "year": 2022,
     "model": "三陽 FIDDLE 125",
     "stock_number": "2118",
-    "price": 45000,
+    "price": 39999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111262007.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2022-三陽-fiddle-125-2118",
     "source_product_id": 17499431,
@@ -23198,11 +23198,11 @@
     "year": 2019,
     "model": "山葉 NEW CUXI 115 碟煞",
     "stock_number": "9818",
-    "price": 39999,
+    "price": 38888,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-new-cuxi-115-碟煞-9818",
     "source_product_id": 17734298,
-    "original_name": "【花蓮店】2019 山葉 NEW CUXI 115 碟煞#9818",
+    "original_name": "優惠 【花蓮店】2019 山葉 NEW CUXI 115 碟煞#9818",
     "cc": 115,
     "km": null,
     "warranty": true,
@@ -23211,6 +23211,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 39999,
     "mileage": "約 31xxx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
@@ -23218,7 +23219,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114983451.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114983450.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114983449.jpeg"
-    ]
+    ],
+    "previous_price": 39999
   },
   {
     "store": "台南店",
