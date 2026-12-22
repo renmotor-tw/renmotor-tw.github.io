@@ -7511,36 +7511,6 @@
   {
     "store": "新北新莊店",
     "brand": "YAMAHA",
-    "year": 2021,
-    "model": "【新莊三重店】 山葉 FORCE 155",
-    "stock_number": "1753",
-    "price": 59999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114579178.jpg",
-    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2021-山葉-force-155-1753-1",
-    "source_product_id": 17902457,
-    "original_name": "優惠 【新北新莊店】【新莊三重店】2021 山葉 FORCE 155 #1753",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T14:15:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 62000,
-    "mileage": "約 12XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114579178.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579179.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579180.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579181.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579182.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/114579183.jpg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "YAMAHA",
     "year": 2026,
     "model": "【新莊三重店】 山葉 勁戰七代 155 DX",
     "stock_number": "5276",
@@ -17341,6 +17311,34 @@
       "https://cdn.store-assets.com/s/1336053/i/112980931.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112980933.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112980935.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "GOGORO 3 PLUS",
+    "stock_number": "1198",
+    "price": 25000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112980045.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2019-gogoro-3-plus-1198-",
+    "source_product_id": 17711421,
+    "original_name": "【南台中店】2019 GOGORO 3 PLUS #1198",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-22T16:44:04.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 208XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112980045.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112980047.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112980046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112980049.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112980048.jpeg"
     ]
   },
   {
