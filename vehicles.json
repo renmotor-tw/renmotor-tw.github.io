@@ -1,5 +1,37 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 FORCE 155 雙碟",
+    "stock_number": "9855",
+    "price": 53000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115354716.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-山葉-force-155-雙碟-9855",
+    "source_product_id": 18012802,
+    "original_name": "優惠 【桃園中壢店】2019 山葉 FORCE 155 雙碟 #9855",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T19:41:35.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 56000,
+    "mileage": "約 10,401 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115354716.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354715.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354717.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354714.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354713.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354711.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354718.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115354712.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "SYM",
     "year": 2026,
@@ -2876,34 +2908,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115150547.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115150556.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115150550.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2026,
-    "model": "光陽 RTS R 165 TCS+ABS 雙碟 KEYLESS 電推",
-    "stock_number": "0237",
-    "price": 96000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115150534.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2026-光陽-rts-r-165-tcs-abs-雙碟-keyless-電推-0237",
-    "source_product_id": 17984290,
-    "original_name": "【新竹店】2026 光陽 RTS R 165 TCS+ABS 雙碟 KEYLESS 電推 #0237",
-    "cc": 165,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-18T14:13:18.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 5,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115150534.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150535.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150537.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150536.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150533.jpeg"
     ]
   },
   {
@@ -18087,35 +18091,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112833724.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112833720.jpeg"
     ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 NEW MANY 125 ABS 雙碟",
-    "stock_number": "5059",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112810955.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2020-光陽-new-many-125-abs-雙碟-5059",
-    "source_product_id": 17692602,
-    "original_name": "【新竹店】2020 光陽 NEW MANY 125 ABS 雙碟 #5059",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-07T19:57:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 34,483 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112810955.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112810956.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112810958.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112810957.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112810959.jpeg"
-    ],
-    "previous_price": 55000
   },
   {
     "store": "新竹店",
