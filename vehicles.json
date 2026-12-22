@@ -1,5 +1,33 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2012,
+    "model": "山葉 勁戰三代 125",
+    "stock_number": "876",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115344435.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2012-山葉-勁戰三代-125-876",
+    "source_product_id": 18011571,
+    "original_name": "【新北中和店】2012 山葉 勁戰三代 125 #876",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-22T17:38:01.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 47XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115344435.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115344434.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115344436.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115344437.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115344433.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2015,
