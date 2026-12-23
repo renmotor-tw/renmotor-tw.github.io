@@ -1,5 +1,117 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 FORCE2.0",
+    "stock_number": "7185",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115408295.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-山葉-force2-0-7185",
+    "source_product_id": 18020612,
+    "original_name": "【台中旗艦店】2022 山葉 FORCE2.0 #7185",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T14:10:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 12,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115408295.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408296.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408299.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408301.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能 GOGORO S2",
+    "stock_number": "1660",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115408191.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-睿能-gogoro-s2-1660",
+    "source_product_id": 18020607,
+    "original_name": "【台中旗艦店】2019 睿能 GOGORO S2 #1660",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T14:08:11.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 13XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115408191.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408193.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408196.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408197.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408198.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2023,
+    "model": "睿能 GOGORO PREMIUM",
+    "stock_number": "3567",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115408148.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-睿能-gogoro-premium-3567-",
+    "source_product_id": 18020599,
+    "original_name": "【台中旗艦店】2023 睿能 GOGORO PREMIUM #3567",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T14:06:48.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 15XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115408148.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408151.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408152.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408158.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2018,
+    "model": "睿能 GOGORO S2 cafe racer",
+    "stock_number": "2119",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115408043.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-睿能-gogoro-s2-cafe-racer-2119",
+    "source_product_id": 18020592,
+    "original_name": "【台中旗艦店】2018 睿能 GOGORO S2 cafe racer #2119",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T14:05:15.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 28XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115408043.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408044.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408045.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408049.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408050.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "GOGORO",
     "year": 2021,
