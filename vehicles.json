@@ -61,13 +61,13 @@
     "store": "新北樹林店",
     "brand": "YAMAHA",
     "year": 2022,
-    "model": "山葉 R15M V4",
+    "model": "山葉 R15M V4  (公司車)",
     "stock_number": "9698",
     "price": 83000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115432076.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新北樹林店-2022-山葉-r15m-v4-9698--1",
     "source_product_id": 18023895,
-    "original_name": "【新北樹林店】2022 山葉 R15M V4 #9698",
+    "original_name": "【新北樹林店】2022 山葉 R15M V4 #9698 (公司車)",
     "cc": 155,
     "km": null,
     "warranty": false,
@@ -91,6 +91,35 @@
       "https://cdn.store-assets.com/s/1336053/i/115432069.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115432073.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115432074.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 R15M V4  (公司車)",
+    "stock_number": "5373",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115431563.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-山葉-r15m-v4-5373",
+    "source_product_id": 18023859,
+    "original_name": "【新北樹林店】2025 山葉 R15M V4 #5373 (公司車)",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T19:21:00.000+08:00",
+    "categories": [
+      "white-manual"
+    ],
+    "mileage": "約 18XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115431563.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115431562.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115431565.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115431564.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115431566.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115431561.jpeg"
     ]
   },
   {
@@ -12308,34 +12337,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114013774.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013771.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013773.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2015,
-    "model": "山葉 R3 321 雙碟 (無ABS/公司車)",
-    "stock_number": "152",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2015-山葉-r3-321-雙碟-無abs-公司車-152",
-    "source_product_id": 17834497,
-    "original_name": "【台南店】2015 山葉 R3 321 雙碟 (無ABS/公司車) #152",
-    "cc": 321,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-28T19:40:36.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 97XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009424.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009422.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009423.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009420.jpeg"
     ]
   },
   {
