@@ -2996,58 +2996,6 @@
   },
   {
     "store": "南台中店",
-    "brand": "YAMAHA",
-    "year": 2024,
-    "model": "山葉 勁豪 125 鼓煞",
-    "stock_number": "0586",
-    "price": 46000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192268.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-山葉-勁豪-125-鼓煞-0586-",
-    "source_product_id": 17990560,
-    "original_name": "【南台中店】2024 山葉 勁豪 125 鼓煞 #0586",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-19T11:25:11.000+08:00",
-    "categories": [],
-    "mileage": "約 3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115192268.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192267.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192266.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192270.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192269.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "GOGORO",
-    "year": 2024,
-    "model": "GOGORO VIVA MIX BELT",
-    "stock_number": "0337",
-    "price": 39999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115192223.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2024-gogoro-viva-mix-belt-0337-",
-    "source_product_id": 17990531,
-    "original_name": "【南台中店】2024 GOGORO VIVA MIX BELT #0337",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-19T11:21:42.000+08:00",
-    "categories": [],
-    "mileage": "約 4XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115192223.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192222.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192221.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192224.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115192225.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
     "brand": "KYMCO",
     "year": 2021,
     "model": "光陽 GP 125 鼓煞",
@@ -9091,6 +9039,45 @@
     ]
   },
   {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 雷霆王 180 雙碟",
+    "stock_number": "6906",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114525926.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2017-光陽-雷霆王-180-雙碟-6906",
+    "source_product_id": 17895395,
+    "original_name": "【台南店】2017 光陽 雷霆王 180 雙碟#6906",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T19:44:52.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 217XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114525926.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525930.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525932.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525928.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525924.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525923.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525934.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525929.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525927.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525925.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525933.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525921.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525920.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525922.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525935.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525931.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "SUZUKI",
     "year": 2020,
@@ -12340,6 +12327,34 @@
     ]
   },
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 R3 321 雙碟 (無ABS/公司車)",
+    "stock_number": "152",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2015-山葉-r3-321-雙碟-無abs-公司車-152",
+    "source_product_id": 17834497,
+    "original_name": "【台南店】2015 山葉 R3 321 雙碟 (無ABS/公司車) #152",
+    "cc": 321,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T19:44:52.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 97XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114009424.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114009422.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114009423.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114009420.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2023,
@@ -14125,6 +14140,41 @@
       "https://cdn.store-assets.com/s/1336053/i/113782472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113782478.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113782480.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 勁戰五代125 (ABS)",
+    "stock_number": "1339",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2019-山葉-勁戰五代125-abs-1339-",
+    "source_product_id": 17803387,
+    "original_name": "【台南店】2019 山葉 勁戰五代125 (ABS) #1339",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T19:44:52.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 258XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779903.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779899.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779898.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779893.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779892.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779901.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113779900.jpeg"
     ]
   },
   {
@@ -23092,32 +23142,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110907529.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907531.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907532.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 Vinoora 小小兵 125 UBS",
-    "stock_number": "8532",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2023-山葉-vinoora-小小兵-125-ubs-8532",
-    "source_product_id": 17453755,
-    "original_name": "【南台中店】2023 山葉 Vinoora 小小兵 125 UBS #8532",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-23T15:18:31.000+08:00",
-    "categories": [],
-    "mileage": "約 113XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907044.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907045.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907048.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110907047.jpeg"
     ]
   },
   {
