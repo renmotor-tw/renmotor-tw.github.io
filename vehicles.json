@@ -1,5 +1,76 @@
 [
   {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 R15v4 (倒叉/ABS+TCS/碟煞/進檔快排/貿易商車)",
+    "stock_number": "7301",
+    "price": 78000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115392364.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-山葉-r15v4-倒叉-abs-tcs-碟煞-進檔快排-貿易商車-7301",
+    "source_product_id": 18019072,
+    "original_name": "【台南店】2022 山葉 R15v4 (倒叉/ABS+TCS/碟煞/進檔快排/貿易商車) #7301",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T12:53:26.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 24,6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115392364.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392368.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392370.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392372.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392365.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392366.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392371.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392361.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392369.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392367.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392360.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392373.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392362.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115392363.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉YAMAHA FORCE 155(碟煞)",
+    "stock_number": "9170",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115403607.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2018-山葉yamaha-force-155-碟煞-9170",
+    "source_product_id": 18019050,
+    "original_name": "【高雄店】2018 山葉YAMAHA FORCE 155(碟煞)#9170",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T12:46:17.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 33,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115403607.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403609.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403603.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403606.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403611.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403605.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403610.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403602.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403608.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115403604.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "SYM",
     "year": 2022,
@@ -13896,41 +13967,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113782472.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113782478.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113782480.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 勁戰五代125 (ABS)",
-    "stock_number": "1339",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2019-山葉-勁戰五代125-abs-1339-",
-    "source_product_id": 17803387,
-    "original_name": "【台南店】2019 山葉 勁戰五代125 (ABS) #1339",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T17:38:53.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 258XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779897.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779903.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779899.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779898.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779893.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779892.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779890.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779891.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779894.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779901.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779900.jpeg"
     ]
   },
   {
