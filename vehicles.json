@@ -1715,7 +1715,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-21T19:05:55.000+08:00",
+    "source_published_at": "2026-12-21T19:05:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -14948,34 +14948,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113592333.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592335.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113592334.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2017,
-    "model": "山葉 LIMI 115",
-    "stock_number": "9520",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113592174.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2017-山葉-limi-115-9520",
-    "source_product_id": 17779319,
-    "original_name": "【台中旗艦店】2017 山葉 LIMI 115 #9520",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-20T19:45:44.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 38,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113592174.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592175.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592176.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592177.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113592178.jpeg"
     ]
   },
   {
