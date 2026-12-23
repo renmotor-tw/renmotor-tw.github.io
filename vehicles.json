@@ -832,114 +832,116 @@
   },
   {
     "store": "花蓮店",
-    "brand": "GOGORO",
-    "year": 2019,
-    "model": "睿能 GOGORO S2",
-    "stock_number": "5282",
-    "price": 26000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316517.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2019-睿能-gogoro-s2-5282",
-    "source_product_id": 18008207,
-    "original_name": "【花蓮店】2019 睿能 GOGORO S2#5282",
-    "cc": null,
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 MT-15",
+    "stock_number": "3300",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/111342532.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-山葉-mt-15-3300",
+    "source_product_id": 17517188,
+    "original_name": "優惠 【花蓮店】2023 山葉 MT-15 #3300",
+    "cc": 155,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-22T10:44:31.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 68,XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115316517.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316519.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316518.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316520.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316516.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "GOGORO",
-    "year": 2017,
-    "model": "睿能 GOGORO 2 PLUS",
-    "stock_number": "3173",
-    "price": 22000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316278.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2017-睿能-gogoro-2-plus-3173",
-    "source_product_id": 18008199,
-    "original_name": "【花蓮店】2017 睿能 GOGORO 2 PLUS#3173",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-22T10:42:45.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 11,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115316278.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316286.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316283.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316282.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316281.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 KRV 180 TCS",
-    "stock_number": "5963",
-    "price": 64999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-krv-180-tcs-5963",
-    "source_product_id": 18008189,
-    "original_name": "【花蓮店】2021 光陽 KRV 180 TCS #5963",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-22T10:39:14.000+08:00",
+    "source_published_at": "2026-12-08T12:36:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "mileage": "約 38xx 公里",
+    "compare_at_price": 82000,
+    "mileage": "約 15XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316007.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316009.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316010.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115316005.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/111342532.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111342528.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111342534.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111342531.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111342535.jpeg"
+    ],
+    "previous_price": 79999
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 SL-158",
+    "stock_number": "1238",
+    "price": 92000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-1238",
+    "source_product_id": 18005366,
+    "original_name": "【花蓮店】2024 三陽 SL-158 #1238",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T19:34:43.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293053.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293055.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293054.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293052.jpeg"
     ]
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2021,
-    "model": "山葉 BWS水冷 125",
-    "stock_number": "7987",
-    "price": 59999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-山葉-bws水冷-125-7987",
-    "source_product_id": 18008172,
-    "original_name": "【花蓮店】2021 山葉 BWS水冷 125 #7987",
-    "cc": 125,
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 SL-158",
+    "stock_number": "9573",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-9573",
+    "source_product_id": 18005380,
+    "original_name": "【花蓮店】2024 三陽 SL-158 #9573",
+    "cc": 158,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-22T10:35:16.000+08:00",
+    "source_published_at": "2026-12-21T19:37:16.000+08:00",
     "categories": [
-      "up-to-125"
+      "151-249"
     ],
-    "mileage": "約 43xxx 公里",
+    "mileage": "約 14xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115315650.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115315651.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115315648.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115315647.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293203.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293205.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115293201.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 MMBCU",
+    "stock_number": "0562",
+    "price": 86000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-mmbcu-0562",
+    "source_product_id": 17874489,
+    "original_name": "【花蓮店】2023 三陽 MMBCU #0562",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-05T15:58:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 22xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359123.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359121.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359119.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359120.jpeg"
     ]
   },
   {
@@ -978,85 +980,87 @@
   {
     "store": "花蓮店",
     "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 SL-158",
-    "stock_number": "9573",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-9573",
-    "source_product_id": 18005380,
-    "original_name": "【花蓮店】2024 三陽 SL-158 #9573",
+    "year": 2023,
+    "model": "三陽 MMBCU",
+    "stock_number": "5706",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188344.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-三陽-mmbcu-5706",
+    "source_product_id": 17825144,
+    "original_name": "優惠 【花蓮店】2023 三陽 MMBCU #5706",
     "cc": 158,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:37:16.000+08:00",
+    "source_published_at": "2026-11-27T10:40:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "mileage": "約 14xxx 公里",
+    "compare_at_price": 85000,
+    "mileage": "約 26xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293203.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293205.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293202.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293201.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/114188344.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188345.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188347.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188346.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188342.jpeg"
+    ],
+    "previous_price": 85000
+  },
+  {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 FORCE 2.0",
+    "stock_number": "2277",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2025-山葉-force-2-0-2277",
+    "source_product_id": 17938864,
+    "original_name": "【花蓮店】2025 山葉 FORCE 2.0 #2277",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-11T15:48:02.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 13xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809475.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809479.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809480.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114809476.jpeg"
     ]
   },
   {
     "store": "花蓮店",
     "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 SL-158",
-    "stock_number": "1238",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-1238",
-    "source_product_id": 18005366,
-    "original_name": "【花蓮店】2024 三陽 SL-158 #1238",
+    "year": 2022,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "1683",
+    "price": 78000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2022-三陽-drg-158-tcs-七期-1683",
+    "source_product_id": 18001235,
+    "original_name": "【花蓮店】2022 三陽 DRG 158 TCS 七期#1683",
     "cc": 158,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:34:43.000+08:00",
+    "source_published_at": "2026-12-21T12:28:00.000+08:00",
     "categories": [
       "151-249"
     ],
     "mileage": "約 4xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293053.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293055.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293054.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115293052.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2026,
-    "model": "光陽 K1-150",
-    "stock_number": "0595",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2026-光陽-k1-150-0595",
-    "source_product_id": 18005311,
-    "original_name": "【花蓮店】2026 光陽 K1-150 #0595",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T19:29:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 14xx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115288903.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115288905.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115288907.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115288904.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115259239.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115259241.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115259240.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115259243.jpeg"
     ]
   },
   {
@@ -1510,30 +1514,30 @@
   },
   {
     "store": "花蓮店",
-    "brand": "SYM",
+    "brand": "KYMCO",
     "year": 2021,
-    "model": "三陽 NICE 100",
-    "stock_number": "6250",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-三陽-nice-100-6250",
-    "source_product_id": 18004803,
-    "original_name": "【花蓮店】2021 三陽 NICE 100 #6250",
-    "cc": 100,
+    "model": "光陽 KRV 180 TCS",
+    "stock_number": "5963",
+    "price": 64999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-krv-180-tcs-5963",
+    "source_product_id": 18008189,
+    "original_name": "【花蓮店】2021 光陽 KRV 180 TCS #5963",
+    "cc": 180,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T17:52:37.000+08:00",
+    "source_published_at": "2026-12-22T10:39:14.000+08:00",
     "categories": [
-      "up-to-125"
+      "151-249"
     ],
-    "mileage": "約 5xxx 公里",
+    "mileage": "約 38xx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287570.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287571.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287572.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287569.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115316006.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316007.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316009.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316010.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316005.jpeg"
     ]
   },
   {
@@ -1567,58 +1571,61 @@
   },
   {
     "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 KRV 180 MOTO",
+    "stock_number": "5137",
+    "price": 62999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113405604.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-光陽-krv-180-moto-5137",
+    "source_product_id": 17758858,
+    "original_name": "優惠 【花蓮店】2023 光陽 KRV 180 MOTO#5137",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-11-17T18:12:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 66000,
+    "mileage": "約 26xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113405604.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113405607.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113405608.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113405609.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113405605.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113405606.jpeg"
+    ],
+    "previous_price": 66000
+  },
+  {
+    "store": "花蓮店",
     "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 勁戰五代 125 雙碟",
-    "stock_number": "9776",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-山葉-勁戰五代-125-雙碟-9776",
-    "source_product_id": 18004696,
-    "original_name": "【花蓮店】2020 山葉 勁戰五代 125 雙碟 #9776",
+    "year": 2021,
+    "model": "山葉 BWS水冷 125",
+    "stock_number": "7987",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-山葉-bws水冷-125-7987",
+    "source_product_id": 18008172,
+    "original_name": "【花蓮店】2021 山葉 BWS水冷 125 #7987",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T17:32:20.000+08:00",
+    "source_published_at": "2026-12-22T10:35:16.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "mileage": "約 45xxx 公里",
+    "mileage": "約 43xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287330.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287328.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 雷霆S150 RACINGS ABS",
-    "stock_number": "0906",
-    "price": 43000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-雷霆s150-racings-abs-0906",
-    "source_product_id": 18004674,
-    "original_name": "【花蓮店】2021 光陽 雷霆S150 RACINGS ABS #0906",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T17:29:32.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 42xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287024.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287023.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287022.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287019.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115315649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315650.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315651.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315648.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115315647.jpeg"
     ]
   },
   {
@@ -4306,33 +4313,33 @@
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 MT-15",
-    "stock_number": "3300",
-    "price": 75000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111342532.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-山葉-mt-15-3300",
-    "source_product_id": 17517188,
-    "original_name": "優惠 【花蓮店】2023 山葉 MT-15 #3300",
-    "cc": 155,
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "3113",
+    "price": 58000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/110552598.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2021-三陽-drg-158-tcs-七期-3113",
+    "source_product_id": 17408506,
+    "original_name": "優惠 【花蓮店】2021 三陽 DRG 158 TCS 七期#3113",
+    "cc": 158,
     "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-08T12:36:00.000+08:00",
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-09-26T13:11:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "compare_at_price": 82000,
-    "mileage": "約 15XX 公里",
+    "compare_at_price": 65000,
+    "mileage": "約 48xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111342532.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111342528.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111342534.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111342531.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111342535.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/110552598.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110552596.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110552595.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110552599.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110552597.jpeg"
     ],
-    "previous_price": 79999
+    "previous_price": 65000
   },
   {
     "store": "高雄店",
@@ -6384,31 +6391,32 @@
   },
   {
     "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 MMBCU",
-    "stock_number": "0562",
-    "price": 86000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-mmbcu-0562",
-    "source_product_id": 17874489,
-    "original_name": "【花蓮店】2023 三陽 MMBCU #0562",
-    "cc": 158,
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 FORCE 155",
+    "stock_number": "2257",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-force-155-2257",
+    "source_product_id": 17758715,
+    "original_name": "【花蓮店】2019 山葉 FORCE 155#2257",
+    "cc": 155,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-05T15:58:00.000+08:00",
+    "source_published_at": "2026-11-17T17:52:00.000+08:00",
     "categories": [
       "151-249"
     ],
     "mileage": "約 22xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359123.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359121.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359119.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359120.jpeg"
-    ]
+      "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113404106.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113404110.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113404109.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113404105.jpeg"
+    ],
+    "previous_price": 58000
   },
   {
     "store": "台南店",
@@ -6457,33 +6465,31 @@
   },
   {
     "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 MMBCU",
-    "stock_number": "5706",
-    "price": 82000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188344.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-三陽-mmbcu-5706",
-    "source_product_id": 17825144,
-    "original_name": "優惠 【花蓮店】2023 三陽 MMBCU #5706",
-    "cc": 158,
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽 K1-150",
+    "stock_number": "0595",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2026-光陽-k1-150-0595",
+    "source_product_id": 18005311,
+    "original_name": "【花蓮店】2026 光陽 K1-150 #0595",
+    "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-27T10:40:00.000+08:00",
+    "source_published_at": "2026-12-21T19:29:00.000+08:00",
     "categories": [
-      "151-249"
+      "up-to-125"
     ],
-    "compare_at_price": 85000,
-    "mileage": "約 26xxx 公里",
+    "mileage": "約 14xx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114188344.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188345.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188347.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188346.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188342.jpeg"
-    ],
-    "previous_price": 85000
+      "https://cdn.store-assets.com/s/1336053/i/115288902.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288903.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288905.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288907.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115288904.jpeg"
+    ]
   },
   {
     "store": "新竹店",
@@ -9790,89 +9796,88 @@
   {
     "store": "花蓮店",
     "brand": "YAMAHA",
-    "year": 2025,
-    "model": "山葉 FORCE 2.0",
-    "stock_number": "2277",
-    "price": 82000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2025-山葉-force-2-0-2277",
-    "source_product_id": 17938864,
-    "original_name": "【花蓮店】2025 山葉 FORCE 2.0 #2277",
-    "cc": 155,
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "9776",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-山葉-勁戰五代-125-雙碟-9776",
+    "source_product_id": 18004696,
+    "original_name": "【花蓮店】2020 山葉 勁戰五代 125 雙碟 #9776",
+    "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-11T15:48:02.000+08:00",
+    "source_published_at": "2026-12-21T17:32:20.000+08:00",
     "categories": [
-      "151-249"
+      "up-to-125"
     ],
-    "mileage": "約 13xxx 公里",
+    "mileage": "約 45xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114809478.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114809475.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114809479.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114809480.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114809476.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽 DRG 158 TCS 七期",
-    "stock_number": "1683",
-    "price": 78000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2022-三陽-drg-158-tcs-七期-1683",
-    "source_product_id": 18001235,
-    "original_name": "【花蓮店】2022 三陽 DRG 158 TCS 七期#1683",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T12:28:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 4xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259239.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259241.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259240.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259243.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115287325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287328.jpeg"
     ]
   },
   {
     "store": "花蓮店",
     "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 KRV 180 MOTO",
-    "stock_number": "5137",
-    "price": 62999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113405604.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2023-光陽-krv-180-moto-5137",
-    "source_product_id": 17758858,
-    "original_name": "優惠 【花蓮店】2023 光陽 KRV 180 MOTO#5137",
-    "cc": 180,
+    "year": 2021,
+    "model": "光陽 雷霆S150 RACINGS ABS",
+    "stock_number": "0906",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-光陽-雷霆s150-racings-abs-0906",
+    "source_product_id": 18004674,
+    "original_name": "【花蓮店】2021 光陽 雷霆S150 RACINGS ABS #0906",
+    "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-17T18:12:00.000+08:00",
+    "source_published_at": "2026-12-21T17:29:32.000+08:00",
     "categories": [
-      "151-249"
+      "126-150"
     ],
-    "compare_at_price": 66000,
-    "mileage": "約 26xxx 公里",
+    "mileage": "約 42xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113405604.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113405607.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113405608.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113405609.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113405605.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113405606.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115287021.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287024.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287023.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287022.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287019.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 勁戰四代 125",
+    "stock_number": "3765",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113509755.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-山葉-勁戰四代-125-3765",
+    "source_product_id": 17769812,
+    "original_name": "優惠 【花蓮店】2017 山葉 勁戰四代 125#3765",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-11-19T13:24:00.000+08:00",
+    "categories": [
+      "up-to-125"
     ],
-    "previous_price": 66000
+    "compare_at_price": 45000,
+    "mileage": "約 37xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113509755.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113509759.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113509761.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113509762.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113509760.jpeg"
+    ],
+    "previous_price": 45000
   },
   {
     "store": "桃園中壢店",
@@ -11010,62 +11015,61 @@
   },
   {
     "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 DRG 158 TCS 七期",
-    "stock_number": "3113",
-    "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110552598.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2021-三陽-drg-158-tcs-七期-3113",
-    "source_product_id": 17408506,
-    "original_name": "優惠 【花蓮店】2021 三陽 DRG 158 TCS 七期#3113",
-    "cc": 158,
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 FORCE 155",
+    "stock_number": "6577",
+    "price": 38888,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/111851664.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-山葉-force-155-6577",
+    "source_product_id": 17582037,
+    "original_name": "優惠 【花蓮店】2017 山葉 FORCE 155#6577",
+    "cc": 155,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-26T13:11:00.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-10-21T17:36:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "compare_at_price": 65000,
-    "mileage": "約 48xxx 公里",
+    "compare_at_price": 48000,
+    "mileage": "約 44xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110552598.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110552596.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110552595.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110552599.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110552597.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/111851664.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111851666.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111851668.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111851667.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111851665.jpeg"
     ],
-    "previous_price": 65000
+    "previous_price": 48000
   },
   {
     "store": "花蓮店",
     "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 FORCE 155",
-    "stock_number": "2257",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-force-155-2257",
-    "source_product_id": 17758715,
-    "original_name": "【花蓮店】2019 山葉 FORCE 155#2257",
-    "cc": 155,
+    "year": 2016,
+    "model": "山葉 BWSR 125",
+    "stock_number": "9222",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114359442.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2016-山葉-bwsr-125-9222",
+    "source_product_id": 17874526,
+    "original_name": "【花蓮店】2016 山葉 BWSR 125 #9222",
+    "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-17T17:52:00.000+08:00",
+    "source_published_at": "2026-12-05T16:05:36.000+08:00",
     "categories": [
-      "151-249"
+      "up-to-125"
     ],
-    "mileage": "約 22xxx 公里",
+    "mileage": "約 18xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113404106.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113404110.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113404109.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113404105.jpeg"
-    ],
-    "previous_price": 58000
+      "https://cdn.store-assets.com/s/1336053/i/114359442.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359440.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359443.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359441.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114359439.jpeg"
+    ]
   },
   {
     "store": "台南店",
@@ -11103,32 +11107,32 @@
   {
     "store": "花蓮店",
     "brand": "YAMAHA",
-    "year": 2017,
-    "model": "山葉 FORCE 155",
-    "stock_number": "6577",
-    "price": 38888,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111851664.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-山葉-force-155-6577",
-    "source_product_id": 17582037,
-    "original_name": "優惠 【花蓮店】2017 山葉 FORCE 155#6577",
-    "cc": 155,
+    "year": 2018,
+    "model": "山葉 BWSR 125",
+    "stock_number": "5705",
+    "price": 34999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112657474.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2018-山葉-bwsr-125-5705",
+    "source_product_id": 17499413,
+    "original_name": "優惠 【花蓮店】2018 山葉 BWSR 125 #5705",
+    "cc": 125,
     "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-10-21T17:36:00.000+08:00",
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-10-09T17:04:00.000+08:00",
     "categories": [
-      "151-249"
+      "126-150"
     ],
-    "compare_at_price": 48000,
-    "mileage": "約 44xxx 公里",
+    "compare_at_price": 42000,
+    "mileage": "約 42xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111851664.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111851666.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111851668.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111851667.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111851665.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/112657474.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112657475.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112657473.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112657472.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112657471.jpeg"
     ],
-    "previous_price": 48000
+    "previous_price": 42000
   },
   {
     "store": "新竹店",
@@ -15191,33 +15195,31 @@
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2017,
-    "model": "山葉 勁戰四代 125",
-    "stock_number": "3765",
-    "price": 39999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113509755.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-山葉-勁戰四代-125-3765",
-    "source_product_id": 17769812,
-    "original_name": "優惠 【花蓮店】2017 山葉 勁戰四代 125#3765",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 NEW MANY 125",
+    "stock_number": "2927",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-光陽-new-many-125-2927",
+    "source_product_id": 17938931,
+    "original_name": "【花蓮店】2023 光陽 NEW MANY 125#2927",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-19T13:24:00.000+08:00",
+    "source_published_at": "2026-12-11T15:51:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 45000,
-    "mileage": "約 37xxx 公里",
+    "mileage": "約 36xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113509755.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113509759.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113509761.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113509762.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113509760.jpeg"
-    ],
-    "previous_price": 45000
+      "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811646.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811647.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114811643.jpeg"
+    ]
   },
   {
     "store": "新北新莊店",
@@ -15343,31 +15345,33 @@
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2016,
-    "model": "山葉 BWSR 125",
-    "stock_number": "9222",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114359442.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2016-山葉-bwsr-125-9222",
-    "source_product_id": 17874526,
-    "original_name": "【花蓮店】2016 山葉 BWSR 125 #9222",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 LIKE 125",
+    "stock_number": "6288",
+    "price": 49999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/110418964.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2024-光陽-like-125-6288",
+    "source_product_id": 17392589,
+    "original_name": "優惠 【花蓮店】2024 光陽 LIKE 125#6288",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-05T16:05:36.000+08:00",
+    "source_published_at": "2026-09-23T13:43:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "mileage": "約 18xxx 公里",
+    "compare_at_price": 56000,
+    "mileage": "約 21xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114359442.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359440.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359443.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359441.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114359439.jpeg"
-    ]
+      "https://cdn.store-assets.com/s/1336053/i/110418964.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110418969.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110418967.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110418966.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110418965.jpeg"
+    ],
+    "previous_price": 55000
   },
   {
     "store": "南台中店",
@@ -15769,94 +15773,6 @@
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 BWSR 125",
-    "stock_number": "5705",
-    "price": 34999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112657474.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2018-山葉-bwsr-125-5705",
-    "source_product_id": 17499413,
-    "original_name": "優惠 【花蓮店】2018 山葉 BWSR 125 #5705",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-09T17:04:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "compare_at_price": 42000,
-    "mileage": "約 42xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112657474.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112657475.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112657473.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112657472.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112657471.jpeg"
-    ],
-    "previous_price": 42000
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 NEW MANY 125",
-    "stock_number": "2927",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-光陽-new-many-125-2927",
-    "source_product_id": 17938931,
-    "original_name": "【花蓮店】2023 光陽 NEW MANY 125#2927",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-11T15:51:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 36xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811649.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811646.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811647.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811643.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2024,
-    "model": "光陽 LIKE 125",
-    "stock_number": "6288",
-    "price": 49999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110418964.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2024-光陽-like-125-6288",
-    "source_product_id": 17392589,
-    "original_name": "優惠 【花蓮店】2024 光陽 LIKE 125#6288",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-23T13:43:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 56000,
-    "mileage": "約 21xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110418964.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110418969.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110418967.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110418966.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110418965.jpeg"
-    ],
-    "previous_price": 55000
-  },
-  {
-    "store": "花蓮店",
     "brand": "SYM",
     "year": 2022,
     "model": "三陽 FIDDLE 125",
@@ -15887,6 +15803,36 @@
   },
   {
     "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 NEW CUXI 115 碟煞",
+    "stock_number": "9818",
+    "price": 38888,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-new-cuxi-115-碟煞-9818",
+    "source_product_id": 17734298,
+    "original_name": "優惠 【花蓮店】2019 山葉 NEW CUXI 115 碟煞#9818",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-11-13T14:52:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 39999,
+    "mileage": "約 31xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114983448.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114983451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114983450.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114983449.jpeg"
+    ],
+    "previous_price": 39999
+  },
+  {
+    "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2019,
     "model": "光陽 LIKE 125 ABS",
@@ -15914,6 +15860,64 @@
       "https://cdn.store-assets.com/s/1336053/i/113516115.jpeg"
     ],
     "previous_price": 40000
+  },
+  {
+    "store": "花蓮店",
+    "brand": "PGO",
+    "year": 2017,
+    "model": "PGO JBUBU 115",
+    "stock_number": "9081",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112653192.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-pgo-jbubu-115-9081",
+    "source_product_id": 17673609,
+    "original_name": "優惠 【花蓮店】2017 PGO JBUBU 115#9081",
+    "cc": 115,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-11-05T11:41:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 35000,
+    "mileage": "約 63xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112653192.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112653189.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112653190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112653191.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112653188.jpeg"
+    ],
+    "previous_price": 35000
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 NICE 100",
+    "stock_number": "6250",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-三陽-nice-100-6250",
+    "source_product_id": 18004803,
+    "original_name": "【花蓮店】2021 三陽 NICE 100 #6250",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-21T17:52:37.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115287569.jpeg"
+    ]
   },
   {
     "store": "桃園中壢店",
@@ -17289,33 +17293,31 @@
   },
   {
     "store": "花蓮店",
-    "brand": "PGO",
-    "year": 2017,
-    "model": "PGO JBUBU 115",
-    "stock_number": "9081",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112653192.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-pgo-jbubu-115-9081",
-    "source_product_id": 17673609,
-    "original_name": "優惠 【花蓮店】2017 PGO JBUBU 115#9081",
-    "cc": 115,
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能 GOGORO S2",
+    "stock_number": "5282",
+    "price": 26000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316517.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2019-睿能-gogoro-s2-5282",
+    "source_product_id": 18008207,
+    "original_name": "【花蓮店】2019 睿能 GOGORO S2#5282",
+    "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-11-05T11:41:00.000+08:00",
+    "source_published_at": "2026-12-22T10:44:31.000+08:00",
     "categories": [
-      "up-to-125"
+      "electric"
     ],
-    "compare_at_price": 35000,
-    "mileage": "約 63xxx 公里",
+    "mileage": "約 68,XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112653192.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112653189.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112653190.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112653191.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112653188.jpeg"
-    ],
-    "previous_price": 35000
+      "https://cdn.store-assets.com/s/1336053/i/115316517.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316519.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316518.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316520.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316516.jpeg"
+    ]
   },
   {
     "store": "高雄店",
@@ -18712,33 +18714,31 @@
   },
   {
     "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 XSENSE 紳士 125",
-    "stock_number": "7966",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113402367.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2021-三陽-xsense-紳士-125-7966",
-    "source_product_id": 17758658,
-    "original_name": "優惠 【花蓮店】2021 光陽 XSENSE 紳士 125#7966",
-    "cc": 125,
+    "brand": "GOGORO",
+    "year": 2017,
+    "model": "睿能 GOGORO 2 PLUS",
+    "stock_number": "3173",
+    "price": 22000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115316278.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2017-睿能-gogoro-2-plus-3173",
+    "source_product_id": 18008199,
+    "original_name": "【花蓮店】2017 睿能 GOGORO 2 PLUS#3173",
+    "cc": null,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-17T17:49:00.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-22T10:42:45.000+08:00",
     "categories": [
-      "up-to-125"
+      "electric"
     ],
-    "compare_at_price": 39999,
-    "mileage": "約 28xxx 公里",
+    "mileage": "約 11,XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113402367.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113402369.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113402370.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113402368.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113402366.jpeg"
-    ],
-    "previous_price": 39999
+      "https://cdn.store-assets.com/s/1336053/i/115316278.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316286.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316283.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316282.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115316281.jpeg"
+    ]
   },
   {
     "store": "高雄店",
@@ -21655,30 +21655,32 @@
   {
     "store": "花蓮店",
     "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 新名流 125 鼓煞",
-    "stock_number": "5806",
-    "price": 34000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-光陽-新名流-125-鼓煞-5806",
-    "source_product_id": 17855949,
-    "original_name": "【花蓮店】2020 光陽 新名流 125 鼓煞 #5806",
+    "year": 2021,
+    "model": "光陽 XSENSE 紳士 125",
+    "stock_number": "7966",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113402367.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2021-三陽-xsense-紳士-125-7966",
+    "source_product_id": 17758658,
+    "original_name": "優惠 【花蓮店】2021 光陽 XSENSE 紳士 125#7966",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T16:26:00.000+08:00",
+    "source_published_at": "2026-11-17T17:49:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "mileage": "約 29xxx 公里",
+    "compare_at_price": 39999,
+    "mileage": "約 28xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188544.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188546.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188543.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188541.jpeg"
-    ]
+      "https://cdn.store-assets.com/s/1336053/i/113402367.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113402369.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113402370.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113402368.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113402366.jpeg"
+    ],
+    "previous_price": 39999
   },
   {
     "store": "桃園中壢店",
@@ -21837,6 +21839,34 @@
     "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2020,
+    "model": "光陽 新名流 125 鼓煞",
+    "stock_number": "5806",
+    "price": 34000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-光陽-新名流-125-鼓煞-5806",
+    "source_product_id": 17855949,
+    "original_name": "【花蓮店】2020 光陽 新名流 125 鼓煞 #5806",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-16T16:26:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188544.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188543.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114188541.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2020,
     "model": "光陽 新名流 125 碟煞",
     "stock_number": "2535",
     "price": 33000,
@@ -21922,36 +21952,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112323890.jpeg"
     ],
     "previous_price": 36000
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 超級金牌",
-    "stock_number": "3157",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111101732.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-光陽-超級金牌-3157",
-    "source_product_id": 17478297,
-    "original_name": "優惠 【花蓮店】2017 光陽 超級金牌 #3157",
-    "cc": null,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-06T15:52:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 34000,
-    "mileage": "約 41xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111101732.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111101736.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111101737.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111101733.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111101735.jpeg"
-    ],
-    "previous_price": 34000
   },
   {
     "store": "台中太平店",
@@ -22569,32 +22569,32 @@
   {
     "store": "花蓮店",
     "brand": "KYMCO",
-    "year": 2016,
-    "model": "光陽 GP125 鼓煞",
-    "stock_number": "7610",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113182273.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2016-三陽-gp125-鼓煞-7610",
-    "source_product_id": 17734434,
-    "original_name": "優惠 【花蓮店】2016 光陽 GP125 鼓煞#7610",
-    "cc": 125,
+    "year": 2017,
+    "model": "光陽 超級金牌",
+    "stock_number": "3157",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/111101732.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2017-光陽-超級金牌-3157",
+    "source_product_id": 17478297,
+    "original_name": "優惠 【花蓮店】2017 光陽 超級金牌 #3157",
+    "cc": null,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T00:47:18.000+08:00",
+    "source_published_at": "2026-10-06T15:52:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 29999,
-    "mileage": "約 13x 公里",
+    "compare_at_price": 34000,
+    "mileage": "約 41xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113182273.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182271.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182269.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182270.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113182272.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/111101732.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111101736.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111101737.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111101733.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111101735.jpeg"
     ],
-    "previous_price": 29999
+    "previous_price": 34000
   },
   {
     "store": "新北新莊店",
@@ -23476,33 +23476,33 @@
   },
   {
     "store": "花蓮店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 NEW CUXI 115 碟煞",
-    "stock_number": "9818",
-    "price": 38888,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-new-cuxi-115-碟煞-9818",
-    "source_product_id": 17734298,
-    "original_name": "優惠 【花蓮店】2019 山葉 NEW CUXI 115 碟煞#9818",
-    "cc": 115,
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 GP125 鼓煞",
+    "stock_number": "7610",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113182273.jpeg",
+    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2016-三陽-gp125-鼓煞-7610",
+    "source_product_id": 17734434,
+    "original_name": "優惠 【花蓮店】2016 光陽 GP125 鼓煞#7610",
+    "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-13T14:52:00.000+08:00",
+    "source_published_at": "2026-12-16T00:47:18.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 39999,
-    "mileage": "約 31xxx 公里",
+    "compare_at_price": 29999,
+    "mileage": "約 13x 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114983447.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114983448.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114983451.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114983450.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114983449.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/113182273.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113182271.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113182269.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113182270.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113182272.jpeg"
     ],
-    "previous_price": 39999
+    "previous_price": 29999
   },
   {
     "store": "台南店",
