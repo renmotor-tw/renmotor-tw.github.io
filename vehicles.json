@@ -2,6 +2,39 @@
   {
     "store": "高雄店",
     "brand": "GOGORO",
+    "year": 2021,
+    "model": "睿能GOGORO VIVA MIX(碟煞)(皮帶)",
+    "stock_number": "1603",
+    "price": 32000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115405813.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2021-睿能gogoro-viva-mix-碟煞-皮帶-1603",
+    "source_product_id": 18019750,
+    "original_name": "【高雄店】2021 睿能GOGORO VIVA MIX(碟煞)(皮帶)#1603",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T13:21:51.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 10,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115405813.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405816.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405811.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405814.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405812.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405810.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405809.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405808.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405807.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115405815.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "GOGORO",
     "year": 2023,
     "model": "睿能GOGORO VIVA XL(碟煞)(皮帶)",
     "stock_number": "3681",
