@@ -1,6 +1,64 @@
 [
   {
     "store": "新北樹林店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 NEW MANY 125",
+    "stock_number": "6803",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115436293.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2019-光陽-new-many-125-6803-1",
+    "source_product_id": 18024714,
+    "original_name": "【新北樹林店】2019 光陽 NEW MANY 125 #6803",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T18:48:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 259XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115436293.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115436297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115436295.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115436298.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115436296.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115436294.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "PGO",
+    "year": 2021,
+    "model": "PGO TIGRA 彪虎 200",
+    "stock_number": "2286",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115435224.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2021-pgo-tigra-彪虎-200-2286",
+    "source_product_id": 18024534,
+    "original_name": "【新北樹林店】2021 PGO TIGRA 彪虎 200 #2286",
+    "cc": 200,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T18:42:57.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 314XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115435224.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115435225.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115435219.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115435222.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115435221.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115435220.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
     "brand": "YAMAHA",
     "year": 2022,
     "model": "山葉 R15M V4",
@@ -3750,35 +3808,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2019,
-    "model": "光陽 NEW MANY 125",
-    "stock_number": "6803",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115113678.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2019-光陽-new-many-125-6803",
-    "source_product_id": 17980631,
-    "original_name": "【新北樹林店】2019 光陽 NEW MANY 125 #6803",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-17T19:38:55.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 259XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115113678.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115113683.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115113680.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115113679.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115113681.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115113682.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "SYM",
     "year": 2023,
     "model": "三陽 JET SL 125 ABS + TCS",
@@ -4210,7 +4239,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T20:52:46.000+08:00",
+    "source_published_at": "2026-12-16T20:52:00.000+08:00",
     "categories": [
       "126-150"
     ],
