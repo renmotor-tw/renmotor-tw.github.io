@@ -1,5 +1,33 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 4MICA 125",
+    "stock_number": "3381",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115408380.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2024-三陽-4mica-125-3381",
+    "source_product_id": 18020651,
+    "original_name": "【台中太平店】2024 三陽 4MICA 125 #3381",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T14:15:38.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 16,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115408380.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408381.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408379.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115408378.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2022,
