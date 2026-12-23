@@ -19569,35 +19569,6 @@
   {
     "store": "新北新莊店",
     "brand": "SYM",
-    "year": 2026,
-    "model": "【新莊三重店】 三陽 全新迪爵 碟煞 CBS",
-    "stock_number": "8893",
-    "price": 58000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112484408.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北新莊店-2026-三陽-全新迪爵-碟煞-cbs-8893",
-    "source_product_id": 17653389,
-    "original_name": "【新北新莊店】【新莊三重店】2026 三陽 全新迪爵 碟煞 CBS #8893",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-02T17:26:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 18XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112484408.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484409.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484411.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484410.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484412.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484407.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "SYM",
     "year": 2017,
     "model": "【新莊三重店】 三陽 Z1 ATTILA 125",
     "stock_number": "5966",
@@ -23271,6 +23242,32 @@
       "https://cdn.store-assets.com/s/1336053/i/110907529.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907531.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110907532.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 Vinoora 小小兵 125 UBS",
+    "stock_number": "8532",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2023-山葉-vinoora-小小兵-125-ubs-8532",
+    "source_product_id": 17453755,
+    "original_name": "【南台中店】2023 山葉 Vinoora 小小兵 125 UBS #8532",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-23T15:18:31.000+08:00",
+    "categories": [],
+    "mileage": "約 113XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/110907046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110907044.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110907045.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110907048.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110907047.jpeg"
     ]
   },
   {
