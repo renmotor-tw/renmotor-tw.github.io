@@ -1,5 +1,41 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 R15M V4",
+    "stock_number": "9698",
+    "price": 83000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115432076.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2022-山葉-r15m-v4-9698--1",
+    "source_product_id": 18023895,
+    "original_name": "【新北樹林店】2022 山葉 R15M V4 #9698",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T18:14:00.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 178XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115432076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432080.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432079.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432070.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432072.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432069.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115432074.jpeg"
+    ]
+  },
+  {
     "store": "台中太平店",
     "brand": "SYM",
     "year": 2024,
@@ -3397,7 +3433,7 @@
     "year": 2021,
     "model": "三陽 新迪爵 125 碟煞",
     "stock_number": "0993",
-    "price": 42000,
+    "price": 36000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115149998.jpeg",
     "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-三陽-新迪爵-125-碟煞-0993",
     "source_product_id": 17984209,
@@ -3406,7 +3442,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-18T14:04:03.000+08:00",
+    "source_published_at": "2026-12-18T14:04:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -3417,7 +3453,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115150009.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115150014.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115150003.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "新北中和店",
@@ -3738,36 +3775,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115113679.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115113681.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115113682.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "YAMAHA",
-    "year": 2022,
-    "model": "山葉 R15M V4",
-    "stock_number": "9698",
-    "price": 83000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115112685.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2022-山葉-r15m-v4-9698-",
-    "source_product_id": 17980554,
-    "original_name": "【新北樹林店】2022 山葉 R15M V4 #9698",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-17T19:28:09.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 178XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115112685.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115112686.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115112683.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115112687.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115112688.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115112684.jpeg"
     ]
   },
   {
