@@ -1,5 +1,71 @@
 [
   {
+    "store": "高雄店",
+    "brand": "GOGORO",
+    "year": 2023,
+    "model": "睿能GOGORO VIVA XL(碟煞)(皮帶)",
+    "stock_number": "3681",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115404916.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-睿能gogoro-viva-xl-碟煞-皮帶-3681",
+    "source_product_id": 18019353,
+    "original_name": "【高雄店】2023 睿能GOGORO VIVA XL(碟煞)(皮帶)#3681",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-23T13:09:54.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 11,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115404916.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404917.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404913.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404914.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404915.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404918.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404919.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404912.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404910.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404911.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2026,
+    "model": "山葉YAMAHA 勁戰七代155(碟煞)(ABS/TCS/KEYLESS)",
+    "stock_number": "2617",
+    "price": 96000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115404110.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2026-山葉yamaha-勁戰七代155-碟煞-abs-tcs-keyless-2617",
+    "source_product_id": 18019145,
+    "original_name": "【高雄店】2026 山葉YAMAHA 勁戰七代155(碟煞)(ABS/TCS/KEYLESS)#2617",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-23T13:01:48.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 1,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115404110.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404115.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404112.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404114.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404111.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404116.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404119.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404117.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404113.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115404118.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2022,
