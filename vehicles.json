@@ -20044,7 +20044,7 @@
     "year": 2020,
     "model": "山葉 勁戰六代 125",
     "stock_number": "5321",
-    "price": 66000,
+    "price": 64000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112226578.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2020-山葉-勁戰六代-125-5321",
     "source_product_id": 17622991,
@@ -20064,7 +20064,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112226582.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112226579.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112226581.jpeg"
-    ]
+    ],
+    "previous_price": 66000
   },
   {
     "store": "桃園中壢店",
