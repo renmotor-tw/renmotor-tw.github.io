@@ -23045,11 +23045,11 @@
     "km": null,
     "warranty": false,
     "as_is": true,
+    "compare_at_price": 30000,
     "source_published_at": "2026-10-01T10:56:00.000+08:00",
     "categories": [
       "electric"
     ],
-    "compare_at_price": 30000,
     "mileage": "約 297XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110825523.jpeg",
