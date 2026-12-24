@@ -21314,6 +21314,35 @@
   {
     "store": "新北新莊店",
     "brand": "YAMAHA",
+    "year": 2021,
+    "model": "【新莊三重店】 山葉 SMAX 155 LED ABS",
+    "stock_number": "7658",
+    "price": 56000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/111788364.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2021-山葉-smax-155-led-abs-7658",
+    "source_product_id": 17573450,
+    "original_name": "【新北新莊店】【新莊三重店】2021 山葉 SMAX 155 LED ABS #7658",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T19:41:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 39XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/111788364.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111788362.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111788363.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111788359.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111788360.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/111788361.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "YAMAHA",
     "year": 2019,
     "model": "【新莊三重店】 山葉 勁戰五代 125 ABS",
     "stock_number": "3219",
