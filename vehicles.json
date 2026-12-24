@@ -1,6 +1,175 @@
 [
   {
     "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 全新迪爵 125 CBS 前碟後鼓",
+    "stock_number": "5013",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485282.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-三陽-全新迪爵-125-cbs-前碟後鼓-5013-",
+    "source_product_id": 18031571,
+    "original_name": "【桃園中壢店】2023 三陽 全新迪爵 125 CBS 前碟後鼓 #5013",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:32:57.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 19,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485282.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485286.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485285.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485284.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485283.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "其他",
+    "year": 2021,
+    "model": "NEW J-BUBU 125 ABS 雙碟",
+    "stock_number": "5531",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485222.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-new-j-bubu-125-abs-雙碟-5531-",
+    "source_product_id": 18031563,
+    "original_name": "【桃園中壢店】2021 NEW J-BUBU 125 ABS 雙碟 #5531",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:31:31.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 6,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485222.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485225.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485226.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485223.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485224.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 GP125 ABS",
+    "stock_number": "1296",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485182.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-光陽-gp125-abs-1296",
+    "source_product_id": 18031561,
+    "original_name": "【新北中和店】2020 光陽 GP125 ABS #1296",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:30:49.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 13XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485182.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485183.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485181.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485180.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485179.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 NEW CUXI 115 前碟後鼓",
+    "stock_number": "8891",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485139.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-new-cuxi-115-前碟後鼓-8891-",
+    "source_product_id": 18031560,
+    "original_name": "【桃園中壢店】2020 山葉 NEW CUXI 115 前碟後鼓 #8891",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:30:03.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485139.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485135.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485133.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485136.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485134.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 4MICA 125 ABS 前碟後鼓",
+    "stock_number": "6372",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485086.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-4mica-125-abs-前碟後鼓-6372-",
+    "source_product_id": 18031555,
+    "original_name": "【桃園中壢店】2024 三陽 4MICA 125 ABS 前碟後鼓 #6372",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:28:35.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485086.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485085.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485088.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485089.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485087.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 SMAX 2.0 155 ABS 雙碟",
+    "stock_number": "9801",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485013.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-山葉-smax-2-0-155-abs-雙碟-9801-",
+    "source_product_id": 18031551,
+    "original_name": "優惠 【桃園中壢店】2018 山葉 SMAX 2.0 155 ABS 雙碟 #9801",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:27:15.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 55000,
+    "mileage": "約 20,618 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115485013.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485016.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115485017.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2018,
     "model": "山葉 勁戰五代 125 雙碟",
