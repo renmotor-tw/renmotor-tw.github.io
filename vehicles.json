@@ -1,5 +1,145 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2021,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "7878",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115480818.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-三陽-drg-158-tcs-七期-7878",
+    "source_product_id": 18031145,
+    "original_name": "【台中旗艦店】2021 三陽 DRG 158 TCS 七期 #7878",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:20:29.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 36,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115480818.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480826.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480817.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480819.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480820.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 MANY 110 碟煞",
+    "stock_number": "0575",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115480684.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-光陽-many-110-碟煞-0575",
+    "source_product_id": 18031137,
+    "original_name": "【台中旗艦店】2022 光陽 MANY 110 碟煞 #0575",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:19:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 10,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115480684.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480702.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480688.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480687.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 LIKE 125 ABS",
+    "stock_number": "3130",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115480565.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-光陽-like-125-abs-3130",
+    "source_product_id": 18031125,
+    "original_name": "【台中旗艦店】2019 光陽 LIKE 125 ABS #3130",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:18:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 39,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115480565.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480574.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480566.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480575.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480567.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 雷霆S150 RACINGS 雙碟",
+    "stock_number": "0272",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115480451.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-光陽-雷霆s150-racings-雙碟-0272",
+    "source_product_id": 18031118,
+    "original_name": "【台中旗艦店】2019 光陽 雷霆S150 RACINGS 雙碟 #0272",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:17:08.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 45,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115480451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480455.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480456.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SL 125 ABS+TCS",
+    "stock_number": "9666",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115480295.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-三陽-jet-sl-125-abs-tcs-9666",
+    "source_product_id": 18031109,
+    "original_name": "【台中旗艦店】2023 三陽 JET SL 125 ABS+TCS #9666",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:15:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 39,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115480295.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480302.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480296.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480297.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115480298.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "PGO",
     "year": 2023,
@@ -14,7 +154,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-24T11:07:42.000+08:00",
+    "source_published_at": "2026-12-24T11:07:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -4774,39 +4914,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110552597.jpeg"
     ],
     "previous_price": 65000
-  },
-  {
-    "store": "高雄店",
-    "brand": "SUZUKI",
-    "year": 2026,
-    "model": "鈴木SUZUKI NEW NEX 125(碟煞)",
-    "stock_number": "0665",
-    "price": 59999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115026745.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2026-鈴木suzuki-new-nex-125-碟煞-0665",
-    "source_product_id": 17970936,
-    "original_name": "【高雄店】2026 鈴木SUZUKI NEW NEX 125(碟煞)#0665",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": false,
-    "source_published_at": "2026-12-16T11:35:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 1,3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115026745.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026751.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026749.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026747.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026746.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026743.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026750.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026742.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026744.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115026748.jpeg"
-    ]
   },
   {
     "store": "高雄店",
