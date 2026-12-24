@@ -1,6 +1,34 @@
 [
   {
     "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "8122",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115512083.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-drg-158-tcs-七期-8122",
+    "source_product_id": 18034462,
+    "original_name": "【花蓮店】2023 三陽 DRG 158 TCS 七期 #8122",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T18:46:10.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 23xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115512083.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115512086.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115512084.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115512085.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115512082.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
     "brand": "KYMCO",
     "year": 2012,
     "model": "光陽 MANY 110 碟煞",
@@ -15850,34 +15878,6 @@
     ]
   },
   {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 NEW MANY 125",
-    "stock_number": "2927",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-光陽-new-many-125-2927",
-    "source_product_id": 17938931,
-    "original_name": "【花蓮店】2023 光陽 NEW MANY 125#2927",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-11T15:51:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 36xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114811644.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811649.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811646.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811647.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811643.jpeg"
-    ]
-  },
-  {
     "store": "新北新莊店",
     "brand": "KYMCO",
     "year": 2024,
@@ -22059,34 +22059,6 @@
     ]
   },
   {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 NICE 100",
-    "stock_number": "6250",
-    "price": 29999,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2021-三陽-nice-100-6250",
-    "source_product_id": 18004803,
-    "original_name": "【花蓮店】2021 三陽 NICE 100 #6250",
-    "cc": 100,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T17:52:37.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 5xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115287568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287570.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287571.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287572.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115287569.jpeg"
-    ]
-  },
-  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2024,
@@ -22324,34 +22296,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113402366.jpeg"
     ],
     "previous_price": 39999
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2020,
-    "model": "光陽 新名流 125 鼓煞",
-    "stock_number": "5806",
-    "price": 34000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-光陽-新名流-125-鼓煞-5806",
-    "source_product_id": 17855949,
-    "original_name": "【花蓮店】2020 光陽 新名流 125 鼓煞 #5806",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T16:26:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 29xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114188542.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188544.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188546.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188543.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114188541.jpeg"
-    ]
   },
   {
     "store": "台中太平店",
