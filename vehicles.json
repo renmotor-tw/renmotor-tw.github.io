@@ -2,6 +2,34 @@
   {
     "store": "花蓮店",
     "brand": "KYMCO",
+    "year": 2012,
+    "model": "光陽 MANY 110 碟煞",
+    "stock_number": "189",
+    "price": 18000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511857.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2012-光陽-many-110-碟煞-189",
+    "source_product_id": 18034447,
+    "original_name": "【花蓮店】2012 光陽 MANY 110 碟煞 #189",
+    "cc": 110,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-24T18:39:24.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 62xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115511857.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511853.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511854.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511855.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511852.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "KYMCO",
     "year": 2023,
     "model": "光陽 KRV MOTO",
     "stock_number": "7905",
@@ -14509,6 +14537,43 @@
       "https://cdn.store-assets.com/s/1336053/i/113779894.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113779901.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113779900.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 勁豪125 (前碟後鼓)",
+    "stock_number": "9395",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113778961.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-山葉-勁豪125-前碟後鼓-9395",
+    "source_product_id": 17803107,
+    "original_name": "【台南店】2016 山葉 勁豪125 (前碟後鼓) #9395",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T18:30:18.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 353XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113778961.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778956.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778963.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778965.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778962.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778960.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778968.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778964.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778969.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778967.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778957.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778955.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113778958.jpeg"
     ]
   },
   {
