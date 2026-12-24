@@ -1,6 +1,45 @@
 [
   {
     "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2014,
+    "model": "光陽 GP 125 鼓煞",
+    "stock_number": "816",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115517006.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2014-光陽-gp-125-鼓煞-816",
+    "source_product_id": 18035074,
+    "original_name": "【台南店】 2014 光陽 GP 125 鼓煞 #816",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T21:14:40.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 328XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115517006.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517013.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517011.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517008.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517003.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517009.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517010.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517007.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517005.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517002.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517000.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517012.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517004.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115517001.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "YAMAHA",
     "year": 2024,
     "model": "山葉 R15V4 155 (ABS+TCS/貿易商車/國際六檔)",
