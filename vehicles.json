@@ -7482,51 +7482,6 @@
     ]
   },
   {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 勁豪125 (鼓煞)",
-    "stock_number": "2520",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114811089.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2018-山葉-勁豪125-鼓煞-2520",
-    "source_product_id": 17938874,
-    "original_name": "【台南店】2018 山葉 勁豪125 (鼓煞) #2520",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-11T15:48:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 202XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114811089.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811082.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811081.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811087.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811075.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811079.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811068.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811083.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811067.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811088.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811070.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811072.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811080.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811086.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811077.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811078.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811073.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811076.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811085.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811069.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811071.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114811074.jpeg"
-    ]
-  },
-  {
     "store": "新竹店",
     "brand": "SYM",
     "year": 2025,
@@ -19117,35 +19072,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112721909.jpeg"
     ],
     "previous_price": 88000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2015,
-    "model": "山葉 勁戰三代 125",
-    "stock_number": "5690",
-    "price": 32000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112683248.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2015-山葉-勁戰三代-125-5690",
-    "source_product_id": 17677045,
-    "original_name": "【台中旗艦店】2015 山葉 勁戰三代 125 #5690",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-05T19:34:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 54,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112683248.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112683250.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112683253.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112683251.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112683249.jpeg"
-    ],
-    "previous_price": 35000
   },
   {
     "store": "台中旗艦店",
