@@ -1,6 +1,90 @@
 [
   {
     "store": "花蓮店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 KRV MOTO",
+    "stock_number": "7905",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511236.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-光陽-krv-moto-7905",
+    "source_product_id": 18034379,
+    "original_name": "【花蓮店】2023 光陽 KRV MOTO #7905",
+    "cc": 180,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T18:18:26.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 9xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115511236.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511235.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511238.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511239.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511237.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2018,
+    "model": "三陽 Z1",
+    "stock_number": "1911",
+    "price": 25000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511118.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2018-三陽-z1-1911",
+    "source_product_id": 18034369,
+    "original_name": "【花蓮店】2018 三陽 Z1 #1911",
+    "cc": null,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T18:15:36.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 29xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115511118.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511119.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511121.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511120.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511117.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET SR 125 ABS",
+    "stock_number": "6378",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511087.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2020-三陽-jet-sr-125-abs-6378",
+    "source_product_id": 18034361,
+    "original_name": "【花蓮店】2020 三陽 JET SR 125 ABS #6378",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T18:12:53.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 30xxx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115511087.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511084.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511086.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511088.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115511083.jpeg"
+    ]
+  },
+  {
+    "store": "花蓮店",
     "brand": "SYM",
     "year": 2023,
     "model": "三陽 野狼傳奇 125",
