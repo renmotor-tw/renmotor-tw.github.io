@@ -1751,37 +1751,6 @@
     ]
   },
   {
-    "store": "新北新莊店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "【新莊三重店】 三陽 MMBCU",
-    "stock_number": "1057",
-    "price": 92000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115332616.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2025-三陽-mmbcu-1057",
-    "source_product_id": 18010019,
-    "original_name": "【新北新莊店】【新莊三重店】2025 三陽 MMBCU #1057",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-22T15:07:56.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 74XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115332616.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332617.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332615.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332619.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332620.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332618.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332613.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115332612.jpeg"
-    ]
-  },
-  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2025,
@@ -2298,7 +2267,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:15:16.000+08:00",
+    "source_published_at": "2026-12-21T19:15:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -3208,39 +3177,6 @@
     ]
   },
   {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 JET SL 125 ABS+TCS 雙碟",
-    "stock_number": "7855",
-    "price": 85000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261062.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-jet-sl-125-abs-tcs-雙碟-7855-",
-    "source_product_id": 18001491,
-    "original_name": "【桃園中壢店】2024 三陽 JET SL 125 ABS+TCS 雙碟 #7855",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T13:09:59.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 8,885 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115261062.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261060.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261061.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261059.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261058.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261056.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261057.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261063.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261065.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261064.jpeg"
-    ]
-  },
-  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2025,
@@ -3938,7 +3874,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-18T14:13:38.000+08:00",
+    "source_published_at": "2026-12-18T14:13:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
