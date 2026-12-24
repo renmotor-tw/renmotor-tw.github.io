@@ -1,5 +1,146 @@
 [
   {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 MT15 155 ABS 雙碟 國際檔",
+    "stock_number": "1228",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508585.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-山葉-mt15-155-abs-雙碟-國際檔-1228",
+    "source_product_id": 18034132,
+    "original_name": "【新竹店】2020 山葉 MT15 155 ABS 雙碟 國際檔 #1228",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T17:39:30.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 6,692 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115508585.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508583.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508588.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 MMBCU 158 TCS+ABS 雙碟",
+    "stock_number": "8137",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508449.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2023-三陽-mmbcu-158-tcs-abs-雙碟-8137-1",
+    "source_product_id": 18034117,
+    "original_name": "【新竹店】2023 三陽 MMBCU 158 TCS+ABS 雙碟 #8137",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T17:37:48.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 23,417 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115508449.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508450.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508452.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 NEW MANY 110 前碟後鼓",
+    "stock_number": "8108",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508391.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2017-光陽-new-many-110-前碟後鼓-8108",
+    "source_product_id": 18034109,
+    "original_name": "【新竹店】2017 光陽 NEW MANY 110 前碟後鼓 #8108",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T17:36:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 17,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115508391.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508392.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508394.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508393.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508395.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 VJR 125 雙碟",
+    "stock_number": "7866",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508288.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2017-光陽-vjr-125-雙碟-7866",
+    "source_product_id": 18034101,
+    "original_name": "【新竹店】2017 光陽 VJR 125 雙碟 #7866",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T17:34:55.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 41,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115508288.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508289.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508290.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508292.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508291.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 FORCE 155 雙碟",
+    "stock_number": "6899",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508198.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2018-山葉-force-155-雙碟-6899",
+    "source_product_id": 18034094,
+    "original_name": "【新竹店】2018 山葉 FORCE 155 雙碟 #6899",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T17:33:34.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 38,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115508198.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508201.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115508199.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2023,
@@ -658,7 +799,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-23T14:08:11.000+08:00",
+    "source_published_at": "2026-12-23T14:08:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -686,7 +827,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-23T14:06:48.000+08:00",
+    "source_published_at": "2026-12-23T14:06:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -714,7 +855,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-23T14:05:15.000+08:00",
+    "source_published_at": "2026-12-23T14:05:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -4706,7 +4847,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-16T20:45:01.000+08:00",
+    "source_published_at": "2026-12-16T20:45:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
