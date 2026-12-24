@@ -1,5 +1,95 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "1512",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115484958.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-山葉-勁戰五代-125-雙碟-1512",
+    "source_product_id": 18031540,
+    "original_name": "【桃園中壢店】2018 山葉 勁戰五代 125 雙碟 #1512",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:24:43.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 27,549 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115484958.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484960.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484961.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484965.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484962.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484963.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484964.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 DRG 158 六期 ABS 雙碟",
+    "stock_number": "8123",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115484887.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-drg-158-六期-abs-雙碟-8123-",
+    "source_product_id": 18031535,
+    "original_name": "優惠 【桃園中壢店】2020 三陽 DRG 158 六期 ABS 雙碟 #8123",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:22:55.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "compare_at_price": 70000,
+    "mileage": "約 12,399 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115484887.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484889.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484886.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484888.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484892.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 CLBCU KEYLESS",
+    "stock_number": "5760",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115484191.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2023-三陽-clbcu-keyless-5760-",
+    "source_product_id": 18031499,
+    "original_name": "【台中太平店】2023 三陽 CLBCU KEYLESS #5760",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T12:12:55.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 16,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115484191.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484189.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115484192.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "SYM",
     "year": 2021,
@@ -3751,34 +3841,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115145230.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115145228.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115145229.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 勁戰五代 125 雙碟",
-    "stock_number": "1512",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115145166.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-山葉-勁戰五代-125-雙碟-1512",
-    "source_product_id": 17983678,
-    "original_name": "【桃園中壢店】2018 山葉 勁戰五代 125 雙碟 #1512",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-18T11:57:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 27,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115145166.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145167.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145169.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145168.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115145170.jpeg"
     ]
   },
   {
@@ -22508,36 +22570,6 @@
     "previous_price": 35000
   },
   {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "三陽 DRG 158 ABS 六期 雙碟",
-    "stock_number": "8123",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111111704.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-三陽-drg-158-abs-六期-雙碟-8123-",
-    "source_product_id": 17479414,
-    "original_name": "優惠 【桃園中壢店】2020 三陽 DRG 158 ABS 六期 雙碟 #8123",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-10-06T17:56:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 70000,
-    "mileage": "約 12,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111111704.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111111705.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111111706.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111111708.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111111707.jpeg"
-    ],
-    "previous_price": 70000
-  },
-  {
     "store": "南台中店",
     "brand": "VESPA",
     "year": 2020,
@@ -23901,34 +23933,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110416353.jpeg"
     ],
     "previous_price": 39999
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 SMAX 2.0 155 ABS 雙碟",
-    "stock_number": "9801",
-    "price": 49000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110414654.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2018-山葉-smax-2-0-155-abs-雙碟-9801-",
-    "source_product_id": 17392126,
-    "original_name": "【桃園中壢店】2018 山葉 SMAX 2.0 155 ABS 雙碟 #9801",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-23T12:17:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 20,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110414654.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110414655.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110414656.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110414657.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110414658.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
