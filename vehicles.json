@@ -1,6 +1,41 @@
 [
   {
     "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2024,
+    "model": "山葉 R15V4 155 (ABS+TCS/貿易商車/國際六檔)",
+    "stock_number": "8038",
+    "price": 83000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115515430.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2024-山葉-r15v4-155-abs-tcs-貿易商車-國際六檔-8038",
+    "source_product_id": 18034979,
+    "original_name": "【台南店】 2024 山葉 R15V4 155 (ABS+TCS/貿易商車/國際六檔) #8038",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T20:50:27.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 48XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115515430.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515427.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515434.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515429.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515425.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515428.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515432.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515426.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515424.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515431.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115515433.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "KYMCO",
     "year": 2015,
     "model": "光陽 MANY ROMEO 125 (雙碟)",
