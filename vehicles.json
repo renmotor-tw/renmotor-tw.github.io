@@ -6457,7 +6457,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-12T20:57:03.000+08:00",
+    "source_published_at": "2026-12-12T20:57:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -8648,34 +8648,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114577092.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114577091.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114577090.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2013,
-    "model": "山葉 SMAX 155",
-    "stock_number": "896",
-    "price": 33000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114576983.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2013-山葉-smax-155-896-1",
-    "source_product_id": 17902225,
-    "original_name": "【新北中和店】2013 山葉 SMAX 155 #896",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T13:32:57.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 44XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114576983.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114576984.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114576980.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114576981.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114576982.jpeg"
     ]
   },
   {
@@ -14133,34 +14105,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113794495.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113794497.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113794496.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 GP 125 雙鼓",
-    "stock_number": "7560",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113794281.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021-光陽-gp-125-雙鼓-7560",
-    "source_product_id": 17805143,
-    "original_name": "【新竹店】2021 光陽 GP 125 雙鼓 #7560",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T20:32:13.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 23,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113794281.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113794284.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113794283.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113794288.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113794282.jpeg"
     ]
   },
   {
@@ -22525,17 +22469,18 @@
     "year": 2014,
     "model": "山葉 勁戰三代 125",
     "stock_number": "689",
-    "price": 36000,
+    "price": 32000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111113641.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2014-山葉-勁戰三代-125-689",
     "source_product_id": 17479842,
-    "original_name": "【南台中店】2014 山葉 勁戰三代 125 #689",
+    "original_name": "優惠 【南台中店】2014 山葉 勁戰三代 125 #689",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-10-06T18:26:46.000+08:00",
+    "source_published_at": "2026-10-06T18:26:00.000+08:00",
     "categories": [],
+    "compare_at_price": 36000,
     "mileage": "約 621XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111113641.jpeg",
@@ -22543,7 +22488,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111113637.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111113639.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111113640.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "南台中店",
