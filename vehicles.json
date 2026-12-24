@@ -1,5 +1,34 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 野狼傳奇 125",
+    "stock_number": "0365",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115491326.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-野狼傳奇-125-0365",
+    "source_product_id": 18034332,
+    "original_name": "【花蓮店】2023 三陽 野狼傳奇 125 #0365",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-24T18:03:59.000+08:00",
+    "categories": [
+      "up-to-125",
+      "white-manual"
+    ],
+    "mileage": "約 16XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115491326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115491324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115491328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115491329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115491325.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2020,
@@ -526,7 +555,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-24T11:15:50.000+08:00",
+    "source_published_at": "2026-12-24T11:15:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -2239,7 +2268,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:16:21.000+08:00",
+    "source_published_at": "2026-12-21T19:16:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -9274,7 +9303,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-08T17:26:36.000+08:00",
+    "source_published_at": "2026-12-08T17:26:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
