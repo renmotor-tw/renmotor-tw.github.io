@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "PGO",
+    "year": 2023,
+    "model": "摩特動力PGO SPRING 125(碟煞)(ABS)",
+    "stock_number": "0683",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115479325.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-摩特動力pgo-spring-125-碟煞-abs-0683",
+    "source_product_id": 18031060,
+    "original_name": "【高雄店】2023 摩特動力PGO SPRING 125(碟煞)(ABS)#0683",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T11:07:42.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 22,6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115479325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479321.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479320.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115479322.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "KYMCO",
     "year": 2025,
     "model": "光陽KYMCO NICE XL 115(鼓煞)",
@@ -12357,34 +12390,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114013774.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013771.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114013773.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2015,
-    "model": "山葉 R3 321 雙碟 (無ABS/公司車)",
-    "stock_number": "152",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2015-山葉-r3-321-雙碟-無abs-公司車-152",
-    "source_product_id": 17834497,
-    "original_name": "【台南店】2015 山葉 R3 321 雙碟 (無ABS/公司車) #152",
-    "cc": 321,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-23T19:44:52.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 97XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114009421.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009424.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009422.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009423.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114009420.jpeg"
     ]
   },
   {
