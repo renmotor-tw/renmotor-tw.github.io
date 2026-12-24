@@ -19860,6 +19860,32 @@
   },
   {
     "store": "南台中店",
+    "brand": "PGO",
+    "year": 2014,
+    "model": "PGO JBUBU 115",
+    "stock_number": "3010",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112347870.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2014-pgo-jbubu-115-3010-",
+    "source_product_id": 17636662,
+    "original_name": "【南台中店】2014 PGO JBUBU 115 #3010",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T16:56:04.000+08:00",
+    "categories": [],
+    "mileage": "約 399XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112347870.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112347873.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112347869.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112347872.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112347871.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
     "brand": "SYM",
     "year": 2024,
     "model": "三陽 MMBCU 158 TCS",
