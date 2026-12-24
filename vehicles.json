@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽KYMCO NICE XL 115(鼓煞)",
+    "stock_number": "7380",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115477526.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-光陽kymco-nice-xl-115-鼓煞-7380",
+    "source_product_id": 18030943,
+    "original_name": "【高雄店】2025 光陽KYMCO NICE XL 115(鼓煞)#7380",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-24T10:50:01.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 6,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115477526.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477522.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477527.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477523.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477520.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477521.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477525.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477524.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477519.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115477528.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "KYMCO",
     "year": 2019,
