@@ -4018,19 +4018,20 @@
     "year": 2017,
     "model": "光陽 VJR 125 雙碟",
     "stock_number": "6895",
-    "price": 43000,
+    "price": 40000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115145129.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2017-光陽-vjr-125-雙碟-6895-",
     "source_product_id": 17983668,
-    "original_name": "【桃園中壢店】2017 光陽 VJR 125 雙碟 #6895",
+    "original_name": "優惠 【桃園中壢店】2017 光陽 VJR 125 雙碟 #6895",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-18T11:55:41.000+08:00",
+    "source_published_at": "2026-12-18T11:55:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 43000,
     "mileage": "約 24,601 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115145129.jpeg",
@@ -4043,7 +4044,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115145138.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115145136.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115145135.jpeg"
-    ]
+    ],
+    "previous_price": 43000
   },
   {
     "store": "桃園中壢店",
@@ -5344,19 +5346,20 @@
     "year": 2021,
     "model": "PGO ALPHAMAX 125 NAKED CBS 雙碟",
     "stock_number": "8162",
-    "price": 48000,
+    "price": 45000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114990868.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-pgo-alphamax-125-naked-cbs-雙碟-8162",
     "source_product_id": 17966791,
-    "original_name": "【桃園中壢店】2021 PGO ALPHAMAX 125 NAKED CBS 雙碟 #8162",
+    "original_name": "優惠 【桃園中壢店】2021 PGO ALPHAMAX 125 NAKED CBS 雙碟 #8162",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-15T18:30:15.000+08:00",
+    "source_published_at": "2026-12-15T18:30:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 48000,
     "mileage": "約 24,384 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114990868.jpeg",
@@ -5368,7 +5371,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114990862.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114990869.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114990866.jpeg"
-    ]
+    ],
+    "previous_price": 48000
   },
   {
     "store": "新竹店",
@@ -7030,36 +7034,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114827442.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114827441.jpeg"
     ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "KYMCO",
-    "year": 2017,
-    "model": "光陽 CUE 100",
-    "stock_number": "1762",
-    "price": 22000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2017-光陽-cue-100-1762",
-    "source_product_id": 17941479,
-    "original_name": "優惠 【新北中和店】2017 光陽 CUE 100#1762",
-    "cc": 100,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-11T18:30:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 26000,
-    "mileage": "約 24XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114826511.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114826512.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114826510.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114826513.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114826514.jpeg"
-    ],
-    "previous_price": 26000
   },
   {
     "store": "高雄店",
@@ -10152,7 +10126,7 @@
     "year": 2023,
     "model": "哈特佛 雲豹 MINI PLUS 150 ABS 國際檔 雙碟",
     "stock_number": "7356",
-    "price": 50000,
+    "price": 48000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114447089.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-哈特佛-雲豹-mini-plus-150-abs-國際檔-雙碟-7356",
     "source_product_id": 17886285,
@@ -17431,19 +17405,20 @@
     "year": 2016,
     "model": "山葉 勁戰四代 125 雙碟",
     "stock_number": "8627",
-    "price": 44000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113160812.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2016-山葉-勁戰四代-125-雙碟-8627-",
     "source_product_id": 17732194,
-    "original_name": "【桃園中壢店】2016 山葉 勁戰四代 125 雙碟 #8627",
+    "original_name": "優惠 【桃園中壢店】2016 山葉 勁戰四代 125 雙碟 #8627",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-13T10:58:59.000+08:00",
+    "source_published_at": "2026-11-13T10:58:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 44000,
     "mileage": "約 33,999 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113160812.jpeg",
@@ -17456,7 +17431,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113160821.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113160817.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113160818.jpeg"
-    ]
+    ],
+    "previous_price": 44000
   },
   {
     "store": "台南店",
@@ -18841,7 +18817,7 @@
     "year": 2023,
     "model": "三陽 MMBCU 158 ABS+TCS 雙碟",
     "stock_number": "8192",
-    "price": 83000,
+    "price": 80000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112721906.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2023-三陽-mmbcu-158-abs-tcs-雙碟-8192-",
     "source_product_id": 17682036,
