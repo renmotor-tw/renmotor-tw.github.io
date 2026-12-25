@@ -1,5 +1,150 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 勁戰四代 125 雙碟",
+    "stock_number": "9338",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532363.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2016-山葉-勁戰四代-125-雙碟-9338",
+    "source_product_id": 18037094,
+    "original_name": "【桃園中壢店】2016 山葉 勁戰四代 125 雙碟 #9338",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T12:02:36.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115532363.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532366.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532367.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532365.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532364.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "HONDA",
+    "year": 2018,
+    "model": "本田 MSX SF 125 雙碟 倒叉 國際四檔",
+    "stock_number": "3916",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532288.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-本田-msx-sf-125-雙碟-倒叉-國際四檔-3916-",
+    "source_product_id": 18037086,
+    "original_name": "【桃園中壢店】2018 本田 MSX SF 125 雙碟 倒叉 國際四檔 #3916",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T12:01:16.000+08:00",
+    "categories": [
+      "up-to-125",
+      "white-manual"
+    ],
+    "mileage": "約 45,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115532288.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532292.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532290.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532293.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532291.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 DRG 158 七期 ABS+TCS+KEYLESS 雙碟",
+    "stock_number": "7330",
+    "price": 73000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532247.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-三陽-drg-158-七期-abs-tcs-keyless-雙碟-7330-",
+    "source_product_id": 18037077,
+    "original_name": "【桃園中壢店】2022 三陽 DRG 158 七期 ABS+TCS+KEYLESS 雙碟 #7330",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T11:59:50.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 13,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115532247.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532250.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532251.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532249.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532248.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "0839",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532188.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-勁戰五代-125-雙碟-0839-",
+    "source_product_id": 18037072,
+    "original_name": "【桃園中壢店】2020 山葉 勁戰五代 125 雙碟 #0839",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T11:57:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 53,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115532188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532189.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532193.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532191.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2013,
+    "model": "山葉 勁戰三代 125 前碟後鼓",
+    "stock_number": "177",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532146.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2013-山葉-勁戰三代-125-前碟後鼓-177",
+    "source_product_id": 18037068,
+    "original_name": "【台南店】2013 山葉 勁戰三代 125 前碟後鼓 #177",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T11:55:59.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 698XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115532146.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532147.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532145.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532148.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532142.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532143.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532149.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115532144.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2022,
