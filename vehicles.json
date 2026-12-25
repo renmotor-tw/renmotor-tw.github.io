@@ -2,6 +2,64 @@
   {
     "store": "新北樹林店",
     "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 活力VIVO 125 鼓煞",
+    "stock_number": "5597",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115539142.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2026-三陽-活力vivo-125-鼓煞-5597",
+    "source_product_id": 18037761,
+    "original_name": "【新北樹林店】2026 三陽 活力VIVO 125 鼓煞 #5597",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T15:33:49.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 62XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115539142.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115539143.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115539140.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115539144.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115539145.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115539141.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 DRG 2.5 電推 KEYLESS",
+    "stock_number": "0159",
+    "price": 103000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115538851.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2026-三陽-drg-2-5-電推-keyless-0159",
+    "source_product_id": 18037736,
+    "original_name": "【新北樹林店】2026 三陽 DRG 2.5 電推 KEYLESS #0159",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T15:28:22.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 124XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115538851.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538853.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538852.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538855.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538856.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538854.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
     "year": 2019,
     "model": "三陽 新迪爵 125 碟煞",
     "stock_number": "5966",
