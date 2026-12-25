@@ -1,6 +1,90 @@
 [
   {
     "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 GP125 碟煞",
+    "stock_number": "7057",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115530568.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2022-光陽-gp125-碟煞-7057-1",
+    "source_product_id": 18036948,
+    "original_name": "【新北中和店】2022 光陽 GP125 碟煞 #7057",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T10:59:56.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 10XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115530568.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530569.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530566.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530567.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530565.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 BWS 125 水冷",
+    "stock_number": "6127",
+    "price": 64000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115530546.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2021-山葉-bws-125-水冷-6127",
+    "source_product_id": 18036943,
+    "original_name": "【新北中和店】2021 山葉 BWS 125 水冷#6127",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T10:58:14.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115530546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530545.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530544.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530543.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 NICE XL 115",
+    "stock_number": "0608",
+    "price": 37000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115530513.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-光陽-nice-xl-115-0608",
+    "source_product_id": 18036941,
+    "original_name": "【新北中和店】2023 光陽 NICE XL 115 #0608",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T10:56:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 19XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115530513.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530514.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530512.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530511.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530510.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 勁戰六代 125 ABS",
