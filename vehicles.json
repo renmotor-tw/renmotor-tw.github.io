@@ -1,5 +1,42 @@
 [
   {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 新名流125",
+    "stock_number": "2732",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115540485.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2020-光陽-新名流125-2732-1",
+    "source_product_id": 18037940,
+    "original_name": "【台南店】2020 光陽 新名流125 #2732",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T16:14:57.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115540485.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540495.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540488.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540491.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540494.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540496.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540484.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540493.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540487.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540492.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540486.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540490.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540489.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540497.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2026,
@@ -55,6 +92,35 @@
       "https://cdn.store-assets.com/s/1336053/i/115538855.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115538856.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115538854.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2021,
+    "model": "山葉 勁戰六代 125 UBS",
+    "stock_number": "6092",
+    "price": 63000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115538650.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2021-山葉-勁戰六代-125-ubs-6092",
+    "source_product_id": 18037701,
+    "original_name": "【新北樹林店】2021 山葉 勁戰六代 125 UBS #6092",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T16:10:42.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 98XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115538650.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538652.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538651.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538653.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538655.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538654.jpeg"
     ]
   },
   {
