@@ -3550,11 +3550,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T13:12:58.000+08:00",
+    "source_published_at": "2026-12-21T13:12:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "mileage": "約 8,XXX 公里",
+    "mileage": "約 7,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115261297.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115261298.jpeg",
@@ -6543,11 +6543,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-14T12:55:34.000+08:00",
+    "source_published_at": "2026-12-14T12:55:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "mileage": "約 11,XXX 公里",
+    "mileage": "約 17,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114926539.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114926538.jpeg",
@@ -14704,41 +14704,6 @@
   {
     "store": "台南店",
     "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 勁戰五代125 (ABS)",
-    "stock_number": "1339",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2019-山葉-勁戰五代125-abs-1339-",
-    "source_product_id": 17803387,
-    "original_name": "【台南店】2019 山葉 勁戰五代125 (ABS) #1339",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-23T19:44:52.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 258XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113779896.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779897.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779903.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779899.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779898.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779893.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779892.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779890.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779891.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779894.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779901.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113779900.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
     "year": 2016,
     "model": "山葉 勁豪125 (前碟後鼓)",
     "stock_number": "9395",
@@ -16956,11 +16921,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-16T19:00:35.000+08:00",
+    "source_published_at": "2026-11-16T19:00:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "mileage": "約 37,XXX 公里",
+    "mileage": "約 25,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113333449.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113333447.jpeg",
