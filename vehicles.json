@@ -1,11 +1,40 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "GOGORO",
+    "year": 2020,
+    "model": "睿能 GOGORO S3",
+    "stock_number": "8320",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115544910.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-睿能-gogoro-s3-8320-1",
+    "source_product_id": 18038548,
+    "original_name": "【新北樹林店】2020 睿能 GOGORO S3 #8320",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-25T18:37:00.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 184XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115544910.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115544915.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115544912.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115544913.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115544914.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115544911.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2022,
     "model": "光陽 NICE 115 (鼓煞/LED頭燈)",
     "stock_number": "3053",
-    "price": null,
+    "price": 35000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115543300.jpeg",
     "source_url": "https://shop.2motor.tw/products/-台南店-2022-光陽-nice-115-鼓煞-led頭燈-3053",
     "source_product_id": 18038319,
@@ -14,7 +43,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-25T17:48:39.000+08:00",
+    "source_published_at": "2026-12-25T17:48:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -10794,35 +10823,6 @@
     ]
   },
   {
-    "store": "新北樹林店",
-    "brand": "GOGORO",
-    "year": 2020,
-    "model": "睿能 GOGORO S3",
-    "stock_number": "8320",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114365686.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2020-睿能-gogoro-s3-8320",
-    "source_product_id": 17875389,
-    "original_name": "【新北樹林店】2020 睿能 GOGORO S3 #8320",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-05T20:08:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 184XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114365686.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114365681.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114365685.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114365682.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114365684.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114365683.jpeg"
-    ]
-  },
-  {
     "store": "桃園中壢店",
     "brand": "SYM",
     "year": 2020,
@@ -20794,11 +20794,11 @@
     "year": 2024,
     "model": "光陽 勁多利 150 鼓煞 (循環五檔)",
     "stock_number": "8302",
-    "price": 52000,
+    "price": 48000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112167326.jpeg",
     "source_url": "https://shop.2motor.tw/products/-台南店-2024-光陽-勁多利-150-鼓煞-循環五檔-8302",
     "source_product_id": 17616289,
-    "original_name": "【台南店】2024 光陽 勁多利 150 鼓煞 (循環五檔)#8302",
+    "original_name": "優惠 【台南店】2024 光陽 勁多利 150 鼓煞 (循環五檔)#8302",
     "cc": 150,
     "km": null,
     "warranty": true,
@@ -20808,6 +20808,7 @@
       "126-150",
       "white-manual"
     ],
+    "compare_at_price": 52000,
     "mileage": "約 152XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112167326.jpeg",
@@ -20821,7 +20822,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112167331.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112167330.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112167329.jpeg"
-    ]
+    ],
+    "previous_price": 52000
   },
   {
     "store": "高雄店",
@@ -22075,7 +22077,7 @@
     "year": 2018,
     "model": "山葉 勁戰四代125 (雙碟)",
     "stock_number": "9258",
-    "price": 46000,
+    "price": 43000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111406227.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2018-山葉-勁戰四代125-雙碟-9258",
     "source_product_id": 17526717,
@@ -22088,7 +22090,7 @@
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 48000,
+    "compare_at_price": 46000,
     "mileage": "約 475XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111406227.jpeg",
@@ -22151,7 +22153,7 @@
     "year": 2017,
     "model": "山葉 勁戰四代125 (雙碟)",
     "stock_number": "1196",
-    "price": 46000,
+    "price": 43000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111374365.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2017-山葉-勁戰四代125-雙碟-1196",
     "source_product_id": 17523578,
@@ -22160,7 +22162,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-10-12T17:47:20.000+08:00",
+    "source_published_at": "2026-10-12T17:47:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -22179,7 +22181,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111374356.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111374354.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111374353.jpeg"
-    ]
+    ],
+    "previous_price": 46000
   },
   {
     "store": "桃園中壢店",
@@ -25230,7 +25233,7 @@
     "year": 2019,
     "model": "GOGORO S2 (鏈條)",
     "stock_number": "2928",
-    "price": 27999,
+    "price": 25000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/107863198.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2019-gogoro-s2-鏈條-2928",
     "source_product_id": 16949503,
@@ -25239,9 +25242,9 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-23T17:14:43.000+08:00",
+    "source_published_at": "2026-12-23T17:14:00.000+08:00",
     "categories": [],
-    "compare_at_price": 30000,
+    "compare_at_price": 28000,
     "mileage": "約 239XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/107863198.jpeg",
@@ -25261,7 +25264,8 @@
       "https://cdn.store-assets.com/s/1336053/i/107863203.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107863202.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107863201.jpeg"
-    ]
+    ],
+    "previous_price": 27999
   },
   {
     "store": "新北中和店",
