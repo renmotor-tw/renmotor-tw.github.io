@@ -362,38 +362,6 @@
     ]
   },
   {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2013,
-    "model": "山葉 勁戰三代 125 前碟後鼓",
-    "stock_number": "177",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115532146.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2013-山葉-勁戰三代-125-前碟後鼓-177",
-    "source_product_id": 18037068,
-    "original_name": "【台南店】2013 山葉 勁戰三代 125 前碟後鼓 #177",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-25T11:55:59.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 698XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115532146.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532150.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532147.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532145.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532148.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532142.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532143.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532149.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115532144.jpeg"
-    ]
-  },
-  {
     "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2022,
@@ -9506,36 +9474,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114569895.jpeg"
     ],
     "previous_price": 56000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2015,
-    "model": "光陽 MANY 110 碟煞",
-    "stock_number": "907",
-    "price": 27000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114538766.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2015-光陽-many-110-碟煞-907",
-    "source_product_id": 17897830,
-    "original_name": "優惠 【台中旗艦店】2015 光陽 MANY 110 碟煞 #907",
-    "cc": 110,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-08T19:00:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 33000,
-    "mileage": "約 25.XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114538766.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538768.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538777.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538786.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538788.jpeg"
-    ],
-    "previous_price": 33000
   },
   {
     "store": "台中旗艦店",
