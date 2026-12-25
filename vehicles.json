@@ -15969,17 +15969,18 @@
     "year": 2015,
     "model": "山葉 勁戰四代 125",
     "stock_number": "3829",
-    "price": 45000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113531045.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2015-山葉-勁戰四代-125-3829-",
     "source_product_id": 17772103,
-    "original_name": "【南台中店】2015 山葉 勁戰四代 125 #3829",
+    "original_name": "優惠 【南台中店】2015 山葉 勁戰四代 125 #3829",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-19T17:00:45.000+08:00",
+    "source_published_at": "2026-11-19T17:00:00.000+08:00",
     "categories": [],
+    "compare_at_price": 45000,
     "mileage": "約 501XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113531045.jpeg",
@@ -15987,7 +15988,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113531044.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531043.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113531046.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "南台中店",
@@ -17704,17 +17706,18 @@
     "year": 2016,
     "model": "三陽 GT SUPER 2 125",
     "stock_number": "0827",
-    "price": 32000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113161241.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2016-三陽-gt-super-2-125-0827-",
     "source_product_id": 17732234,
-    "original_name": "【南台中店】2016 三陽 GT SUPER 2 125 #0827",
+    "original_name": "優惠 【南台中店】2016 三陽 GT SUPER 2 125 #0827",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-13T11:04:29.000+08:00",
+    "source_published_at": "2026-11-13T11:04:00.000+08:00",
     "categories": [],
+    "compare_at_price": 32000,
     "mileage": "約 275XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113161241.jpeg",
@@ -17722,7 +17725,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113161237.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113161240.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113161239.jpeg"
-    ]
+    ],
+    "previous_price": 32000
   },
   {
     "store": "桃園中壢店",
@@ -22887,17 +22891,18 @@
     "year": 2016,
     "model": "三陽 GT Super2 125 鼓煞",
     "stock_number": "7071",
-    "price": 32000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/111113421.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2016-三陽-gt-super2-125-鼓煞-7071-",
     "source_product_id": 17479821,
-    "original_name": "【南台中店】2016 三陽 GT Super2 125 鼓煞 #7071",
+    "original_name": "優惠 【南台中店】2016 三陽 GT Super2 125 鼓煞 #7071",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-10-18T13:33:25.000+08:00",
+    "source_published_at": "2026-10-18T13:33:00.000+08:00",
     "categories": [],
+    "compare_at_price": 32000,
     "mileage": "約 265XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/111113421.jpeg",
@@ -22905,7 +22910,8 @@
       "https://cdn.store-assets.com/s/1336053/i/111113419.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111113423.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/111113422.jpeg"
-    ]
+    ],
+    "previous_price": 32000
   },
   {
     "store": "南台中店",
