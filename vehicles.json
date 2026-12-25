@@ -901,20 +901,20 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "其他",
+    "brand": "PGO",
     "year": 2021,
-    "model": "NEW J-BUBU 125 ABS 雙碟",
+    "model": "PGO NEW J-BUBU 125 ABS 雙碟",
     "stock_number": "5531",
     "price": 55000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115485222.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-new-j-bubu-125-abs-雙碟-5531-",
     "source_product_id": 18031563,
-    "original_name": "【桃園中壢店】2021 NEW J-BUBU 125 ABS 雙碟 #5531",
+    "original_name": "【桃園中壢店】2021 PGO NEW J-BUBU 125 ABS 雙碟 #5531",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-24T12:31:31.000+08:00",
+    "source_published_at": "2026-12-24T12:31:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -9458,34 +9458,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114569858.jpeg"
     ],
     "previous_price": 48000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2021,
-    "model": "三陽 JET SR 125 ABS",
-    "stock_number": "7652",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114538886.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-三陽-jet-sr-125-abs-7652",
-    "source_product_id": 17897837,
-    "original_name": "【台中旗艦店】2021 三陽 JET SR 125 ABS #7652",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-08T19:02:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 35,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114538886.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538887.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538892.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538894.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114538920.jpeg"
-    ]
   },
   {
     "store": "台中旗艦店",
