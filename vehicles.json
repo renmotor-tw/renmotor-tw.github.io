@@ -1,6 +1,39 @@
 [
   {
     "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 勁豪125 (鼓煞)",
+    "stock_number": "1091",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115540714.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2017-山葉-勁豪125-鼓煞-1091",
+    "source_product_id": 18037960,
+    "original_name": "【台南店】2017 山葉 勁豪125 (鼓煞) #1091",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T16:20:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 22,8XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115540714.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540715.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540711.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540708.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540713.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540709.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540706.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540710.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540707.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115540712.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "KYMCO",
     "year": 2020,
     "model": "光陽 新名流125",
