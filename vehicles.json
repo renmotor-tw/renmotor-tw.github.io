@@ -2,6 +2,35 @@
   {
     "store": "新北樹林店",
     "brand": "GOGORO",
+    "year": 2023,
+    "model": "睿能 GOGORO VIVA MIX BELT",
+    "stock_number": "3698",
+    "price": 37000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115545036.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2023-睿能-gogoro-viva-mix-belt-3698",
+    "source_product_id": 18038580,
+    "original_name": "【新北樹林店】2023 睿能 GOGORO VIVA MIX BELT #3698",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-25T18:44:46.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 51XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115545036.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115545037.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115545041.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115545038.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115545040.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115545039.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "GOGORO",
     "year": 2020,
     "model": "睿能 GOGORO S3",
     "stock_number": "8320",
@@ -626,7 +655,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-24T20:50:27.000+08:00",
+    "source_published_at": "2026-12-24T20:50:00.000+08:00",
     "categories": [
       "151-249",
       "white-manual"
@@ -15479,19 +15508,20 @@
     "year": 2023,
     "model": "GOGORO VIVA XL 皮帶",
     "stock_number": "2287",
-    "price": 36000,
+    "price": 33000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113629091.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2023-gogoro-viva-xl-皮帶-2287",
     "source_product_id": 17783619,
-    "original_name": "【台南店】2023 GOGORO VIVA XL 皮帶#2287",
+    "original_name": "優惠 【台南店】2023 GOGORO VIVA XL 皮帶#2287",
     "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-11-21T21:10:43.000+08:00",
+    "source_published_at": "2026-11-21T21:10:00.000+08:00",
     "categories": [
       "electric"
     ],
+    "compare_at_price": 36000,
     "mileage": "約 221XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113629091.jpeg",
@@ -15503,7 +15533,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113629130.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113629131.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113629132.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "新北中和店",
@@ -19840,11 +19871,11 @@
     "year": 2017,
     "model": "川崎 Z125 PRO 國際四檔",
     "stock_number": "0587",
-    "price": 38000,
+    "price": 36000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112511721.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2017-川崎-z125-pro-國際四檔-0587-",
     "source_product_id": 17656198,
-    "original_name": "【台南店】2017 川崎 Z125 PRO 國際四檔#0587",
+    "original_name": "優惠 【台南店】2017 川崎 Z125 PRO 國際四檔#0587",
     "cc": 125,
     "km": null,
     "warranty": false,
@@ -19854,6 +19885,7 @@
       "up-to-125",
       "white-manual"
     ],
+    "compare_at_price": 38000,
     "mileage": "約 27,2XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112511721.jpeg",
@@ -19865,7 +19897,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112511722.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112511720.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112511723.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "台南店",
