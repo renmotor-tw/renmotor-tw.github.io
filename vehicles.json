@@ -1,5 +1,34 @@
 [
   {
+    "store": "花蓮店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 FZS 150",
+    "stock_number": "9253",
+    "price": 39999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115533977.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-花蓮店-2018-山葉-fzs-150-9253",
+    "source_product_id": 18037280,
+    "original_name": "【花蓮店】2018 山葉 FZS 150 #9253",
+    "cc": 150,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-25T13:06:52.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 8XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115533977.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533978.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533980.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533979.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533982.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2016,
@@ -2728,7 +2757,7 @@
     "model": "三陽 DRG 158 TCS 七期",
     "stock_number": "1683",
     "price": 78000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115533959.jpeg",
     "source_url": "https://shop.2motor.tw/products/-花蓮店-2022-三陽-drg-158-tcs-七期-1683",
     "source_product_id": 18001235,
     "original_name": "【花蓮店】2022 三陽 DRG 158 TCS 七期#1683",
@@ -2742,11 +2771,11 @@
     ],
     "mileage": "約 4xxx 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115259505.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259239.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259241.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259240.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115259243.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115533959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533956.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533957.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533960.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115533958.jpeg"
     ]
   },
   {
@@ -14750,34 +14779,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113794135.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113794136.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113794132.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 MMBCU 158 TCS+ABS 雙碟",
-    "stock_number": "8137",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113793444.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2023-三陽-mmbcu-158-tcs-abs-雙碟-8137",
-    "source_product_id": 17805040,
-    "original_name": "【新竹店】2023 三陽 MMBCU 158 TCS+ABS 雙碟 #8137",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-24T20:25:15.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 23,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113793444.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113793443.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113793445.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113793447.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113793446.jpeg"
     ]
   },
   {
