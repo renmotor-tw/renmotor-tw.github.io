@@ -1,6 +1,40 @@
 [
   {
     "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 Xsense 125 (前碟後鼓)",
+    "stock_number": "1063",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115541317.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2018-光陽-xsense-125-前碟後鼓-1063",
+    "source_product_id": 18038048,
+    "original_name": "【台南店】2018 光陽 Xsense 125 (前碟後鼓) #1063",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T16:42:04.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 42,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115541317.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541323.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541322.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541321.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541320.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541316.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541319.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541315.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115541318.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "YAMAHA",
     "year": 2017,
     "model": "山葉 勁豪125 (鼓煞)",
