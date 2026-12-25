@@ -1,5 +1,33 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰六代 125 ABS",
+    "stock_number": "7719",
+    "price": 64000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115530500.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉-勁戰六代-125-abs-7719",
+    "source_product_id": 18036937,
+    "original_name": "【新北中和店】2020 山葉 勁戰六代 125 ABS #7719",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T10:55:11.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 23XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115530500.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530502.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530501.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530499.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115530498.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "KYMCO",
     "year": 2014,
@@ -24082,6 +24110,35 @@
       "https://cdn.store-assets.com/s/1336053/i/110499546.jpeg"
     ],
     "previous_price": 40000
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 KRN 125",
+    "stock_number": "1778",
+    "price": 53000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/110499285.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2024-三陽-krn-125-1778",
+    "source_product_id": 17403527,
+    "original_name": "優惠 【台中旗艦店】2024 三陽 KRN 125 #1778",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-25T10:54:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 62000,
+    "mileage": "約 24,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/110499285.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110499288.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110499287.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110499286.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/110499289.jpeg"
+    ]
   },
   {
     "store": "高雄店",
