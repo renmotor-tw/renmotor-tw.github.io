@@ -1,5 +1,34 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2019,
+    "model": "三陽 新迪爵 125 碟煞",
+    "stock_number": "5966",
+    "price": 37000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115538570.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2019-三陽-新迪爵-125-碟煞-5966",
+    "source_product_id": 18037694,
+    "original_name": "【新北樹林店】2019 三陽 新迪爵 125 碟煞 #5966",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-25T15:16:09.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 508XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115538570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538568.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538569.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115538567.jpeg"
+    ]
+  },
+  {
     "store": "花蓮店",
     "brand": "YAMAHA",
     "year": 2018,
@@ -10509,35 +10538,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114447077.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114447076.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114447075.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 MT15 正叉",
-    "stock_number": "5175",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114367865.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-山葉-mt15-正叉-5175-",
-    "source_product_id": 17875585,
-    "original_name": "【台中旗艦店】2020 山葉 MT15 正叉 #5175",
-    "cc": 155,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-05T20:51:00.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 13,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114367865.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367866.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367869.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367870.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114367868.jpeg"
     ]
   },
   {
