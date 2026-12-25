@@ -8077,35 +8077,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "SYM",
-    "year": 2017,
-    "model": "三陽 Z1 125",
-    "stock_number": "8795",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692285.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-三陽-z1-125-8795-",
-    "source_product_id": 17924021,
-    "original_name": "【新北樹林店】2017 三陽 Z1 125 #8795",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T19:06:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 62XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114692285.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692284.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692286.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692283.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692282.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692287.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "PGO",
     "year": 2011,
     "model": "PGO TIGRA 彪虎 125",
@@ -17045,41 +17016,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113333448.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113333452.jpeg"
     ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 4MICA 150 前碟後鼓",
-    "stock_number": "5113",
-    "price": 60000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113332744.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2023-三陽-4mica-150-前碟後鼓-5113-",
-    "source_product_id": 17751064,
-    "original_name": "優惠 【桃園中壢店】2023 三陽 4MICA 150 前碟後鼓 #5113",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-16T18:39:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "compare_at_price": 63000,
-    "mileage": "約 19,665 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113332744.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332747.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332746.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332745.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332748.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332749.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332750.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332751.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332752.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113332753.jpeg"
-    ],
-    "previous_price": 63000
   },
   {
     "store": "桃園中壢店",
