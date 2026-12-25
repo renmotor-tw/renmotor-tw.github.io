@@ -4594,34 +4594,6 @@
   {
     "store": "台中旗艦店",
     "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 VJR 125",
-    "stock_number": "9693",
-    "price": 42000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115150280.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2021-光陽-vjr-125-9693",
-    "source_product_id": 17984255,
-    "original_name": "【台中旗艦店】2021 光陽 VJR 125 #9693",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-18T14:09:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 26,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115150280.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150283.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150287.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150284.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115150282.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
     "year": 2024,
     "model": "光陽 DOLLAR 150 ABS",
     "stock_number": "0691",
@@ -6987,34 +6959,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114893427.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114893428.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114893429.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 CLBCU 125 鑰匙版",
-    "stock_number": "7301",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114893225.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-三陽-clbcu-125-鑰匙版-7301",
-    "source_product_id": 17951510,
-    "original_name": "【台中旗艦店】2025 三陽 CLBCU 125 鑰匙版 #7301",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-13T14:09:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 3,5XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114893225.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893226.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893228.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893227.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114893229.jpeg"
     ]
   },
   {
