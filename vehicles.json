@@ -1,5 +1,65 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 JOG SWEET 115 雙鼓",
+    "stock_number": "2525",
+    "price": 37000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115558032.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-jog-sweet-115-雙鼓-2525",
+    "source_product_id": 18040412,
+    "original_name": "【桃園中壢店】2020 山葉 JOG SWEET 115 雙鼓 #2525",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T11:37:10.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 17,174 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115558032.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558036.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558035.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558033.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558034.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558039.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558037.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115558038.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 4MICA 125 ABS 前碟後鼓",
+    "stock_number": "6372",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115557988.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-4mica-125-abs-前碟後鼓-6372-",
+    "source_product_id": 18040406,
+    "original_name": "【桃園中壢店】2024 三陽 4MICA 125 ABS 前碟後鼓 #6372",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T11:35:43.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2,474 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115557988.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115557989.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115557992.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115557991.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115557990.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "GOGORO",
     "year": 2023,
@@ -1271,34 +1331,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115485133.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115485136.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115485134.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 4MICA 125 ABS 前碟後鼓",
-    "stock_number": "6372",
-    "price": 70000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485086.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-4mica-125-abs-前碟後鼓-6372-",
-    "source_product_id": 18031555,
-    "original_name": "【桃園中壢店】2024 三陽 4MICA 125 ABS 前碟後鼓 #6372",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-24T12:28:35.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 2,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115485086.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485085.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485088.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485089.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485087.jpeg"
     ]
   },
   {
@@ -6870,34 +6902,6 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 JOG SWEET 115 雙鼓",
-    "stock_number": "2525",
-    "price": 37000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114926539.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-jog-sweet-115-雙鼓-2525",
-    "source_product_id": 17955082,
-    "original_name": "【桃園中壢店】2020 山葉 JOG SWEET 115 雙鼓 #2525",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-14T12:55:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 17,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114926539.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926538.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926537.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926536.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114926540.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
     "brand": "KYMCO",
     "year": 2014,
     "model": "光陽 MANY 110 前碟後鼓",
@@ -8580,35 +8584,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114662317.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114662324.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114662316.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "KYMCO",
-    "year": 2025,
-    "model": "光陽 Xsense 125 (前碟後鼓)",
-    "stock_number": "3020",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114659329.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2025-光陽-xsense-125-前碟後鼓-3020",
-    "source_product_id": 17920360,
-    "original_name": "【台南店】2025 光陽 Xsense 125 (前碟後鼓) #3020",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T11:04:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 76XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114659329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114659334.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114659332.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114659331.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114659333.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114659330.jpeg"
     ]
   },
   {
