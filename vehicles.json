@@ -1,6 +1,90 @@
 [
   {
     "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 SMAX 155 ABS LED",
+    "stock_number": "8231",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115570014.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2019-山葉-smax-155-abs-led-8231",
+    "source_product_id": 18042411,
+    "original_name": "【南台中店】2019 山葉 SMAX 155 ABS LED #8231",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T18:35:32.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 136xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115570014.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115570015.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115570011.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115570016.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115570013.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 SMAX 155 ABS LED",
+    "stock_number": "8880",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115569909.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2018-山葉-smax-155-abs-led-8880-",
+    "source_product_id": 18042392,
+    "original_name": "【南台中店】2018 山葉 SMAX 155 ABS LED #8880",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T18:32:21.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 522xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115569909.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569910.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569908.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569911.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569912.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 MMBCU 曼巴 158",
+    "stock_number": "5095",
+    "price": 79999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115569661.jpeg",
+    "source_url": "https://shop.2motor.tw/products/2023-三陽-mmbcu-曼巴-158-5095",
+    "source_product_id": 18042373,
+    "original_name": "【南台中店】2023 三陽 MMBCU 曼巴 158 #5095",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T18:26:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 253xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115569661.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569660.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569659.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569663.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569662.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
     "brand": "SYM",
     "year": 2026,
     "model": "三陽 JET SL SuperC 158",
