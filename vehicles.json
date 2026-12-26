@@ -2,6 +2,34 @@
   {
     "store": "南台中店",
     "brand": "SYM",
+    "year": 2026,
+    "model": "三陽 JET SL SuperC 158",
+    "stock_number": "1883",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115569253.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中-2026-三陽-jet-sl-superc-158-1883",
+    "source_product_id": 18042284,
+    "original_name": "【南台中店】2026 三陽 JET SL SuperC 158 #1883",
+    "cc": 158,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-26T18:17:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 56xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115569253.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569252.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569251.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569255.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115569254.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "SYM",
     "year": 2013,
     "model": "三陽 GT 125 鼓煞",
     "stock_number": "630",
@@ -126,7 +154,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-26T17:38:06.000+08:00",
+    "source_published_at": "2026-12-26T17:38:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -154,7 +182,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-26T17:33:56.000+08:00",
+    "source_published_at": "2026-12-26T17:33:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -182,7 +210,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-26T17:29:02.000+08:00",
+    "source_published_at": "2026-12-26T17:29:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
@@ -8473,35 +8501,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114692016.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114692017.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114692018.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
-    "brand": "其他",
-    "year": 2024,
-    "model": "哈雷 Harley-Davidson X440",
-    "stock_number": "3505",
-    "price": 148000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2024-哈雷-harley-davidson-x440-3505",
-    "source_product_id": 17923990,
-    "original_name": "【新北樹林店】2024 哈雷 Harley-Davidson X440 #3505",
-    "cc": 440,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-10T18:56:51.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "mileage": "約 54XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692078.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692073.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692077.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692074.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692075.jpeg"
     ]
   },
   {
