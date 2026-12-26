@@ -42,10 +42,7 @@ function syncRenMotorGA4() {
     if (!day || !token) throw Error('請先執行 setupRenMotorGA4');
     if (day > today) return;
     if (day === today && Number(Utilities.formatDate(new Date(), RENMOTOR_TZ, 'H')) < 8) return;
-    let featured=null;
-    const rankToken=day===today ? p.getProperty('GA4_FEATURED_GITHUB_TOKEN') : null;
-    const cleanSince=day===today ? p.getProperty('GA4_FEATURED_CLEAN_SINCE') : null;
-    const report = buildRenMotorSnapshot_(day,rankToken&&renFeaturedDate_(cleanSince)&&cleanSince<=shiftDate_(day,-7)? value=>featured=value : null);
+    const report = buildRenMotorSnapshot_(day,day===today);
     const response = UrlFetchApp.fetch(GA4_RPC, {
       method: 'post', contentType: 'application/json', muteHttpExceptions: true,
       headers: {apikey: GA4_PUBLIC_KEY},
@@ -55,11 +52,7 @@ function syncRenMotorGA4() {
     if (status < 200 || status >= 300) throw Error('後台寫入失敗 HTTP ' + status + '，請檢查配對與連線');
     p.setProperty('GA4_NEXT', shiftDate_(day, 1));
     console.log('已寫入報表 ' + day);
-    // Side output only, after the original report writes and advances its cursor.
-    if(rankToken&&featured&&featured.status==='ok'){
-      try{renFeaturedPublish_(rankToken,featured);}
-      catch(_){console.log('阿人精選未更新；原報表已正常入庫。');}
-    }
+
   } finally { lock.releaseLock(); }
 }
 
@@ -70,7 +63,7 @@ function exportRenMotorSnapshot() {
   return snapshot;
 }
 
-function buildRenMotorSnapshot_(today,onFeatured) {
+function buildRenMotorSnapshot_(today,includeFeatured=false) {
   const windows = {'7': shiftDate_(today,-6), '30': shiftDate_(today,-29), month: today.slice(0,7)+'-01'};
   const snapshot = {schema:'renmotor-ga4-aggregate-v1',host:RENMOTOR_HOST,
     timezone:RENMOTOR_TZ,generatedAt:new Date().toISOString(),periods:{}};
@@ -112,9 +105,16 @@ function buildRenMotorSnapshot_(today,onFeatured) {
   }
   try {
     if(PropertiesService.getScriptProperties().getProperty('GA4_OPS_ENABLED')!=='1') return snapshot;
-    snapshot.ops=buildRenMotorOps_(today,windows,onFeatured);
-    if(Utilities.newBlob(JSON.stringify(snapshot)).getBytes().length>42000)
+    let rank=null;
+    snapshot.ops=buildRenMotorOps_(today,windows,includeFeatured?value=>rank=value:null);
+    if(includeFeatured&&rank?.status==='ok'){
+      try{snapshot.featured=renFeaturedFetchProjection_(rank);}
+      catch(_){console.log('阿人精選暫無資料，原 GA4 報表仍正常。');}
+    }
+    if(Utilities.newBlob(JSON.stringify(snapshot)).getBytes().length>42000){
+      delete snapshot.featured;
       snapshot.ops={schema:'renmotor-ops-v1',status:'payload_limit',periods:{}};
+    }
   } catch(e) { snapshot.ops={schema:'renmotor-ops-v1',status:'unavailable',periods:{}}; }
   return snapshot;
 }
@@ -245,35 +245,18 @@ function renFeaturedProject_(rank,inventory){
   }
   return {schema:'renmotor-featured-v1',start:rank.start,end:rank.end,ids};
 }
-function renFeaturedPublish_(token,rank){
-  if(rank.end!==shiftDate_(taipeiToday_(),-1))return;
+// Publishable projection only, stored with the existing private GA4 snapshot.
+// A separate authorized daily read/publish copies only this validated object to the static website.
+function renFeaturedFetchProjection_(rank){
   const inv=UrlFetchApp.fetch('https://renmotor-tw.github.io/vehicles.json',{muteHttpExceptions:true});
   if(inv.getResponseCode()!==200)throw Error('inventory');
-  const payload=JSON.stringify(renFeaturedProject_(rank,JSON.parse(inv.getContentText())))+'\n';
-  const url='https://api.github.com/repos/renmotor-tw/renmotor-tw.github.io/contents/home-featured.json';
-  const headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
-  const prev=UrlFetchApp.fetch(url+'?ref=main',{headers,muteHttpExceptions:true});
-  // Require the release to seed its own empty feed before allowing automated writes.
-  if(prev.getResponseCode()!==200)throw Error('feed not ready');
-  const row=JSON.parse(prev.getContentText());
-  if(row.type!=='file'||row.path!=='home-featured.json'||!row.sha||row.encoding!=='base64'||typeof row.content!=='string')throw Error('not a feed');
-  const oldText=Utilities.newBlob(Utilities.base64Decode(row.content.replace(/\s/g,''))).getDataAsString();
-  const old=JSON.parse(oldText);
-  if(old.schema!=='renmotor-featured-v1'||(renFeaturedDate_(old.end)&&old.end>rank.end))throw Error('unexpected feed');
-  if(oldText===payload)return;
-  const result=UrlFetchApp.fetch(url,{method:'put',headers,contentType:'application/json',muteHttpExceptions:true,
-    payload:JSON.stringify({branch:'main',message:'更新阿人精選七日榜',sha:row.sha,content:Utilities.base64Encode(payload)})});
-  if(result.getResponseCode()!==200)throw Error('feed not written');
-  console.log('阿人精選已更新 '+rank.end);
+  return renFeaturedProject_(rank,JSON.parse(inv.getContentText()));
 }
-// Read-only preflight: no publish, no property writes, no stock IDs/counts in execution logs.
 function previewRenMotorFeatured(){
   const today=taipeiToday_(),start=shiftDate_(today,-7),end=shiftDate_(today,-1);
-  const configured=PropertiesService.getScriptProperties().getProperty('GA4_FEATURED_CLEAN_SINCE');
   const wins={'7':shiftDate_(today,-6),'30':shiftDate_(today,-29),month:today.slice(0,7)+'-01'};
   let rank=null;
   const ops=buildRenMotorOps_(today,wins,r=>rank=r);
-  const inv=UrlFetchApp.fetch('https://renmotor-tw.github.io/vehicles.json',{muteHttpExceptions:true});
-  const matched=rank?.status==='ok'&&inv.getResponseCode()===200?renFeaturedProject_(rank,JSON.parse(inv.getContentText())).ids.length:null;
-  console.log(JSON.stringify({start,end,stockStatus:rank?.status||'unavailable',matched,queries:ops.queryCount,eligible:renFeaturedDate_(configured)&&configured<=start}));
+  const featured=rank?.status==='ok'?renFeaturedFetchProjection_(rank):null;
+  console.log(JSON.stringify({start,end,stockStatus:rank?.status||'unavailable',featured,queries:ops.queryCount}));
 }
