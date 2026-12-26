@@ -1,5 +1,33 @@
 [
   {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 勁豪 125 碟煞",
+    "stock_number": "0356",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115563895.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2016-山葉-勁豪-125-碟煞-0356",
+    "source_product_id": 18041286,
+    "original_name": "【南台中店】2016 山葉 勁豪 125 碟煞 #0356",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T15:51:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 283xx 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115563895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115563894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115563893.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115563897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115563896.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2024,
