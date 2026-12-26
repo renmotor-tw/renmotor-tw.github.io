@@ -1,5 +1,89 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能 GOGORO 3鑰匙版",
+    "stock_number": "6563",
+    "price": 25000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115568209.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-睿能-gogoro-3鑰匙版-6563-",
+    "source_product_id": 18041963,
+    "original_name": "【台中旗艦店】2019 睿能 GOGORO 3鑰匙版 #6563",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-26T17:50:19.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 18XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115568209.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568210.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568211.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568212.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568213.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 CLBCU 鑰匙版",
+    "stock_number": "2870",
+    "price": 63000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115568140.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-三陽-clbcu-鑰匙版-2870-",
+    "source_product_id": 18041944,
+    "original_name": "【台中旗艦店】2023 三陽 CLBCU 鑰匙版 #2870",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T17:46:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 15,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115568140.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568141.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568144.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568143.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115568142.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET S 125 ABS",
+    "stock_number": "5792",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115567946.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-三陽-jet-s-125-abs-5792",
+    "source_product_id": 18041931,
+    "original_name": "【台中旗艦店】2020 三陽 JET S 125 ABS #5792",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T17:42:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 20,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115567946.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115567950.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115567949.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115567948.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115567947.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "GOGORO",
     "year": 2019,
@@ -19186,39 +19270,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112612868.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112612872.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112612873.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "YAMAHA",
-    "year": 2019,
-    "model": "山葉 YAMAHA 勁戰五代 (碟煞)",
-    "stock_number": "7878",
-    "price": 52000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112608573.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-高雄店-2019-山葉-yamaha-勁戰五代-碟煞-7878",
-    "source_product_id": 17667663,
-    "original_name": "【高雄店】2019 山葉 YAMAHA 勁戰五代 (碟煞) #7878",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-04T15:59:46.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 0 公里，因儀表按鈕故障更換儀表（原里程53,694公里）",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112608573.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608570.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608572.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608571.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608574.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608575.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608569.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608566.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112608567.jpeg"
     ]
   },
   {
