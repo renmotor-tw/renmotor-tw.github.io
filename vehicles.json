@@ -9240,36 +9240,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 新迪爵 125 碟煞",
-    "stock_number": "6371",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114577220.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2025-三陽-新迪爵-125-碟煞-6371",
-    "source_product_id": 17902245,
-    "original_name": "優惠 【新北中和店】2025 三陽 新迪爵 125 碟煞 #6371",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T13:36:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 50000,
-    "mileage": "約 3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114577220.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114577222.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114577219.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114577221.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114577218.jpeg"
-    ],
-    "previous_price": 50000
-  },
-  {
-    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2022,
     "model": "山葉 勁戰六代 125 ABS",
@@ -14079,11 +14049,11 @@
     "year": 2023,
     "model": "山葉 勁戰6.5代 TCS",
     "stock_number": "5600",
-    "price": 78000,
+    "price": 75000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113839032.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2023-山葉-勁戰6-5代-tcs-5600",
     "source_product_id": 17813371,
-    "original_name": "【新北中和店】2023 山葉 勁戰6.5代 TCS#5600",
+    "original_name": "優惠 【新北中和店】2023 山葉 勁戰6.5代 TCS#5600",
     "cc": 125,
     "km": null,
     "warranty": true,
@@ -14092,6 +14062,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 78000,
     "mileage": "約 20XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113839032.jpeg",
@@ -14099,7 +14070,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113839036.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113839033.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113839034.jpeg"
-    ]
+    ],
+    "previous_price": 78000
   },
   {
     "store": "高雄店",
@@ -15168,19 +15140,20 @@
     "year": 2023,
     "model": "山葉 勁戰6.5代 TCS",
     "stock_number": "9629",
-    "price": 78000,
+    "price": 75000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113698530.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2023-山葉-勁戰6-5代-tcs-9629",
     "source_product_id": 17790985,
-    "original_name": "【新北中和店】2023 山葉 勁戰6.5代 TCS#9629",
+    "original_name": "優惠 【新北中和店】2023 山葉 勁戰6.5代 TCS#9629",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-23T14:37:38.000+08:00",
+    "source_published_at": "2026-11-23T14:37:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 78000,
     "mileage": "約 27XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113698530.jpeg",
@@ -15188,7 +15161,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113698603.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113698570.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113698593.jpeg"
-    ]
+    ],
+    "previous_price": 78000
   },
   {
     "store": "新北中和店",
@@ -24243,19 +24217,20 @@
     "year": 2019,
     "model": "PGO TIGRA 彪虎 200",
     "stock_number": "8008",
-    "price": 42000,
+    "price": 38000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/110209686.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2019-pgo-tigra-彪虎-200-8008",
     "source_product_id": 17362237,
-    "original_name": "【新北中和店】2019 PGO TIGRA 彪虎 200#8008",
+    "original_name": "優惠 【新北中和店】2019 PGO TIGRA 彪虎 200#8008",
     "cc": 200,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-09-19T11:56:06.000+08:00",
+    "source_published_at": "2026-09-19T11:56:00.000+08:00",
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 42000,
     "mileage": "約 19XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/110209686.jpeg",
@@ -24263,7 +24238,8 @@
       "https://cdn.store-assets.com/s/1336053/i/110209688.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110209687.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/110209689.jpeg"
-    ]
+    ],
+    "previous_price": 42000
   },
   {
     "store": "新竹店",
