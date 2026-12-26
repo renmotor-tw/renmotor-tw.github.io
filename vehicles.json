@@ -10467,55 +10467,6 @@
     ]
   },
   {
-    "store": "台南店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 JET SL 125 雙碟 ABS",
-    "stock_number": "1992",
-    "price": 72000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114479309.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2023-三陽-jet-sl-125-abs-雙碟-1992",
-    "source_product_id": 17890436,
-    "original_name": "【台南店】2023 三陽 JET SL 125 雙碟 ABS #1992",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-07T18:38:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 28,3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114479309.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479320.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479321.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479307.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479318.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479313.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479311.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479314.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479312.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479308.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479317.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479319.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479305.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479310.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479327.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479302.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479303.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479304.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479306.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479315.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479316.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114479324.jpeg"
-    ]
-  },
-  {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2017,
@@ -13996,12 +13947,12 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "compare_at_price": 37000,
     "source_published_at": "2026-11-25T20:02:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
     ],
+    "compare_at_price": 37000,
     "mileage": "約 255XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113856121.jpg",
@@ -14281,11 +14232,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "compare_at_price": 78000,
     "source_published_at": "2026-11-25T15:46:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 78000,
     "mileage": "約 20XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113839032.jpeg",
