@@ -1,5 +1,67 @@
 [
   {
+    "store": "台南店",
+    "brand": "GOGORO",
+    "year": 2023,
+    "model": "GOGORO VIVA MIX (皮帶)",
+    "stock_number": "1900",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115564628.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2023-gogoro-viva-mix-皮帶-1900",
+    "source_product_id": 18041389,
+    "original_name": "【台南店】2023 GOGORO VIVA MIX (皮帶) #1900",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-26T16:12:51.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 13XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115564628.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564623.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564627.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564624.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564620.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564625.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564626.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564622.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564621.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564619.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564618.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 FORCE2.0",
+    "stock_number": "0955",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115564595.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-山葉-force2-0-0955-",
+    "source_product_id": 18041386,
+    "original_name": "【台中旗艦店】2022 山葉 FORCE2.0 #0955",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T16:11:47.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 12,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115564595.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564596.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564598.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564594.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115564597.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2016,
@@ -24719,34 +24781,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109328736.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109328737.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/109328734.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "SYM",
-    "year": 2019,
-    "model": "三陽 新迪爵 125 碟煞",
-    "stock_number": "5913",
-    "price": 38000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113358440.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2019-三陽-迪爵-125-碟煞-5913",
-    "source_product_id": 17203327,
-    "original_name": "【新北中和店】2019 三陽 新迪爵 125 碟煞#5913",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-08-31T19:38:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 82XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113358440.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113358442.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113358441.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113358438.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113358439.jpeg"
     ]
   },
   {
