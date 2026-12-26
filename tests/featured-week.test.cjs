@@ -62,42 +62,26 @@ test('end to end: front page rechecks live stock; badges only on ranked, newest 
  a.equal(fallback.picks.filter(b=>b.weeklyHot).length,0);
  a.equal(new Set(ranked.picks.map(v=>v.slug)).size,12);
 });
-test('publisher writes only seeded file; failures and existing data do not bypass SHA',()=>{
- const mock=(status,obj)=>({getResponseCode:()=>status,getContentText:()=>JSON.stringify(obj)});
- const seed={schema:'renmotor-featured-v1',start:null,end:null,ids:[]};
- const seedRow={type:'file',path:'home-featured.json',encoding:'base64',sha:'current-sha',content:Buffer.from(JSON.stringify(seed)).toString('base64')};
+test('projection fetches only the public inventory and discards private metrics',()=>{
  const c=functions(),calls=[];
- c.taipeiToday_=()=>day;
- c.Utilities={base64Decode:s=>Buffer.from(s,'base64'),newBlob:b=>({getDataAsString:()=>b.toString()}),base64Encode:s=>Buffer.from(s).toString('base64')};
- c.UrlFetchApp={fetch:(url,args)=>{calls.push({url,method:args.method,payload:args.payload??null});
-  if(url.endsWith('vehicles.json'))return mock(200,inv);
-  if(url.endsWith('?ref=main'))return mock(200,seedRow);
-  return mock(409,{});
- }};
- const ranks=c.renFeaturedClosed_(day,{status:'ok',rows:sourceRows});
- a.throws(()=>c.renFeaturedPublish_('fake-local-test',ranks),/not written/);
- a.equal(calls.length,3);
- a.equal(calls[2].url,'https://api.github.com/repos/renmotor-tw/renmotor-tw.github.io/contents/home-featured.json');
- const body=JSON.parse(calls[2].payload);
- a.equal(body.sha,'current-sha');a.equal(body.branch,'main');
- a.deepEqual(Object.keys(JSON.parse(Buffer.from(body.content,'base64').toString())),['schema','start','end','ids']);
- calls.length=0;
- c.taipeiToday_=()=>'2026-12-19';
- c.renFeaturedPublish_('fake-local-test',ranks);
- a.equal(calls.length,0);
+ c.UrlFetchApp={fetch:(url,args)=>{calls.push({url,args});return {getResponseCode:()=>200,getContentText:()=>JSON.stringify(inv)}}};
+ const got=c.renFeaturedFetchProjection_(c.renFeaturedClosed_(day,{status:'ok',rows:sourceRows}));
+ a.deepEqual(simple(got),{schema:'renmotor-featured-v1',start:'2026-12-11',end:'2026-12-17',ids:['10002','10006','10001']});
+ a.equal(calls.length,1);
+ a.equal(calls[0].url,'https://renmotor-tw.github.io/vehicles.json');
+ c.UrlFetchApp={fetch:()=>({getResponseCode:()=>503})};
+ a.throws(()=>c.renFeaturedFetchProjection_({status:'ok',ranked:[]}),/inventory/);
 });
-test('nightly path stays off by default; on publish error the base writer cursor is still advanced',()=>{
+test('daily sync only requests projection for current day; original cursor and RPC unchanged',()=>{
  const c=functions(),calls=[],props=new Map([['GA4_NEXT',day],['GA4_WRITER','mock-base-writer']]);
  c.taipeiToday_=()=>day;
  c.LockService={getScriptLock:()=>({tryLock:()=>true,releaseLock:()=>{}})};
  c.Utilities={formatDate:()=>11};
  c.PropertiesService={getScriptProperties:()=>({getProperty:k=>props.get(k),setProperty:(k,v)=>props.set(k,v)})};
- c.UrlFetchApp={fetch:()=>({getResponseCode:()=>200})};
- c.buildRenMotorSnapshot_=(d,output)=>{calls.push(Boolean(output));if(output)output({status:'ok'});return {};};
- c.renFeaturedPublish_=()=>{calls.push('publish');throw Error('mock conflict');};
- c.syncRenMotorGA4();a.deepEqual(calls,[false]);a.equal(props.get('GA4_NEXT'),'2026-12-19');
- props.set('GA4_NEXT',day);props.set('GA4_FEATURED_CLEAN_SINCE','2026-12-11');props.set('GA4_FEATURED_GITHUB_TOKEN','fake-local-test');
- c.syncRenMotorGA4();a.deepEqual(calls,[false,true,'publish']);a.equal(props.get('GA4_NEXT'),'2026-12-19');
+ c.UrlFetchApp={fetch:(url,args)=>{calls.push(JSON.parse(args.payload).report);return {getResponseCode:()=>200}}};
+ c.buildRenMotorSnapshot_=(d,include)=>({include});
+ c.syncRenMotorGA4();a.deepEqual(calls.map(x=>x.include),[true]);a.equal(props.get('GA4_NEXT'),'2026-12-19');
+ props.set('GA4_NEXT','2026-12-17');c.syncRenMotorGA4();a.deepEqual(calls.map(x=>x.include),[true,false]);a.equal(props.get('GA4_NEXT'),day);
 });
 test('recommendations rotate on Monday in Taipei, not on reload or with source reordering',()=>{
  const p=page(), cars=Array.from({length:30},(_,i)=>({...invBike('台南店',String(5000+i),12000+i),productId:String(12000+i),slug:'bike-'+i,sourcePublishedAt:Date.UTC(2026,11,1)-i}));
