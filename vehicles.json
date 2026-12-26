@@ -13996,12 +13996,12 @@
     "km": null,
     "warranty": false,
     "as_is": true,
+    "compare_at_price": 37000,
     "source_published_at": "2026-11-25T20:02:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
     ],
-    "compare_at_price": 37000,
     "mileage": "約 255XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113856121.jpg",
@@ -14281,11 +14281,11 @@
     "km": null,
     "warranty": true,
     "as_is": false,
+    "compare_at_price": 78000,
     "source_published_at": "2026-11-25T15:46:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "compare_at_price": 78000,
     "mileage": "約 20XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113839032.jpeg",
