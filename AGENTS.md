@@ -101,5 +101,5 @@
 ## 阿人精選（V4.6.63 離線候選｜2026-12-26）
 - 台北時區前七個完整日（昨天往前七天），單車 vehicle_detail_view 至少3次，依次數降冪排序；最多展示12台。門市+庫存編號對應唯一公開商品ID（同門市編號重複或已下架一律排除）；公開 feed 只含日期及排序後的商品 ID，不含 GA4 私人報表、點閱數、憑證或客戶資料。
 - 推薦補位用台北星期一輪換，補位不顯示本週熱門；最新上架10台與原走馬燈/收藏等互動不變。資料逾期、缺失、採樣或錯誤僅推薦，不冒充熱門。
-- 沿用既有 GA4 日期＋門市＋編號報表，無額外 GA4 查詢；Apps Script 排名側輸出預設停用，需正式驗證及獨立授權後才啟用。原私人報表寫入與排程不變。
+- 沿用既有 GA4 日期＋門市＋編號報表，無額外 GA4 查詢；Apps Script 僅在每日當日報表附加清理過的 featured 物件；昨日回補不生成排行。不新增 GitHub 金鑰、不更改資料表權限。每日經既有已授權的 GA4 追蹤排程只複製該物件到 home-featured.json，原私人報表寫入與排程不變。
 - 驗證 node --test tests/featured-week.test.cjs tests/ga4-finder-choice.test.cjs tests/store-name.test.mjs tests/v457.test.mjs ; python -B -m unittest -q test_sync_motor。不得將模擬資料寫入正式 feed。
