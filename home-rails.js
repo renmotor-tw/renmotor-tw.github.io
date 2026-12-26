@@ -8,18 +8,46 @@
   };
   document.querySelectorAll("[data-hpt]").forEach(el=>{text.zh[el.dataset.hpt] ||= el.textContent;});
   Object.assign(text.zh,{smartFit:"智慧選車 ↗",saved:"收藏｜比較",find:"找車"});Object.assign(text.en,{smartFit:"Smart finder ↗",saved:"Saved / Compare",find:"Find"});Object.assign(text.vi,{smartFit:"Chọn xe ↗",saved:"Đã lưu / So sánh",find:"Tìm xe"});
+  text.zh.weeklyHot="本週熱門";text.en.weeklyHot="Popular this week";text.vi.weeklyHot="Nổi bật tuần này";
   const tr=k=>text[document.documentElement.lang]?.[k]||text.zh[k]||"";
-  const pickIds=["17853245","17776419","17951510","17936099","17957095","17964144","17938874","17661572"];
   const reduced=matchMedia("(prefers-reduced-motion: reduce)");
   const desktopRail=matchMedia("(min-width: 851px)");
   function photo(s){try{const u=new URL(s);return u.origin==="https://cdn.store-assets.com"&&u.pathname.startsWith("/s/1336053/i/")?u.href:"";}catch{return "";}}
   const distinct=ls=>[...new Map(ls.map(v=>[v.slug,v])).values()];
-  function select(data){
+  function taipeiDay(now){
+    const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
+    const part=name=>parts.find(p=>p.type===name)?.value;
+    return Date.parse(part("year")+"-"+part("month")+"-"+part("day")+"T00:00:00Z");
+  }
+  function readFeatured(data,now=new Date()){
+    const today=taipeiDay(now);
+    const shift=offset=>new Date(today+offset*86400000).toISOString().slice(0,10);
+    if(data?.schema!=="renmotor-featured-v1"||data.start!==shift(-7)||data.end!==shift(-1)||!Array.isArray(data.ids)||data.ids.length>24)return [];
+    if(data.ids.some(id=>typeof id!=="string"||!/^\d{5,18}$/.test(id))||new Set(data.ids).size!==data.ids.length)return [];
+    return data.ids;
+  }
+  function weeklyRecommendations(cars,now){
+    const pool=distinct(cars).sort((a,b)=>a.slug<b.slug?-1:a.slug>b.slug?1:0);
+    if(pool.length<2)return pool;
+    // The anchor is a Monday. Use Taipei calendar days, not the visitor’s time zone.
+    const week=Math.floor((taipeiDay(now)-Date.UTC(2026,11,21))/604800000);
+    const step=pool.length>=24?12:1;
+    const offset=((week*step%pool.length)+pool.length)%pool.length;
+    return pool.slice(offset).concat(pool.slice(0,offset));
+  }
+  function select(data,featured=[],now=new Date()){
     const usable=data.filter(b=>b.model&&b.slug&&photo(b.image_url));
-    const newest=distinct(usable.filter(b=>Number.isFinite(b.sourcePublishedAt)&&b.sourcePublishedAt<=Date.now()).sort((a,b)=>b.sourcePublishedAt-a.sourcePublishedAt));
-    const manual=distinct(pickIds.map(id=>usable.find(b=>b.productId===id)).filter(Boolean));
-    // Recommendation fallback only. Do not present this list as GA4 popularity.
-    const picks=distinct([...manual,...newest,...usable]).slice(0,8);
+    const newest=distinct(usable.filter(b=>Number.isFinite(b.sourcePublishedAt)&&b.sourcePublishedAt<=now.getTime()).sort((a,b)=>b.sourcePublishedAt-a.sourcePublishedAt));
+    const matched=new Map(),ambiguous=new Set();
+    for(const b of usable){
+      const id=String(b.productId);
+      if(matched.has(id)&&matched.get(id).slug!==b.slug)ambiguous.add(id);
+      else matched.set(id,b);
+    }
+    const hot=featured.filter(id=>matched.has(id)&&!ambiguous.has(id)).map(id=>({...matched.get(id),weeklyHot:true}));
+    const hotSlugs=new Set(hot.map(b=>b.slug));
+    const fallback=weeklyRecommendations(usable,now).filter(b=>!hotSlugs.has(b.slug));
+    const picks=distinct(hot).concat(fallback).slice(0,12);
     return {new:newest.slice(0,10),picks};
   }
   // Visually checked 1108×1477 source photos. Unreviewed photos stay uncropped.
@@ -68,7 +96,12 @@
     const meta=document.createElement("small");const branch=document.createElement("span");branch.textContent=RenMotorStores.label(b.store);meta.append(branch);if(b.year)meta.append((branch.textContent?" · ":"")+b.year);
     const title=document.createElement("strong");title.textContent=b.model;title.title=b.model;
     const price=document.createElement("b");if(b.price>0)price.textContent="NT$ "+b.price.toLocaleString("zh-TW");else{price.dataset.hpt="priceNA";price.textContent=tr("priceNA");}
-    body.append(meta,title,price);a.append(frame,body);return a;
+    body.append(meta,title);
+    if(b.weeklyHot){
+      const flag=document.createElement("small");flag.className="hp-weekly-hot";flag.dataset.hpt="weeklyHot";flag.textContent=tr("weeklyHot");
+      body.append(flag);
+    }
+    body.append(price);a.append(frame,body);return a;
   }
   const rails=[...document.querySelectorAll("[data-hp-rail]")].map(section=>{
     const track=section.querySelector(".hp-track"),prev=section.querySelector("[data-hp-prev]"),next=section.querySelector("[data-hp-next]"),toggle=section.querySelector("[data-hp-toggle]");
@@ -161,8 +194,20 @@
     rails.forEach(r=>r.controls());
   }
   new MutationObserver(translated).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});translated();
+  const rankController=new AbortController();
+  const rankWait=setTimeout(()=>rankController.abort(),900);
+  const featured=fetch("./home-featured.json",{signal:rankController.signal,cache:"no-cache",redirect:"error"})
+    .then(r=>r.ok?r.text():"").then(raw=>raw&&raw.length<4096?readFeatured(JSON.parse(raw)):[]).catch(()=>[])
+    .finally(()=>clearTimeout(rankWait));
+  let renderRevision=0;
   function use(data,unavailable){
-    const rows=select(data);rails.forEach(r=>r.paint(rows[r.key]));
+    const revision=++renderRevision;
+    const rows=select(data);
+    rails.find(r=>r.key==="new")?.paint(rows.new);
+    if(unavailable)rails.find(r=>r.key==="picks")?.paint(rows.picks);
+    else featured.then(ids=>{
+      if(revision===renderRevision)rails.find(r=>r.key==="picks")?.paint(ids.length?select(data,ids).picks:rows.picks);
+    });
     const status=document.getElementById("hp-unavailable");status.hidden=!unavailable;status.dataset.hpt="snapshot";status.textContent=tr("snapshot");
   }
   const started=performance.now();let shown=false;
