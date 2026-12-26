@@ -16942,7 +16942,7 @@
     "year": 2016,
     "model": "光陽 G6 150",
     "stock_number": "0282",
-    "price": 38000,
+    "price": 35000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113331297.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2016-光陽-g6-150-0282",
     "source_product_id": 17750871,
@@ -16955,7 +16955,7 @@
     "categories": [
       "126-150"
     ],
-    "compare_at_price": 42000,
+    "compare_at_price": 38000,
     "mileage": "約 23XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113331297.jpeg",
@@ -16963,7 +16963,8 @@
       "https://cdn.store-assets.com/s/1336053/i/113331295.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331296.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113331294.jpeg"
-    ]
+    ],
+    "previous_price": 38000
   },
   {
     "store": "新北中和店",
@@ -25101,11 +25102,11 @@
     "year": 2022,
     "model": "山葉 FORCE 2.0",
     "stock_number": "0593",
-    "price": 70000,
+    "price": 62000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/107861611.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2022-山葉-force-2-0-0593",
     "source_product_id": 16949339,
-    "original_name": "【新北中和店】2022 山葉 FORCE 2.0#0593",
+    "original_name": "優惠 【新北中和店】2022 山葉 FORCE 2.0#0593",
     "cc": 155,
     "km": null,
     "warranty": true,
@@ -25114,6 +25115,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 66000,
     "mileage": "約 4XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/107861611.jpeg",
@@ -25121,7 +25123,8 @@
       "https://cdn.store-assets.com/s/1336053/i/107861613.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107861614.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/107861610.jpeg"
-    ]
+    ],
+    "previous_price": 70000
   },
   {
     "store": "台南店",
