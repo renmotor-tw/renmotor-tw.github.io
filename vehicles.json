@@ -1660,35 +1660,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "KYMCO",
-    "year": 2019,
-    "model": "光陽 NEW MANY 125",
-    "stock_number": "6803",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115436293.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2019-光陽-new-many-125-6803-1",
-    "source_product_id": 18024714,
-    "original_name": "【新北樹林店】2019 光陽 NEW MANY 125 #6803",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-23T18:48:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 259XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115436293.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115436297.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115436295.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115436298.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115436296.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115436294.jpeg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "PGO",
     "year": 2021,
     "model": "PGO TIGRA 彪虎 200",
@@ -14080,36 +14051,6 @@
   },
   {
     "store": "新北樹林店",
-    "brand": "SUZUKI",
-    "year": 2021,
-    "model": "台鈴 GSX-S150 街魯",
-    "stock_number": "9692",
-    "price": 57000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113825740.jpg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北樹林店-2021-台鈴-gsx-s150-街魯-9692--1",
-    "source_product_id": 17809719,
-    "original_name": "【新北樹林店】2021 台鈴 GSX-S150 街魯 #9692",
-    "cc": 150,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-25T12:33:25.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 185XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113825740.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825744.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825747.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825749.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825751.jpg",
-      "https://cdn.store-assets.com/s/1336053/i/113825753.jpg"
-    ]
-  },
-  {
-    "store": "新北樹林店",
     "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 勁戰六代 125 ABS",
@@ -17498,6 +17439,34 @@
     "previous_price": 44000
   },
   {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 GP 125 鼓煞",
+    "stock_number": "1827",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113127244.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-光陽-gp-125-鼓煞-1827",
+    "source_product_id": 17729700,
+    "original_name": "【台中旗艦店】2020 光陽 GP 125 鼓煞 #1827",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-26T14:29:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 35,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113127244.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127245.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127246.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127247.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113127248.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "YAMAHA",
     "year": 2015,
@@ -19792,36 +19761,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112483706.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112483708.jpeg"
     ]
-  },
-  {
-    "store": "台中太平店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 FORCE 155 (前後雙碟)",
-    "stock_number": "7161",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112446568.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中太平店-2020-山葉-force-155-7161-",
-    "source_product_id": 17648655,
-    "original_name": "優惠 【台中太平店】2020 山葉 FORCE 155 (前後雙碟)#7161",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-02T12:29:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 52000,
-    "mileage": "約 55,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112446568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446566.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446564.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446565.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112446567.jpeg"
-    ],
-    "previous_price": 50000
   },
   {
     "store": "高雄店",
