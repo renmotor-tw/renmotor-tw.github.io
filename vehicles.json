@@ -6050,34 +6050,6 @@
   },
   {
     "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2026,
-    "model": "三陽 MMBCU 小改款",
-    "stock_number": "9363",
-    "price": 98000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115055831.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2026-三陽-mmbcu-小改款-9363-",
-    "source_product_id": 17974467,
-    "original_name": "【台中旗艦店】2026 三陽 MMBCU 小改款#9363",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T20:42:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 9,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115055831.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055833.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055832.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055830.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055834.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
     "brand": "KYMCO",
     "year": 2026,
     "model": "光陽 RTS 135 TCS",
@@ -24622,36 +24594,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109764646.jpeg"
     ],
     "previous_price": 25000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2022,
-    "model": "光陽 KRV 180 MOTO",
-    "stock_number": "3759",
-    "price": 65000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109754066.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2022-光陽-krv-180-moto-3759",
-    "source_product_id": 17295421,
-    "original_name": "優惠 【台中旗艦店】2022 光陽 KRV 180 MOTO #3759",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-09T14:01:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 70000,
-    "mileage": "約 6,5XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109754066.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109863323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109863325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109754063.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109754064.jpeg"
-    ],
-    "previous_price": 70000
   },
   {
     "store": "新北中和店",
