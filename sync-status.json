@@ -1,16 +1,20 @@
 {
-  "last_success": "2026-12-27T13:58:02.791638+00:00",
+  "last_success": "2026-12-27T14:13:11.517425+00:00",
   "state": "warning",
-  "total": 833,
+  "total": 832,
   "added": 0,
-  "removed": 0,
+  "removed": 1,
   "excluded_old": 0,
-  "warning_count": 1,
+  "warning_count": 2,
   "warnings": [
     {
       "id": 18021308,
       "reason": "商品標題與門市清單不一致",
       "retained": false
+    },
+    {
+      "id": 17754196,
+      "reason": "商品詳情無法完整確認，沿用清單與可確認舊資料"
     }
   ]
 }
