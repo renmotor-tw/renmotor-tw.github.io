@@ -1,6 +1,72 @@
 [
   {
     "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉YAMAHA 勁戰六代 (碟煞)(UBS)",
+    "stock_number": "2920",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115591889.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2020-山葉yamaha-勁戰六代-碟煞-ubs-2920",
+    "source_product_id": 18052298,
+    "original_name": "【高雄店】2020 山葉YAMAHA 勁戰六代 (碟煞)(UBS)#2920",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-27T12:37:17.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 24,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115591889.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591896.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591898.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591892.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115591893.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉YAMAHA 勁戰四代(碟煞)",
+    "stock_number": "2025",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115592274.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2016-山葉yamaha-勁戰四代-碟煞-2025",
+    "source_product_id": 18052233,
+    "original_name": "【高雄店】2016 山葉YAMAHA 勁戰四代(碟煞)#2025",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-27T12:32:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 57,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115592274.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592281.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592279.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592277.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592278.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592280.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592272.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592273.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592276.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592275.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2025,
     "model": "三陽SYM 全新迪爵(碟煞)",
@@ -1233,32 +1299,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115515254.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115515256.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115515266.jpeg"
-    ]
-  },
-  {
-    "store": "南台中店",
-    "brand": "SYM",
-    "year": 2022,
-    "model": "三陽 野狼傳奇 125 噴射/循環檔",
-    "stock_number": "1618",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115513322.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-南台中店-2022-三陽-野狼傳奇-125-噴射-循環檔-1618-",
-    "source_product_id": 18034610,
-    "original_name": "【南台中店】2022 三陽 野狼傳奇 125 噴射/循環檔 #1618",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-24T19:23:00.000+08:00",
-    "categories": [],
-    "mileage": "約 32XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115513322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115513323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115513321.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115513324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115513325.jpeg"
     ]
   },
   {
