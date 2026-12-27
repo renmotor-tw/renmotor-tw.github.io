@@ -1,5 +1,36 @@
 [
   {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽SYM 全新迪爵(碟煞)",
+    "stock_number": "8281",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115592090.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-三陽sym-全新迪爵-碟煞-8281",
+    "source_product_id": 18052134,
+    "original_name": "【高雄店】2025 三陽SYM 全新迪爵(碟煞)#8281",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-27T12:24:39.000+08:00",
+    "categories": [],
+    "mileage": "約 3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115592090.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592096.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592097.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592094.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592093.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592092.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592088.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592091.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592095.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115592089.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2019,
@@ -16924,6 +16955,35 @@
   },
   {
     "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 大地名流 125",
+    "stock_number": "8108",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113331201.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-光陽-大地名流-125-8108",
+    "source_product_id": 17750849,
+    "original_name": "優惠 【新北中和店】2023 光陽 大地名流 125#8108",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-27T12:19:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "compare_at_price": 48000,
+    "mileage": "約 13XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113331201.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113331202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113331200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113331199.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113331198.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "GOGORO",
     "year": 2021,
     "model": "GOGORO VIVA XL",
@@ -17106,35 +17166,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113289843.jpeg"
     ],
     "previous_price": 70000
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "KYMCO",
-    "year": 2011,
-    "model": "光陽 VJR 110",
-    "stock_number": "275",
-    "price": 19000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113279063.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2011-光陽-vjr-110-275",
-    "source_product_id": 17744452,
-    "original_name": "【台中旗艦店】2011 光陽 VJR 110 #275",
-    "cc": 110,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-16T14:45:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 41,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113279063.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113279059.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113279062.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113279060.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113279061.jpeg"
-    ],
-    "previous_price": 28000
   },
   {
     "store": "台中旗艦店",
