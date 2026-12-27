@@ -1,6 +1,28 @@
 [
   {
     "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽KYMCO 雷霆S150(碟煞)",
+    "stock_number": "7573",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115592578.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2018-光陽kymco-雷霆s150-碟煞-7573",
+    "source_product_id": 18052489,
+    "original_name": "【高雄店】2018 光陽KYMCO 雷霆S150(碟煞)#7573",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-27T12:47:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 29,8XX 公里",
+    "image_urls": []
+  },
+  {
+    "store": "高雄店",
     "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉YAMAHA 勁戰六代 (碟煞)(UBS)",
