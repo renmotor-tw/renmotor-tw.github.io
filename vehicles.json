@@ -1,6 +1,39 @@
 [
   {
     "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉YAMAHA AUGUR 155(碟煞)(ABS/TCS/KEYLESS)",
+    "stock_number": "7897",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115626270.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-山葉yamaha-augur-155-碟煞-abs-tcs-keyless-7897",
+    "source_product_id": 18060581,
+    "original_name": "【高雄店】2025 山葉YAMAHA AUGUR 155(碟煞)(ABS/TCS/KEYLESS)#7897",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T11:44:34.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 12,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115626270.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626272.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626276.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626277.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626280.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626274.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626279.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626278.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626271.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115626273.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2023,
     "model": "三陽SYM JOYMAX Z 300I(碟煞)(ABS/TCS)",
@@ -11944,34 +11977,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114268605.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114268602.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114268603.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2015,
-    "model": "光陽 G6 125 前碟後鼓",
-    "stock_number": "6989",
-    "price": 30000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114251613.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2015-光陽-g6-125-前碟後鼓-6989",
-    "source_product_id": 17861672,
-    "original_name": "【新竹店】2015 光陽 G6 125 前碟後鼓 #6989",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-03T12:37:06.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 45,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114251613.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114251614.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114251615.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114251617.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114251616.jpeg"
     ]
   },
   {
