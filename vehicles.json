@@ -2,6 +2,39 @@
   {
     "store": "高雄店",
     "brand": "SYM",
+    "year": 2023,
+    "model": "三陽SYM JOYMAX Z 300I(碟煞)(ABS/TCS)",
+    "stock_number": "3713",
+    "price": 69999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115625769.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2023-三陽sym-joymax-z-300i-碟煞-abs-tcs-3713",
+    "source_product_id": 18060431,
+    "original_name": "【高雄店】2023 三陽SYM JOYMAX Z 300I(碟煞)(ABS/TCS)#3713",
+    "cc": 300,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-28T11:35:03.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 13,6XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115625769.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625773.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625772.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625768.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625770.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625771.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625766.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625767.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625775.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115625774.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
     "year": 2024,
     "model": "三陽SYM DRG 2.0(碟煞)(ABS/TCS/KEYLESS)",
     "stock_number": "2273",
@@ -14,11 +47,11 @@
     "km": null,
     "warranty": false,
     "as_is": false,
-    "source_published_at": "2026-12-28T11:21:42.000+08:00",
+    "source_published_at": "2026-12-28T11:21:00.000+08:00",
     "categories": [
       "151-249"
     ],
-    "mileage": "約 13,6XX 公里",
+    "mileage": "約 6,9XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115625607.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115625605.jpeg",
@@ -6853,34 +6886,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115171398.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115171399.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115171403.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "三陽 活力 VIVO 125 前碟後鼓",
-    "stock_number": "0959",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114951607.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-三陽-活力-vivo-125-前碟後鼓-0959",
-    "source_product_id": 17961609,
-    "original_name": "【新竹店】2020 三陽 活力 VIVO 125 前碟後鼓 #0959",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-14T18:59:49.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 19,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114951607.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114951608.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114951609.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114951610.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114951611.jpeg"
     ]
   },
   {
