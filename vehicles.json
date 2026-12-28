@@ -2,6 +2,63 @@
   {
     "store": "新北中和店",
     "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 R15M V4",
+    "stock_number": "1898",
+    "price": 98000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115657465.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2025-山葉-r15m-v4-1898",
+    "source_product_id": 18067685,
+    "original_name": "【新北中和店】2025 山葉 R15M V4 #1898",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-28T18:20:11.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115657465.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115657464.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115657467.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115657466.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115657468.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 MMBCU",
+    "stock_number": "0225",
+    "price": 76000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115656484.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2022-三陽-mmbcu-0225",
+    "source_product_id": 18067483,
+    "original_name": "【新北中和店】2022 三陽 MMBCU #0225",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T18:12:07.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 30XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115656484.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115656483.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115656481.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115656482.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115656485.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
     "year": 2020,
     "model": "山葉 R15 V3 倒叉",
     "stock_number": "0106",
