@@ -4339,11 +4339,11 @@
     "year": 2019,
     "model": "山葉 FORCE 155",
     "stock_number": "2257",
-    "price": 55000,
+    "price": 52000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2019-山葉-force-155-2257",
     "source_product_id": 17758715,
-    "original_name": "【花蓮店】2019 山葉 FORCE 155#2257",
+    "original_name": "優惠 【花蓮店】2019 山葉 FORCE 155#2257",
     "cc": 155,
     "km": null,
     "warranty": true,
@@ -4352,6 +4352,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 55000,
     "mileage": "約 22xxx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/113404107.jpeg",
@@ -8715,6 +8716,35 @@
       "https://cdn.store-assets.com/s/1336053/i/114692016.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114692017.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114692018.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "其他",
+    "year": 2024,
+    "model": "哈雷 Harley-Davidson X440",
+    "stock_number": "3505",
+    "price": 148000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2024-哈雷-harley-davidson-x440-3505",
+    "source_product_id": 17923990,
+    "original_name": "【新北樹林店】2024 哈雷 Harley-Davidson X440 #3505",
+    "cc": 440,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-28T13:42:31.000+08:00",
+    "categories": [
+      "heavy"
+    ],
+    "mileage": "約 54XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114692076.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692073.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692074.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114692075.jpeg"
     ]
   },
   {
