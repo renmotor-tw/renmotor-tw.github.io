@@ -1,6 +1,62 @@
 [
   {
     "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 Fiddle Lt 115",
+    "stock_number": "9250",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115659205.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2022-三陽-fiddle-lt-115-9250",
+    "source_product_id": 18068008,
+    "original_name": "【新北中和店】2022 三陽 Fiddle Lt 115 #9250",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T18:44:22.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 22XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115659205.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659203.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659206.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659204.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 JET SL 125 TCS",
+    "stock_number": "8313",
+    "price": 74000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115659077.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-三陽-jet-sl-125-tcs-8313",
+    "source_product_id": 18068001,
+    "original_name": "【新北中和店】2023 三陽 JET SL 125 TCS #8313",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T18:41:21.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 25XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115659077.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659078.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659079.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659075.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115659076.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2019,
     "model": "山葉 勁豪 125 碟煞",
@@ -473,7 +529,7 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-28T12:21:24.000+08:00",
+    "source_published_at": "2026-12-28T12:21:00.000+08:00",
     "categories": [
       "151-249",
       "white-manual"
@@ -9410,34 +9466,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114603531.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114603532.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114603533.jpeg"
-    ]
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2018,
-    "model": "山葉 BWSR 125",
-    "stock_number": "7066",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114603504.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-山葉-bwsr-125-7066-",
-    "source_product_id": 17905730,
-    "original_name": "【台中旗艦店】2018 山葉 BWSR 125 #7066",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-09T20:24:47.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 45,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114603504.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114603505.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114603508.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114603507.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114603506.jpeg"
     ]
   },
   {
