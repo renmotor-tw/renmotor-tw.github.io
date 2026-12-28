@@ -2,6 +2,62 @@
   {
     "store": "新北中和店",
     "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 勁豪 125 碟煞",
+    "stock_number": "1303",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115658959.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-山葉-勁豪-125-碟煞-1303",
+    "source_product_id": 18067992,
+    "original_name": "【新北中和店】2019 山葉 勁豪 125 碟煞 #1303",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T18:36:40.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 40XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115658959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658961.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658962.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658960.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658963.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "KYMCO",
+    "year": 2019,
+    "model": "光陽 雷霆S150 RACINGS 雙碟",
+    "stock_number": "0037",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115658385.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-光陽-雷霆s150-racings-雙碟-0037",
+    "source_product_id": 18067900,
+    "original_name": "【新北中和店】2019 光陽 雷霆S150 RACINGS 雙碟 #0037",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T18:29:19.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 39XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115658385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115658388.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
     "year": 2025,
     "model": "山葉 R15M V4",
     "stock_number": "1898",
