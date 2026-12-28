@@ -2249,35 +2249,6 @@
   },
   {
     "store": "新竹店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 MT15 155 ABS 雙碟 國際檔",
-    "stock_number": "1228",
-    "price": 62000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115508585.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-山葉-mt15-155-abs-雙碟-國際檔-1228",
-    "source_product_id": 18034132,
-    "original_name": "【新竹店】2020 山葉 MT15 155 ABS 雙碟 國際檔 #1228",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-24T17:39:30.000+08:00",
-    "categories": [
-      "151-249",
-      "white-manual"
-    ],
-    "mileage": "約 6,692 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115508585.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115508583.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115508586.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115508587.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115508588.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
     "brand": "SYM",
     "year": 2023,
     "model": "三陽 MMBCU 158 TCS+ABS 雙碟",
@@ -10548,7 +10519,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-23T19:44:52.000+08:00",
+    "source_published_at": "2026-12-23T19:44:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -11580,34 +11551,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114357770.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114357771.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114357772.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2023,
-    "model": "光陽 NICE XL 115 LED 雙鼓",
-    "stock_number": "0028",
-    "price": 40000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114357718.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2023-光陽-nice-xl-115-led-雙鼓-0028",
-    "source_product_id": 17874288,
-    "original_name": "【新竹店】2023 光陽 NICE XL 115 LED 雙鼓 #0028",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-05T15:20:48.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 1,011 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114357718.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114357716.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114357717.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114357720.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114357719.jpeg"
     ]
   },
   {
@@ -15993,6 +15936,34 @@
       "https://cdn.store-assets.com/s/1336053/i/113586202.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113586201.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113586203.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 勁戰五代 125 雙碟",
+    "stock_number": "8661",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/113573098.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2019-山葉-勁戰五代-125-雙碟-8661",
+    "source_product_id": 17776847,
+    "original_name": "【新北中和店】2019 山葉 勁戰五代 125 雙碟 #8661",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-28T21:06:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 7XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/113573098.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113573094.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113573095.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113573096.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/113573097.jpeg"
     ]
   },
   {
