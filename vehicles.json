@@ -1620,7 +1620,7 @@
     "year": 2024,
     "model": "三陽 SL-158",
     "stock_number": "1238",
-    "price": 92000,
+    "price": 88000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115293056.jpeg",
     "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-1238",
     "source_product_id": 18005366,
@@ -1629,7 +1629,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:34:43.000+08:00",
+    "source_published_at": "2026-12-21T19:34:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -1640,7 +1640,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115293055.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115293054.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115293052.jpeg"
-    ]
+    ],
+    "previous_price": 92000
   },
   {
     "store": "花蓮店",
@@ -1648,7 +1649,7 @@
     "year": 2024,
     "model": "三陽 SL-158",
     "stock_number": "9573",
-    "price": 88000,
+    "price": 84000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115293200.jpeg",
     "source_url": "https://shop.2motor.tw/products/-花蓮店-2024-三陽-sl-158-9573",
     "source_product_id": 18005380,
@@ -1657,7 +1658,7 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T19:37:16.000+08:00",
+    "source_published_at": "2026-12-21T19:37:00.000+08:00",
     "categories": [
       "151-249"
     ],
@@ -1668,7 +1669,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115293205.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115293202.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115293201.jpeg"
-    ]
+    ],
+    "previous_price": 88000
   },
   {
     "store": "花蓮店",
@@ -1676,11 +1678,11 @@
     "year": 2023,
     "model": "三陽 MMBCU",
     "stock_number": "0562",
-    "price": 86000,
+    "price": 84000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
     "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-mmbcu-0562",
     "source_product_id": 17874489,
-    "original_name": "【花蓮店】2023 三陽 MMBCU #0562",
+    "original_name": "優惠 【花蓮店】2023 三陽 MMBCU #0562",
     "cc": 158,
     "km": null,
     "warranty": true,
@@ -1689,6 +1691,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 86000,
     "mileage": "約 22xxx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114359118.jpeg",
@@ -1696,7 +1699,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114359121.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114359119.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114359120.jpeg"
-    ]
+    ],
+    "previous_price": 86000
   },
   {
     "store": "花蓮店",
@@ -3576,11 +3580,11 @@
     "year": 2022,
     "model": "三陽 DRG 158 TCS 七期",
     "stock_number": "1683",
-    "price": 78000,
+    "price": 75000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115533959.jpeg",
     "source_url": "https://shop.2motor.tw/products/-花蓮店-2022-三陽-drg-158-tcs-七期-1683",
     "source_product_id": 18001235,
-    "original_name": "【花蓮店】2022 三陽 DRG 158 TCS 七期#1683",
+    "original_name": "優惠 【花蓮店】2022 三陽 DRG 158 TCS 七期#1683",
     "cc": 158,
     "km": null,
     "warranty": true,
@@ -3589,6 +3593,7 @@
     "categories": [
       "151-249"
     ],
+    "compare_at_price": 78000,
     "mileage": "約 4xxx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115533959.jpeg",
@@ -3596,7 +3601,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115533957.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115533960.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115533958.jpeg"
-    ]
+    ],
+    "previous_price": 78000
   },
   {
     "store": "花蓮店",
@@ -16491,11 +16497,11 @@
     "year": 2015,
     "model": "光陽 MANY 110 碟煞",
     "stock_number": "2895",
-    "price": 32000,
+    "price": 28000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112652909.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-花蓮店-2015-光陽-many-110-碟煞-2895",
     "source_product_id": 17673544,
-    "original_name": "【花蓮店】2015 光陽 MANY 110 碟煞#2895",
+    "original_name": "優惠 【花蓮店】2015 光陽 MANY 110 碟煞#2895",
     "cc": 110,
     "km": null,
     "warranty": false,
@@ -16504,6 +16510,7 @@
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 32000,
     "mileage": "約 60xxx 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112652909.jpeg",
@@ -16511,7 +16518,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112652912.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112652913.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112652910.jpeg"
-    ]
+    ],
+    "previous_price": 32000
   },
   {
     "store": "花蓮店",
