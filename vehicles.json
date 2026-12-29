@@ -5827,19 +5827,20 @@
     "year": 2021,
     "model": "三陽 FIDDLE LT 115 CBS 前碟後鼓",
     "stock_number": "9595",
-    "price": 45000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115169260.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2021-三陽-fiddle-lt-115-cbs-前碟後鼓-9595-",
     "source_product_id": 17986769,
-    "original_name": "【桃園中壢店】2021 三陽 FIDDLE LT 115 CBS 前碟後鼓 #9595",
+    "original_name": "優惠 【桃園中壢店】2021 三陽 FIDDLE LT 115 CBS 前碟後鼓 #9595",
     "cc": 115,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-18T19:04:27.000+08:00",
+    "source_published_at": "2026-12-18T19:04:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 32,232 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115169260.jpeg",
@@ -5854,7 +5855,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115169267.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115169258.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115169264.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "台中旗艦店",
@@ -9150,34 +9152,6 @@
     ]
   },
   {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 DRG 158 七期 TCS+ABS 雙碟 KEYLESS",
-    "stock_number": "9573",
-    "price": 62000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114692014.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2023-三陽-drg-158-七期-tcs-abs-雙碟-keyless-9573",
-    "source_product_id": 17924032,
-    "original_name": "【新竹店】2023 三陽 DRG 158 七期 TCS+ABS 雙碟 KEYLESS #9573",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T19:07:32.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 44,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114692014.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692015.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692016.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692017.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114692018.jpeg"
-    ]
-  },
-  {
     "store": "新北樹林店",
     "brand": "其他",
     "year": 2024,
@@ -11413,7 +11387,7 @@
     "year": 2020,
     "model": "三陽 DRG 158 六期 ABS 雙碟",
     "stock_number": "7290",
-    "price": 55000,
+    "price": 53000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114362899.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-drg-158-六期-abs-雙碟-7290",
     "source_product_id": 17875106,
@@ -11711,19 +11685,20 @@
     "year": 2025,
     "model": "山葉 LIMI 125 UBS 前碟後鼓",
     "stock_number": "2520",
-    "price": 66000,
+    "price": 63000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114354879.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-山葉-limi-125-ubs-前碟後鼓-2520-",
     "source_product_id": 17874012,
-    "original_name": "【桃園中壢店】2025 山葉 LIMI 125 UBS 前碟後鼓 #2520",
+    "original_name": "優惠 【桃園中壢店】2025 山葉 LIMI 125 UBS 前碟後鼓 #2520",
     "cc": 125,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-05T13:48:47.000+08:00",
+    "source_published_at": "2026-12-05T13:48:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
+    "compare_at_price": 66000,
     "mileage": "約 6,046 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114354879.jpeg",
@@ -11734,7 +11709,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114354884.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114354880.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114354886.jpeg"
-    ]
+    ],
+    "previous_price": 66000
   },
   {
     "store": "桃園中壢店",
@@ -11975,34 +11951,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114319031.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114319034.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114319033.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "SYM",
-    "year": 2020,
-    "model": "三陽 JETS 125 ABS 雙碟",
-    "stock_number": "0660",
-    "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114318862.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-三陽-jets-125-abs-雙碟-0660",
-    "source_product_id": 17870164,
-    "original_name": "【新竹店】2020 三陽 JETS 125 ABS 雙碟 #0660",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-04T15:31:25.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 40,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114318862.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114318863.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114318865.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114318864.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114318866.jpeg"
     ]
   },
   {
@@ -13213,20 +13161,21 @@
     "year": 2020,
     "model": "宏佳騰 MY150 國際檔 雙碟",
     "stock_number": "8968",
-    "price": 45000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114109371.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-宏佳騰-my150-國際檔-雙碟-8968",
     "source_product_id": 17847244,
-    "original_name": "【桃園中壢店】2020 宏佳騰 MY150 國際檔 雙碟 #8968",
+    "original_name": "優惠 【桃園中壢店】2020 宏佳騰 MY150 國際檔 雙碟 #8968",
     "cc": 150,
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-11-30T17:35:23.000+08:00",
+    "source_published_at": "2026-11-30T17:35:00.000+08:00",
     "categories": [
       "126-150",
       "white-manual"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 15,531 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114109371.jpeg",
@@ -13239,7 +13188,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114109370.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114109365.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114109366.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "桃園中壢店",
@@ -18548,34 +18498,6 @@
   {
     "store": "新竹店",
     "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 BWS 125 水冷UBS 雙碟",
-    "stock_number": "0688",
-    "price": 63000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112902446.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2020-山葉-bws-125-水冷ubs-雙碟-0688",
-    "source_product_id": 17703923,
-    "original_name": "【新竹店】2020 山葉 BWS 125 水冷UBS 雙碟 #0688",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-09T18:51:02.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 16,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112902446.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112902447.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112902448.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112902449.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112902450.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "YAMAHA",
     "year": 2018,
     "model": "山葉 JOG FS 115 前碟後鼓",
     "stock_number": "1100",
@@ -18890,7 +18812,7 @@
     "year": 2020,
     "model": "三陽 JET SR 125 ABS 雙碟",
     "stock_number": "2117",
-    "price": 55000,
+    "price": 52000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112794078.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2020-三陽-jet-sr-125-abs-雙碟-2117-",
     "source_product_id": 17691319,
@@ -19696,34 +19618,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112544996.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112544998.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112544997.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "KYMCO",
-    "year": 2021,
-    "model": "光陽 KRV 180 TCS",
-    "stock_number": "7263",
-    "price": 68000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112544719.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021-光陽-krv-180-tcs-7263",
-    "source_product_id": 17659876,
-    "original_name": "【新竹店】2021 光陽 KRV 180 TCS #7263",
-    "cc": 180,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-03T17:49:56.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 35,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112544719.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112544717.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112544720.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112544721.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112544718.jpeg"
     ]
   },
   {
@@ -23715,35 +23609,6 @@
       "https://cdn.store-assets.com/s/1336053/i/110723377.jpeg"
     ],
     "previous_price": 32000
-  },
-  {
-    "store": "新竹店",
-    "brand": "GOGORO",
-    "year": 2020,
-    "model": "睿能 GOGORO 2 DELIGHT SBS 雙碟",
-    "stock_number": "7838",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/110690973.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2020-睿能-gogoro-2-delight-sbs-雙碟-7838",
-    "source_product_id": 17424296,
-    "original_name": "優惠 【新竹店】2020 睿能 GOGORO 2 DELIGHT SBS 雙碟 #7838",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-09-28T21:01:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "compare_at_price": 30000,
-    "mileage": "約 7,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/110690973.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110690976.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110690977.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110690975.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/110690974.jpeg"
-    ]
   },
   {
     "store": "新竹店",
