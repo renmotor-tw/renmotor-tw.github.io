@@ -2,6 +2,39 @@
   {
     "store": "高雄店",
     "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉YAMAHA FORCE 155(碟煞)",
+    "stock_number": "2561",
+    "price": 46000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115681433.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2018-山葉yamaha-force-155-碟煞-2561",
+    "source_product_id": 18070982,
+    "original_name": "【高雄店】2018 山葉YAMAHA FORCE 155(碟煞)#2561",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T10:46:32.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 49,2XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115681433.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681434.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681431.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681429.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681428.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681426.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681430.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681425.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681432.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115681427.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "YAMAHA",
     "year": 2016,
     "model": "山葉YAMAHA 勁戰四代(碟煞)",
     "stock_number": "7080",
@@ -5731,34 +5764,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115168259.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115168261.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115168260.jpeg"
-    ]
-  },
-  {
-    "store": "新北中和店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 AUGUR 155",
-    "stock_number": "9937",
-    "price": 66000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115142736.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北中和店-2023-山葉-augur-155-9937",
-    "source_product_id": 17985718,
-    "original_name": "【新北中和店】2023 山葉 AUGUR 155#9937",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-18T17:10:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 19XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115142736.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115142734.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115142733.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115142737.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115142735.jpeg"
     ]
   },
   {
