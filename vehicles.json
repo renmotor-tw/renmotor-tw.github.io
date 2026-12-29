@@ -1,5 +1,33 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "SYM",
+    "year": 2014,
+    "model": "三陽 金發財 150",
+    "stock_number": "003",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115705616.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2014-三陽-金發財-150-003",
+    "source_product_id": 18075348,
+    "original_name": "【新北中和店】2014 三陽 金發財 150 #003",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T16:31:42.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 63XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115705616.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115705615.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115705612.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115705614.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115705613.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "KYMCO",
     "year": 2018,
