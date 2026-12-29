@@ -1,5 +1,39 @@
 [
   {
+    "store": "新北新莊店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "【新莊三重店】 山葉 MT-15 倒叉",
+    "stock_number": "1055",
+    "price": 80000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709167.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2023-山葉-mt-15-倒叉-1055",
+    "source_product_id": 18076188,
+    "original_name": "【新北新莊店】【新莊三重店】2023 山葉 MT-15 倒叉 #1055",
+    "cc": 155,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-29T17:10:39.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 11XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115709167.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709169.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709166.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709168.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709163.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709164.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709160.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709161.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709162.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709165.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "SYM",
     "year": 2014,
@@ -5160,7 +5194,7 @@
     "model": "【新莊三重店】 宏佳騰 NEW COIN 125",
     "stock_number": "3321",
     "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115285970.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709046.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-宏佳騰-new-coin-125-3321",
     "source_product_id": 18004568,
     "original_name": "【新北新莊店】【新莊三重店】2022 宏佳騰 NEW COIN 125 #3321",
@@ -5168,22 +5202,21 @@
     "km": null,
     "warranty": true,
     "as_is": false,
-    "source_published_at": "2026-12-21T17:18:40.000+08:00",
+    "source_published_at": "2026-12-21T17:18:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
     "mileage": "約 53XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115285970.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285971.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285975.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285974.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285972.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285968.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285965.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285967.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285969.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285973.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115709046.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709047.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709050.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709051.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709049.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709048.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709043.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709045.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709044.jpeg"
     ]
   },
   {
@@ -9530,6 +9563,35 @@
       "https://cdn.store-assets.com/s/1336053/i/114662317.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114662324.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114662316.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 Xsense 125 (前碟後鼓)",
+    "stock_number": "3020",
+    "price": 52000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114659329.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2025-光陽-xsense-125-前碟後鼓-3020",
+    "source_product_id": 17920360,
+    "original_name": "【台南店】2025 光陽 Xsense 125 (前碟後鼓) #3020",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T17:02:41.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 76XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114659329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114659334.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114659332.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114659331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114659333.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114659330.jpeg"
     ]
   },
   {
