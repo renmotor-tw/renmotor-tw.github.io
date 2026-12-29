@@ -1,5 +1,66 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 雷霆 S 150 雙碟",
+    "stock_number": "7733",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115704985.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-光陽-雷霆-s-150-雙碟-7733-",
+    "source_product_id": 18075106,
+    "original_name": "【桃園中壢店】2018 光陽 雷霆 S 150 雙碟 #7733",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T16:18:20.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 35,172 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115704985.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704982.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704984.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704983.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704981.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2015,
+    "model": "光陽 MANY 110 前碟後鼓",
+    "stock_number": "8139",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115704870.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2015-光陽-many-110-前碟後鼓-8139",
+    "source_product_id": 18075041,
+    "original_name": "【桃園中壢店】2015 光陽 MANY 110 前碟後鼓 #8139",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T16:16:19.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 28,638 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115704870.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704874.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704867.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704872.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704869.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704866.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704873.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704868.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704875.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115704871.jpeg"
+    ]
+  },
+  {
     "store": "台中太平店",
     "brand": "KYMCO",
     "year": 2011,
@@ -5485,34 +5546,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115226716.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115226720.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115226718.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2015,
-    "model": "光陽 MANY 110 前碟後鼓",
-    "stock_number": "8139",
-    "price": 35000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115206252.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2015-光陽-many-110-前碟後鼓-8139",
-    "source_product_id": 17992777,
-    "original_name": "【桃園中壢店】2015 光陽 MANY 110 前碟後鼓 #8139",
-    "cc": 110,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-19T19:26:59.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 28,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115206252.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115206254.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115206255.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115206251.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115206253.jpeg"
     ]
   },
   {
@@ -24520,34 +24553,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109412340.jpeg"
     ],
     "previous_price": 72000
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2018,
-    "model": "光陽 雷霆 S 150 雙碟",
-    "stock_number": "7733",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109385188.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2018-光陽-雷霆s-150-雙碟-7733-",
-    "source_product_id": 17229142,
-    "original_name": "【桃園中壢店】2018 光陽 雷霆 S 150 雙碟 #7733",
-    "cc": 150,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-03T15:54:00.000+08:00",
-    "categories": [
-      "126-150"
-    ],
-    "mileage": "約 35,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109385188.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109385186.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109385187.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109385190.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109385189.jpeg"
-    ]
   },
   {
     "store": "桃園中壢店",
