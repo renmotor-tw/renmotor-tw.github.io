@@ -1,5 +1,33 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "KYMCO",
+    "year": 2011,
+    "model": "光陽 金牌125",
+    "stock_number": "959",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115691179.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2011-光陽-金牌125-959",
+    "source_product_id": 18072443,
+    "original_name": "【台中太平店】2011 光陽 金牌125 #959",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-29T14:21:11.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 58,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115691179.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115691178.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115691177.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115691176.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115691180.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2024,
@@ -6800,13 +6828,13 @@
     "original_name": "【台中太平店】2014 光陽 GP125 #721",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T20:17:34.000+08:00",
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-16T20:17:00.000+08:00",
     "categories": [
       "up-to-125"
     ],
-    "mileage": "約 49.XXX 公里",
+    "mileage": "約 49,XXX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115054631.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115054629.jpeg",
