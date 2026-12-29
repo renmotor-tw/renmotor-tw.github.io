@@ -1,6 +1,39 @@
 [
   {
     "store": "台南店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 MMBCU 158 (ABS+TCS)",
+    "stock_number": "1961",
+    "price": 83000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115686453.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2024-三陽-mmbcu-158-abs-tcs-1961",
+    "source_product_id": 18071858,
+    "original_name": "【台南店】2024 三陽 MMBCU 158 (ABS+TCS) #1961",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T13:32:40.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 228XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115686453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686448.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686450.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686452.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686456.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686451.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686449.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686455.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115686457.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "KYMCO",
     "year": 2020,
     "model": "光陽 新名流125 (前碟後鼓)",
@@ -17181,34 +17214,6 @@
   },
   {
     "store": "新竹店",
-    "brand": "YAMAHA",
-    "year": 2021,
-    "model": "山葉 FORCE 2.0 155 TCS+ABS 雙碟",
-    "stock_number": "9217",
-    "price": 72000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113330220.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2021-山葉-force-2-0-155-tcs-abs-雙碟-9217",
-    "source_product_id": 17750726,
-    "original_name": "【新竹店】2021 山葉 FORCE 2.0 155 TCS+ABS 雙碟 #9217",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-16T17:37:46.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 16,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113330220.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113330221.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113330222.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113330223.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113330225.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
     "brand": "SYM",
     "year": 2024,
     "model": "三陽 JET SL 125 TCS+ABS 雙碟",
@@ -17385,34 +17390,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113246757.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113246762.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113246756.jpeg"
-    ]
-  },
-  {
-    "store": "新竹店",
-    "brand": "YAMAHA",
-    "year": 2022,
-    "model": "山葉 FORCE 2.0 155 TCS+ABS 雙碟",
-    "stock_number": "3375",
-    "price": 72000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113246730.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新竹店-2022-山葉-force-2-0-155-tcs-abs-雙碟-3375",
-    "source_product_id": 17741580,
-    "original_name": "【新竹店】2022 山葉 FORCE 2.0 155 TCS+ABS 雙碟 #3375",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-14T21:31:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 33,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113246730.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246733.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246731.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246729.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113246732.jpeg"
     ]
   },
   {
