@@ -1,6 +1,133 @@
 [
   {
     "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "【新莊三重店】 光陽 LIKE 150 COLOMBO",
+    "stock_number": "1350",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709725.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2020-光陽-like-150-colombo-1350",
+    "source_product_id": 18076326,
+    "original_name": "【新北新莊店】【新莊三重店】2020 光陽 LIKE 150 COLOMBO #1350",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T17:18:40.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 24XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115709725.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709724.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709723.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709719.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709722.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709721.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709716.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709717.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709718.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709720.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709726.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "【新莊三重店】 三陽 KRN 125",
+    "stock_number": "2833",
+    "price": 55000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709610.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-三陽-krn-125-2833",
+    "source_product_id": 18076297,
+    "original_name": "【新北新莊店】【新莊三重店】2022 三陽 KRN 125 #2833",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T17:17:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 98XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115709610.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709611.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709609.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709608.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709605.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709612.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709606.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709607.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2017,
+    "model": "【新莊三重店】 三陽 Z1 ATTILA 125",
+    "stock_number": "8389",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709366.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2017-三陽-z1-attila-125-8389",
+    "source_product_id": 18076219,
+    "original_name": "【新北新莊店】【新莊三重店】2017 三陽 Z1 ATTILA 125 #8389",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T17:13:48.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 22XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115709366.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709364.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709365.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709361.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709362.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709363.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709357.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709358.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709359.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709360.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "【新莊三重店】 光陽 XSENSE 紳士 125",
+    "stock_number": "6030",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709253.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2018-光陽-xsense-紳士-125-6030",
+    "source_product_id": 18076202,
+    "original_name": "【新北新莊店】【新莊三重店】2018 光陽 XSENSE 紳士 125 #6030",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-29T17:12:24.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 12XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115709253.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709256.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709255.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709257.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709252.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709251.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
     "brand": "YAMAHA",
     "year": 2023,
     "model": "【新莊三重店】 山葉 MT-15 倒叉",
@@ -5256,7 +5383,7 @@
     "model": "【新莊三重店】 三陽 野狼傳奇 125",
     "stock_number": "9588",
     "price": 50000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115285782.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709457.jpeg",
     "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-三陽-野狼傳奇-125-9588",
     "source_product_id": 18004553,
     "original_name": "【新北新莊店】【新莊三重店】2022 三陽 野狼傳奇 125 #9588",
@@ -5264,23 +5391,21 @@
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-21T17:16:10.000+08:00",
+    "source_published_at": "2026-12-21T17:16:00.000+08:00",
     "categories": [
       "up-to-125",
       "white-manual"
     ],
     "mileage": "約 67XX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115285782.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285784.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285786.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285783.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285785.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285779.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285781.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285778.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285780.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115285777.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115709457.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709452.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709456.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709453.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709454.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709450.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709455.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709451.jpeg"
     ]
   },
   {
@@ -19830,7 +19955,7 @@
     "model": "【新莊三重店】 光陽 新名流 125 碟煞",
     "stock_number": "2939",
     "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112483990.jpeg",
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115709545.jpeg",
     "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北新莊店-2023-光陽-新名流-125-碟煞-2939",
     "source_product_id": 17653355,
     "original_name": "【新北新莊店】【新莊三重店】2023 光陽 新名流 125 碟煞 #2939",
@@ -19844,12 +19969,17 @@
     ],
     "mileage": "約 17XXX 公里",
     "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112483990.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112483991.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112483987.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112483988.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112483989.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112483992.jpeg"
+      "https://cdn.store-assets.com/s/1336053/i/115709545.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709547.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709549.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709548.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709544.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709546.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709539.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709540.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709541.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709542.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115709543.jpeg"
     ]
   },
   {
