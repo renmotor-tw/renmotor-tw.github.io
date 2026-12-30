@@ -1,6 +1,34 @@
 [
   {
     "store": "台中太平店",
+    "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 DRG 158 TCS 七期",
+    "stock_number": "9573",
+    "price": 66000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115747185.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2023-三陽-drg-158-tcs-七期-9573",
+    "source_product_id": 18085923,
+    "original_name": "【台中太平店】2023 三陽 DRG 158 TCS 七期 #9573",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T14:11:21.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 44,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115747185.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747186.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747187.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747184.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
     "brand": "其他",
     "year": 2014,
     "model": "GT 125 SUPER 2",
