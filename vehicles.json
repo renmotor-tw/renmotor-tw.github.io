@@ -1,5 +1,118 @@
 [
   {
+    "store": "台中太平店",
+    "brand": "其他",
+    "year": 2014,
+    "model": "GT 125 SUPER 2",
+    "stock_number": "7097",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115747149.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2014-gt-125-super-2-7097-",
+    "source_product_id": 18085918,
+    "original_name": "【台中太平店】2014 GT 125 SUPER 2 #7097",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-30T14:10:06.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 45,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115747149.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747151.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747147.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747148.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747150.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET S 125 ABS",
+    "stock_number": "0660",
+    "price": 50000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115747071.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2020-三陽-jet-s-125-abs-0660-",
+    "source_product_id": 18085908,
+    "original_name": "【台中太平店】2020 三陽 JET S 125 ABS #0660",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T14:07:05.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 40,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115747071.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747066.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747068.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747069.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115747065.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "SUZUKI",
+    "year": 2019,
+    "model": "台鈴 小阿魯 GSX-R150",
+    "stock_number": "0309",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115746930.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2019-台鈴-小阿魯-gsx-r150-0309-",
+    "source_product_id": 18085904,
+    "original_name": "【台中太平店】2019 台鈴 小阿魯 GSX-R150 #0309",
+    "cc": 150,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-30T14:05:55.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 31,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115746930.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746931.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746932.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746934.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746933.jpeg"
+    ]
+  },
+  {
+    "store": "台中太平店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "光陽 大地名流125",
+    "stock_number": "1387",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115746813.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中太平店-2022-光陽-大地名流125-1387",
+    "source_product_id": 18085896,
+    "original_name": "【台中太平店】2022 光陽 大地名流125 #1387",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T14:03:41.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 39,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115746813.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746814.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746812.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746815.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115746811.jpeg"
+    ]
+  },
+  {
     "store": "高雄店",
     "brand": "KYMCO",
     "year": 2022,
