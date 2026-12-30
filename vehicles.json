@@ -19122,36 +19122,6 @@
   },
   {
     "store": "新北中和店",
-    "brand": "BMW",
-    "year": 2022,
-    "model": "BMW G 310 R",
-    "stock_number": "6912",
-    "price": 76000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112933159.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-新北中和店-2022-bmw-g-310-r-0516",
-    "source_product_id": 17706905,
-    "original_name": "優惠 【新北中和店】2022 BMW G 310 R#6912",
-    "cc": 310,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-11-10T10:48:00.000+08:00",
-    "categories": [
-      "heavy"
-    ],
-    "compare_at_price": 80000,
-    "mileage": "約 11XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112933159.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112933162.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112933161.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112933160.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112933158.jpeg"
-    ],
-    "previous_price": 88000
-  },
-  {
-    "store": "新北中和店",
     "brand": "KYMCO",
     "year": 2023,
     "model": "光陽 K1 125 鼓煞",
@@ -25262,34 +25232,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109084334.jpeg"
     ],
     "previous_price": 58000
-  },
-  {
-    "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2018,
-    "model": "三陽 Z1",
-    "stock_number": "1911",
-    "price": 25000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511118.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2018-三陽-z1-1911",
-    "source_product_id": 18034369,
-    "original_name": "【花蓮店】2018 三陽 Z1 #1911",
-    "cc": null,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-24T18:15:36.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 29xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115511118.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511119.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511121.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511120.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511117.jpeg"
-    ]
   },
   {
     "store": "高雄店",
