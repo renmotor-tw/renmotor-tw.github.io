@@ -1,5 +1,40 @@
 [
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 JET SL+ 158 (ABS/TCS/碟煞)",
+    "stock_number": "1315",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115735926.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2024-三陽-jet-sl-158-abs-tcs-碟煞-1315",
+    "source_product_id": 18084278,
+    "original_name": "【台南店】2024 三陽 JET SL+ 158 (ABS/TCS/碟煞) #1315",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T10:55:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 81,XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115735926.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735924.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735923.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735931.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735932.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735925.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735933.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735927.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735930.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735934.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735928.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115735929.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "SYM",
     "year": 2025,
