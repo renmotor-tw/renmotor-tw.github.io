@@ -2,6 +2,70 @@
   {
     "store": "台南店",
     "brand": "SYM",
+    "year": 2023,
+    "model": "三陽 MMBCU 158 碟煞 TCS+ABS",
+    "stock_number": "3868",
+    "price": 82000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115757116.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2023-三陽-mmbcu-158-碟煞-tcs-abs-3868",
+    "source_product_id": 18087585,
+    "original_name": "【台南店】2023 三陽 MMBCU 158 碟煞 TCS+ABS#3868",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T16:45:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 357XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115757116.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757118.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757117.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757120.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757121.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757119.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115757122.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 SMAX 155 碟煞",
+    "stock_number": "5816",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115756695.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-山葉-smax-155-碟煞-5816",
+    "source_product_id": 18087464,
+    "original_name": "【台南店】2016 山葉 SMAX 155 碟煞#5816",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T16:42:00.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 601XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115756695.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756694.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756696.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756698.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756700.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756704.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756697.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756702.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756703.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756699.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756701.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "SYM",
     "year": 2016,
     "model": "三陽 野狼傳奇R 150 前碟後鼓(國際五檔)",
     "stock_number": "8908",
