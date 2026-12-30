@@ -1,5 +1,104 @@
 [
   {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉YAMAHA 勁戰四代(碟煞)",
+    "stock_number": "1777",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115742330.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2016-山葉yamaha-勁戰四代-碟煞-1777",
+    "source_product_id": 18085321,
+    "original_name": "【高雄店】2016 山葉YAMAHA 勁戰四代(碟煞) #1777",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T12:09:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 68,4XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115742330.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742331.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742329.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742332.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742326.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115742333.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2026,
+    "model": "光陽KYMCO RTS R165(碟煞)(ABS/TCS/KEYLESS)",
+    "stock_number": "6029",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115741754.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2026-光陽kymco-rts-r165-碟煞-abs-tcs-keyless-6029",
+    "source_product_id": 18085245,
+    "original_name": "【高雄店】2026 光陽KYMCO RTS R165(碟煞)(ABS/TCS/KEYLESS)#6029",
+    "cc": 165,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-30T12:03:47.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 3,4XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115741754.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741752.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741759.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741756.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741757.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741753.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741755.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741751.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741750.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741758.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽SYM MMBCU 158小改款(ABS/TCS)(非電驅)",
+    "stock_number": "6692",
+    "price": 89999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115741314.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2025-三陽sym-mmbcu-158小改款-abs-tcs-非電驅-6692",
+    "source_product_id": 18085177,
+    "original_name": "【高雄店】2025 三陽SYM MMBCU 158小改款(ABS/TCS)(非電驅)#6692",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T11:59:19.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 15,0XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115741314.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741310.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741316.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741312.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741311.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741309.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741313.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741315.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741308.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115741306.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2024,
