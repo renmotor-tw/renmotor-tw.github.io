@@ -1,5 +1,63 @@
 [
   {
+    "store": "新北樹林店",
+    "brand": "YAMAHA",
+    "year": 2017,
+    "model": "山葉 BWSR 125",
+    "stock_number": "8577",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115766397.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2017-山葉-bwsr-125-8577",
+    "source_product_id": 18089584,
+    "original_name": "【新北樹林店】2017 山葉 BWSR 125 #8577",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T18:54:56.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 74XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115766397.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766398.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766400.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766401.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766396.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766399.jpeg"
+    ]
+  },
+  {
+    "store": "新北樹林店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 全新迪爵 碟煞 CBS",
+    "stock_number": "9336",
+    "price": 53000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115766308.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北樹林店-2025-三陽-全新迪爵-碟煞-cbs-9336",
+    "source_product_id": 18089571,
+    "original_name": "【新北樹林店】2025 三陽 全新迪爵 碟煞 CBS #9336",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T18:51:16.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 27XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115766308.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766304.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766303.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766305.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766307.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115766306.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "SYM",
     "year": 2016,
