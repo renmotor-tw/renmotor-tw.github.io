@@ -1,5 +1,120 @@
 [
   {
+    "store": "南台中店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "光陽 LIKE 125 ABS",
+    "stock_number": "7282",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115767987.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2020-光陽-like-125-abs-7282-",
+    "source_product_id": 18089769,
+    "original_name": "【南台中店】2020 光陽 LIKE 125 ABS #7282",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T19:39:19.000+08:00",
+    "categories": [],
+    "mileage": "約 86XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115767987.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767989.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767986.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767990.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767988.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2025,
+    "model": "三陽 FIDDLE DX 158 ABS+TCS 雙碟",
+    "stock_number": "2707",
+    "price": 90000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115767891.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-三陽-fiddle-dx-158-abs-tcs-雙碟-2707",
+    "source_product_id": 18089760,
+    "original_name": "【桃園中壢店】2025 三陽 FIDDLE DX 158 ABS+TCS 雙碟 #2707",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T19:38:05.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 7,506 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115767891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767895.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767900.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767896.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767893.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767894.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767898.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767892.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "YAMAHA",
+    "year": 2018,
+    "model": "山葉 LIMI 115",
+    "stock_number": "9011",
+    "price": 35000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115767837.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2018-山葉-limi-115-9011-",
+    "source_product_id": 18089752,
+    "original_name": "【南台中店】2018 山葉 LIMI 115 #9011",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T19:36:48.000+08:00",
+    "categories": [],
+    "mileage": "約 259XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115767837.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767836.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767835.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767839.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767838.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "SYM",
+    "year": 2024,
+    "model": "三陽 MMBCU 158 ABS+TCS 雙碟",
+    "stock_number": "5200",
+    "price": 89000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115767812.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-三陽-mmbcu-158-abs-tcs-雙碟-5200-",
+    "source_product_id": 18089746,
+    "original_name": "【桃園中壢店】2024 三陽 MMBCU 158 ABS+TCS 雙碟 #5200",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T19:35:40.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 13,503 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115767812.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767808.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767813.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767810.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767807.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767811.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115767809.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "YAMAHA",
     "year": 2017,
@@ -6755,34 +6870,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115266293.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115266295.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115266294.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2025,
-    "model": "三陽 FIDDLE DX 158 ABS+TCS 雙碟",
-    "stock_number": "2707",
-    "price": 90000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115261297.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-三陽-fiddle-dx-158-abs-tcs-雙碟-2707",
-    "source_product_id": 18001537,
-    "original_name": "【桃園中壢店】2025 三陽 FIDDLE DX 158 ABS+TCS 雙碟 #2707",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-21T13:12:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 7,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115261297.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261298.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261299.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261300.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115261301.jpeg"
     ]
   },
   {
@@ -15047,34 +15134,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113893062.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113893066.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113893063.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 MMBCU 158 ABS+TCS 雙碟",
-    "stock_number": "5200",
-    "price": 89000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113888467.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2024-三陽-mmbcu-158-abs-tcs-雙碟-5200-",
-    "source_product_id": 17820177,
-    "original_name": "【桃園中壢店】2024 三陽 MMBCU 158 ABS+TCS 雙碟 #5200",
-    "cc": 158,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-26T11:35:28.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 13,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113888467.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113888468.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113888469.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113888470.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113888471.jpeg"
     ]
   },
   {
