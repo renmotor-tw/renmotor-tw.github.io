@@ -4007,35 +4007,6 @@
   },
   {
     "store": "花蓮店",
-    "brand": "SYM",
-    "year": 2023,
-    "model": "三陽 野狼傳奇 125",
-    "stock_number": "0365",
-    "price": 48000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115491326.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2023-三陽-野狼傳奇-125-0365",
-    "source_product_id": 18034332,
-    "original_name": "【花蓮店】2023 三陽 野狼傳奇 125 #0365",
-    "cc": 125,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-24T18:03:59.000+08:00",
-    "categories": [
-      "up-to-125",
-      "white-manual"
-    ],
-    "mileage": "約 16XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115491326.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115491324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115491328.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115491329.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115491325.jpeg"
-    ]
-  },
-  {
-    "store": "花蓮店",
     "brand": "YAMAHA",
     "year": 2023,
     "model": "山葉 MT-15",
@@ -25013,38 +24984,6 @@
       "https://cdn.store-assets.com/s/1336053/i/111235298.jpeg"
     ],
     "previous_price": 65000
-  },
-  {
-    "store": "台南店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 Vinoora M 125 (前碟後鼓/Keyless)",
-    "stock_number": "0607",
-    "price": 66000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/109797565.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台南店-2023-山葉-virnoora-m-125-前碟後鼓-keyless-0607",
-    "source_product_id": 17302964,
-    "original_name": "優惠 【台南店】2023 山葉 Vinoora M 125 (前碟後鼓/Keyless) #0607",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-10T11:28:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "compare_at_price": 68000,
-    "mileage": "約 20XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/109797565.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797566.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797568.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797562.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797564.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797569.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797567.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/109797563.jpeg"
-    ]
   },
   {
     "store": "新北中和店",
