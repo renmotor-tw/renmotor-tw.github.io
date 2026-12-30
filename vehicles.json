@@ -19543,6 +19543,34 @@
   {
     "store": "南台中店",
     "brand": "GOGORO",
+    "year": 2021,
+    "model": "GOGORO 2 DELIGHT",
+    "stock_number": "3272",
+    "price": 26000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112547645.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2021-gogoro-2-delight-3272",
+    "source_product_id": 17660290,
+    "original_name": "【南台中店】2021 GOGORO 2 DELIGHT #3272",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-30T11:41:44.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 346XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112547645.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547646.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547648.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112547647.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "GOGORO",
     "year": 2019,
     "model": "GOGORO 2 DELIGHT",
     "stock_number": "1321",
