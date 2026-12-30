@@ -1,5 +1,36 @@
 [
   {
+    "store": "台南店",
+    "brand": "SYM",
+    "year": 2016,
+    "model": "三陽 野狼傳奇R 150 前碟後鼓(國際五檔)",
+    "stock_number": "8908",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115756387.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-三陽-野狼傳奇r-150-前碟後鼓-國際五檔-8908",
+    "source_product_id": 18087338,
+    "original_name": "【台南店】2016 三陽 野狼傳奇R 150 前碟後鼓(國際五檔)#8908",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T16:40:42.000+08:00",
+    "categories": [
+      "126-150",
+      "white-manual"
+    ],
+    "mileage": "約 201XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115756387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756390.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756388.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115756389.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "YAMAHA",
     "year": 2019,
@@ -10744,39 +10775,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114663286.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114663277.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114663279.jpeg"
-    ]
-  },
-  {
-    "store": "高雄店",
-    "brand": "SYM",
-    "year": 2026,
-    "model": "三陽SYM NEW JET SL 125(碟煞)(ABS/TCS/電驅)",
-    "stock_number": "9555",
-    "price": 95000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114662322.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-高雄店-2026-三陽sym-new-jet-sl-125-碟煞-abs-tcs-電驅-9555",
-    "source_product_id": 17920623,
-    "original_name": "【高雄店】2026 三陽SYM NEW JET SL 125(碟煞)(ABS/TCS/電驅)#9555",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-10T11:41:39.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 4XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114662322.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662319.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662323.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662320.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662325.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662321.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662318.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662317.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662324.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114662316.jpeg"
     ]
   },
   {
