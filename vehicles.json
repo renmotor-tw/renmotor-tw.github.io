@@ -1,5 +1,33 @@
 [
   {
+    "store": "新竹店",
+    "brand": "YAMAHA",
+    "year": 2026,
+    "model": "山葉 勁戰七代 XR 155TCS+ ABS KEYLESS 雙碟",
+    "stock_number": "6887",
+    "price": 102000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115768122.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2026-山葉-勁戰七代-xr-155tcs-abs-keyless-雙碟-6887",
+    "source_product_id": 18089831,
+    "original_name": "【新竹店】2026 山葉 勁戰七代 XR 155TCS+ ABS KEYLESS 雙碟 #6887",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T19:56:14.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 83 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115768122.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115768124.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115768125.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115768126.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115768123.jpeg"
+    ]
+  },
+  {
     "store": "南台中店",
     "brand": "YAMAHA",
     "year": 2025,
