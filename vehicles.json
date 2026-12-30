@@ -1,5 +1,33 @@
 [
   {
+    "store": "台南店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 i Many 110 鼓煞",
+    "stock_number": "8736",
+    "price": 56000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115751900.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2024-光陽-i-many-110-鼓煞-8736",
+    "source_product_id": 18086465,
+    "original_name": "【台南店】2024 光陽 i Many 110 鼓煞#8736",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T15:45:22.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 31XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115751900.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115751899.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115751897.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115751901.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115751898.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "YAMAHA",
     "year": 2020,
@@ -11549,43 +11577,6 @@
       "https://cdn.store-assets.com/s/1336053/i/114534879.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114534882.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114534887.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "PGO",
-    "year": 2016,
-    "model": "PGO JBUBU 115 雙碟",
-    "stock_number": "8286",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114526082.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2016-pgo-jbubu-115-雙碟-8286",
-    "source_product_id": 17895427,
-    "original_name": "【台南店】2016 PGO JBUBU 115 雙碟#8286",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-08T14:55:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": null,
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114526082.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526083.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526079.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526081.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526078.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526076.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526071.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526072.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526080.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526073.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526077.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526074.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526075.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114526070.jpeg"
     ]
   },
   {
