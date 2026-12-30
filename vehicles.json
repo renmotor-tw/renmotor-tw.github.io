@@ -2,6 +2,48 @@
   {
     "store": "台南店",
     "brand": "SYM",
+    "year": 2016,
+    "model": "三陽 GT 125 Super2 鼓煞",
+    "stock_number": "1231",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115759648.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-三陽-gt-125-super2-鼓煞-1231-1",
+    "source_product_id": 18088286,
+    "original_name": "【台南店】2016 三陽 GT 125 Super2 鼓煞 #1231",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-30T17:08:09.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 26,1XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115759648.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759657.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759656.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759659.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759646.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759650.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759664.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759649.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759660.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759661.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759655.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759663.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759651.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759652.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759662.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759658.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759647.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759654.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115759653.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "SYM",
     "year": 2023,
     "model": "三陽 MMBCU 158 碟煞 TCS+ABS",
     "stock_number": "3868",
@@ -17804,34 +17846,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112652910.jpeg"
     ],
     "previous_price": 32000
-  },
-  {
-    "store": "花蓮店",
-    "brand": "KYMCO",
-    "year": 2012,
-    "model": "光陽 MANY 110 碟煞",
-    "stock_number": "189",
-    "price": 18000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115511857.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-花蓮店-2012-光陽-many-110-碟煞-189",
-    "source_product_id": 18034447,
-    "original_name": "【花蓮店】2012 光陽 MANY 110 碟煞 #189",
-    "cc": 110,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-24T18:39:24.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 62xxx 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115511857.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511853.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511854.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511855.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115511852.jpeg"
-    ]
   },
   {
     "store": "花蓮店",
