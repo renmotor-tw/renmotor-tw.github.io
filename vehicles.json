@@ -8872,34 +8872,6 @@
     ]
   },
   {
-    "store": "台中旗艦店",
-    "brand": "SYM",
-    "year": 2024,
-    "model": "三陽 CLBCU 鑰匙版",
-    "stock_number": "6616",
-    "price": 55000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115055556.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2024-三陽-clbcu-鑰匙版-6616",
-    "source_product_id": 17974435,
-    "original_name": "【台中旗艦店】2024 三陽 CLBCU 鑰匙版 #6616",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-16T20:37:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 41,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115055556.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055557.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055558.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055555.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115055559.jpeg"
-    ]
-  },
-  {
     "store": "台中太平店",
     "brand": "SYM",
     "year": 2022,
@@ -14520,6 +14492,34 @@
       "https://cdn.store-assets.com/s/1336053/i/114168377.jpeg"
     ],
     "previous_price": 85000
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2017,
+    "model": "光陽 GP 125 鼓煞",
+    "stock_number": "7528",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114168192.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2017-光陽-gp-125-鼓煞-7528",
+    "source_product_id": 17853713,
+    "original_name": "【台中旗艦店】2017 光陽 GP 125 鼓煞 #7528",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T20:14:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 33,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114168192.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114168199.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114168193.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114168200.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114168201.jpeg"
+    ]
   },
   {
     "store": "台南店",
