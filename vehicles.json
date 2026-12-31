@@ -1,6 +1,37 @@
 [
   {
     "store": "台南店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能 GOGORO 3 PLUS (鏈條)",
+    "stock_number": "6106",
+    "price": 17000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115797003.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2019-睿能-gogoro-3-plus-鏈條-6106-",
+    "source_product_id": 18093709,
+    "original_name": "【台南店】2019 睿能 GOGORO 3 PLUS (鏈條) #6106",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-31T15:03:52.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 26,5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115797003.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797001.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797002.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797004.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797005.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797006.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797000.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115797007.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "YAMAHA",
     "year": 2021,
     "model": "山葉 FORCE2.0 155 (TCS+ABS)",
