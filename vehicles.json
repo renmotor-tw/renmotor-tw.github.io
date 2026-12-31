@@ -1,5 +1,89 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "SUZUKI",
+    "year": 2023,
+    "model": "台鈴 SUI 125 前碟後鼓",
+    "stock_number": "5800",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115784467.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2023-台鈴-sui-125-前碟後鼓-5800",
+    "source_product_id": 18092083,
+    "original_name": "【桃園中壢店】2023 台鈴 SUI 125 前碟後鼓 #5800",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T10:53:32.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 3,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115784467.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784469.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784468.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784471.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784470.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "勁戰三代 125 前碟後鼓",
+    "stock_number": "7081",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115784419.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2015-勁戰三代-125-前碟後鼓-7081-",
+    "source_product_id": 18092078,
+    "original_name": "【桃園中壢店】2015 勁戰三代 125 前碟後鼓 #7081",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T10:52:09.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 58,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115784419.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784422.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784421.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784420.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784423.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 VJR 125 雙碟",
+    "stock_number": "2786",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115784387.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2018-光陽-vjr-125-雙碟-2786",
+    "source_product_id": 18092072,
+    "original_name": "【桃園中壢店】2018 光陽 VJR 125 雙碟 #2786",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T10:50:22.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 20,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115784387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784390.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784388.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115784389.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "KYMCO",
     "year": 2012,
@@ -12164,6 +12248,35 @@
       "https://cdn.store-assets.com/s/1336053/i/114525922.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114525935.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114525931.jpeg"
+    ]
+  },
+  {
+    "store": "南台中店",
+    "brand": "SUZUKI",
+    "year": 2020,
+    "model": "台鈴 GIXXER SF 250 ABS",
+    "stock_number": "8001",
+    "price": 68000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/114525187.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-南台中店-2020-台鈴-gixxer-sf-250-abs-8001-",
+    "source_product_id": 17895256,
+    "original_name": "【南台中店】2020 台鈴 GIXXER SF 250 ABS #8001",
+    "cc": 250,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-31T10:44:05.000+08:00",
+    "categories": [
+      "151-249",
+      "white-manual"
+    ],
+    "mileage": "約 185XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/114525187.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525188.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525186.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525190.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/114525189.jpeg"
     ]
   },
   {
