@@ -1,6 +1,73 @@
 [
   {
     "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉YAMAHA FORCE2.0(碟煞)(ABS/TCS)",
+    "stock_number": "8036",
+    "price": 65000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115786207.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-山葉yamaha-force2-0-碟煞-abs-tcs-8036",
+    "source_product_id": 18092444,
+    "original_name": "【高雄店】2022 山葉YAMAHA FORCE2.0(碟煞)(ABS/TCS)#8036",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T11:51:14.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 36,3XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115786207.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786209.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786205.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786208.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786206.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786204.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786210.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786202.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786203.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115786201.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽SYM 野狼125(鼓煞)",
+    "stock_number": "0855",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115785869.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2022-三陽sym-野狼125-鼓煞-0855",
+    "source_product_id": 18092396,
+    "original_name": "【高雄店】2022 三陽SYM 野狼125(鼓煞)#0855",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": false,
+    "source_published_at": "2026-12-31T11:42:05.000+08:00",
+    "categories": [
+      "up-to-125",
+      "white-manual"
+    ],
+    "mileage": "約 14,7XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115785869.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785870.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785866.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785873.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785871.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785864.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785865.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785868.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785867.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115785872.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2025,
     "model": "三陽SYM DRG 2.0(碟煞)(ABS/TCS)",
