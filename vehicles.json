@@ -1,5 +1,128 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "KYMCO",
+    "year": 2016,
+    "model": "光陽 MANY 110 前碟後鼓",
+    "stock_number": "2706",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115814151.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2016-光陽-many-110-前碟後鼓-2706-",
+    "source_product_id": 18095888,
+    "original_name": "【桃園中壢店】2016 光陽 MANY 110 前碟後鼓 #2706",
+    "cc": 110,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T18:43:23.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5,861 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115814151.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814152.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814156.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814154.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814153.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814155.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814150.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814149.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "GOGORO",
+    "year": 2024,
+    "model": "睿能 GOGORO JEGO 雙碟 單電池版",
+    "stock_number": "8701",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115814098.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2024-睿能-gogoro-jego-雙碟-單電池版-8701",
+    "source_product_id": 18095884,
+    "original_name": "【桃園中壢店】2024 睿能 GOGORO JEGO 雙碟 單電池版 #8701",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-31T18:41:35.000+08:00",
+    "categories": [
+      "electric",
+      "green-50"
+    ],
+    "mileage": "約 4,451 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115814098.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814099.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814100.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814097.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814095.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814094.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814096.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814101.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 NEW CUXI 115 前碟後鼓",
+    "stock_number": "8891",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115814038.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-new-cuxi-115-前碟後鼓-8891-",
+    "source_product_id": 18095871,
+    "original_name": "【桃園中壢店】2020 山葉 NEW CUXI 115 前碟後鼓 #8891",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T18:39:54.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,399 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115814038.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814026.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814027.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814030.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814039.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814029.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814037.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115814032.jpeg"
+    ]
+  },
+  {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2019,
+    "model": "山葉 勁豪 125 前碟後鼓",
+    "stock_number": "9901",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115813945.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-山葉-勁豪-125-前碟後鼓-9901",
+    "source_product_id": 18095851,
+    "original_name": "【桃園中壢店】2019 山葉 勁豪 125 前碟後鼓 #9901",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T18:38:02.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 22,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115813945.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115813946.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115813947.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115813948.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115813949.jpeg"
+    ]
+  },
+  {
     "store": "新北新莊店",
     "brand": "GOGORO",
     "year": 2024,
@@ -5024,34 +5147,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115485181.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115485180.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115485179.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2020,
-    "model": "山葉 NEW CUXI 115 前碟後鼓",
-    "stock_number": "8891",
-    "price": 45000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115485139.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-山葉-new-cuxi-115-前碟後鼓-8891-",
-    "source_product_id": 18031560,
-    "original_name": "【桃園中壢店】2020 山葉 NEW CUXI 115 前碟後鼓 #8891",
-    "cc": 115,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-24T12:30:03.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 18,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115485139.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485135.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485133.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485136.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115485134.jpeg"
     ]
   },
   {
@@ -13466,34 +13561,6 @@
   },
   {
     "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2014,
-    "model": "光陽 G6 125 前碟後鼓",
-    "stock_number": "9163",
-    "price": 28000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/114354242.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2014-光陽-g6-125-前碟後鼓-9163",
-    "source_product_id": 17873937,
-    "original_name": "【桃園中壢店】2014 光陽 G6 125 前碟後鼓 #9163",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-05T13:20:40.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 45,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/114354242.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114354243.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114354241.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114354245.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/114354244.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
     "brand": "PGO",
     "year": 2021,
     "model": "PGO JBUBU 125 CBS 雙碟",
@@ -18619,34 +18686,6 @@
       "https://cdn.store-assets.com/s/1336053/i/113200030.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113200032.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/113200031.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "KYMCO",
-    "year": 2016,
-    "model": "光陽 MANY 110 前碟後鼓",
-    "stock_number": "2706",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/113203072.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-桃園中壢店-2016-光陽-many-110-前碟後鼓-2706-",
-    "source_product_id": 17736695,
-    "original_name": "【桃園中壢店】2016 光陽 MANY 110 前碟後鼓 #2706",
-    "cc": 110,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-11-13T19:56:08.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 5,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/113203072.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113203073.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113203074.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113203075.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/113203076.jpeg"
     ]
   },
   {
