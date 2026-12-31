@@ -1,5 +1,71 @@
 [
   {
+    "store": "新北新莊店",
+    "brand": "GOGORO",
+    "year": 2024,
+    "model": "【新莊三重店】 睿能 GOGORO JEGO 單電池版",
+    "stock_number": "5852",
+    "price": 34000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115802961.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2024-睿能-gogoro-jego-單電池版-5852",
+    "source_product_id": 18094700,
+    "original_name": "【新北新莊店】【新莊三重店】2024 睿能 GOGORO JEGO 單電池版 #5852",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2026-12-31T16:35:04.000+08:00",
+    "categories": [
+      "electric",
+      "green-50"
+    ],
+    "mileage": "約 55XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115802961.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802965.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802960.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802957.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802962.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802963.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802964.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802959.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115802958.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2020,
+    "model": "【新莊三重店】 光陽 LIKE 150 COLOMBO",
+    "stock_number": "1777",
+    "price": 45000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115801387.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2020-光陽-like-150-colombo-1777",
+    "source_product_id": 18094620,
+    "original_name": "【新北新莊店】【新莊三重店】2020 光陽 LIKE 150 COLOMBO #1777",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T16:30:48.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 35XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115801387.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801390.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801388.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801389.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801386.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801385.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801382.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801381.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801384.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115801383.jpeg"
+    ]
+  },
+  {
     "store": "新北中和店",
     "brand": "SYM",
     "year": 2018,
