@@ -8060,7 +8060,7 @@
     "year": 2017,
     "model": "光陽 VJR 125 雙碟",
     "stock_number": "6895",
-    "price": 40000,
+    "price": 38000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115145129.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2017-光陽-vjr-125-雙碟-6895-",
     "source_product_id": 17983668,
@@ -11028,19 +11028,20 @@
     "year": 2022,
     "model": "睿能 GOGORO DELIGHT SBS 雙碟",
     "stock_number": "2591",
-    "price": 45000,
+    "price": 42000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114687570.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2022-睿能-gogoro-delight-sbs-雙碟-2591",
     "source_product_id": 17923530,
-    "original_name": "【桃園中壢店】2022 睿能 GOGORO DELIGHT SBS 雙碟 #2591",
+    "original_name": "優惠 【桃園中壢店】2022 睿能 GOGORO DELIGHT SBS 雙碟 #2591",
     "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2026-12-10T17:42:27.000+08:00",
+    "source_published_at": "2026-12-10T17:42:00.000+08:00",
     "categories": [
       "electric"
     ],
+    "compare_at_price": 45000,
     "mileage": "約 275 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/114687570.jpeg",
@@ -11050,7 +11051,8 @@
       "https://cdn.store-assets.com/s/1336053/i/114687576.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687571.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/114687574.jpeg"
-    ]
+    ],
+    "previous_price": 45000
   },
   {
     "store": "台中旗艦店",
@@ -11872,7 +11874,7 @@
     "year": 2020,
     "model": "三陽 JET S 125 ABS 雙碟",
     "stock_number": "1693",
-    "price": 52000,
+    "price": 49000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114569885.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2020-三陽-jet-s-125-abs-雙碟-1693-",
     "source_product_id": 17901031,
@@ -12515,7 +12517,7 @@
     "year": 2019,
     "model": "山葉 SMAX 2.0 155 ABS",
     "stock_number": "6790",
-    "price": 52000,
+    "price": 50000,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/114483713.jpeg",
     "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2019-山葉-smax-2-0-155-abs-6790-",
     "source_product_id": 17890909,
