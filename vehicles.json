@@ -1,5 +1,89 @@
 [
   {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉VINOORA 125 碟煞",
+    "stock_number": "2828",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115798968.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2022-山葉vinoora-125-碟煞-2828",
+    "source_product_id": 18094099,
+    "original_name": "【新北中和店】2022 山葉VINOORA 125 碟煞#2828",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T15:39:41.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 19XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115798968.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798969.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798970.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798966.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798971.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2014,
+    "model": "山葉RAY 125 碟煞",
+    "stock_number": "590",
+    "price": 33000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115798794.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2014-山葉ray-125-碟煞-590",
+    "source_product_id": 18094078,
+    "original_name": "【新北中和店】2014 山葉RAY 125 碟煞#590",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T15:37:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 49XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115798794.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798795.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798796.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798793.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798797.jpeg"
+    ]
+  },
+  {
+    "store": "新北中和店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉NEW CUXI 115 碟煞",
+    "stock_number": "1500",
+    "price": 43000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115798656.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新北中和店-2020-山葉new-cuxi-115-碟煞-1500",
+    "source_product_id": 18094058,
+    "original_name": "【新北中和店】2020 山葉NEW CUXI 115 碟煞#1500",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2026-12-31T15:35:49.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 43XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115798656.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798660.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798659.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798655.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115798658.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "GOGORO",
     "year": 2019,
