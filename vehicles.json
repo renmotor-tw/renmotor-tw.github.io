@@ -1,6 +1,67 @@
 [
   {
     "store": "新北新莊店",
+    "brand": "SYM",
+    "year": 2026,
+    "model": "【新莊三重店】 三陽 DRG 2.5 電推 鑰匙版",
+    "stock_number": "1831",
+    "price": 99999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115838907.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2026-三陽-drg-2-5-電推-鑰匙版-1831",
+    "source_product_id": 18099105,
+    "original_name": "【新北新莊店】【新莊三重店】2026 三陽 DRG 2.5 電推 鑰匙版 #1831",
+    "cc": 158,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T17:49:22.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 41XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115838907.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838905.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838904.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838909.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838910.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838908.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838903.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838902.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838906.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
+    "brand": "KYMCO",
+    "year": 2022,
+    "model": "【新莊三重店】 光陽 NICE XL 115",
+    "stock_number": "9268",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115838838.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-光陽-nice-xl-115-9268",
+    "source_product_id": 18099100,
+    "original_name": "【新北新莊店】【新莊三重店】2022 光陽 NICE XL 115 #9268",
+    "cc": 115,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T17:44:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 11XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115838838.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838837.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838835.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838840.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838839.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115838836.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
     "brand": "YAMAHA",
     "year": 2021,
     "model": "【新莊三重店】 山葉 FORCE 155",
