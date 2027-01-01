@@ -1,6 +1,118 @@
 [
   {
     "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2015,
+    "model": "山葉 勁戰四代 125",
+    "stock_number": "8637",
+    "price": 40000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834474.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2015-山葉-勁戰四代-125-8637",
+    "source_product_id": 18098531,
+    "original_name": "【台中旗艦店】2015 山葉 勁戰四代 125 #8637",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:48:59.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 44,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834474.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834475.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834478.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834477.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834476.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2025,
+    "model": "光陽 RTS R 165 ABS+TCS 電推",
+    "stock_number": "3162",
+    "price": 95000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834398.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2025-光陽-rts-r-165-abs-tcs-電推-3162",
+    "source_product_id": 18098518,
+    "original_name": "【台中旗艦店】2025 光陽 RTS R 165 ABS+TCS 電推 #3162",
+    "cc": 165,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:47:09.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 6,9XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834398.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834397.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834400.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834401.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834399.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2023,
+    "model": "光陽 VJR 125 4V",
+    "stock_number": "7226",
+    "price": 42000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834324.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-光陽-vjr-125-4v-7226",
+    "source_product_id": 18098508,
+    "original_name": "【台中旗艦店】2023 光陽 VJR 125 4V #7226",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:44:32.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 17,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834324.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834328.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834325.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834327.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834326.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2023,
+    "model": "山葉 勁戰6.5代 TCS",
+    "stock_number": "0370",
+    "price": 75000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834306.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2023-山葉-勁戰6-5代-tcs-0370",
+    "source_product_id": 18098501,
+    "original_name": "【台中旗艦店】2023 山葉 勁戰6.5代 TCS #0370",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:42:50.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 12,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834306.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834304.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834307.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834308.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834305.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
     "brand": "KYMCO",
     "year": 2018,
     "model": "光陽 雷霆S125 RACINGS 雙碟",
