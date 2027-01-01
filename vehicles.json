@@ -20229,6 +20229,39 @@
   },
   {
     "store": "高雄店",
+    "brand": "KYMCO",
+    "year": 2012,
+    "model": "KYMCO光陽 雷霆王180 (碟煞)",
+    "stock_number": "139",
+    "price": 29999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/112615356.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-高雄店-2012-kymco光陽-雷霆王180-碟煞-139",
+    "source_product_id": 17668614,
+    "original_name": "【高雄店】2012 KYMCO光陽 雷霆王180 (碟煞)#139",
+    "cc": 180,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-01T12:36:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 4,4XX 公里（僅供參考）",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/112615356.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615357.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615355.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615358.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615354.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615360.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615353.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615359.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615361.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/112615362.jpeg"
+    ]
+  },
+  {
+    "store": "高雄店",
     "brand": "SYM",
     "year": 2022,
     "model": "SYM 三陽 KRNBT 125(碟煞)",
