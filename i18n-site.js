@@ -1,4 +1,10 @@
 window.RenMotorTranslations = {
+  "羊年如意": ["Lucky goat year", "Năm Mùi như ý"],
+  "平安順騎": ["Safe rides", "Đi xe bình an"],
+  "新春快樂・騎車平安": ["Happy New Year · Ride safely", "Chúc mừng năm mới · Lái xe an toàn"],
+  "新春限定": ["Lunar New Year edition", "Phiên bản Tết"],
+  "羊年行大運": ["Good fortune in the Year of the Goat", "Năm Mùi đại cát"],
+  "新春順騎・平安開運": ["Safe rides and a lucky new year", "Năm mới đi xe an toàn, gặp nhiều may mắn"],
   "阿人車庫": [
     "RenMotor",
     "RenMotor"
@@ -594,6 +600,14 @@ window.RenMotorTranslations = {
   "官方上架時間": [
     "Original listing date and time",
     "Thời điểm đăng bán trên trang chính thức"
+  ],
+  "點擊詢問此車款分期": [
+    "Ask about installment plans",
+    "Hỏi trả góp xe này"
+  ],
+  "點擊LINE 詢問車款": [
+    "Ask about this bike on LINE",
+    "Hỏi về xe qua LINE"
   ],
   "官方更新時間": [
     "Original listing update time",

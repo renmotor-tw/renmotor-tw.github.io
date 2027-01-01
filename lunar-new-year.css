@@ -1,0 +1,72 @@
+/* RenMotor 2027 Lunar New Year · isolated, expiry-controlled presentation. */
+.ren-lunar-banner {
+  display:grid; grid-template-columns:minmax(66px, 1fr) auto minmax(66px, 1fr);
+  align-items:center; gap:14px; position:relative; overflow:hidden;
+  max-width:1200px; margin:14px auto 0; width:calc(100% - 36px);
+  min-height:90px; padding:9px 20px; border:1px solid #a16d34; border-radius:12px;
+  background:radial-gradient(ellipse at 50% 0%, #6c2319 0%, #411915 62%, #260f0d 100%);
+  box-shadow:0 4px 22px #0005; color:#ffda8a;
+}
+.ren-lunar-banner::before,.ren-lunar-banner::after {
+  content:""; position:absolute; inset:6px; border:1px solid #b9893b35; border-radius:8px; pointer-events:none;
+}
+.ren-lunar-banner::after { inset:3px; border-color:#b9893b18; border-radius:10px }
+.ren-lunar-art { display:flex; align-items:center; justify-content:center; gap:12px; min-width:0; }
+.ren-lunar-art svg { display:block; flex:none; width:55px; height:58px; max-width:100%; }
+.ren-lunar-couplet {
+  display:flex; align-items:center; justify-content:center; min-width:25px; padding:8px 4px;
+  color:#ffdc8d; background:#9e241f; border:1px solid #e9bc65; border-radius:2px; box-shadow:0 1px 3px #0008;
+  writing-mode:vertical-rl; text-orientation:upright; font-size:12px; font-weight:800; letter-spacing:2px;
+}
+.ren-lunar-copy { text-align:center; position:relative; z-index:1; min-width:0 }
+.ren-lunar-copy small { display:block; color:#e9b969; font-size:10px; font-weight:800; letter-spacing:.16em; margin-bottom:5px; }
+.ren-lunar-copy strong { display:block; color:#fff0bf; font-size:clamp(19px, 3vw, 28px); line-height:1.25; letter-spacing:.07em; font-weight:950; }
+.ren-lunar-copy span { display:block; color:#f6cd87; font-size:12px; margin-top:6px; line-height:1.35; }
+.ren-lunar-overlay { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:9999; overflow:hidden; }
+@media (max-width:690px) {
+  .ren-lunar-banner { width:calc(100% - 22px); margin-top:9px; min-height:76px; gap:6px; padding:7px 8px; grid-template-columns:55px minmax(0,1fr) 55px; border-radius:10px; }
+  .ren-lunar-art { gap:3px; }
+  .ren-lunar-art svg { width:33px; height:43px; }
+  .ren-lunar-couplet { min-width:14px; font-size:9px; padding:4px 1px; letter-spacing:0; }
+  .ren-lunar-copy small { font-size:9px; margin-bottom:2px; letter-spacing:.08em; }
+  .ren-lunar-copy strong { font-size:18px; letter-spacing:.01em; }
+  .ren-lunar-copy span { font-size:11px; margin-top:3px; }
+}
+@media (max-width:350px) {
+ .ren-lunar-banner { grid-template-columns:42px minmax(0,1fr) 42px; }
+ .ren-lunar-art svg { width:24px; }
+ .ren-lunar-art { gap:1px; }
+ .ren-lunar-copy strong { font-size:16px; }
+}
+@media (prefers-reduced-motion: reduce) { .ren-lunar-overlay { display:none; } }
+
+/* Seasonal detail accents: small and away from the vehicle card/image area. */
+.ren-lunar-heading-icon { display:inline-flex; vertical-align:-.14em; width:1.05em; height:1.05em; margin-inline:0 .18em; color:#f8d17b; pointer-events:none; }
+.ren-lunar-heading-icon svg { display:block; width:100%; height:100%; }
+#faq-title>.ren-lunar-heading-icon,#line-contact-title>.ren-lunar-heading-icon { margin-inline:.32em 0; width:.95em; height:.95em; }
+.ren-lunar-active .hp-profile { border-color:#80603c; }
+.ren-lunar-active .hp-profile::after {
+  content:""; position:absolute; right:9px; bottom:9px; width:26px; height:26px; border-right:2px solid #d7a75d; border-bottom:2px solid #d7a75d; border-radius:0 0 7px 0; pointer-events:none; opacity:.85;
+}
+.ren-lunar-active .hp-section[data-hp-rail] { position:relative; }
+.ren-lunar-active .hp-section[data-hp-rail]::after {
+  content:""; display:block; width:100%; height:1px; margin-top:8px; background:linear-gradient(90deg,#a52b22 0%,#b28a45 9%,#3c2821 22%,transparent 65%); pointer-events:none;
+}
+.ren-lunar-active #quickFind .preview-finder { border-color:#80603c; }
+.ren-lunar-active #inventory .inventory-summary { border-top:1px solid #966b39; border-radius:8px; }
+.ren-lunar-footer { width:100%; max-width:1200px; margin:0 auto 16px; padding:10px 16px; color:#ffd78c; text-align:center; font-size:15px; background:linear-gradient(90deg,#25100e,#522019,#25100e); border:1px solid #9b6a38; border-radius:8px; display:flex; gap:12px; align-items:center; justify-content:center; }
+.ren-lunar-footer span { color:#fbc965; font-size:12px; }
+.ren-lunar-sides { position:fixed; inset:0; z-index:2; pointer-events:none; }
+.ren-lunar-side { display:none; position:absolute; top:46%; width:34px; gap:5px; flex-direction:column; align-items:center; opacity:.82; }
+.ren-lunar-side svg { width:29px; height:29px; }
+.ren-lunar-side i { display:block; height:20px; width:1px; background:linear-gradient(#ecc16a,#b1392b); }
+.ren-lunar-side-left { left:10px; }.ren-lunar-side-right { right:10px; }
+@media(min-width:1300px) { .ren-lunar-side{ display:flex; } }
+@media(max-width:690px) {
+ .ren-lunar-active .hp-profile::after {width:18px;height:18px;right:7px;bottom:7px;}
+ .ren-lunar-active .hp-section[data-hp-rail]::after {margin-top:5px;}
+ .ren-lunar-heading-icon {width:.98em;height:.98em;}
+ .ren-lunar-footer{font-size:13px;padding:8px;}
+}
+
+.ren-lunar-active #fitFoldTitle::after { content:" ✦"; color:#e7b75e; font-size:.75em; }

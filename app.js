@@ -39,7 +39,7 @@ const LINE_CONTACT_MESSAGE = RenMotorOpsTracking.appendSource([
   '在麻煩您們介紹及建議我車輛的部分😊'
 ].join('\n'));
 
-function createVehicleInquiryMessage(b, vehicleUrl) {
+function createVehicleInquiryMessage(b, vehicleUrl, kind = "vehicle") {
   const store = RenMotorStores.label(b.store || '門市待確認');
   let name = RenMotorStores.stripPrefix(b.original_name || b.model || '車款待確認', b.store);
   const stockNumber = String(b.stock_number || '').trim().replace(/^[#＃]\s*/, '');
@@ -47,14 +47,13 @@ function createVehicleInquiryMessage(b, vehicleUrl) {
     .some(match => match[1] === stockNumber);
   if (stockNumber && !hasStockNumber) name += ` #${stockNumber}`;
 
-  return RenMotorOpsTracking.appendSource([
-    LINE_INQUIRY,
+  return [
+    kind === "finance" ? `您好！我透過阿人車庫想了解 ${name} 這台車款的分期方案及每月應繳金額。` : LINE_INQUIRY,
     ...(vehicleUrl ? [vehicleUrl] : []),
     '',
-    `車款：${name}`,
-    `門市：${store}`,
-    '來源：阿人車庫-業務阿人介紹'
-  ].join('\n'));
+    ...(kind === "finance" ? [] : [`車款：${name}`]),
+    `門市：${store}`
+  ].join('\n');
 }
 
 function createLineChatUrl(message) {
@@ -515,6 +514,8 @@ function showVehicleDetail(b, opener = document.activeElement) {
   const vehicleUrl = hash ? new URL(hash, 'https://renmotor-tw.github.io/').href : '';
   const lineMessage = createVehicleInquiryMessage(b, vehicleUrl);
   const lineChatUrl = createLineChatUrl(lineMessage);
+  const financeMessage = createVehicleInquiryMessage(b, vehicleUrl, "finance");
+  const financeChatUrl = createLineChatUrl(financeMessage);
   const photos = [...new Set(b.image_urls.map(imageUrl).filter(Boolean))];
   const cover = imageUrl(b.image_url);
   if (!photos.length && cover) photos.push(cover);
@@ -542,7 +543,11 @@ function showVehicleDetail(b, opener = document.activeElement) {
     <div class="detail-cell"><small>車輛編號</small><strong>${escapeHTML(b.stock_number||'未提供')}</strong></div>
     <div class="detail-cell"><small>門市</small><strong>${escapeHTML(RenMotorStores.label(b.store||'待確認'))}</strong></div>
     <div class="detail-cell"><small>里程</small><strong>${escapeHTML(b.mileage || '未提供')}</strong></div>
-    ${vehicleDateCell('官方上架時間', b.sourcePublishedAt)}
+    ${vehicleDateCell('官方上架時間', b.sourcePublishedAt) || '<div class="detail-cell"><small>官方上架時間</small><strong>未提供</strong></div>'}
+    <div class="vehicle-inline-actions">
+      <a class="line-action vehicle-inline-line" id="openVehicleLineDialog" href="${escapeHTML(LINE_URL)}" target="_blank" rel="noopener noreferrer">點擊LINE 詢問車款</a>
+      <a class="line-action vehicle-inline-line vehicle-inline-finance" id="openVehicleFinanceLine" href="${escapeHTML(LINE_URL)}" target="_blank" rel="noopener noreferrer">點擊詢問此車款分期</a>
+    </div>
     ${b.sourceUpdatedAt === b.sourcePublishedAt ? '' : vehicleDateCell('官方更新時間', b.sourceUpdatedAt)}
   </div>
   <section class="vehicle-knowledge compact-advice" data-home-advice>
@@ -554,28 +559,25 @@ function showVehicleDetail(b, opener = document.activeElement) {
     <p class="knowledge-disclaimer">車系建議與參考規格不代表實車配備；落腳及操控因人而異，請現場試坐確認。</p>
   </section>
   </div>
-  <section class="vehicle-contact" aria-labelledby="vehicleContactTitle">
-    <h3 id="vehicleContactTitle">看中這台車了嗎？</h3>
-    <p>透過阿人車庫找到喜歡的車款後，歡迎使用貳輪嶼官方 LINE 進行諮詢，我們將協助您確認車輛資訊、安排賞車及後續購車事宜。</p>
-    <button class="line-btn line-action" id="openVehicleLineDialog" type="button" aria-haspopup="dialog" aria-controls="vehicleLineDialog">透過貳輪嶼官方 LINE 詢問</button>
-    <p class="vehicle-contact-note">※ 點擊後將導向貳輪嶼全公司官方 LINE，建議提供車輛名稱或截圖，並告知客服『從阿人車庫 RenMotor_ 看到此車』。</p>
-  </section>`;
+`;
   modal.classList.add('open');
   garageUI.sync();
   updateHomeAdvice(b);
   setupGallery(photos, b.model);
   setupVehiclePreviewTriggers();
-  $('openVehicleLineDialog').addEventListener('click', event => {
-    closeVehiclePreview();
-    lineInquiry.open({
-      url: lineChatUrl,
-      message: lineMessage,
-      profileUrl: LINE_URL,
-      opener: event.currentTarget,
-      title: '透過貳輪嶼官方 LINE 詢問這台車'
-    });
-    trackVehicleEvent('line_inquiry_click', b);
+  lineInquiry.bind($('openVehicleLineDialog'), {
+    url: lineChatUrl,
+    message: lineMessage,
+    title: '透過貳輪嶼官方 LINE 詢問這台車'
   });
+  lineInquiry.bind($('openVehicleFinanceLine'), {
+    url: financeChatUrl,
+    message: financeMessage,
+    title: '透過貳輪嶼官方 LINE 詢問 分期'
+  });
+  for (const id of ['openVehicleLineDialog', 'openVehicleFinanceLine']) {
+    $(id).addEventListener('click', () => trackVehicleEvent('line_inquiry_click', b));
+  }
   document.body.classList.add('modal-lock');
   modalBox.scrollTop = 0;
   $('closeModal').focus({ preventScroll: true });

@@ -689,3 +689,12 @@ html:has(.filter-drawer[open]), body.modal-lock { overflow: hidden; }
  #inventory #cards .garage-card-actions button{font-size:16px;min-height:40px}
 }
 
+
+/* Vehicle inquiry CTA: aligned beside listing date on both desktop and mobile. */
+.detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.detail-grid .detail-cell { min-width: 0; overflow-wrap: anywhere; }
+.vehicle-inline-actions { display: grid; gap: 6px; min-width: 0; }
+.vehicle-inline-actions .vehicle-inline-line { width: 100%; min-width: 0; min-height: 44px; align-self: stretch; padding: 10px 8px; text-align: center; line-height: 1.35; overflow-wrap: anywhere; }
+
+.vehicle-inline-finance { background: #16291b; color: #8aefae; border: 1px solid #06c755; }
+.vehicle-inline-finance:hover { background: #25442c; color: #a9ffd0; }
