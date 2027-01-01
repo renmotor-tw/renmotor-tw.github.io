@@ -92,7 +92,7 @@
   overlay.setAttribute('focusable', 'false');
   document.body.append(overlay);
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let timer, last = 0, stopped = false;
+  let timer, stopped = false;
   const colors = ['#ffd477','#f35236','#ffb54c','#fff2b8','#e4fa81'];
   function make(name, attrs) {
     const n = document.createElementNS(ns,name);
@@ -106,7 +106,7 @@
     decorations.forEach(node => node.remove());
     hiddenIcons.forEach(([node, prior]) => {node.hidden = prior;});
     document.body.classList.remove('ren-lunar-active');
-    document.removeEventListener('click', onClick);
+    document.removeEventListener('click', onClick, true);
     document.removeEventListener('visibilitychange', check);
   }
   function check() {
@@ -114,30 +114,50 @@
     clearTimeout(timer);
     timer = setTimeout(check, Math.min(END - Date.now(), 3600000));
   }
+  const miniArt = {
+    envelope: '<g transform="rotate(-13)"><rect x="-8" y="-11" width="16" height="22" rx="2.6" fill="#b92329" stroke="#ffcd72" stroke-width="1.2"/><path d="M-7 -8 0 -2 7 -8" fill="#e34b34" stroke="#ffc85b" stroke-width="1.15"/><circle cx="0" cy="2.2" r="4.2" fill="#ffd477"/><path d="M-1.6 2.2h3.2M0 .6v3.2" fill="none" stroke="#a96019" stroke-width="1" stroke-linecap="round"/><path d="M-5 8h10" stroke="#f8c56a" stroke-width="1.2" stroke-linecap="round"/></g>',
+    ingot: '<g transform="rotate(12)"><path d="M-11 0q3-6 7-3Q0-10 4-3q5-3 7 3L8 7H-8Z" fill="#ffc94a" stroke="#fff0ad" stroke-width="1.15"/><path d="M-11 0q5 4 11 1 6 3 11-1L8 7H-8Z" fill="#ce8a26" stroke="#ffdb72" stroke-width="1.05"/><path d="M-2-5q2-2 4 0" fill="none" stroke="#fff2b7" stroke-width="1.3" stroke-linecap="round"/></g>'
+  };
   function onClick(e) {
     if (!withinSeason()) { expire(); return; }
-    if (motion.matches || e.detail === 0 || e.button !== 0 || Date.now()-last < 120) return;
-    if (e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable="true"]')) return;
-    last = Date.now();
-    // No preventDefault/stopPropagation: normal links, filters, sliders and LINE remain unchanged.
-    if (overlay.childElementCount >= 3) overlay.firstElementChild.remove();
+    if (motion.matches || e.detail === 0 || e.button !== 0) return;
+    // Passive capture gets clicks even on controls that handle propagation; never interferes.
+    // Each physical click has its own independent burst. Bound simultaneous art for rapid taps.
+    if (overlay.childElementCount >= 10) overlay.firstElementChild.remove();
     const burst = make('g',{transform:`translate(${e.clientX} ${e.clientY})`});
-    for (let i=0;i<10;i++) {
-      const angle = Math.PI*2*i/10, distance = 30+(i%3)*11,
-        x=Math.round(Math.cos(angle)*distance), y=Math.round(Math.sin(angle)*distance);
-      const spark = make('g',{opacity:'1'});
-      const tint = colors[i%colors.length];
-      spark.append(i%3===0
-        ? make('path',{d:'M0 -4 L2 -1 L5 0 L2 1 L0 4 L-2 1 L-5 0 L-2 -1 Z',fill:tint})
-        : make('circle',{cx:0,cy:0,r:i%2===0?2.3:1.6,fill:tint}));
-      spark.append(make('animateTransform',{attributeName:'transform',type:'translate',from:'0 0',to:`${x} ${y}`,dur:'.65s',fill:'freeze'}));
-      spark.append(make('animate',{attributeName:'opacity',values:'1;0.9;0',dur:'.65s',fill:'freeze'}));
-      burst.append(spark);
+    const animations = [];
+    function particle(kind, x, y, index) {
+      const node = make('g',{'data-kind':kind,opacity:'1'});
+      const art = make('g',{});
+      if (kind === 'spark') {
+        const tint=colors[index%colors.length];
+        art.append(index%3===0
+          ? make('path',{d:'M0 -4 L2 -1 L5 0 L2 1 L0 4 L-2 1 L-5 0 L-2 -1 Z',fill:tint})
+          : make('circle',{cx:0,cy:0,r:index%2===0?2.6:1.7,fill:tint}));
+      } else { art.innerHTML=miniArt[kind]; }
+      node.append(art);
+      const dur = kind==='spark'?'.72s':'1s';
+      const travel=make('animateTransform',{attributeName:'transform',type:'translate',from:'0 0',to:`${x} ${y}`,dur,begin:'indefinite',fill:'freeze',calcMode:'spline',keyTimes:'0;1',keySplines:'.18 .72 .26 1'});
+      const fade=make('animate',{attributeName:'opacity',values:'1;1;0',keyTimes:'0;.64;1',dur,begin:'indefinite',fill:'freeze'});
+      node.append(travel,fade);animations.push(travel,fade);
+      burst.append(node);
+    }
+    const rotation = Math.random() * .55 - .275;
+    for (let i=0;i<12;i++) {
+      const angle = rotation+Math.PI*2*i/12, distance=27+(i%3)*12;
+      particle('spark',Math.round(Math.cos(angle)*distance),Math.round(Math.sin(angle)*distance),i);
+    }
+    for (let i=0;i<4;i++) {
+      const angle=rotation+Math.PI/4+i*Math.PI/2, distance=53+(i%2)*10;
+      particle(i%2===0?'envelope':'ingot',Math.round(Math.cos(angle)*distance),Math.round(Math.sin(angle)*distance),i);
     }
     overlay.append(burst);
-    setTimeout(()=>burst.remove(),700);
+    // Dynamically added SVG animation nodes otherwise default to the root SVG's time zero.
+    // Start both animations explicitly after mounting, independently for every click.
+    animations.forEach(animation => animation.beginElement());
+    setTimeout(()=>burst.remove(),1100);
   }
-  document.addEventListener('click', onClick, {passive:true});
+  document.addEventListener('click', onClick, {passive:true,capture:true});
   document.addEventListener('visibilitychange', check);
   check();
 })();
