@@ -1,5 +1,61 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2018,
+    "model": "光陽 雷霆S125 RACINGS 雙碟",
+    "stock_number": "9720",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834245.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2018-光陽-雷霆s125-racings-雙碟-9720",
+    "source_product_id": 18098484,
+    "original_name": "【台中旗艦店】2018 光陽 雷霆S125 RACINGS 雙碟 #9720",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:40:36.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 25,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834245.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834243.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834246.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834244.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834247.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2020,
+    "model": "山葉 勁戰六代 125 ABS",
+    "stock_number": "7028",
+    "price": 60000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115834121.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2020-山葉-勁戰六代-125-abs-7028",
+    "source_product_id": 18098476,
+    "original_name": "【台中旗艦店】2020 山葉 勁戰六代 125 ABS #7028",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T15:38:28.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 2,8XX 公里（換儀表前跑3萬多）",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115834121.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834125.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834123.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834126.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115834122.jpeg"
+    ]
+  },
+  {
     "store": "台南店",
     "brand": "GOGORO",
     "year": 2022,

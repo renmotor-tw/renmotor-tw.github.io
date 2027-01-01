@@ -1,9 +1,9 @@
 {
-  "last_success": "2027-01-01T07:28:42.258895+00:00",
+  "last_success": "2027-01-01T07:43:40.645372+00:00",
   "state": "warning",
-  "total": 845,
-  "added": 0,
-  "removed": 2,
+  "total": 847,
+  "added": 2,
+  "removed": 0,
   "excluded_old": 0,
   "warning_count": 1,
   "warnings": [
