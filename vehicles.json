@@ -1,5 +1,34 @@
 [
   {
+    "store": "桃園中壢店",
+    "brand": "YAMAHA",
+    "year": 2025,
+    "model": "山葉 AUGUR 155 ABS+TCS+KEYLESS 雙碟",
+    "stock_number": "2565",
+    "price": 88000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115840763.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-山葉-augur-155-abs-tcs-keyless-雙碟-2565-",
+    "source_product_id": 18099370,
+    "original_name": "【桃園中壢店】2025 山葉 AUGUR 155 ABS+TCS+KEYLESS 雙碟 #2565",
+    "cc": 155,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-01T19:32:00.000+08:00",
+    "categories": [
+      "151-249"
+    ],
+    "mileage": "約 6,202 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115840763.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115840766.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115840764.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115840765.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115840762.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115840767.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "SYM",
     "year": 2025,
@@ -693,18 +722,18 @@
     "store": "台南店",
     "brand": "GOGORO",
     "year": 2022,
-    "model": "GOGORO DELIGHT (皮帶版)",
+    "model": "GOGORO DELIGHT Basic (皮帶)",
     "stock_number": "9333",
     "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115829375.jpeg",
     "source_url": "https://shop.2motor.tw/products/-台南店-2022-gogoro-delight-皮帶版-9333",
     "source_product_id": 18097739,
-    "original_name": "【台南店】2022 GOGORO DELIGHT (皮帶版) #9333",
+    "original_name": "【台南店】2022 GOGORO DELIGHT Basic (皮帶) #9333",
     "cc": null,
     "km": null,
     "warranty": false,
     "as_is": true,
-    "source_published_at": "2027-01-01T10:39:30.000+08:00",
+    "source_published_at": "2027-01-01T10:39:00.000+08:00",
     "categories": [
       "electric"
     ],
@@ -3431,34 +3460,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115686449.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115686455.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115686457.jpeg"
-    ]
-  },
-  {
-    "store": "桃園中壢店",
-    "brand": "YAMAHA",
-    "year": 2025,
-    "model": "山葉 AUGUR 155 ABS+TCS+KEYLESS 雙碟",
-    "stock_number": "2565",
-    "price": 88000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115681816.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-桃園中壢店-2025-山葉-augur-155-abs-tcs-keyless-雙碟-2565-",
-    "source_product_id": 18071144,
-    "original_name": "【桃園中壢店】2025 山葉 AUGUR 155 ABS+TCS+KEYLESS 雙碟 #2565",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-29T11:05:03.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "mileage": "約 6,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115681816.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115681818.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115681815.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115681817.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115681819.jpeg"
     ]
   },
   {
