@@ -11,6 +11,12 @@ const stockCopy={
  vi:['Lượt xem từng xe','Cửa hàng','Mã xe','Lượt xem chi tiết','Gộp lượt xem từ điện thoại và máy tính theo cửa hàng và mã xe. Không tính xe thiếu mã. Đây không phải số khách hay số xe bán.']
 };
 const stockText=()=>stockCopy[document.documentElement.lang.split('-')[0]]||stockCopy.zh;
+const lineTypeCopy={
+ zh:['LINE詢問意圖','類型','點擊次數','詢問車款','詢問此車款分期','LINE總點擊事件','細分自新版開始記錄，舊點擊不回推；點擊不代表訊息已送出。真正詢問與成交請以 CRM 為準。'],
+ en:['LINE inquiry intent','Type','Click events','Vehicle inquiry','Vehicle finance inquiry','Total LINE click events','Breakdown starts with the new release; earlier clicks are not inferred. A click is not a sent message. Use CRM for actual inquiries and sales.'],
+ vi:['Ý định hỏi qua LINE','Loại','Lượt nhấn','Hỏi về xe','Hỏi trả góp xe','Tổng lượt nhấn LINE','Phân loại từ bản mới; không suy đoán lượt cũ. Nhấn không phải gửi tin nhắn. Xem CRM để biết lượt hỏi và giao dịch thật.']
+};
+const lineTypeText=()=>lineTypeCopy[document.documentElement.lang.split('-')[0]]||lineTypeCopy.zh;
 const w=i=>(dict[document.documentElement.lang.split('-')[0]]||dict.zh)[i];const n=x=>Number.isSafeInteger(x)&&x>=0?x.toLocaleString():'—';
 const make=(tag,txt,cls)=>{const x=document.createElement(tag);if(txt!=null)x.textContent=txt;if(cls)x.className=cls;return x};
 function button(txt,active,fn){const b=make('button',txt);b.type='button';b.setAttribute('aria-pressed',String(active));b.onclick=fn;return b}
@@ -51,6 +57,11 @@ function refresh(){root.replaceChildren();const h=make('div',null,'ops-top');h.a
   trend.append(legend,t,note(w(45)));
  }else trend.append(empty(w(35)));
  const src=panel('📱 '+w(10));src.append(table([w(11),w(12),w(13),w(14),w(15)],C.channels.map(c=>[channelLabel(c),n(ext?.sessions?.[c]),n(ext?.lineClicks?.[c]),n(crm?.byChannel?.[c]?.leads),n(crm?.byChannel?.[c]?.converted)])),note(w(41)));if(!ext?.sessions||!ext?.lineClicks)src.append(note(state(ext?.states?.sessions)));if(crm)src.append(note(w(53)+'：'+(crm.leads?(100*crm.converted/crm.leads).toFixed(1)+'%':'—')));g.append(trend,src);root.append(g);
+ const [lineTitle,lineKind,lineCount,lineVehicle,lineFinance,lineTotal,lineDisclaimer]=lineTypeText();
+ const linePanel=panel('💬 '+lineTitle);
+ const lineCounts=ext?.states?.events==='ok'?ext.count:null;
+ linePanel.append(table([lineKind,lineCount],[[lineTotal,n(lineCounts?.line_inquiry_click)],[lineVehicle,n(lineCounts?.ren_line_vehicle_click)],[lineFinance,n(lineCounts?.ren_line_finance_click)]]),note(lineDisclaimer));
+ root.append(linePanel);
  const g2=grid(),popular=panel('🔥 '+w(16)),rt=make('div',null,'ops-tabs ops-rank-tabs');['views','line','inquiries','favorites','compare'].forEach((k,i)=>rt.append(button(w(17+i),rank===k,()=>{rank=k;refresh()})));rt.prepend(button(stockText()[0],rank==='stock',()=>{rank='stock';refresh()}));popular.append(rt);
  if(rank==='stock'){
   const [,storeName,codeName,countName,caption]=stockText();

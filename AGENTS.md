@@ -103,3 +103,8 @@
 - 推薦補位用台北星期一輪換，補位不顯示本週熱門；最新上架10台與原走馬燈/收藏等互動不變。資料逾期、缺失、採樣或錯誤僅推薦，不冒充熱門。
 - 沿用既有 GA4 日期＋門市＋編號報表，無額外 GA4 查詢；Apps Script 僅在每日當日報表附加清理過的 featured 物件；昨日回補不生成排行。不新增 GitHub 金鑰、不更改資料表權限。每日經既有已授權的 GA4 追蹤排程只複製該物件到 home-featured.json，原私人報表寫入與排程不變。
 - 驗證 node --test tests/featured-week.test.cjs tests/ga4-finder-choice.test.cjs tests/store-name.test.mjs tests/v457.test.mjs ; python -B -m unittest -q test_sync_motor。不得將模擬資料寫入正式 feed。
+
+## LINE CTA 類型（2027-01-02 離線候選）
+- 每次點擊原 line_inquiry_click 一次維持總數，另送 ren_line_vehicle_click 或 ren_line_finance_click 一次；子事件不再相加至總數、不改 LINE 連結/訊息。
+- 原 eventName tally 同批收集兩個名稱，活動查詢僅原活動事件；三語後台表格只用有效期間已回傳的數值，不倒填舊紀錄或缺值。這些都是點擊事件，非實際客戶訊息或成交；後者由授權 CRM 紀錄核對。
+- 非正式主機不送任何 GA4 資訊，真實主站不上測試事件。程式、Apps Script 上線須另行授權，現有資料、觸發器與 writer 不改。

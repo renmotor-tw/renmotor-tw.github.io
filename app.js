@@ -575,8 +575,14 @@ function showVehicleDetail(b, opener = document.activeElement) {
     message: financeMessage,
     title: '透過貳輪嶼官方 LINE 詢問 分期'
   });
-  for (const id of ['openVehicleLineDialog', 'openVehicleFinanceLine']) {
-    $(id).addEventListener('click', () => trackVehicleEvent('line_inquiry_click', b));
+  for (const [id, detailEvent] of [
+    ['openVehicleLineDialog', 'ren_line_vehicle_click'],
+    ['openVehicleFinanceLine', 'ren_line_finance_click']
+  ]) {
+    $(id).addEventListener('click', () => {
+      trackVehicleEvent('line_inquiry_click', b);
+      trackVehicleEvent(detailEvent, b);
+    });
   }
   document.body.classList.add('modal-lock');
   modalBox.scrollTop = 0;
