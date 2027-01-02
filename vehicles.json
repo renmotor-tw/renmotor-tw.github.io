@@ -1,6 +1,36 @@
 [
   {
     "store": "台南店",
+    "brand": "GOGORO",
+    "year": 2022,
+    "model": "GOGORO VIVA 綠牌 50 Keyless",
+    "stock_number": "5111",
+    "price": 26000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874982.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2022-gogoro-viva-綠牌-50-keyless-5111",
+    "source_product_id": 18103596,
+    "original_name": "【台南店】2022 GOGORO VIVA 綠牌 50 Keyless #5111",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T18:42:28.000+08:00",
+    "categories": [
+      "electric",
+      "green-50"
+    ],
+    "mileage": "約 107XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874982.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874983.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874985.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874987.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874984.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874986.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
     "brand": "SUZUKI",
     "year": 2020,
     "model": "台鈴 Saluto 125 前碟後鼓 Keyless",
