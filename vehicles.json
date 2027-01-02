@@ -1,5 +1,61 @@
 [
   {
+    "store": "台中旗艦店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉 JOG 125",
+    "stock_number": "1650",
+    "price": 36000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874584.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-山葉-jog-125-1650",
+    "source_product_id": 18103522,
+    "original_name": "【台中旗艦店】2022 山葉 JOG 125 #1650",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T18:23:46.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 36,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874584.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874585.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874586.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874587.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874588.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "SYM",
+    "year": 2022,
+    "model": "三陽 全新迪爵 碟煞 CBS",
+    "stock_number": "2913",
+    "price": 38000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874569.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2022-三陽-全新迪爵-碟煞-cbs-2913",
+    "source_product_id": 18103515,
+    "original_name": "【台中旗艦店】2022 三陽 全新迪爵 碟煞 CBS #2913",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T18:22:15.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874569.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874570.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874571.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874572.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874573.jpeg"
+    ]
+  },
+  {
     "store": "新北樹林店",
     "brand": "SYM",
     "year": 2025,
@@ -7947,39 +8003,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115358748.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115358747.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115358767.jpeg"
-    ]
-  },
-  {
-    "store": "台南店",
-    "brand": "GOGORO",
-    "year": 2019,
-    "model": "睿能 GOGORO 3 鑰匙版 (鏈條)",
-    "stock_number": "8935",
-    "price": 18000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115345122.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-台南店-2019-睿能-gogoro-3-鏈條-8935",
-    "source_product_id": 18011639,
-    "original_name": "【台南店】2019 睿能 GOGORO 3 鑰匙版 (鏈條) #8935",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-22T17:51:00.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 33,3XX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115345122.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345127.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345129.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345125.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345123.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345121.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345124.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345126.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345120.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115345128.jpeg"
     ]
   },
   {
