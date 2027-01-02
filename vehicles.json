@@ -23748,17 +23748,18 @@
     "year": 2016,
     "model": "山葉 NEW CUXI 115",
     "stock_number": "0550",
-    "price": 36000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/112341716.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2016-山葉-new-cuxi-115-0550-",
     "source_product_id": 17479814,
-    "original_name": "【南台中店】2016 山葉 NEW CUXI 115 #0550",
+    "original_name": "優惠 【南台中店】2016 山葉 NEW CUXI 115 #0550",
     "cc": 115,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-10-30T16:19:00.000+08:00",
     "categories": [],
+    "compare_at_price": 33000,
     "mileage": "約 593XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/112341716.jpeg",
@@ -23766,7 +23767,8 @@
       "https://cdn.store-assets.com/s/1336053/i/112341712.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112341714.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112341713.jpeg"
-    ]
+    ],
+    "previous_price": 36000
   },
   {
     "store": "南台中店",
