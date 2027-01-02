@@ -1,12 +1,17 @@
 {
-  "last_success": "2027-01-02T05:57:46.472905+00:00",
+  "last_success": "2027-01-02T06:13:16.020612+00:00",
   "state": "warning",
-  "total": 863,
+  "total": 864,
   "added": 1,
   "removed": 0,
   "excluded_old": 0,
-  "warning_count": 1,
+  "warning_count": 2,
   "warnings": [
+    {
+      "id": 18102478,
+      "reason": "商品 18102478 缺少有效門市、車名或網址",
+      "retained": false
+    },
     {
       "id": 18021308,
       "reason": "商品標題與門市清單不一致",
