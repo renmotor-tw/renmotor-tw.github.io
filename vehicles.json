@@ -8616,17 +8616,18 @@
     "year": 2021,
     "model": "光陽 GP 125 鼓煞",
     "stock_number": "1512",
-    "price": 35000,
+    "price": 29999,
     "image_url": "https://cdn.store-assets.com/s/1336053/i/115192154.jpeg",
     "source_url": "https://shop.2motor.tw/products/-南台中店-2021-光陽-gp-125-鼓煞-1512-",
     "source_product_id": 17990521,
-    "original_name": "【南台中店】2021 光陽 GP 125 鼓煞 #1512",
+    "original_name": "優惠 【南台中店】2021 光陽 GP 125 鼓煞 #1512",
     "cc": 125,
     "km": null,
-    "warranty": true,
-    "as_is": false,
+    "warranty": false,
+    "as_is": true,
     "source_published_at": "2026-12-19T11:18:00.000+08:00",
     "categories": [],
+    "compare_at_price": 33000,
     "mileage": "約 280XX 公里",
     "image_urls": [
       "https://cdn.store-assets.com/s/1336053/i/115192154.jpeg",
@@ -8634,7 +8635,8 @@
       "https://cdn.store-assets.com/s/1336053/i/115192153.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115192156.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115192157.jpeg"
-    ]
+    ],
+    "previous_price": 35000
   },
   {
     "store": "南台中店",
@@ -21143,35 +21145,6 @@
       "https://cdn.store-assets.com/s/1336053/i/112479948.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112479953.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/112479949.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "SYM",
-    "year": 2017,
-    "model": "【新莊三重店】 三陽 Z1 ATTILA 125",
-    "stock_number": "5966",
-    "price": 36000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/112484224.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新北新莊店-2017-三陽-z1-attila-125-5966",
-    "source_product_id": 17653372,
-    "original_name": "【新北新莊店】【新莊三重店】2017 三陽 Z1 ATTILA 125 #5966",
-    "cc": 125,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-12-03T09:11:00.000+08:00",
-    "categories": [
-      "up-to-125"
-    ],
-    "mileage": "約 15XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/112484224.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484226.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484229.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484227.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484228.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/112484225.jpeg"
     ]
   },
   {
