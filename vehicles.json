@@ -8281,6 +8281,41 @@
   },
   {
     "store": "新北新莊店",
+    "brand": "PGO",
+    "year": 2022,
+    "model": "【新莊三重店】 PGO UR1",
+    "stock_number": "9555",
+    "price": 25000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115333799.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-pgo-ur1-9555",
+    "source_product_id": 18010179,
+    "original_name": "【新北新莊店】【新莊三重店】2022 PGO UR1 #9555",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T19:22:06.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 16XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115333799.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333800.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333803.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333801.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333802.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333794.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333792.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333793.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333796.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333795.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333798.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115333797.jpeg"
+    ]
+  },
+  {
+    "store": "新北新莊店",
     "brand": "SYM",
     "year": 2021,
     "model": "【新莊三重店】 三陽 DRG 158 TCS 七期",
