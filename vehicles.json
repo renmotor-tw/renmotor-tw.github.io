@@ -1,5 +1,38 @@
 [
   {
+    "store": "高雄店",
+    "brand": "YAMAHA",
+    "year": 2022,
+    "model": "山葉YAMAHA 小小兵VINOONA 125 (碟煞)",
+    "stock_number": "5370",
+    "price": 59999,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115865812.jpeg",
+    "source_url": "https://shop.2motor.tw/products/2022-山葉yamaha-小小兵vinoona-125-碟煞-5370",
+    "source_product_id": 18102468,
+    "original_name": "【高雄店】2022 山葉YAMAHA 小小兵VINOONA 125 (碟煞)#5370",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T13:50:00.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 5XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115865812.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865808.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865811.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865810.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865807.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865809.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865803.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865806.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865805.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115865804.jpeg"
+    ]
+  },
+  {
     "store": "新竹店",
     "brand": "GOGORO",
     "year": 2020,
