@@ -1,5 +1,117 @@
 [
   {
+    "store": "新竹店",
+    "brand": "GOGORO",
+    "year": 2020,
+    "model": "睿能 GOGORO S2 ABS 雙碟",
+    "stock_number": "7130",
+    "price": 30000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115864029.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-睿能-gogoro-s2-abs-雙碟-7130",
+    "source_product_id": 18102300,
+    "original_name": "【新竹店】2020 睿能 GOGORO S2 ABS 雙碟 #7130",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T12:23:31.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 23,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115864029.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864030.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864031.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864032.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864033.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2012,
+    "model": "三陽 GT 125 前碟後鼓",
+    "stock_number": "368",
+    "price": 22000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115863999.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2012-三陽-gt-125-前碟後鼓-368",
+    "source_product_id": 18102295,
+    "original_name": "【新竹店】2012 三陽 GT 125 前碟後鼓 #368",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T12:22:06.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 44,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115863999.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864002.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864001.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115864000.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863998.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "SYM",
+    "year": 2020,
+    "model": "三陽 JET SR 125 ABS 雙碟",
+    "stock_number": "8220",
+    "price": 62000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115863945.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2020-三陽-jet-sr-125-abs-雙碟-8220",
+    "source_product_id": 18102291,
+    "original_name": "【新竹店】2020 三陽 JET SR 125 ABS 雙碟 #8220",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T12:20:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 18,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115863945.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863946.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863947.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863948.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863949.jpeg"
+    ]
+  },
+  {
+    "store": "新竹店",
+    "brand": "KYMCO",
+    "year": 2024,
+    "model": "光陽 RCS MOTO 150 TCS +ABS 雙碟",
+    "stock_number": "6837",
+    "price": 70000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115863930.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-新竹店-2024-光陽-rcs-moto-150-tcs-abs-雙碟-6837",
+    "source_product_id": 18102286,
+    "original_name": "【新竹店】2024 光陽 RCS MOTO 150 TCS +ABS 雙碟 #6837",
+    "cc": 150,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T12:19:39.000+08:00",
+    "categories": [
+      "126-150"
+    ],
+    "mileage": "約 14,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115863930.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863929.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863933.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863932.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115863931.jpeg"
+    ]
+  },
+  {
     "store": "桃園中壢店",
     "brand": "YAMAHA",
     "year": 2017,
