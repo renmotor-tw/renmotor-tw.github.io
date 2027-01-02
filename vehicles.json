@@ -1,5 +1,133 @@
 [
   {
+    "store": "台南店",
+    "brand": "SUZUKI",
+    "year": 2020,
+    "model": "台鈴 Saluto 125 前碟後鼓 Keyless",
+    "stock_number": "0590",
+    "price": 48000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874883.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2020-台鈴-saluto-125-前碟後鼓-keyless-0590",
+    "source_product_id": 18103585,
+    "original_name": "【台南店】2020 台鈴 Saluto 125 前碟後鼓 Keyless#0590",
+    "cc": 125,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T18:40:21.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 157XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874883.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874884.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874887.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874885.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874886.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874888.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874890.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874889.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874891.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874892.jpeg"
+    ]
+  },
+  {
+    "store": "台南店",
+    "brand": "YAMAHA",
+    "year": 2016,
+    "model": "山葉 RS Zero 100 鼓煞",
+    "stock_number": "5177",
+    "price": 26000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874806.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台南店-2016-山葉-rs-zero-100-鼓煞-5177",
+    "source_product_id": 18103582,
+    "original_name": "【台南店】2016 山葉 RS Zero 100 鼓煞 #5177",
+    "cc": 100,
+    "km": null,
+    "warranty": true,
+    "as_is": false,
+    "source_published_at": "2027-01-02T18:38:19.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 616XX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874806.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874804.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874807.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874808.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874811.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874813.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874815.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874809.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874812.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874814.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874805.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874817.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874822.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874820.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874810.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874819.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "GOGORO",
+    "year": 2019,
+    "model": "睿能 GOGORO S2",
+    "stock_number": "7318",
+    "price": 27000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874684.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2019-睿能-gogoro-s2-7318-",
+    "source_product_id": 18103557,
+    "original_name": "【台中旗艦店】2019 睿能 GOGORO S2 #7318",
+    "cc": null,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T18:34:14.000+08:00",
+    "categories": [
+      "electric"
+    ],
+    "mileage": "約 25,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874684.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874687.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874686.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874685.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874688.jpeg"
+    ]
+  },
+  {
+    "store": "台中旗艦店",
+    "brand": "KYMCO",
+    "year": 2015,
+    "model": "光陽 G6E 125",
+    "stock_number": "0068",
+    "price": 28000,
+    "image_url": "https://cdn.store-assets.com/s/1336053/i/115874633.jpeg",
+    "source_url": "https://shop.2motor.tw/products/-台中旗艦店-2015-光陽-g6e-125-0068-",
+    "source_product_id": 18103537,
+    "original_name": "【台中旗艦店】2015 光陽 G6E 125 #0068",
+    "cc": 125,
+    "km": null,
+    "warranty": false,
+    "as_is": true,
+    "source_published_at": "2027-01-02T18:27:51.000+08:00",
+    "categories": [
+      "up-to-125"
+    ],
+    "mileage": "約 52,XXX 公里",
+    "image_urls": [
+      "https://cdn.store-assets.com/s/1336053/i/115874633.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874634.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874635.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874636.jpeg",
+      "https://cdn.store-assets.com/s/1336053/i/115874637.jpeg"
+    ]
+  },
+  {
     "store": "台中旗艦店",
     "brand": "YAMAHA",
     "year": 2022,
@@ -8119,41 +8247,6 @@
       "https://cdn.store-assets.com/s/1336053/i/115333960.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115333961.jpeg",
       "https://cdn.store-assets.com/s/1336053/i/115333962.jpeg"
-    ]
-  },
-  {
-    "store": "新北新莊店",
-    "brand": "PGO",
-    "year": 2022,
-    "model": "【新莊三重店】 PGO UR1",
-    "stock_number": "9555",
-    "price": 25000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/115333799.jpeg",
-    "source_url": "https://shop.2motor.tw/products/-新莊三重店-2022-pgo-ur1-9555",
-    "source_product_id": 18010179,
-    "original_name": "【新北新莊店】【新莊三重店】2022 PGO UR1 #9555",
-    "cc": null,
-    "km": null,
-    "warranty": false,
-    "as_is": true,
-    "source_published_at": "2026-12-22T15:26:48.000+08:00",
-    "categories": [
-      "electric"
-    ],
-    "mileage": "約 16XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/115333799.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333800.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333803.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333801.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333802.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333794.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333792.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333793.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333796.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333795.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333798.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/115333797.jpeg"
     ]
   },
   {
@@ -25337,36 +25430,6 @@
       "https://cdn.store-assets.com/s/1336053/i/109894422.jpeg"
     ],
     "previous_price": 29999
-  },
-  {
-    "store": "台中旗艦店",
-    "brand": "YAMAHA",
-    "year": 2023,
-    "model": "山葉 AUGUR 155",
-    "stock_number": "5257",
-    "price": 62000,
-    "image_url": "https://cdn.store-assets.com/s/1336053/i/111235290.jpeg",
-    "source_url": "https://shop.2motor.tw/collections/allmotor/products/-台中旗艦店-2023-山葉-augur-155-5257",
-    "source_product_id": 17315229,
-    "original_name": "優惠 【台中旗艦店】2023 山葉 AUGUR 155 #5257",
-    "cc": 155,
-    "km": null,
-    "warranty": true,
-    "as_is": false,
-    "source_published_at": "2026-09-18T18:33:00.000+08:00",
-    "categories": [
-      "151-249"
-    ],
-    "compare_at_price": 65000,
-    "mileage": "約 43,XXX 公里",
-    "image_urls": [
-      "https://cdn.store-assets.com/s/1336053/i/111235290.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111235296.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111235299.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111235297.jpeg",
-      "https://cdn.store-assets.com/s/1336053/i/111235298.jpeg"
-    ],
-    "previous_price": 65000
   },
   {
     "store": "新北中和店",
